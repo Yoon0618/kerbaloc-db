@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "KE-01-RTG",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_82bd9db0e9372317cefca90e5fa2de82c2978b7496df7277be60a476cca7af83_title": {
+      "field": "title",
+      "part_name": "KE-01",
+      "source": "KE-01 Radioisotope Thermoelectric Generator"
+    },
+    "#KerbaLoc_Part_f851435ef63d4f075d990b9476650380aa2d088fe2775b302191d0df50d7e40b_description": {
+      "field": "description",
+      "part_name": "KE-01",
+      "source": "Through exploitation of the natural decay of Klutonium-238, this elegantly simple power generator can provide consistent, stable power for decades. Not to be used for providing heating during emergency rover excursions."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:a0224444910f3c7e0fcf6952092b3ee995c91f9fc02c3ddb881ec5a67683680e",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

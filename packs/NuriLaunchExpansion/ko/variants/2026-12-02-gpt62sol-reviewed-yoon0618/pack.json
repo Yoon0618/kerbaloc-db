@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 1,
+  "lang": "ko",
+  "mod_id": "NuriLaunchExpansion",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_6efbafc9c9f45e4a9ab08b44cd00effc28af9a950cbf31caee2f875c1c0f983a_title": {
+      "field": "title",
+      "part_name": "Nuri_Erector",
+      "source": "Naro second launch base"
+    },
+    "#KerbaLoc_Part_e73e5b8d13b397cc48b0a9572cbfa7bc4b81fb12a6c175e03c00688bad69b7bc_description": {
+      "field": "description",
+      "part_name": "Nuri_Erector",
+      "source": "나로도 제 2 발사대"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:6f37a25805a83ef31db53eb1ffef859d43be00155cdfb7b71a67a298f8609201",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

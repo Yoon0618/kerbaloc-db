@@ -1,0 +1,42 @@
+{
+  "keys_target": 6,
+  "keys_translated": 6,
+  "lang": "ko",
+  "mod_id": "QuantumStrutsContinued",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_17c1b0303d946222fd30bcf87f1df3ba37ba8d0314260dea2d7208e6a15202a8_description": {
+      "field": "description",
+      "part_name": "StrutGun",
+      "source": "A radial strut gun for attaching and detatching struts when needed"
+    },
+    "#KerbaLoc_Part_2751a62814bfb3d5fc0373e5853099f0e5077d6ecff65a37e1268e5a923018d7_description": {
+      "field": "description",
+      "part_name": "QuantumStrut",
+      "source": "Highly experimental quantum struts harness a form of quantum locking to add support for docked vessels."
+    },
+    "#KerbaLoc_Part_28b8245040f41cc1cf0c6231d602eff499d3d4c08f14619a6172be39137d4ed3_title": {
+      "field": "title",
+      "part_name": "StrutGun",
+      "source": "Strut Gun"
+    },
+    "#KerbaLoc_Part_5a0fe12ffacff11319ccb7e4cd1102ec262bbf1435af56929834f0613e4b569a_description": {
+      "field": "description",
+      "part_name": "QuantumStrut2",
+      "source": "Highly experimental quantum struts harness a form of quantum locking to add support for docked vessels."
+    },
+    "#KerbaLoc_Part_6e49cddc3dd09f5cb950f3db5df8606618f80b31e1e4705a14c141b713c05ab6_title": {
+      "field": "title",
+      "part_name": "QuantumStrut",
+      "source": "Quantum Strut"
+    },
+    "#KerbaLoc_Part_6efd275f3059c0131dc64a185d498027a423b38c4e7822034392763803666c67_title": {
+      "field": "title",
+      "part_name": "QuantumStrut2",
+      "source": "Quantum Strut"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:45ccd80a06a9a78a882eb376b3c1ec77a423872e726ecb76ec4aebb331abeb86",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

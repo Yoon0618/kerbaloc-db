@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "JDLiquidFuelCell",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_4b2719fef6f8b2d18db2f204704b16981e18130a19ea027eb4636ca877cb4d10_title": {
+      "field": "title",
+      "part_name": "electricityGenerator",
+      "source": "Liquid Fuel Cell Array"
+    },
+    "#KerbaLoc_Part_bfffa66a6d8582f1889bf90ed214df64ee59fca99f84b81f4abb1962dbc2ffb4_description": {
+      "field": "description",
+      "part_name": "electricityGenerator",
+      "source": "A fuel cell that only uses liquid fuel to generate electricity. Warning! Only works with atmospheres."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:5b44f62685756768278e97a3420740cd6a2f7ebc0733f6f13f52d677704c24fa",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

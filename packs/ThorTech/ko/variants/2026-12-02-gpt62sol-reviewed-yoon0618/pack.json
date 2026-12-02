@@ -1,0 +1,335 @@
+{
+  "schema": "kerbaloc/pack@1",
+  "lang": "ko",
+  "mod_id": "ThorTech",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
+  "src_sha256": "v1:sha256:f39c46dd877ef4a253ab7b2938bd4bc11ca93211fe528ca513764f80bf6893ff",
+  "keys_translated": 62,
+  "keys_target": 64,
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_06841e1dd32e23e0a94ed9c60d0d75caecfdfff1ff357ada9743263769414885_description": {
+      "part_name": "dstt_RAT_mk2",
+      "field": "description",
+      "source": "In our pursuit of increasingly ambitious things that require lots of electricity, we found that solar panels can really fall short in usability, especially at high speed where they break, or at night where they clock out on us. Some clever minds decided that the airflow itself could become the power source, and soon enough, they delivered something that can effectively convert aero forces into ElectricCharge."
+    },
+    "#KerbaLoc_Part_14f57921d680da8dc115788bbd4e44100c522c22e83f778d9d5376bc7ed24bc0_title": {
+      "part_name": "dstt_vtolfan",
+      "field": "title",
+      "source": "DS Ascendant VTOL Engine 3m"
+    },
+    "#KerbaLoc_Part_15dc9aea6240d2c8c0941d9b10cae22d14bf087203a7dc8122762d5c85f8cb42_description": {
+      "part_name": "dstt_mk2spike",
+      "field": "description",
+      "source": "In anticipation of the ability to freely use superior propellant and power generating substances, we've done what we can to develop a very highly advanced engine that can squeeze several more kilometers out of conventional stuff, and later on, easily upgrade to use superior propellant."
+    },
+    "#KerbaLoc_Part_1a02335dbcd42aed01b34e768e7ee49d3d87ec263177a81b4c5f5291f970b121_description": {
+      "part_name": "dstt_turbofan_A0",
+      "field": "description",
+      "source": "We anticipated the wide demand for this size of electric turbofan, heck, several of our staff demanded it too, therefore, we built it."
+    },
+    "#KerbaLoc_Part_1f9bdb6118d706c21ceba3ea840fa65e65ae5099d9f25a365cd637841f8099b1_title": {
+      "part_name": "dstt_125spike",
+      "field": "title",
+      "source": "DS Voyager 1.25m Aerospike"
+    },
+    "#KerbaLoc_Part_233a70ebc50687ac495938c4d1ccf0d96d5b5a33d4d252e921a327647bb30730_title": {
+      "part_name": "dstt_turbofan_A1",
+      "field": "title",
+      "source": "DS Kemonade A1 Turbofan"
+    },
+    "#KerbaLoc_Part_256522bd75b5f277b79ea4e6327ebf800a0bdb9a48b7ac5ead18c734cfc672cc_title": {
+      "part_name": "dstt_RAT_mk2",
+      "field": "title",
+      "source": "DS Inline Mk2 Ram Air Turbine"
+    },
+    "#KerbaLoc_Part_2a63d44f1e9b664ce0010c48308f78f63ab35ad3a1acbf43168a5309fd2ca1f7_description": {
+      "part_name": "dstt_vtolintake",
+      "field": "description",
+      "source": "Its companion engine is more than just a suped up rotor that fits a giant hole in the main wing. Sadly, this super wide intake isn't much more than just a fancy cover for that hole. Well, it matches color with the engine. That will do."
+    },
+    "#KerbaLoc_Part_2ac863957b76c6a20f1626301a4545a69b5962097f9d8bb4f7236500cc8ea264_title": {
+      "part_name": "dstt_vtolintake_s",
+      "field": "title",
+      "source": "DS Ascendant VTOL Intake 1.25m"
+    },
+    "#KerbaLoc_Part_2e71679471814bce16057906b0720ea4e87007c836c0a6d7c079a29abd6adf66_title": {
+      "part_name": "dstt_burstcharger",
+      "field": "title",
+      "source": "DS Burst Mode Charger"
+    },
+    "#KerbaLoc_Part_2f203192048e4e354f830e1b540fd5755d0f89636532a493d2f2c581ce7657b7_description": {
+      "part_name": "dstt_vtolfan",
+      "field": "description",
+      "source": "Because big aerodynamic ships need big VTOL engines. We built some extra muscle in that it can operate exceptionally in even the thinnest of atmospheres. Its performance up there is not guaranteed though, so don't think about suing us if you bet the farm on it and lose."
+    },
+    "#KerbaLoc_Part_3041c56173edcf948ba22666f54c5ec6fe8fa298e9185bc3633400bf42515c75_title": {
+      "part_name": "dstt_mk2spike",
+      "field": "title",
+      "source": "DS Voyager Mk2 Aerospike"
+    },
+    "#KerbaLoc_Part_42109b6bbc5e9acaf51fed5b04c9e0af80423e30907bd8e36ba2694c97e582d9_title": {
+      "part_name": "dstt_SINR",
+      "field": "title",
+      "source": "DS SINR-S Nuclear Reactor"
+    },
+    "#KerbaLoc_Part_45b4f020535c524823720b5b269ffe4e2cd3181f1185e5903ec4403c053b3372_title": {
+      "part_name": "dstt_RAT_s0",
+      "field": "title",
+      "source": "DS Inline 0.625m Ram Air Turbine"
+    },
+    "#KerbaLoc_Part_4ad35135691d6db5f252e7aa1af6c803e4933b8e0d55081e82b3bb8efbc0ca17_description": {
+      "part_name": "dstt_batt_mk1-2",
+      "field": "description",
+      "source": "A 2m long battery tank. Why glue eight flimsy batteries together when you can have a single, structurally sound cylinder that holds that much?"
+    },
+    "#KerbaLoc_Part_5129cab22db1281856a665513215ab4ca5c8e87d79e40caf5cf2d95224731cc2_description": {
+      "part_name": "dstt_radialheatexc2",
+      "field": "description",
+      "source": "A heat exchanger with a fair portion of its working components set within the ship body behind (or below) it. Unlike the smaller device, this one is engineered and purposed for carrying expendable surplus coolant fluid and using an ablation method to quicker disperse any accumulated heat into space...or into atmosphere."
+    },
+    "#KerbaLoc_Part_51eb06021f7cffc6df0e6855d2341929b35dfe091d0488742f3581f439d3c3c2_description": {
+      "part_name": "dstt_turbofan_A2",
+      "field": "description",
+      "source": "There is always someone who wants a bigger or simply stronger airplane engine. We would know."
+    },
+    "#KerbaLoc_Part_54a31db14add8e550f6cba6cf4089feb680880f2e2154a07ed68ac7679aab2aa_description": {
+      "part_name": "dstt_propfan_A0",
+      "field": "description",
+      "source": "Someone, on a particularly warm day, had the great idea of upgrading one of the pedestal fans in the hangar to blow hard enough to push the fan (or something bigger than itself) rather than just to blow the sweat off their skin."
+    },
+    "#KerbaLoc_Part_54c44320769225fcd6908752539e579bf6f411e1a2ca0ec3f6c500122605fdfb_title": {
+      "part_name": "dstt_batt_mk1-2",
+      "field": "title",
+      "source": "DS Mk1 Battery Stack 2m"
+    },
+    "#KerbaLoc_Part_558c0a1dc51dbdef1d4cfd3b21aff8c02d1cf2ca6363226b19d3cf34683c3c6d_title": {
+      "part_name": "dstt_mk2spike2",
+      "field": "title",
+      "source": "DS Argo I Mk2 Hybrid Aerospike"
+    },
+    "#KerbaLoc_Part_586e49bf6b0033b10b242d04df5211f6079f30f42d4d9373c89885e6f2374fa9_title": {
+      "part_name": "dstt_WINR",
+      "field": "title",
+      "source": "DS SINR-W Nuclear Reactor"
+    },
+    "#KerbaLoc_Part_59bf71d23748cd042f03bcc580504bf752b376f1814c02f7960a120c3284b797_title": {
+      "part_name": "dstt_batt_mk1-1",
+      "field": "title",
+      "source": "DS Mk1 Battery Stack 1m"
+    },
+    "#KerbaLoc_Part_5c12d745363c43dff9dc189975af045c235122da701ea63f7803c8250351069a_title": {
+      "part_name": "dstt_razor2",
+      "field": "title",
+      "source": "DS Razor 2.5m Multi-Role WarpJet"
+    },
+    "#KerbaLoc_Part_6175542e620a8f9ffc6c152c6ecc1387cedcdab5d6ce8fa443f070f8376899c7_title": {
+      "part_name": "dstt_razor1",
+      "field": "title",
+      "source": "DS Razor 1.25m Multi-Role WarpJet"
+    },
+    "#KerbaLoc_Part_653f37f0b2f9c49019ca27581a165f51e336da2c4d915355ea45008c0d47231d_title": {
+      "part_name": "dstt_RAT_s1",
+      "field": "title",
+      "source": "DS Inline 1.25m Ram Air Turbine"
+    },
+    "#KerbaLoc_Part_6d1f2225d3b6787ccfca0e05aa72ce7ebf980d7a1a780fd03fb73c3160529588_title": {
+      "part_name": "dstt_vtolintake",
+      "field": "title",
+      "source": "DS Ascendant VTOL Intake 3m"
+    },
+    "#KerbaLoc_Part_6dd69a9e9d9f7746f1d5b699155c09f8fd7dd8aaf58915c356ef5d23d1dddc8c_description": {
+      "part_name": "dstt_WINR",
+      "field": "description",
+      "source": "The Shielded Inline Nuclear Reactor series, \"Wide\" Mk2 Edition. Its internals have much less exposure to the atmosphere than most other reactors, and an interlaced sub-dermal Titanium thermal control system throughout its hull and the immediate surrounding parts provides the SINR some decent tolerance against shock heating."
+    },
+    "#KerbaLoc_Part_7030597fa46686e5d350b922a0bcc8616ecf01e2ef0061bd7c61986c47feb273_title": {
+      "part_name": "dstt_batt_mk0-1",
+      "field": "title",
+      "source": "DS Mk0 Battery Stack"
+    },
+    "#KerbaLoc_Part_705f734d644138e74df4db179a1fa9bfcb94bf80cf616c4c478847da6f606853_title": {
+      "part_name": "dstt_batt_mk2",
+      "field": "title",
+      "source": "DS Mk2 Battery Stack 1m"
+    },
+    "#KerbaLoc_Part_7290cdc0f734a340a0e22681b383ccbcecf669e5333ad91e2600df222e31d120_description": {
+      "part_name": "dstt_MINR",
+      "field": "description",
+      "source": "The Shielded Inline Nuclear Reactor series, 2.5m size. Its internals have much less exposure to the atmosphere than most other reactors, and an interlaced sub-dermal Titanium thermal control system throughout its hull and the immediate surrounding parts provides the SINR some decent tolerance against shock heating."
+    },
+    "#KerbaLoc_Part_79273bbd9af890b1675cc24271018d6a3fd50cb3a8043da42bf579f583194a68_description": {
+      "part_name": "dstt_batt_mk1-1",
+      "field": "description",
+      "source": "Four times the stock part's length. Four times the duration."
+    },
+    "#KerbaLoc_Part_7b3a8b3003a29d23665fa7431e72b8d97d21345bcac60f4e352c960b90e0c62c_title": {
+      "part_name": "dstt_shieldnir_mk2",
+      "field": "title",
+      "source": "DS Shieldnir Mk2"
+    },
+    "#KerbaLoc_Part_7f83b33750eb8f051f99abf700f3be05fb1e4b15bcdf6ffcecef1f8f31c15c98_description": {
+      "part_name": "dstt_RAT_s1",
+      "field": "description",
+      "source": "In our pursuit of increasingly ambitious things that require lots of electricity, we found that solar panels can really fall short in usability, especially at high speed where they break, or at night where they clock out on us. Some clever minds decided that the airflow itself could become the power source, and soon enough, they delivered something that can effectively convert aero forces into ElectricCharge."
+    },
+    "#KerbaLoc_Part_897345125b524c614241550bc899831233a02a22e6345073f0947b07e22ebd89_description": {
+      "part_name": "dstt_radialheatexc",
+      "field": "description",
+      "source": "A heat exchanger with a fair portion of its working components set within the ship body behind (or below) it. It's very convenient to place and very capable of drawing heat away from other parts near and far, but it quickly becomes saturated. Normal radiators will complement it well."
+    },
+    "#KerbaLoc_Part_8ec816eaf89c87ac7493db3ca47a611d05e87a207afe25358b5362606d493a33_description": {
+      "part_name": "dstt_RAT_s0",
+      "field": "description",
+      "source": "It should not take us long to realize that in order to spin a fan engine we need something to serve as the pedal and the flywheel. Of course, making the pilot pedal the craft sounded like a silly idea as he or she will get tired faster and empty the fridge faster. And nobody wants that."
+    },
+    "#KerbaLoc_Part_9424badfcc1a5a42c1301ccf792b414429b19cffda4fb4c29e3e964e7ff17ab9_title": {
+      "part_name": "dstt_turbofan_A0",
+      "field": "title",
+      "source": "DS Kemonade A0 Turbofan"
+    },
+    "#KerbaLoc_Part_96cdf693d3be39c161eec3b1983cc65f57c6b4eef90f4a51441091a6210b638b_title": {
+      "part_name": "dstt_RCS_r01a",
+      "field": "title",
+      "source": "DS AR01 Linear Air Vernier"
+    },
+    "#KerbaLoc_Part_9b4a52598fd405038a6a1fbf9ba14983038307291e4e0606d5519808d5e01204_description": {
+      "part_name": "dstt_batt_mk2",
+      "field": "description",
+      "source": "A 1m long battery stack wrapped in a lifting body. How can you say no to this?"
+    },
+    "#KerbaLoc_Part_9bb194f69e2abdbe0c59057c9105db684ae5aae88bb172b12fa3130405c407f7_title": {
+      "part_name": "dstt_RAT_s2",
+      "field": "title",
+      "source": "DS Inline 2.5m Ram Air Turbine"
+    },
+    "#KerbaLoc_Part_9e0d336d237b93efe89892185126da604a03b89eeef96cf7d43117810987e5fd_title": {
+      "part_name": "dstt_propfan_A0",
+      "field": "title",
+      "source": "DS Kinegar A0 Propfan"
+    },
+    "#KerbaLoc_Part_a606c61cd3753e7b32f109fa8e1fab1d16d20b790500b975cc8e99084f3e09c9_description": {
+      "part_name": "dstt_vtolfan_s",
+      "field": "description",
+      "source": "Someone took a poke at us and asked for a miniature version of the Ascendant VTOL Engine. We saw no use for it ourselves but maybe, just maybe, small air-breathing, Helicopter Drone Rover Spy-Plane KerbalMaps things can be a thing."
+    },
+    "#KerbaLoc_Part_abed3eb8816d382d8ca7e39cfac9651190310df8f5a6167106517fc455833cb6_description": {
+      "part_name": "dstt_RCS_r01a",
+      "field": "description",
+      "source": "This RCS block was specially configured for pilots and their crew who wish to land or maneuver (preferably aerodynamic) vessels while in atmosphere with some degree of added comfort and precision."
+    },
+    "#KerbaLoc_Part_afeeb3bd062e4f70018ba90801c628c7acbc0fbfae73155bc29c7dc2a7a59bd6_title": {
+      "part_name": "dstt_radialheatexc2",
+      "field": "title",
+      "source": "DS Radial Transpirator Code Blue"
+    },
+    "#KerbaLoc_Part_b2bc7692e4f5fd9366503d88a1cc7060919b9fdc2af18f851aeee165cb5228ba_title": {
+      "part_name": "dstt_propfan_A1",
+      "field": "title",
+      "source": "DS Kinegar A1 Propfan"
+    },
+    "#KerbaLoc_Part_b45bc66e6070cb8e70ed7ff546f8defaa06b5c8b0c68c3fbeabf5036f44bc45e_title": {
+      "part_name": "dstt_turbofan_A2",
+      "field": "title",
+      "source": "DS Kemonade A2 Turbofan"
+    },
+    "#KerbaLoc_Part_bba6838ef2efcf7a63d59876b248ee1a295ded558b1850a448a50aed5bb9e0ee_title": {
+      "part_name": "dstt_vtolfan_s",
+      "field": "title",
+      "source": "DS Ascendant VTOL Engine 1.25m"
+    },
+    "#KerbaLoc_Part_be66827e1bf04eb6ebf9c0bcbbc7786ac9da57b1bc0b09beea41edf9dd31891f_description": {
+      "part_name": "dstt_RAT_s2",
+      "field": "description",
+      "source": "In our pursuit of increasingly ambitious things that require lots of electricity, we found that solar panels can really fall short in usability, especially at high speed where they break, or at night where they clock out on us. Some clever minds decided that the airflow itself could become the power source, and soon enough, they delivered something that can effectively convert aero forces into ElectricCharge."
+    },
+    "#KerbaLoc_Part_c23f3c44454aff9e34e5b0f1594236aae3b0d55675f194b93a58d5fa04ac81ca_description": {
+      "part_name": "dstt_RCS_r05",
+      "field": "description",
+      "source": "This RCS block was specially configured for pilots and their crew who wish to land or maneuver (preferably aerodynamic) vessels while in atmosphere with some degree of added comfort and precision."
+    },
+    "#KerbaLoc_Part_cad632f1defd38489e80230a7c8a56ba9b22adc779f1a00f402363449ed37191_title": {
+      "part_name": "dstt_RCS_r05",
+      "field": "title",
+      "source": "DS AR05 Air Cluster"
+    },
+    "#KerbaLoc_Part_ce09f0bd395d6bc673bf9b970d69b9240b757e0c327c41cb4bc7e2cd01ac4cd3_description": {
+      "part_name": "dstt_mk2spike2",
+      "field": "description",
+      "source": "The Argo Mk2 hybrid engine is a marvel and sits at the height of efficient, powerful and long-operation engines. Without carrying a sword-themed name, the Argo I is Deep Sky's answer to the RAPIER. Its overall Isp is higher than that of the Japiers, but its thrust, especially in thick atmosphere, will tend to be lower."
+    },
+    "#KerbaLoc_Part_ce77297ea182e7b27055bd4702119acc4dec0d0447ee6be7019f82e82d0d9819_description": {
+      "part_name": "dstt_razor2",
+      "field": "description",
+      "source": "Very familiar to some, very useful to all. This convertible WarpJet engine enables very lean spaceplane builds. At the trans-sonic region it doubles as an intake and provides new options for VTOL design."
+    },
+    "#KerbaLoc_Part_d2b156e962da2820ca4edd831bcc1b2c7e3d0a82e73e0f5a51d3fc5fb2211a3d_description": {
+      "part_name": "dstt_shieldnir_125",
+      "field": "description",
+      "source": "Inspired by a mythological hammer with a very poorly spelled name, the Shieldnir builds upon WarpJet and provides another novel and fantastic use of immense, localized electromagnetic fields. Shieldnir is designed not to assist in aerobraking but to provide low-drag thermal protection while accelerating out of giant planets. Caution: Be sure to keep sensitive electronics far from this device."
+    },
+    "#KerbaLoc_Part_d3bc857b1426a8a305c394aa8a06c3a48f56169946154703c5dadda33cfe9c33_description": {
+      "part_name": "dstt_SINR",
+      "field": "description",
+      "source": "The Shielded Inline Nuclear Reactor series, 1.25m. Its internals have much less exposure to the atmosphere than most other reactors, and an interlaced sub-dermal Titanium thermal control system throughout its hull and the immediate surrounding parts provides the SINR some decent tolerance against shock heating."
+    },
+    "#KerbaLoc_Part_d485dd6a3161884c1a7041023d291eec136f72102532e481e86bd481eaf2c774_description": {
+      "part_name": "dstt_turbofan_A1",
+      "field": "description",
+      "source": "Our earliest model electric engine, predating even the Kinegar series but production was withheld until we could acquire or produce the knowledge and the materials to do it just right. We've worked long and hard to make this classic yet advanced engine very versatile, very efficient, and reasonably powerful."
+    },
+    "#KerbaLoc_Part_e7dae3dcbbae1c6625ca7e39d80957e77abbd733f504b859171c161d4bc58da0_description": {
+      "part_name": "dstt_125spike",
+      "field": "description",
+      "source": "In anticipation of the ability to freely use superior propellant and power generating substances, we've done what we can to develop a very highly advanced engine that can squeeze several more kilometers out of conventional stuff, and later on, easily upgrade to use superior propellant."
+    },
+    "#KerbaLoc_Part_e8289b1080d3100dd8f873cd65c0acfc5ca7459c53df3ac176c7e56c2a65b8a5_title": {
+      "part_name": "dstt_radialheatexc",
+      "field": "title",
+      "source": "DS Radial Transpirator"
+    },
+    "#KerbaLoc_Part_e8d753a6f6a7a78f350fa7589ee68963243c30f6b0b428b6500597ea84f1a922_description": {
+      "part_name": "dstt_batt_mk0-1",
+      "field": "description",
+      "source": "A 0.625m battery tank. It's good unmanned probes and manned craft power reserves in the form of a cylinder. This nifty little item can radially attach unlike battery cylinders from a certain famous brand. Oh... Warranty void if actually installed on a craft."
+    },
+    "#KerbaLoc_Part_e9c89fa06230f20806ae8498fa167021f4d34ea4fa0fce7173db0b083b96f896_title": {
+      "part_name": "dstt_shieldnir_125",
+      "field": "title",
+      "source": "DS Shieldnir 1.25m"
+    },
+    "#KerbaLoc_Part_eb10a107f3c6786382d14c6f598eaed1b082e962083bdf67c012578e6b84ab46_title": {
+      "part_name": "dstt_MINR",
+      "field": "title",
+      "source": "DS SINR-M Nuclear Reactor"
+    },
+    "#KerbaLoc_Part_eed17149686c0d69c10b1929103f638a9c59cbe46e5d996b2675ce58e49a5524_description": {
+      "part_name": "dstt_vtolintake_s",
+      "field": "description",
+      "source": "Its companion engine is more than just a souped up rotor that fits a giant hole in the main wing. Sadly, this super wide intake isn't much more than just a fancy cover for that hole. Well, it matches color with the engine. That will do."
+    },
+    "#KerbaLoc_Part_f08dfab2b653b078b9c1c734909d8cad2dc489a5673a5d875a1c35ef9cd2cb1e_description": {
+      "part_name": "dstt_razor1",
+      "field": "description",
+      "source": "Very familiar to some, very useful to all. This convertible WarpJet engine enables very lean spaceplane builds. At the trans-sonic region it doubles as an intake and provides new options for VTOL design."
+    },
+    "#KerbaLoc_Part_f0fa4d6b881fbdd191c98d2ca83690bbaf01935cf7ee3a81bd7b0bbbb70b60a7_description": {
+      "part_name": "dstt_propfan_A1",
+      "field": "description",
+      "source": "A large, electric, brushless motor. With the almost space-grade components we've built in, after upscaling this thing, it spools rather fast for a propfan engine. But like the rest of its kind, it has reverse thrust. Have fun!"
+    },
+    "#KerbaLoc_Part_f10350acaae4e0cc4254bebbc4e9c8dfc5216610b985529d27048f63a2695118_description": {
+      "part_name": "dstt_shieldnir_mk2",
+      "field": "description",
+      "source": "Inspired by a mythological hammer with a very poorly spelled name, the Shieldnir builds upon WarpJet and provides another novel and fantastic use of immense, localized electromagnetic fields. Shieldnir is designed not to assist in aerobraking but to provide low-drag thermal protection while accelerating out of giant planets. Caution: Be sure to keep sensitive electronics far from this device."
+    },
+    "#KerbaLoc_Part_ff212a43b2042c9c23f0a9d264ff8152bb4e3328aff4c1a15d0fa9ed82009e88_description": {
+      "part_name": "dstt_burstcharger",
+      "field": "description",
+      "source": "A capacitor-like device enabling extended Burst Mode operational time on WarpJet engines. There is no off-switch for this thing so be careful with it."
+    }
+  },
+  "scan_scope": "collected_inputs_only",
+  "requires_full_gamedata_source_match_before_install": true,
+  "install_ready": false
+}

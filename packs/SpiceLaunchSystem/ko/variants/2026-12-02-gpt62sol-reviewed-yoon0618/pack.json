@@ -1,0 +1,262 @@
+{
+  "keys_target": 50,
+  "keys_translated": 48,
+  "lang": "ko",
+  "mod_id": "SpiceLaunchSystem",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0710953d48a3591221490c02c8f0d3b55d7ef507a7e153d550e4da4ae8a4b23c_title": {
+      "field": "title",
+      "part_name": "SLS_septratron3x",
+      "source": "AKT tripple septratron"
+    },
+    "#KerbaLoc_Part_0a4a3f65dfdeb9e10a0295e4d3ce8a043bcd42bcc6d692a421d8ca1830038d46_title": {
+      "field": "title",
+      "part_name": "SLSF9noseCone",
+      "source": "F9 booster nosecone"
+    },
+    "#KerbaLoc_Part_0b179b1572e47740c7cff87f3a04a576849117bd0d3f113d845db6bd5c2a5e57_description": {
+      "field": "description",
+      "part_name": "SLS_Oriondecoupler",
+      "source": "Decoupler for the Orion fairing adapter."
+    },
+    "#KerbaLoc_Part_0b806cce63ef5d4267e7fef92e96dce57bcb1517edbbc3a6b8ede11d224b76f3_description": {
+      "field": "description",
+      "part_name": "SLSF9noseCone",
+      "source": "Nosecone for the SLS boosters."
+    },
+    "#KerbaLoc_Part_10bd484a9422b7ee4ed50c8e6b61443050a6d3edc213386bbe38faae3b4c82ab_title": {
+      "field": "title",
+      "part_name": "SLS_core_engineShroud",
+      "source": "SLS core engine shroud"
+    },
+    "#KerbaLoc_Part_1e55f3972f02d898142388d070843653dcd1b3a76420fe3f75d6ed54995affdb_title": {
+      "field": "title",
+      "part_name": "SLS_EUS_interstage",
+      "source": "EUS interstage"
+    },
+    "#KerbaLoc_Part_1ee7d30fcaa97f920e9db355b574e82d1676321165770db08d17f19bcc5b6601_description": {
+      "field": "description",
+      "part_name": "SLS_orionShroud",
+      "source": "A shroud that protects the orion service module. Ejected after core burnout."
+    },
+    "#KerbaLoc_Part_205d0cd7889ab9961d1db7ac6c73e72923d3ae23e55ac8fdc6fc29698a8e470a_description": {
+      "field": "description",
+      "part_name": "SLS_septratron1x",
+      "source": "Septratron for the SLS boosters."
+    },
+    "#KerbaLoc_Part_24acbda6d8f76d1b4a862793d9af391975653867787d7c7ca1a8c258a704fee0_description": {
+      "field": "description",
+      "part_name": "SLS_DKSSRB",
+      "source": "Advanced solid booster for the SLS. 11% more thrust!"
+    },
+    "#KerbaLoc_Part_26f6dd935451296b354ca1550f4af00a4362ce6f6539466b86130ba1fc8170e9_title": {
+      "field": "title",
+      "part_name": "SLS_fairingL",
+      "source": "SLS 8.4 meter fairing"
+    },
+    "#KerbaLoc_Part_3496ff7dfee08e326566c4ee86f0251ad526a581f1f7ae4185f5d692bf0622ce_description": {
+      "field": "description",
+      "part_name": "SLS_core_interTank",
+      "source": "A structural part that connects the hydrogen tank to the oxygen tank. The intertank also houses the booster thrust beam."
+    },
+    "#KerbaLoc_Part_46f598ef0a01751114e16210f6806c5a3f822f0a64552b533c91283f9ea678c1_title": {
+      "field": "title",
+      "part_name": "SLS_core_oxygenTank",
+      "source": "SLS oxygen core tank"
+    },
+    "#KerbaLoc_Part_48420df9f96ff3920e96b951f9b7279677f195ad30b787d022c6c27b1f8bba71_description": {
+      "field": "description",
+      "part_name": "SLS_RL10",
+      "source": "The RL-10 is a restartable, vacuum optimised hydrogen engine. It's exendable nozzle enables it to be compact while still boosting an impressive ISP of 462s."
+    },
+    "#KerbaLoc_Part_48e9373a4e5f07a8c9b08cf19491bc1ed5fd48d747bb32dc4fe64e8760e8b5bd_description": {
+      "field": "description",
+      "part_name": "SLSF9adapter",
+      "source": "After it was suggested that SLS could benefit greatly from more booster engineers set themselves the task of figuring out a solution. Somehow they took more booster to mean \"as many engines as possible\". The result is this twin adapter capable of holding two Falcon 9 cores, thus raising the number of engines from 6 to 40. What could possibly go wrong?"
+    },
+    "#KerbaLoc_Part_49f8d1555d9267578932c5ae354656ac6f50ce96bb58ce6adfe2001665709ad5_title": {
+      "field": "title",
+      "part_name": "SLS_payloadAdapterL",
+      "source": "SLS large payload adapter."
+    },
+    "#KerbaLoc_Part_5199f12d8136faead047ff4878d62afece402757442065ce085f8e154956c8dc_title": {
+      "field": "title",
+      "part_name": "SLSF9adapter",
+      "source": "SLS Falcon 9 decoupler"
+    },
+    "#KerbaLoc_Part_5c691ac2cd5d9bb3ac150758f819a44ac4c7ca9d9ef093587cc551bbdc017e84_title": {
+      "field": "title",
+      "part_name": "SLS_core_engineAdapter",
+      "source": "SLS core engine adapter"
+    },
+    "#KerbaLoc_Part_60f7d7ab451ee844fcd0f966ae6c942e5c637893846358dbe4c182fed18cdf63_description": {
+      "field": "description",
+      "part_name": "SLS_fairingM",
+      "source": "Extra large 10x25 meter payload fairing. More volume capacity than the entire international space station!"
+    },
+    "#KerbaLoc_Part_71dbb448713b81cfad32f3341e0ece97cf5c7c407e146796e0c12e79a0a18ae3_description": {
+      "field": "description",
+      "part_name": "SLS_orionUSAfairing",
+      "source": "This fairing protects cargo that is launched with Orion, and also carries the weight of Orion."
+    },
+    "#KerbaLoc_Part_75b576761b158b02c75c931200131e16e6504fd6c8f2466b4d720660563fe344_description": {
+      "field": "description",
+      "part_name": "SLS_payloadAdapterL",
+      "source": "The structural link between the payload and the upper stage."
+    },
+    "#KerbaLoc_Part_796313eff2408d3f2e215b0fefe805643c340536e00f4ce922ee4974b37d5d6b_description": {
+      "field": "description",
+      "part_name": "SLS_core_hydrogenTank",
+      "source": "The hydrogen tank of the SLS core, capable of holding 140 tonnes of liquid hydrogen."
+    },
+    "#KerbaLoc_Part_79676bbe413f629040ee2e9eb9d77908e221ce2d99a9cc4d08c4c9218b5c0916_title": {
+      "field": "title",
+      "part_name": "SLS_septratron1x",
+      "source": "AKT septratron"
+    },
+    "#KerbaLoc_Part_7afca4da2e81995781c91343ea79eb69b7e731c3f1017b2d593355c6d212d29f_description": {
+      "field": "description",
+      "part_name": "SLS_core_oxygenTank",
+      "source": "The oxygen tank of the SLS core, capable of holding 140 tonnes of liquid oxygen."
+    },
+    "#KerbaLoc_Part_7f472e6b700fef5610a3c5b1bff35061eabc07920a28f0de69a4f68887e114cd_title": {
+      "field": "title",
+      "part_name": "SLS_b1_SRB",
+      "source": "SLS 5 segment AKT booster"
+    },
+    "#KerbaLoc_Part_80057b1988dcafccb911ea6196765c91815430a9b4fd3afb706ba2ad1f71dcba_title": {
+      "field": "title",
+      "part_name": "SLS_Oriondecoupler",
+      "source": "Orion Universal Stage Adapter."
+    },
+    "#KerbaLoc_Part_805233491a84837cca25d2773fdbafc50d2c47d1bf81ae44c968c1d9a204cf35_description": {
+      "field": "description",
+      "part_name": "SLS_EUS_interstage",
+      "source": "A structural piece that supports the EUS on top of the core."
+    },
+    "#KerbaLoc_Part_80d92a71d3826a954671c07ff6218a8d19eee0825de443e2854ab26af4293fee_title": {
+      "field": "title",
+      "part_name": "SLS_core_interstage",
+      "source": "SLS core forward intertank"
+    },
+    "#KerbaLoc_Part_87395f7e8d1dfaec6f6edca6c7dd862c37c12889871bfdf30cf9cc319c81b653_title": {
+      "field": "title",
+      "part_name": "SLS_orionUSAfairing",
+      "source": "Orion cargo fairing"
+    },
+    "#KerbaLoc_Part_8f2ee40e12c52fc6f175804613a1956d04fbd287b345710c68d8029914e7b9bc_title": {
+      "field": "title",
+      "part_name": "SLS_RS25",
+      "source": "RS25-E"
+    },
+    "#KerbaLoc_Part_93fdae48bd4e2cda8dda2af8c3810d67e8cd8abb20e639945f5bf460d5c11ad9_title": {
+      "field": "title",
+      "part_name": "SLS_RL10",
+      "source": "RL-10 2b"
+    },
+    "#KerbaLoc_Part_943526a491cd0bd0fe49413e35b197322f7ceba22cc4195ea1d50c03e0a5b045_description": {
+      "field": "description",
+      "part_name": "SLS_core_engineShroud",
+      "source": "Because without this the rocket is just plain udgly!"
+    },
+    "#KerbaLoc_Part_95d81adbc36ae4393f0bdbda2ba6404b5d958e818def02ce6fc569052012adc3_description": {
+      "field": "description",
+      "part_name": "SLS_septratron3x",
+      "source": "3 sepratrons combined into 1 for tripple the power."
+    },
+    "#KerbaLoc_Part_99d0d4bad4019c07f80038ea779a9d196236038fc40bc5ef0d9e9017bda3231e_title": {
+      "field": "title",
+      "part_name": "SLS_orionUSAadapter",
+      "source": "Orion Universal Stage Adapter."
+    },
+    "#KerbaLoc_Part_99fbf0bfaf86c685d28f3a32417944c229bae5354f5403426d22dca29413c872_description": {
+      "field": "description",
+      "part_name": "SLS_orionUSAadapter",
+      "source": "An adapter that allows the Orion to be secured to the fairing."
+    },
+    "#KerbaLoc_Part_9aec77a25db99dbb860b79addfd906d8ebdf387f98b3400888bfaacec3b51884_description": {
+      "field": "description",
+      "part_name": "SLS_fairingL",
+      "source": "Standard cargo fairing for the SLS."
+    },
+    "#KerbaLoc_Part_a320d9133de355c2dc5743e90de31f90d75b6efe53218a3da016787faa082eb2_title": {
+      "field": "title",
+      "part_name": "SLS_fairingM",
+      "source": "SLS 10 meter fairing"
+    },
+    "#KerbaLoc_Part_a6b9c428de6be689fe607a07db30e5ef4c73cd37a05d0f7425a3d9f9eb405345_title": {
+      "field": "title",
+      "part_name": "SLS_orionShroud",
+      "source": "Orion Shroud"
+    },
+    "#KerbaLoc_Part_a760d5cdf046e3fe10e554e68d4c9a017b94ee994f5f584b1e8e05e516d65e96_title": {
+      "field": "title",
+      "part_name": "SLS_DKSSRB",
+      "source": "SLS dark knight booster"
+    },
+    "#KerbaLoc_Part_ad77dd8acf1766e89dc983fb9594749ea3f2e3a0e98badd9ad74af84939e3cf1_title": {
+      "field": "title",
+      "part_name": "SLS_EUS",
+      "source": "SLS exploration upper stage."
+    },
+    "#KerbaLoc_Part_ae383bf6da22fbea61c14af415969baf62e2517a2542b28f2b1381403eb103f3_description": {
+      "field": "description",
+      "part_name": "SLS_core_interstage",
+      "source": "A structural part that conects the oxygen tank to the upper stage, and function as a decoupler."
+    },
+    "#KerbaLoc_Part_b0ccfa66571a0883ffdec20c8d4584009684bd38bc4f2c37bad208de709f62a0_title": {
+      "field": "title",
+      "part_name": "SLSnoseCone",
+      "source": "SLS SRB nosecone"
+    },
+    "#KerbaLoc_Part_ba0cbea37e308e0f96126d5bdcd1f97488e0cefb25c005e7119b819ee19d72fa_description": {
+      "field": "description",
+      "part_name": "SLS_b1_SRB",
+      "source": "five segmented version of the STS solid rocket. orginally flown on the cancelled Ares 1 rocket it is now a stop-gap booster to be used with the SLS."
+    },
+    "#KerbaLoc_Part_be4c1d363e7f987bf454b381c2ff9446a5f61e8607659dd84b9bfc97789db8ee_description": {
+      "field": "description",
+      "part_name": "SLS_RS25",
+      "source": "The RS25 is the engines that propells the core of the SLS."
+    },
+    "#KerbaLoc_Part_c342bd7d00f40e135789d56d5c7ccd4fb67eb340ff9cbda42298c43c7fd069a5_description": {
+      "field": "description",
+      "part_name": "SLSnoseCone",
+      "source": "Nosecone for the SLS boosters."
+    },
+    "#KerbaLoc_Part_cb8f9f22fa7f68344e5ab876e1e181e1c6e83eb308319688a63cd02fba5c4d6d_description": {
+      "field": "description",
+      "part_name": "SLS_core_engineAdapter",
+      "source": "A structural part that holds the RS25 main engines in place."
+    },
+    "#KerbaLoc_Part_d4dd12ee058add089d076f6a1a5854bf79c04391a7e025d6bd5491e28104d17d_title": {
+      "field": "title",
+      "part_name": "SLS_core_hydrogenTank",
+      "source": "SLS hydrogen core tank"
+    },
+    "#KerbaLoc_Part_d5657f476e5cf47c3280c88f0c1940e9e5dcf8fc164b3765f37ee81c3f7ad47c_title": {
+      "field": "title",
+      "part_name": "SLS_core_interTank",
+      "source": "SLS core intertank"
+    },
+    "#KerbaLoc_Part_d6127de71b7a5f53f2441e9650f4eebf91e4dfaff83a650997ff618394595556_title": {
+      "field": "title",
+      "part_name": "SLSdecoupler",
+      "source": "SLS solid booster decoupler"
+    },
+    "#KerbaLoc_Part_efd1b83ffd87b34ce083e8f9e1ae6d4bb03ed979d14f14dfa79bf4b25dd561b5_description": {
+      "field": "description",
+      "part_name": "SLS_EUS",
+      "source": "The EUS is a large upper stage which enables the SLS to throw large payloads beyond low Earth orbit. The EUS is capable of holding 106 tonnes of propellant."
+    },
+    "#KerbaLoc_Part_f6e59b887a355c024ed0f9ba208f428e4badcf8bdc2c72b8f2efd7c5eabc5d51_description": {
+      "field": "description",
+      "part_name": "SLSdecoupler",
+      "source": "A set of explosive bolts that seperates the boosters from the core."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:86e265416828598e24c3f5e3f92ce2cb13444d33567c34e44c1dc43e2519b990",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

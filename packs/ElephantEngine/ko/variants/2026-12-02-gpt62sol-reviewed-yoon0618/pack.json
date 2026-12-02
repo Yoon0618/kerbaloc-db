@@ -1,0 +1,10 @@
+{
+  "schema": "kerbaloc/pack@1",
+  "lang": "ko",
+  "mod_id": "ElephantEngine",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
+  "src_sha256": "v1:sha256:5b092637cb442049ffa909a1500784293c3000a305184c695b6fdddddd8358dd",
+  "keys_translated": 3,
+  "keys_target": 3,
+  "model": "gpt-6.2-sol"
+}

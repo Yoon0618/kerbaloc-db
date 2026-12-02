@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "EngineIgnitorReignited",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_464f6cf817f93067792b943a38db897476c8af29f2a9d2e44d4460926927fe6f_description": {
+      "field": "description",
+      "part_name": "Toolbox",
+      "source": "This containment unit has become a necessity for long duration missions in which all engines on a vessel have used up all of their ignition fluid."
+    },
+    "#KerbaLoc_Part_d6b589d60ab1988e18ec843f4b1ff6b453e4a0d87c3d704309b7722b1a64965e_title": {
+      "field": "title",
+      "part_name": "Toolbox",
+      "source": "Ignitor Toolbox"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:72f7f0917939dd8d07d75f650973900a30190fc9fe40e5ab937a28b003eb5df2",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,27 @@
+{
+  "keys_target": 3,
+  "keys_translated": 3,
+  "lang": "ko",
+  "mod_id": "Evilplush",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_1d778c003f41d86fe8ca65c30e8f104e5d055f38ee51cdffd67b8d33ae0273a0_title": {
+      "field": "title",
+      "part_name": "evilplushclothes",
+      "source": "Evil neuro's plushclothes"
+    },
+    "#KerbaLoc_Part_ed98eb657c50682e36e21e59561799e51ccb9ef7f920e00a780728a2962be373_title": {
+      "field": "title",
+      "part_name": "evilplushbody",
+      "source": "Evil neuro's plushbody"
+    },
+    "#KerbaLoc_Part_fd485948de55820c2cad20fd7cb1bbd0013a9ad444db298c4681f2ba9fd5552d_title": {
+      "field": "title",
+      "part_name": "evilplushhat",
+      "source": "Evil neuro's plushhat"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:cc0d70011e99dd84bc51ea5d16331fe2abf75101a9a693c7f366123336546f72",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

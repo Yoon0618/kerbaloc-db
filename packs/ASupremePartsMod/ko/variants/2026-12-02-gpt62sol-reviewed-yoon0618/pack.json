@@ -1,0 +1,92 @@
+{
+  "keys_target": 16,
+  "keys_translated": 16,
+  "lang": "ko",
+  "mod_id": "ASupremePartsMod",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_462d77b7ee23336bab690997ded36a4705283fa53c115997b258537377363077_title": {
+      "field": "title",
+      "part_name": "Fillerite_battery",
+      "source": "Fillerite Reactive Battery"
+    },
+    "#KerbaLoc_Part_4f0cd87603f561fa1b48b62b189f29c55fb03c3f19cabe73a6eb7d035f3319ec_description": {
+      "field": "description",
+      "part_name": "FXturbojet",
+      "source": "A hyper high efficiency turbofan jet with thrust deflecting nozzles with and advanced actuator for better response made for, and only for the FX-NUMERAL aircraft series"
+    },
+    "#KerbaLoc_Part_574b0c87b79b4605ecac48779d1aa1fe053a65907bdd6acbf29510ab10210575_title": {
+      "field": "title",
+      "part_name": "decaygen",
+      "source": "Atomic Decay Energy Generator"
+    },
+    "#KerbaLoc_Part_698886e4b9479d68730920c9d5e4c82b6c5420f293a73f2d5ce769d7a30b2420_title": {
+      "field": "title",
+      "part_name": "fuelgen",
+      "source": "All Fuel-type Generator"
+    },
+    "#KerbaLoc_Part_6af4ce450daa50df5389c1267c65a3894459489ab4ea7639a5313ffefe47974f_title": {
+      "field": "title",
+      "part_name": "filleriteradiator",
+      "source": "Fillerite Thermal Radiator"
+    },
+    "#KerbaLoc_Part_6f7ab990e7335395afa4f465f357a0bbabb211a3514690777a7da4c0a8ef391c_title": {
+      "field": "title",
+      "part_name": "rcsgen",
+      "source": "RCS Generator"
+    },
+    "#KerbaLoc_Part_741ab1e8f97e9cace40152c474ad9832a5ef4184778dc27e26f9b8dc6a4de52d_description": {
+      "field": "description",
+      "part_name": "rcsgen",
+      "source": "By using isotopes of Fillerite-666 and Voidrium-667 our scientist can create any material in a couple of seconds using this \"thing\" here"
+    },
+    "#KerbaLoc_Part_778fb910ae3980fa28eb67f373c357ca9c3ad5d63c14b7f0db6547f6991e2961_title": {
+      "field": "title",
+      "part_name": "FXturbojet",
+      "source": "FX-NUMERAL Afterburning turbofan jet"
+    },
+    "#KerbaLoc_Part_8bfa93ca9bc94dd43a73be906eeb851793f05d602ef3b7e343fa12bf64aafca5_title": {
+      "field": "title",
+      "part_name": "oxgenpanels",
+      "source": "GTX-42 Oxygen Solar Generator"
+    },
+    "#KerbaLoc_Part_96a9a9b66de09daef4cafb63da88454d63435798a536325378f2eb248d920f26_description": {
+      "field": "description",
+      "part_name": "fuelgen",
+      "source": "By using isotopes of Fillerite-666 and Voidrium-667 our scientists can create any material in a couple of seconds. In this case they're all types of fuel"
+    },
+    "#KerbaLoc_Part_98e673328a3e38e345ec400320183314d2b30d38a25158c8361ee8535f9c4c15_description": {
+      "field": "description",
+      "part_name": "genpanels",
+      "source": "Using Zero matter and some Voidrium-667, our scientists caun use the power of the sun to generate materials like that generator wich creates RCS"
+    },
+    "#KerbaLoc_Part_a1813ad4eb5e03043ff65e8eb10801aaa74d2b26515a320b647ea192fef21f83_description": {
+      "field": "description",
+      "part_name": "decaygen",
+      "source": "By using some of the most sophisticated machinery this generator can use the atomic resonance of the element Fillerite-666 to generate a tremendous and infinite electric power   (DO NOT TOUCH THE BLUISH METAL INSIDE)"
+    },
+    "#KerbaLoc_Part_b1d16fcc4bdd085330a1295da967e062c14a84aa5c10120a3053b729d67efac8_description": {
+      "field": "description",
+      "part_name": "oxgenpanels",
+      "source": "Using Zero matter and some Voidrium-667, our scientists caun use the power of the sun to generate materials like that generator wich creates RCS. In this case is oxygen"
+    },
+    "#KerbaLoc_Part_b6fd7c5e5317a9419ef391c8bce0f760ee51208d9a438461e93c4495b947e506_description": {
+      "field": "description",
+      "part_name": "Fillerite_battery",
+      "source": "This special battery has an Fillerite core who can store an almost unlimited quantity of energy"
+    },
+    "#KerbaLoc_Part_ca3fc1df0515dbac2bf7aa1c82c0a1b908c0e57d3bf27e6c2378e5aad5e506b7_title": {
+      "field": "title",
+      "part_name": "genpanels",
+      "source": "GTX-42 All Purpose Solar Generator"
+    },
+    "#KerbaLoc_Part_d2ca80d59ddf901ba1c80b9ff94f1f4702f5801154d11d8326bff2305983e7d8_description": {
+      "field": "description",
+      "part_name": "filleriteradiator",
+      "source": "A deployable thermal control system consisting of multiple liquid fillerite cooled emissive panels."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:62e7459296e70cc644c8e77381ed0249e63202abb127702a33b616db5abb133a",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

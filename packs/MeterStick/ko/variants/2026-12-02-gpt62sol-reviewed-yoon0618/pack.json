@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "MeterStick",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_2b6045f4ceba2da829000f054cc42a10ecaa586edbb146ce41e2daa14a97c04e_title": {
+      "field": "title",
+      "part_name": "MeterStick",
+      "source": "Meter Stick"
+    },
+    "#KerbaLoc_Part_a57e300c83a025176b819882d9acd30648ad7789f3325020c27c8cf804dc337e_description": {
+      "field": "description",
+      "part_name": "MeterStick",
+      "source": "A one-meter stick with lines on it meant to depict tenths of a meter. Also mildly glows in the dark for night measurements. Stack them together to measure something bigger than a meter."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:09393fe15ddcdaab87955e7c59de1d3e28a215636d0a69c7eb07616548a066a1",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

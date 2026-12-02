@@ -1,0 +1,32 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "IR-ConnectionSystem",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0da930aba01c75ad91db4588f7d2e69b5928d9de2106a5c8346941e89ca32b41_description": {
+      "field": "description",
+      "part_name": "IR_MagneticGrabber",
+      "source": "This parts lets you grab on to other parts and craft via a magnet, making it ideal for capsule capture arms on space stations. It also includes a light for night time operations."
+    },
+    "#KerbaLoc_Part_312a15a18efe5490e9d47c55aee83605bf17a70d10398f8c0310dd501df7e614_title": {
+      "field": "title",
+      "part_name": "IR_MechanicalGrasper",
+      "source": "Utilitron - Anchor"
+    },
+    "#KerbaLoc_Part_5dd9780c38938ab43a142c94d2c343c79e12d3e91aa6b267eb0ad6855870f013_description": {
+      "field": "description",
+      "part_name": "IR_MechanicalGrasper",
+      "source": "This parts lets you anchor your robotics contraptions on to other parts, crafts and surfaces via mechanical micro-spines, making it ideal for rock-climbing robots!"
+    },
+    "#KerbaLoc_Part_9171b1fc0dfa8b15be3eb73669a34bccb0af4c69747935e0659f4e4f55b7c88c_title": {
+      "field": "title",
+      "part_name": "IR_MagneticGrabber",
+      "source": "Utilitron - Grabber"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:11cae0c56b71f3509d44d7147e0412a36e5a364e8de91db6d7b298d7114d1ec7",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

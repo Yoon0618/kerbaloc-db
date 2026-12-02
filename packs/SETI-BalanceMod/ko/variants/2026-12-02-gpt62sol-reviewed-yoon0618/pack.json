@@ -1,0 +1,32 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "SETI-BalanceMod",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_591a34e4c7a93b4c54716132dbf0e5001be8880370ac710395411b3fb1101f2d_description": {
+      "field": "description",
+      "part_name": "hybridBooster",
+      "source": "After some unfortunate accidents resulting from being unable to shut down the engines, these hybrid boosters were developed. This hybrid rocket uses solid propellant and liquid oxidizer for a solid booster that is throttleable and relatively efficient for a fraction of the cost of liquid boosters."
+    },
+    "#KerbaLoc_Part_ede8f9e260edbab7bfa063513307d46ab58a1eae0f851f55d0982a0a76d260c7_description": {
+      "field": "description",
+      "part_name": "surfaceSampler",
+      "source": "Using the very latest science technology, this drill will allow your unmanned craft to take surface samples. Perfect for those high gravity worlds with crushing atmospheres. Warranty void if exposed to liquid."
+    },
+    "#KerbaLoc_Part_f4dc39d4cb703fde95cb6ea455f19efc0a1606651527b3b4c1dbdbcc734ac122_title": {
+      "field": "title",
+      "part_name": "hybridBooster",
+      "source": "Hybrid Rocket Booster"
+    },
+    "#KerbaLoc_Part_f96c22a57e929d894e11b7f405bfd25df8fff6dd7143e6559cde4c0493b8ec44_title": {
+      "field": "title",
+      "part_name": "surfaceSampler",
+      "source": "Surface Sampler DR-101"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:52576dd2315bede8287caf4602d7589bf1458610f8038c52dbca24569ab1d5f0",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

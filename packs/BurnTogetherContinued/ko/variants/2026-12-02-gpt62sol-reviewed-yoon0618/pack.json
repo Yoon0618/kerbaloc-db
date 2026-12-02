@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "BurnTogetherContinued",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_9d6e67113562effd1234ee93ccd069fad6aeaffa766bef542958cd1e4bb0031e_title": {
+      "field": "title",
+      "part_name": "burnTogether",
+      "source": "Burn Together: Automated Ship Command"
+    },
+    "#KerbaLoc_Part_eb283a9f828d2e316c18b648a1426859e62a48e9e41efd541abd4f5c0fa6b67f_description": {
+      "field": "description",
+      "part_name": "burnTogether",
+      "source": "Allows ships to communicate follow/leader commands."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:0cfd9ab75cea1ed41fdadfe71f98adc1c164bb5f423c20db058444206a64d29c",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

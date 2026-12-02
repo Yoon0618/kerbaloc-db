@@ -1,0 +1,25 @@
+{
+  "schema": "kerbaloc/pack@1",
+  "lang": "ko",
+  "mod_id": "EVAStruts",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
+  "src_sha256": "v1:sha256:f440fbca5e180ec16f98b95bc5f82efe996a4d88e4855632ba99f035daf75672",
+  "keys_translated": 2,
+  "keys_target": 2,
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_8d7d117196abd553ead4d2e0f141a0178072d35b38d8b8506e20680d40afe20e_title": {
+      "part_name": "EVAstrutline",
+      "field": "title",
+      "source": "EVA Strut"
+    },
+    "#KerbaLoc_Part_cca4405d9183a90684e6816d8e5ba162ea45f3ace339a1bcea63c048bb9a52ef_description": {
+      "part_name": "EVAstrutline",
+      "field": "description",
+      "source": "This modified strut can be used to attach two parts on the same vessel during flight by a Kerbal. Attach the strut point in the VAB/SPH and connect the end point on EVA during flight."
+    }
+  },
+  "scan_scope": "collected_inputs_only",
+  "requires_full_gamedata_source_match_before_install": true,
+  "install_ready": false
+}

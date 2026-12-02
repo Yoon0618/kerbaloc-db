@@ -1,0 +1,22 @@
+{
+  "keys_target": 6,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "LargeBoatPartsPack",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_27bc3e7d0dee0a09070a7064e32170e5551687c7295b84a54cd82c7bc20ff098_title": {
+      "field": "title",
+      "part_name": "SubmarineWaterJet",
+      "source": "Submarine Water Jet"
+    },
+    "#KerbaLoc_Part_4a9311d9e24d73d8cbff065c987e8ed04cd6bee1995453a5bb1a85b14f698304_description": {
+      "field": "description",
+      "part_name": "SubmarineWaterJet",
+      "source": "Submarine Water Jet"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:c2453bb4ba7ee29a96e3c3628ee775ab1ba5a0d8f77542eefc52febb7e3ab69b",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

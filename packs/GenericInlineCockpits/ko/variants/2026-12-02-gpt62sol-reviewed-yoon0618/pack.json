@@ -1,0 +1,82 @@
+{
+  "keys_target": 14,
+  "keys_translated": 14,
+  "lang": "ko",
+  "mod_id": "GenericInlineCockpits",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_135f9ce28678945faf697b726d3487e5da3a8a650df7ce82450a8ef85fdc3ad5_description": {
+      "field": "description",
+      "part_name": "Mk1Short",
+      "source": "Engineers at N5 have always admired C7 Aerospace so they wanted to work off of some of their designs. They made this cockpit to increase the visibility range of the original Mk1. After that they just decided to make a bunch more, they still can't decide if it was entirely necessary."
+    },
+    "#KerbaLoc_Part_15e486c26efe08519f770a74848d459d84bead55be17cf2fcc99029d41ad4731_title": {
+      "field": "title",
+      "part_name": "Mk2Short",
+      "source": "Mk2 \"Swallow\" Cockpit"
+    },
+    "#KerbaLoc_Part_2059a9722402eedb80457267d9a31c33112df4f5c782c41b4c3b53a2355c6499_title": {
+      "field": "title",
+      "part_name": "Mk1Short",
+      "source": "Mk1 \"Sparrow\" Cockpit"
+    },
+    "#KerbaLoc_Part_2773419ab950fd5d895c735e4d19c799c3ec1daaeb0c50bf43ab8e7d41a5633a_title": {
+      "field": "title",
+      "part_name": "Mk2-Mk1Long",
+      "source": "Mk2/Mk1 \"Thunder\" Cockpit"
+    },
+    "#KerbaLoc_Part_8d9210f00ddf0b4defa5d527d3f20e7fb2d1bcb2836ff951cb22064b21624733_description": {
+      "field": "description",
+      "part_name": "Mk3Lancaster",
+      "source": "No one at N5 is really sure where exactly did the name \"Lancaster\" come from, but somehow it seemed awfully appropriate."
+    },
+    "#KerbaLoc_Part_97f9e66974ac5896513530e18534a18cc4516729c91d57f57b12da8ff4378615_title": {
+      "field": "title",
+      "part_name": "Mk3Lancaster",
+      "source": "Mk3 \"Lancaster\" Cockpit"
+    },
+    "#KerbaLoc_Part_a0635ebb52c51acd4f31cebb15f34fa253814d74cbd640f4e10b2c9a59dcb237_description": {
+      "field": "description",
+      "part_name": "Mk2Long",
+      "source": "Sometimes you want a two-kerbal crew on your Mk2 planes, but other times you want them specifically seating one behind the other. We have you covered."
+    },
+    "#KerbaLoc_Part_a9f8ff5e6c3bbfeba89610f976a7a96c3420b160f56a768c126e70ce2becdaf9_description": {
+      "field": "description",
+      "part_name": "Mk1-625cm",
+      "source": "The engineers who worked on design for the inline cockpits project got a lot of heat because the rest of the team questioned if it's really an inline cockpit when the only thing that can be added is a nose cone. Their only answer was \"well, technically...\". Yes, we get it."
+    },
+    "#KerbaLoc_Part_b9ae4503c435945438763c92dc48c3720e9a53711912d16aedab371ef42e1757_title": {
+      "field": "title",
+      "part_name": "Mk1-625cm",
+      "source": "Mk1/0.625m \"Pixie\" Cockpit"
+    },
+    "#KerbaLoc_Part_d15e540ace0c0322c22b6ed2f74995e50de3cd8705f91e768f49562cc9a43a67_title": {
+      "field": "title",
+      "part_name": "Mk1Long",
+      "source": "Mk1 \"Vulture\" Cockpit"
+    },
+    "#KerbaLoc_Part_e4c603f2634a07a13240ed702237f31842b0025a344be77b25794831cf39fd18_title": {
+      "field": "title",
+      "part_name": "Mk2Long",
+      "source": "Mk2 \"Condor\" Cockpit"
+    },
+    "#KerbaLoc_Part_e6c8c62c8da8172e262927c19f571bcd19007ffb58b98d2254a617cfd1d1ca54_description": {
+      "field": "description",
+      "part_name": "Mk2-Mk1Long",
+      "source": "This cockpit is made for those very urgent times when you have to make your Mk2 planes pointy."
+    },
+    "#KerbaLoc_Part_ebc1695f4775df67284d4fe6c40b9ee9a20757fde4fe2d4e7e37e211fee5a665_description": {
+      "field": "description",
+      "part_name": "Mk2Short",
+      "source": "Why don't we have Mk2 cockpits for 1 crew only? Doesn't seem reasonable, some pilots on Mk2 may be selfish. Well... there's this one now."
+    },
+    "#KerbaLoc_Part_edecdb1d72a4560afdf66d2be4e40ced5c58b6e308cd96310bd2c0c2b1850f71_description": {
+      "field": "description",
+      "part_name": "Mk1Long",
+      "source": "There's a lot of bitterness and disagreement at the N5 Manufacturig Plant because no one can really decide if this cockpit is a stretched version of the Sparrow, or the Sparrow is a shrinked Vulture. Anyway, this one has room for a two-kerbal crew, so it surely must be completely different."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:70fba58fa8eec61938b5ceaa37ce9fa2eeb3aea504b49185cb5f9ddd7f46ad51",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

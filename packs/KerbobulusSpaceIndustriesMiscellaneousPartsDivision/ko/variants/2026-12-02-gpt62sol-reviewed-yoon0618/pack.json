@@ -1,0 +1,32 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "KerbobulusSpaceIndustriesMiscellaneousPartsDivision",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0e127bef62f328496050bd38265ae9a7131a16f5246e4e722680e009e3c63559_title": {
+      "field": "title",
+      "part_name": "Misc_NoseconeCargoBay",
+      "source": "Mk.1 Cargo Bay"
+    },
+    "#KerbaLoc_Part_1f306f0f04b114e69df87b3adb5912a229de5f12f3c5c9c8ffbad38cf78bf4da_title": {
+      "field": "title",
+      "part_name": "Misc_MinmusTree",
+      "source": "Minmus Tree"
+    },
+    "#KerbaLoc_Part_284f24574cc60917ed2cff7e9fb9bf791c90b558058b1ea06106ebc5c5a17291_description": {
+      "field": "description",
+      "part_name": "Misc_MinmusTree",
+      "source": "Sourced directly from Kerbin's finest forests"
+    },
+    "#KerbaLoc_Part_befae35e6eb64a2581c70733e880213d5e6582758b70cb7db0ac6ebff4f38ffa_description": {
+      "field": "description",
+      "part_name": "Misc_NoseconeCargoBay",
+      "source": "For those who want to store stuff in their nose. Now in Mk.1!"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:8159b86d60dc3fb1ce45cab0e3baf255bd32664b7ec4578c27b6f1ee3f91ef16",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,122 @@
+{
+  "keys_target": 22,
+  "keys_translated": 22,
+  "lang": "ko",
+  "mod_id": "JoolianDiscovery",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_1d6efed8d1e3cfffcf9bd4ae51ed279580a3b7a2e626f52e4f41396242db4c48_description": {
+      "field": "description",
+      "part_name": "JoolianDiscPod",
+      "source": "This command pod is designed for comfortable, long distance travel through the cold depths of space. The on-board computer, named KAL, has promised not to kill the crew, but is fully capable of completing the mission independently."
+    },
+    "#KerbaLoc_Part_2ea92138d61da175e499ef7f377ed65777749204fe3468096e26ed8b76e83cd8_description": {
+      "field": "description",
+      "part_name": "JoolianBoomTank1",
+      "source": "Any mission of discovery will need to have sufficient fuel along for the ride. Don't forget to add several of these pods to make your Discovery something wonderful."
+    },
+    "#KerbaLoc_Part_35169211a1142e0bfc6deff9d85c9a7e6a68ffedac47b969f12135b3670ce8b4_title": {
+      "field": "title",
+      "part_name": "JoolianSystems",
+      "source": "Joolian Discovery Systems Segment"
+    },
+    "#KerbaLoc_Part_3c36e3cb5d32dad06999e96cab7e1659f4a88e290f00dc2ba3b0377f6933c837_title": {
+      "field": "title",
+      "part_name": "JoolianDiscPod",
+      "source": "Joolian Discovery Pod"
+    },
+    "#KerbaLoc_Part_51f6227b953f9190ac85e6199563989e6f8c33b1ca70d2a38591fc894072da1a_title": {
+      "field": "title",
+      "part_name": "JoolianEngine",
+      "source": "Joolian Discovery Nuclear Engine Unit"
+    },
+    "#KerbaLoc_Part_72376d84246279832213282680bc777f1148c0066a6bbfbdc320f463b81fa53f_description": {
+      "field": "description",
+      "part_name": "JoolianMainTank",
+      "source": "Serving double-duty as both a propulsion structural platform, as well as a main fuel storage system, this unit should provide enough propellant for a minimum consumption route."
+    },
+    "#KerbaLoc_Part_7ab645eb5560fa680386db37d45a77c76a702a2d9f498f6822c56d163ae00ea8_title": {
+      "field": "title",
+      "part_name": "joolianCommTower",
+      "source": "Joolian Discovery AE-35 Antenna Array"
+    },
+    "#KerbaLoc_Part_7b00540a69272e817b94b3d6bce9df440979642299fb187128d84f6326a95f57_description": {
+      "field": "description",
+      "part_name": "JoolianBoomTank3",
+      "source": "Any mission of discovery will need to have sufficient fuel along for the ride. Don't forget to add several of these pods to make your Discovery something wonderful."
+    },
+    "#KerbaLoc_Part_855bcd9989fd455a789ebcf4c5d7cd9ac6c821a78747876d216482718916c7d3_description": {
+      "field": "description",
+      "part_name": "JoolianBoomTank2",
+      "source": "Any mission of discovery will need to have sufficient fuel along for the ride. Don't forget to add several of these pods to make your Discovery something wonderful."
+    },
+    "#KerbaLoc_Part_92f60024b89a02490ed3b59992f28504f63a8757ee183d8bd643203285757954_description": {
+      "field": "description",
+      "part_name": "joolianCommTower",
+      "source": "While sometimes prone to inexplicable failures while connected to a sentient computer, the AE-35 unit has otherwise proved to be reliable under manual use."
+    },
+    "#KerbaLoc_Part_a1628055314847d999acae4075b90df91d35db77874db4bc058bb71241a065f0_description": {
+      "field": "description",
+      "part_name": "JoolianEngine",
+      "source": "Arguably one of the most efficient engine designs developed in its time, this unit will take you wherever you need to go. It is something wonderful."
+    },
+    "#KerbaLoc_Part_a7ed186bc38bba7a379e8bb3f0ec422dcffa59b5957f8e04a490633a82bc50ab_title": {
+      "field": "title",
+      "part_name": "joolianMonolith",
+      "source": "Mysterious Alien Monolith"
+    },
+    "#KerbaLoc_Part_a8eaa64ae6087c2ad79c8b6debca90e10bf5f2c0b1dd34a6a1bf654badf99649_title": {
+      "field": "title",
+      "part_name": "JoolianCommBox",
+      "source": "Joolian Discovery CX1 Comm Base & Fuel Segment"
+    },
+    "#KerbaLoc_Part_c2943ad5a1413627b1d7465d583dd57063a2ae453e750c4476d52904e6d62653_title": {
+      "field": "title",
+      "part_name": "JoolianMainTank",
+      "source": "Joolian Discovery Propulsion Section"
+    },
+    "#KerbaLoc_Part_c830d474e0243e8435ac07ee2bdaa45500a5ab9e6ee48ed98481c67c9d17620c_title": {
+      "field": "title",
+      "part_name": "JoolianBoomTank2",
+      "source": "Joolian Discovery X2 Double Fuel Segment"
+    },
+    "#KerbaLoc_Part_d11bd66e8516929c305bcb7d971f25aac9932845eef2ecae719d02b9d8ce1ca3_description": {
+      "field": "description",
+      "part_name": "joolianMonolith",
+      "source": "Our researchers dug this up somewhere, and thought it might come in handy someday. Nothing is known about it, except that it is black, and has dimensions that measure 1x4x9 (the squares of the first three integers). Some rapid gravitational acceleration tests might be useful."
+    },
+    "#KerbaLoc_Part_de0edd081e9e0a2cf53f19fa13e4cdba08598357362c979b84a2ad145c5632db_title": {
+      "field": "title",
+      "part_name": "JoolianKALcore",
+      "source": "KAL-9999 Algorithmic Heuristic Computer"
+    },
+    "#KerbaLoc_Part_e0e39166bb2799dd6c15564433fb8696ea410a0e03155facec054e16d927e7ec_description": {
+      "field": "description",
+      "part_name": "JoolianKALcore",
+      "source": "One of the most advanced computer systems ever designed, the KAL-9999 unit is incapable of error. However, we can not make assurances as to whether it will attempt to kill the crew."
+    },
+    "#KerbaLoc_Part_e75c9bea3bba4c3dc9dc226fcf81668c439e5d19a9568e20c3fa9dbe56c28fe1_description": {
+      "field": "description",
+      "part_name": "JoolianSystems",
+      "source": "The inline reaction wheel system uses a series of spinning discs that are going \"Very Fast\", to generate the torque necessary to control a spacecraft. Comes complete with a built in flight computer. Please do not attempt to service this device while it is running."
+    },
+    "#KerbaLoc_Part_e850b6f0cf8eb68d10181539825020f7e5def61147c4cd17d9017b7cbd1406f1_description": {
+      "field": "description",
+      "part_name": "JoolianCommBox",
+      "source": "If you want to call home from a long journey, you might need an antenna attachment point. With this unit, you can also store fuel in the same place."
+    },
+    "#KerbaLoc_Part_ed2bab68ec10a495e5bd430895cc2fc0ef69efb18c461a0c26e840444132123c_title": {
+      "field": "title",
+      "part_name": "JoolianBoomTank1",
+      "source": "Joolian Discovery X1 Fuel Segment"
+    },
+    "#KerbaLoc_Part_ee5558589ecff7c26857439234db479824b30e4948b7221a920898b435f93dc3_title": {
+      "field": "title",
+      "part_name": "JoolianBoomTank3",
+      "source": "Joolian Discovery X3 Fuel Segment"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:9d45647ec91552d94c41915cc24149fd16fbb10e329589265d1c0514b9b06f91",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

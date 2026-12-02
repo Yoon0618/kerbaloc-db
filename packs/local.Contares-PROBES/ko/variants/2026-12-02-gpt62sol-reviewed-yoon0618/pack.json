@@ -1,0 +1,402 @@
+{
+  "keys_target": 78,
+  "keys_translated": 57,
+  "lang": "ko",
+  "mod_id": "local.Contares-PROBES",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_016fdfdcfa0d4f2e346d0211cb93a99c7da96c75a430e36c19cf24c491e2cbd7_title": {
+      "field": "title",
+      "part_name": "RORSAT_DECU",
+      "source": "CSD-HSR 0625"
+    },
+    "#KerbaLoc_Part_0295668a9a3fd2099997e1758c0bfe729c3b264d2621755359379026b27a9faf_title": {
+      "field": "title",
+      "part_name": "RORSAT_MATERIAL",
+      "source": "C-US-PA"
+    },
+    "#KerbaLoc_Part_030bdafd517a21bbccf1102ad62f4acae2e8311bae903be46dccf73128322535_title": {
+      "field": "title",
+      "part_name": "C-RORSAT_SAR_L",
+      "source": "SAR (RORSAT) swing left"
+    },
+    "#KerbaLoc_Part_0770dd09372f117b7956ecf1b78e115a3a81a34ccc17432ac6adbda8861214d1_title": {
+      "field": "title",
+      "part_name": "C_BUS_KOFFER",
+      "source": "GEO-Bus"
+    },
+    "#KerbaLoc_Part_0b01e60b56517048bc750b956deb341153bdcc618c4ab96bd0664f42e54e5c02_description": {
+      "field": "description",
+      "part_name": "BBBP-001",
+      "source": "BBBp-001 early satellite BUS system"
+    },
+    "#KerbaLoc_Part_0babddef8a64d4f2fa298c536b21c0d885a9f1cfb88a0f5890da64a9cf9d0927_title": {
+      "field": "title",
+      "part_name": "IUE",
+      "source": "IUE"
+    },
+    "#KerbaLoc_Part_0c0e22f2ecbe9d4f4ad447b564e5927d21dc096e3e1f02bc1afaf51271a125a8_description": {
+      "field": "description",
+      "part_name": "CRK-GYRO",
+      "source": "Simple spinning wheel."
+    },
+    "#KerbaLoc_Part_0cdda26512979cd855a4ff8318334836811b8705a180f38a975071100abcc4e9_description": {
+      "field": "description",
+      "part_name": "PROBE_OSCAR",
+      "source": "Amsat Oscar-10 early  amateur radio satellite BUS system"
+    },
+    "#KerbaLoc_Part_0dc5fe0ab3c60bbdc83fa76777a37d386b7d7c592720bc16e425c074ff3af336_description": {
+      "field": "description",
+      "part_name": "POLYOT-BUS",
+      "source": "POLYOT tank structure"
+    },
+    "#KerbaLoc_Part_11141ec4033e72ce175cb6c62474ab35e4a83b0517ef614b57e8a863444150d4_description": {
+      "field": "description",
+      "part_name": "CL-SPP",
+      "source": "MUNIK solar energy generator andstorage"
+    },
+    "#KerbaLoc_Part_13609239317f5b477c866538ac65f426f2c9ee036a97e24f7bea92e280804a54_title": {
+      "field": "title",
+      "part_name": "DT-001_Teleskop",
+      "source": "DT-001 Orbital Telescope"
+    },
+    "#KerbaLoc_Part_1891b11d6de8ff77ac73d8f199e5196a97d203840421cfb442aca81d8fd624e2_title": {
+      "field": "title",
+      "part_name": "RORSAT_OM",
+      "source": "RORSAT Oribtal Module"
+    },
+    "#KerbaLoc_Part_18a8cd2b545816bc118fdf29c3c8111c4c3676d57d1578220841665a3c1be83b_description": {
+      "field": "description",
+      "part_name": "RORSAT_OM",
+      "source": "RORSAT Orbital Module unique used on US-A und US-P Satellites"
+    },
+    "#KerbaLoc_Part_1cf0ce1e8bcf38df92a269ada7c77350c3693e806c572c741ffbd0cb813ba413_title": {
+      "field": "title",
+      "part_name": "CUBE-Optical",
+      "source": "C-CUBE optical"
+    },
+    "#KerbaLoc_Part_1e607dc752f245a4193ed449beba8a22fa55997d8251932bf687a054e8d00608_description": {
+      "field": "description",
+      "part_name": "FLACHBUS_2",
+      "source": "flat bus system wors well as roover body"
+    },
+    "#KerbaLoc_Part_206cda6e7ab854969936c153ce01c44257a6b88433e6ab40da7cddcbabc31720_description": {
+      "field": "description",
+      "part_name": "C-CUBE_625",
+      "source": "CUBE BUS system"
+    },
+    "#KerbaLoc_Part_2651d6ed0655e06debb62aeda08df1ea8bf3d0119b2e53538f520f5dc8f83003_description": {
+      "field": "description",
+      "part_name": "CL-GERADE",
+      "source": "MUNIK main core"
+    },
+    "#KerbaLoc_Part_28a8b02f81644c27b613ec0f7509bd5400ae480e7817c9719eff0b48fc4717c3_title": {
+      "field": "title",
+      "part_name": "RORSAT_DO",
+      "source": "RORSAT Tankage Module"
+    },
+    "#KerbaLoc_Part_2c58c104ff19de72bac646a6a8c8df2659c843ba46ee065f74bc7608fcabece2_title": {
+      "field": "title",
+      "part_name": "RK_SPUTNIK",
+      "source": "Tenpu"
+    },
+    "#KerbaLoc_Part_2cfe0476f34ca5cb42aaf59225658b3180e1f7e24637ec596deff1e9c86d6ded_title": {
+      "field": "title",
+      "part_name": "C-CUBE_625",
+      "source": "C-CUBE 6.25"
+    },
+    "#KerbaLoc_Part_317c8e0a3cfaadc883399224667b567f612103a7a8e3606f0c4e337adfb8dff3_description": {
+      "field": "description",
+      "part_name": "DT-001_Teleskop",
+      "source": "DT-001 orbital optical system"
+    },
+    "#KerbaLoc_Part_33984ede237414918e21fb07fc1726bae822d3acbda779941eba9859471a8624_description": {
+      "field": "description",
+      "part_name": "RK_SPUTNIK",
+      "source": "Tenpu, a very simple Probe only fitted with one thermometer and a simple transmitter."
+    },
+    "#KerbaLoc_Part_349c72e49e7a785c31ce3799de7150a8921927546f814f15201e66d8ddfd5ee5_description": {
+      "field": "description",
+      "part_name": "RORSAT_DECU",
+      "source": "0.625 Slim Stack Decoupler."
+    },
+    "#KerbaLoc_Part_35596394b179efd67ba1230ba1a32f6e7f97c1ebb23d09c353bd60fa21023d71_title": {
+      "field": "title",
+      "part_name": "CL-SPP",
+      "source": "MUNIK SPP"
+    },
+    "#KerbaLoc_Part_367d76adb3900458319444440a286dae0bc6eeb127df48e56755f2442f6734b1_title": {
+      "field": "title",
+      "part_name": "BBBP-001",
+      "source": "BBBP-001"
+    },
+    "#KerbaLoc_Part_39e1ed196f67ef5830500a23d81add285e976bb86038ca6fe1b9ff09f64e62ba_description": {
+      "field": "description",
+      "part_name": "RORSAT_REAKTOR",
+      "source": "This micro Fission-Reaktor is driven by U256 and produce electric power by an Stirling Engine."
+    },
+    "#KerbaLoc_Part_3be59d1e86841b2c366cb43379dc1e3da827027d0fb097f6df407ab61ecab164_description": {
+      "field": "description",
+      "part_name": "RORSAT_DO",
+      "source": "RORSAT Tankage Module for additional Monopropellant"
+    },
+    "#KerbaLoc_Part_422280391dd2518895f581b0907b0812cb85fb09ca3c2c06a0d5c84f1e87be61_title": {
+      "field": "title",
+      "part_name": "DOSENBUS",
+      "source": "DOSEN-BUS"
+    },
+    "#KerbaLoc_Part_47f88129ac2e4a904a41a6c8b9a34e8339ebfa5a58da8511e674adb931ff813e_description": {
+      "field": "description",
+      "part_name": "tricube",
+      "source": "Satellite-BUS Typ 2."
+    },
+    "#KerbaLoc_Part_511ff18768f14430af22b09bed4e73e1f691b3cb6526d50ae1a1f52b0ba67ca8_description": {
+      "field": "description",
+      "part_name": "BBBP-002",
+      "source": "BBBP-002 early explorer BUS system"
+    },
+    "#KerbaLoc_Part_53b6b5b3209a85b52b290579d7ce975e0f978a887c1c833b27fd0cff0503853e_title": {
+      "field": "title",
+      "part_name": "C-RORSAT_SAR_R",
+      "source": "SAR (RORSAT) swing right"
+    },
+    "#KerbaLoc_Part_5482e4eca02d0c9ccf5ffc1cc1304b1cafba513a2f026247105d5760c2f1fb2e_title": {
+      "field": "title",
+      "part_name": "DOSENBUS-TorusTank",
+      "source": "DOSEN-BUS TorusTank"
+    },
+    "#KerbaLoc_Part_5733a63fb370817e7bf3172a32c5b2d32cf75ff41fa15c5fd2738788bab6ac98_title": {
+      "field": "title",
+      "part_name": "FLACHBUS_2",
+      "source": "FLAT-BUS-2"
+    },
+    "#KerbaLoc_Part_5a6d0c1035e0a0db776093dcb65b58faed68c040848f7b211ad5a113e55ca202_title": {
+      "field": "title",
+      "part_name": "SARBUS",
+      "source": "SAR-Bus"
+    },
+    "#KerbaLoc_Part_5c260285f8f7d7cfdfb3f7c65bf774c66802dc7206b5d722345395800eeb58e2_title": {
+      "field": "title",
+      "part_name": "FLACHBUS_3",
+      "source": "FLAT-BUS-3"
+    },
+    "#KerbaLoc_Part_5ecb89758a82448e7157156eabb2baa38192b1ad3a2b978b40aa030dd55245b4_title": {
+      "field": "title",
+      "part_name": "IUE_SP",
+      "source": "Contares IUE Photovoltaic Panels"
+    },
+    "#KerbaLoc_Part_610c80947b8d1ab99608f673bd172526f43a90eeab84bbff995edd676148427c_title": {
+      "field": "title",
+      "part_name": "RORSAT_REAKTOR",
+      "source": "RORSAT micro Fission-Reaktor"
+    },
+    "#KerbaLoc_Part_680239491d1c3d9d43e222e98445c1aa3168ef65724bee9e3788d88009af58c8_title": {
+      "field": "title",
+      "part_name": "KERBUS1000",
+      "source": "KERBUS-1000"
+    },
+    "#KerbaLoc_Part_69af9bcbb680b4b9eb08b1c9319ad66df7cf79e6f638055d2ce8bf8565ee2af1_title": {
+      "field": "title",
+      "part_name": "KERBLER",
+      "source": "KERBLER Telescope"
+    },
+    "#KerbaLoc_Part_6c055f15d680df64a3199922e063220713407e7b17b3be1c8004a50529820122_description": {
+      "field": "description",
+      "part_name": "SPUTNIK3",
+      "source": "konic bus-system of Sputnik 3"
+    },
+    "#KerbaLoc_Part_6da417295e2263e4978a641d8663ecf6047de2bb0c0e5e5ebe82d6c97021a39f_description": {
+      "field": "description",
+      "part_name": "CL-HALBKUGEL",
+      "source": "MUNIK sub core"
+    },
+    "#KerbaLoc_Part_6f635dc01f0d3913ac605cd1a61ff4ee0f0ff2e18464de17a7b4fa4c46207378_title": {
+      "field": "title",
+      "part_name": "SP3_ANTENNE",
+      "source": "DIPOL curvy"
+    },
+    "#KerbaLoc_Part_714c672f0c17e33759177bcb06616b55e28d9296428d6cbf3382d7f817da91d4_description": {
+      "field": "description",
+      "part_name": "RORSAT_MATERIAL",
+      "source": "0.625 diameter Science Bay for RORSAT US-A and US-P Satellites."
+    },
+    "#KerbaLoc_Part_721d477cb642f8fa4ff055b6e81d007c9a6825b79c64e30255d84f73e07c3823_title": {
+      "field": "title",
+      "part_name": "SECHSBUS_1",
+      "source": "3³-BUS"
+    },
+    "#KerbaLoc_Part_7acf509ee3e5e6c323b0f57c882c6aee6df5e96843e92012b766e6e6168eeba3_description": {
+      "field": "description",
+      "part_name": "KERBUS1000",
+      "source": "KERBUS-1000 BUS system for IRIDIUM network"
+    },
+    "#KerbaLoc_Part_80a3813044abb450123ad2afebd11d0b54adb263ec454c4f606b3ce325922dda_description": {
+      "field": "description",
+      "part_name": "DT-004",
+      "source": "DT-004 early light satellite BUS system"
+    },
+    "#KerbaLoc_Part_869459009c4bd7d2132cd242247e5f06ef1e0193508ed4f0bd796bc298aa7775_title": {
+      "field": "title",
+      "part_name": "CL-HALBKUGEL",
+      "source": "MUNIK SC"
+    },
+    "#KerbaLoc_Part_86d456f3e96592ab4d79d3f60ea047fd8630c616f7e93fb16bac56bda3132797_description": {
+      "field": "description",
+      "part_name": "DT-001",
+      "source": "DT-001 telescope satellite BUS system"
+    },
+    "#KerbaLoc_Part_87c4be8495ada70583dbb515f8cbc34048caf54c0d1dfdfca7c5de812076309d_description": {
+      "field": "description",
+      "part_name": "FLAT_HG_ANT",
+      "source": "Flat HG antenna for iridium network probes"
+    },
+    "#KerbaLoc_Part_8854d34498cb061586d0668e6a34f2b58250f6764f2a3b8ea339ae00b66fb8f9_title": {
+      "field": "title",
+      "part_name": "CL-GERADE",
+      "source": "MUNIK MC"
+    },
+    "#KerbaLoc_Part_9e44e31d0beb67e2284b469f37370f7f9e942b078dc8bc068ab1ba419a757048_title": {
+      "field": "title",
+      "part_name": "DT-004",
+      "source": "DT-004"
+    },
+    "#KerbaLoc_Part_9f05e456f913825774b0103bb6246d7118292e3f303049b675c774318245d50c_description": {
+      "field": "description",
+      "part_name": "CL-CAM-TELE",
+      "source": "MUNIK orbital optical system"
+    },
+    "#KerbaLoc_Part_a458eb87b39d89c731924cfd2fbddb4f73de4560177e33319352fd01c33bf853_title": {
+      "field": "title",
+      "part_name": "SPUTNIK3",
+      "source": "Sputnik 3"
+    },
+    "#KerbaLoc_Part_a70a8d2c44e24513a72585fad47827bfc80911c580b220d1978fbd54deee01aa_title": {
+      "field": "title",
+      "part_name": "SP3_INSTRUMENT",
+      "source": "Sputnik 3 Magnetometer"
+    },
+    "#KerbaLoc_Part_aa247193ca66913463743d954676a40611ba0d678ded9600a73eeac45e05e449_title": {
+      "field": "title",
+      "part_name": "BBBP-002",
+      "source": "BBBP-002"
+    },
+    "#KerbaLoc_Part_ab7169d56944497d9d4f347f72cdd2361678d9b91259f15258ce0e05f549e9e7_description": {
+      "field": "description",
+      "part_name": "SP3_INSTRUMENT",
+      "source": "Magnetic field measurement by induction differences in the coil ring"
+    },
+    "#KerbaLoc_Part_acf90edd744b393be6792fe307b8c6f3440051b2fc05dbd3f58629091295bd9d_title": {
+      "field": "title",
+      "part_name": "CL-CAM-TELE",
+      "source": "MUNIK Camera"
+    },
+    "#KerbaLoc_Part_b298b3d346f56eb2a0708956798270dcc98d08641a5747a3544282bc351b1781_description": {
+      "field": "description",
+      "part_name": "KERBLER",
+      "source": "KERBLER Telescope for visual observation of deep space objects."
+    },
+    "#KerbaLoc_Part_b2ed8f3587a7f62694b9f9408d2fa5349579d8a5421b627b384d1f0c8d430960_title": {
+      "field": "title",
+      "part_name": "PROBE_OSCAR",
+      "source": "AMSAT OSCAR 10"
+    },
+    "#KerbaLoc_Part_b926a4d4f0b4053b30b8a8064fc5624bfbcde604d4b6794bf93b410bbb0b0913_title": {
+      "field": "title",
+      "part_name": "tricube",
+      "source": "RKC-TRIBUS-2"
+    },
+    "#KerbaLoc_Part_bac2a355c2750cb709ee1f5c275c6da3b7ec0d886eed5683913ae9107b48d4fd_title": {
+      "field": "title",
+      "part_name": "FLAT_HG_ANT",
+      "source": "FLAT HG I1a"
+    },
+    "#KerbaLoc_Part_bf3bb3e1358608194df816ea8673bc64b55212adc0b549d8644922478f06ce12_description": {
+      "field": "description",
+      "part_name": "C_BUS_KOFFER",
+      "source": "BUS for big GEO and Recon Satellites."
+    },
+    "#KerbaLoc_Part_c602d8a966fbf1502e3c13f4f8e99693856fd231f6389103d279ba47141b5f6b_description": {
+      "field": "description",
+      "part_name": "SARBUS",
+      "source": "BUS for SAR and other Recon Satellites."
+    },
+    "#KerbaLoc_Part_c75df2f02d9c06d2652f2864a1b2af87afcbd6f52feef5a1fe9be4d0375792fc_description": {
+      "field": "description",
+      "part_name": "DOSENBUS",
+      "source": "DOSENBUS system"
+    },
+    "#KerbaLoc_Part_ce9d90c0d3c4f68a4b52b72757ddc7aade5e46acee30333d8d8f26ee84abb49f_title": {
+      "field": "title",
+      "part_name": "DT-001",
+      "source": "DT-001"
+    },
+    "#KerbaLoc_Part_ceedc2343f55adad42fc7e012c308cbfa9fd1ec66c306e734064602b1bc2fd73_title": {
+      "field": "title",
+      "part_name": "POLYOT-BUS",
+      "source": "POLYOT tankage"
+    },
+    "#KerbaLoc_Part_cf1621a2fa8e035b4966ceeb3c8535a4137f09a3b87975172b339fc592116589_description": {
+      "field": "description",
+      "part_name": "SECHSBUS_1",
+      "source": "3³ systembus"
+    },
+    "#KerbaLoc_Part_cf8daf7f331ee0f673dfa8d78c88e1218d0c0fa4bc587978592fd71b5fcb3151_description": {
+      "field": "description",
+      "part_name": "C-RORSAT_SAR_R",
+      "source": "Recon Sideview Radar (ScanSat mod. support) swing right on deploy."
+    },
+    "#KerbaLoc_Part_d5e7fbf5b83e8e477eec3d67a7ec5f2f44f24d27c566233ea523d74ec9591983_description": {
+      "field": "description",
+      "part_name": "FLAT_HG_ANT2",
+      "source": "Flat HG relay antenna for iridium network probes"
+    },
+    "#KerbaLoc_Part_d704db96599966e7da5bcda30d399ccd080bb4870b59d49e47ec1b7013ded3b4_description": {
+      "field": "description",
+      "part_name": "DOSENBUS-TorusTank",
+      "source": "DOSENBUS system"
+    },
+    "#KerbaLoc_Part_dce698d617c92476db661f93cf98fa7a49bc1fdb536338571d1bd7f4329a4483_title": {
+      "field": "title",
+      "part_name": "CRK-GYRO",
+      "source": "CRK-GYRO Reaction Wheel"
+    },
+    "#KerbaLoc_Part_dd2c5d77bd5ce7c644298ab18682f6b504bbe2e90eda7a3b13c44fa77fc6243a_description": {
+      "field": "description",
+      "part_name": "IUE",
+      "source": "International Ultraviolet Explorer"
+    },
+    "#KerbaLoc_Part_dd31391b1277a05cd06405c2e53c4f8291ee8788653541ed3bbead372e73d8f5_description": {
+      "field": "description",
+      "part_name": "IUE_SP",
+      "source": "Solarpanels for International Ultraviolet Explorer or other hexagonal Probes and/or Bus."
+    },
+    "#KerbaLoc_Part_dd937f38174636b182dd5cf18364fb276f87ff23056594cbf49e57aa1060d567_description": {
+      "field": "description",
+      "part_name": "C-RORSAT_SAR_L",
+      "source": "Recon Sideview Radar (ScanSat mod. support) swing left on deploy."
+    },
+    "#KerbaLoc_Part_e0cb822cf20a7ccc2a944f511535e882da8e3c2da33406eb88db96d111af29e3_description": {
+      "field": "description",
+      "part_name": "FLACHBUS_3",
+      "source": "flat bus system works well as rover body"
+    },
+    "#KerbaLoc_Part_ea72c4a3179fbf2e06f36e239fe9de33ee0b63d9cff348083bbc07d0ed40d904_description": {
+      "field": "description",
+      "part_name": "CUBE-Optical",
+      "source": "CUBE optical system"
+    },
+    "#KerbaLoc_Part_f78432184a274b5d58f89d95889c9fe17fce6131f2e0afd7d639315c539e823d_description": {
+      "field": "description",
+      "part_name": "SP3_ANTENNE",
+      "source": "unique dipol antenna from Sputnik 3."
+    },
+    "#KerbaLoc_Part_fb20a36a15fe4eabc046d143abac1b655a5cf775ac4e13631daa801571894d88_title": {
+      "field": "title",
+      "part_name": "FLAT_HG_ANT2",
+      "source": "FLAT HG RELAY IIb"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:323d0aee122d26a2715add50e402e2ae132c3eea44d418676a6d910b66dd3a11",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,162 @@
+{
+  "keys_target": 30,
+  "keys_translated": 30,
+  "lang": "ko",
+  "mod_id": "Firma",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0b4e50d738455e7265b5af67eb9905db0ce9677297aca752f01516e534b01f99_description": {
+      "field": "description",
+      "part_name": "Firma_WindowedCorner",
+      "source": "Habitation or greenhouse part, essential for refraction."
+    },
+    "#KerbaLoc_Part_12dbcda5471c7658450e77aa39dce0402783e10b3d917bd05d2a7bfba885c300_description": {
+      "field": "description",
+      "part_name": "Firma_AgCube",
+      "source": "Concrete Cube"
+    },
+    "#KerbaLoc_Part_1b2104265e4d9d79ed1aeee596e3288bc3cf3b4353e51afcc38fd72e28d95faa_title": {
+      "field": "title",
+      "part_name": "Firma_WindowedCube",
+      "source": "HMC Windowed Cube"
+    },
+    "#KerbaLoc_Part_1d493fa676d6b0a736005b7a37c20dab265b8cc10f423672368a1f96828f5d96_title": {
+      "field": "title",
+      "part_name": "Firma_ControlCube",
+      "source": "HMC Control Module"
+    },
+    "#KerbaLoc_Part_22ee9be2e4d58402d94269d9c966b943fc311c9dc8d2dde7aa56f32652105c56_description": {
+      "field": "description",
+      "part_name": "Firma_AirlockCube",
+      "source": "Airlock component with space for two personnel to cycle between the internal and external environments simultaneously."
+    },
+    "#KerbaLoc_Part_28140ebb0e406db246738e0302ab04d79926b59628fff00c670f391528fe9ed4_title": {
+      "field": "title",
+      "part_name": "Firma_Struct45",
+      "source": "HMC Structural 45 Degree Wall"
+    },
+    "#KerbaLoc_Part_2c6261da31bc0048c8631a758c9eca12f631b5d1211488939d252f796690c5d2_description": {
+      "field": "description",
+      "part_name": "Firma_WindowedInvCorner",
+      "source": "Habitation or greenhouse module, essential for introspection."
+    },
+    "#KerbaLoc_Part_3018b73b4eb429e5d51cf64ed664303033965ef1a8443152946475aa93960e37_title": {
+      "field": "title",
+      "part_name": "Firma_WindowedCorner",
+      "source": "HMC Windowed Corner Wall"
+    },
+    "#KerbaLoc_Part_3564e526141548b75c96bf40ef4f879be56d0c7f619c839cf9766c99ef809b13_description": {
+      "field": "description",
+      "part_name": "Firma_ReactorCube",
+      "source": "Should you consider the arguments for insulating your nuclear reactor with a concrete equivalent housing persuasive."
+    },
+    "#KerbaLoc_Part_3b9846caba016a3cfe4e4d41d7145ac2a14f77ed32b5bae2ff0a070ca6930d91_description": {
+      "field": "description",
+      "part_name": "Firma_StructCube",
+      "source": "Structural module comprising 4 walls, a ceiling, and a floor. Nothing More. But I'm not a rapper."
+    },
+    "#KerbaLoc_Part_3f14151a8f39fb2834fe51bde9c22a3126005f903027fce3b843719b1e5e9e82_title": {
+      "field": "title",
+      "part_name": "Firma_BatteryCube",
+      "source": "HMC Battery Bank"
+    },
+    "#KerbaLoc_Part_4d060d6474497f327a98a2658d810e8d857e7bfe7d225c5db81007ae6e7d8cbb_description": {
+      "field": "description",
+      "part_name": "Firma_LabCube",
+      "source": "A compact scientific laboratory for the processing of experimental data at remote sites in a cozy, robust shell."
+    },
+    "#KerbaLoc_Part_7a64945e4e8eb66b646f0af26a0afc00909759c7515b4daa6f991d98fbdc2f5a_title": {
+      "field": "title",
+      "part_name": "Firma_AirlockCube",
+      "source": "HMC Airlock"
+    },
+    "#KerbaLoc_Part_7c5702f91d9bbbfbe6e458d4d4e821e70675277bb06493856331ff60adfc7a82_description": {
+      "field": "description",
+      "part_name": "Firma_ControlCube",
+      "source": "The HMC Control Module provides a set of interfaces for the local control of various subsystems, and a small battery unit."
+    },
+    "#KerbaLoc_Part_7d252c7d3e1e3f43fcd26771922cb3337c87c71ed55fb3c6c4bf241dc6612b72_description": {
+      "field": "description",
+      "part_name": "Firma_LSRecycleCube",
+      "source": "Reprocessing of mulch into a medium viable for plant cultivation."
+    },
+    "#KerbaLoc_Part_818d252e0f078160268a3c926cf46b6287018846beec8320c1ee584a33bd2de0_title": {
+      "field": "title",
+      "part_name": "Firma_AgCube",
+      "source": "HMC Agricultural Module"
+    },
+    "#KerbaLoc_Part_8fdd0af7700f1d7b21c6e720185e8275326595bffe8af7d26235e745c7e91821_title": {
+      "field": "title",
+      "part_name": "Firma_StructInvCorner",
+      "source": "HMC Structural Inverted Corner"
+    },
+    "#KerbaLoc_Part_920bb0ee92d55a8698c8fce8c90b2a995ae9a3641a0dc9ad9d0c2d92bf8f4efb_title": {
+      "field": "title",
+      "part_name": "Firma_WindowedInvCorner",
+      "source": "HMC Windowed Inverted Corner"
+    },
+    "#KerbaLoc_Part_96614c8ccb93f9620023aa3427c37f97ce040514d262a13756f416460be51391_description": {
+      "field": "description",
+      "part_name": "Firma_StructCorner",
+      "source": "Structural module to prevent structures continuing endlessly unto the Horizon."
+    },
+    "#KerbaLoc_Part_a58fc30facb16d00c70f8d851d108eff0def3fa06ea36340c0ed62065bbbe064_title": {
+      "field": "title",
+      "part_name": "Firma_Windowed45",
+      "source": "HMC Windowed 45 Degree Wall"
+    },
+    "#KerbaLoc_Part_a91a123ed3ad8fe06c71b23ec3a21f75bbef3d77bcd38ae9a413b3fb8decaba1_title": {
+      "field": "title",
+      "part_name": "Firma_LabCube",
+      "source": "HMC Laboratory Unit"
+    },
+    "#KerbaLoc_Part_bfe86ecae9c61384e4612479ae1569138d613b082d16204c9a34ce39c51c1768_title": {
+      "field": "title",
+      "part_name": "Firma_ReactorCube",
+      "source": "HMC Nuclear Fission Reactor"
+    },
+    "#KerbaLoc_Part_c36b1a50a04b49c2a1eb5162241283a7322f4ee235f2b56e9d1f3c0f969ef82a_description": {
+      "field": "description",
+      "part_name": "Firma_Struct45",
+      "source": "Structural module comprising half a cube, diagonally cut."
+    },
+    "#KerbaLoc_Part_cd5374390e694b8c8636d67d1a4859daa45c5a4b408e6fab43f067f3b5304f61_description": {
+      "field": "description",
+      "part_name": "Firma_WindowedCube",
+      "source": "Habitation or greenhouse module. Essential for team challenge gameshow finales."
+    },
+    "#KerbaLoc_Part_e11bad066e0388579f4dc20295c412be047a7b89de113c2c3f70b650616b4645_title": {
+      "field": "title",
+      "part_name": "Firma_StructCorner",
+      "source": "HMC Structural Corner"
+    },
+    "#KerbaLoc_Part_e812d3b5590e0659047c106d83e5335ddf5cce47a22450112f2221d3334a4853_description": {
+      "field": "description",
+      "part_name": "Firma_BatteryCube",
+      "source": "To provide a contingency for unreliable power generation, we packed the standard modular construction cube with 160 Zaltonic z-400 electrical battery units."
+    },
+    "#KerbaLoc_Part_f69c253c2e18fbb55bba72ffe0681cce9c902dd619aaa9d58b2ea8eea7ec830d_title": {
+      "field": "title",
+      "part_name": "Firma_StructCube",
+      "source": "HMC Structural Cube"
+    },
+    "#KerbaLoc_Part_faa8c5366c5e2170f41d9e4439c38567dc5d9d0ced6256607c217e934b151aef_description": {
+      "field": "description",
+      "part_name": "Firma_Windowed45",
+      "source": "Habitation or greenhouse part, essential for high value real estate when placed at altitude."
+    },
+    "#KerbaLoc_Part_fb9cc28ba212ab396cd7910a22a020551e4fc82f77ae4fbae23f8014bee02bfd_title": {
+      "field": "title",
+      "part_name": "Firma_LSRecycleCube",
+      "source": "HMC Life Support Recycler"
+    },
+    "#KerbaLoc_Part_fd23cfd82acc2f62cb6d622e4657d0fdfddf36e0e4bf8f3ce491da5c138deac4_description": {
+      "field": "description",
+      "part_name": "Firma_StructInvCorner",
+      "source": "Structural module to counteract cornering."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:e1955387a049c5c6665ec4f2075f6dbfaa4558c75b10254db795950c79020b36",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

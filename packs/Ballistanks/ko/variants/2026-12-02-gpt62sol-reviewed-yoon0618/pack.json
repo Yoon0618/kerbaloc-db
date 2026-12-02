@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "Ballistanks",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_5322fa1e1b7e01cbfb671fdc40a7a59f32fca5bb8581abf2490ad5e797c5e474_title": {
+      "field": "title",
+      "part_name": "ballastanks",
+      "source": "Ballistanks - The All in One Sinker"
+    },
+    "#KerbaLoc_Part_cad4dde2f535328ea5b40f5c06a0cd0e78b3f279c3d87645f7c7f43c918766de_description": {
+      "field": "description",
+      "part_name": "ballastanks",
+      "source": "The idea is simple. Turn on the vaccum and suck in water. You end up being heavy and then you sink. What could go wrong? We even threw in an reverse switch! Now with a Superhydrophobic coating!"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:eabb035e24b32e8668638e67b07f88cf5adceaf97ebd022daef646db43176567",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

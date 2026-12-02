@@ -1,0 +1,132 @@
+{
+  "keys_target": 24,
+  "keys_translated": 24,
+  "lang": "ko",
+  "mod_id": "KerbalWeights",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0b86009a7a12c49b9eb4883150855b40065f999372d6aac944ff9aff9dc2a4d3_description": {
+      "field": "description",
+      "part_name": "anvil",
+      "source": "A very big and heavy anvil we stole from Jeb's junkyard (psst-don't tell him)"
+    },
+    "#KerbaLoc_Part_0f78d35adbe90f82015a93392d1df352b9573735a755989890e82006778f9090_title": {
+      "field": "title",
+      "part_name": "0.5m_RadialWeight",
+      "source": "0.5m Radial Weight"
+    },
+    "#KerbaLoc_Part_1cc950677bcba931ce6b2119da6ab8bab929d67b127942f99df7aed2e35475fe_title": {
+      "field": "title",
+      "part_name": "0.5m_InlineWeight",
+      "source": "1.25m-1m Inline Weight"
+    },
+    "#KerbaLoc_Part_247baed9a06f6e87b1ff4c6d0e57f83df443a494d9158894b79e658ec9ab9de5_description": {
+      "field": "description",
+      "part_name": "0.5m_InlineWeightMount",
+      "source": "A very short decoupling mount for very short inline weights"
+    },
+    "#KerbaLoc_Part_368ad723926fc900429b0b1270eb18b21a4833af3be7c75271b145a6cc00485d_description": {
+      "field": "description",
+      "part_name": "0.25m_RadialWeight",
+      "source": "A short radial weight that can be attached to a ship with a mount"
+    },
+    "#KerbaLoc_Part_38788dbd080e9f0068772c6e41018b812e47bb5344aaad706f1f5a7332f96b5e_description": {
+      "field": "description",
+      "part_name": "1m_InlineWeight",
+      "source": "A medium-height inline weight"
+    },
+    "#KerbaLoc_Part_3fca6c33882938b156ec0a5dda95226dfe9985180a9a4aaf29be5c9597273a3f_title": {
+      "field": "title",
+      "part_name": "0.25m_RadialWeight",
+      "source": "0.25m Radial Weight"
+    },
+    "#KerbaLoc_Part_465e2a87b75f49b17942accca615731e68965a42c7ed5ca4f60e05512eb6a34b_description": {
+      "field": "description",
+      "part_name": "0.5m_InlineWeight",
+      "source": "A very short inline weight"
+    },
+    "#KerbaLoc_Part_4f61938c30ba603650dca985744d1ac52fb0ebc3fe5eec5eac94a599b5bf3aab_title": {
+      "field": "title",
+      "part_name": "2m_InlineWeight",
+      "source": "1.25m-2m Inline Weight"
+    },
+    "#KerbaLoc_Part_548556d9a73310bc0504230d88fa9d4c7a4d863d3387a73b04311bbdee825d19_title": {
+      "field": "title",
+      "part_name": "anvil",
+      "source": "Anvil"
+    },
+    "#KerbaLoc_Part_5e6ecbd7679653abb6ff5d8fe86b055dd95040e25bb62e0c8d6bdd58a09b646f_description": {
+      "field": "description",
+      "part_name": "weightedNosecone2.5m",
+      "source": "A 2.5m heavy nosecone. We just stuck a RC-L01 Remote Guidance Unit inside a defective inline weight and added some batteries to bring you this; the Heavy Nosecone. Also includes mount points for sepatrons."
+    },
+    "#KerbaLoc_Part_62073e874985190c36ea6a3b9b52270e7e26fefc8f1a01cf2ed54260e43a0310_description": {
+      "field": "description",
+      "part_name": "weightedNosecone1.25m",
+      "source": "A 1.25m heavy nosecone. We just stuck a RC-001S Remote Guidance Unit inside a defective inline weight and added some batteries to bring you this; the Heavy Nosecone. Also includes mount points for sepatrons."
+    },
+    "#KerbaLoc_Part_7095c0bd985dbc8a28be1bc14ac0df5a7a2d8a2c995c19333a4ccc4bb26d2cbe_title": {
+      "field": "title",
+      "part_name": "weightedNosecone2.5m",
+      "source": "2.5m Heavy Nosecone"
+    },
+    "#KerbaLoc_Part_75d8c3f16df8838c862475e5e7d68ff44d10bb10dc68c85179208b61be263903_description": {
+      "field": "description",
+      "part_name": "2m_InlineWeight",
+      "source": "A tall inline weight"
+    },
+    "#KerbaLoc_Part_7ee0bdc420957de86a89056587601f574860cd7f7650ae7b7f79a7f502fa470b_title": {
+      "field": "title",
+      "part_name": "2m_InlineWeightMount",
+      "source": "1.25m-2m Inline Weight Mount"
+    },
+    "#KerbaLoc_Part_80612123509e9df0a747bea7009f51c95ccb0fb6472318a1fb6eefc729e2f33a_title": {
+      "field": "title",
+      "part_name": "1m_InlineWeight",
+      "source": "1.25m-1m Inline Weight"
+    },
+    "#KerbaLoc_Part_a55020ad241cfb0e97bb97d89758b56a8b28e112d783c72cc6b828ea70eab91e_title": {
+      "field": "title",
+      "part_name": "0.5m_InlineWeightMount",
+      "source": "0.5m Inline Weight Mount"
+    },
+    "#KerbaLoc_Part_bd67f89da29ca1e51f81a7c87bb657351a238fd9ace7793398e949dc62c0d1b5_title": {
+      "field": "title",
+      "part_name": "1m_InlineWeightMount",
+      "source": "1.25m-1m Inline Weight Mount"
+    },
+    "#KerbaLoc_Part_c3ca1de5b6426f85fa5a5f4d544768ec34dce675147f939fc858bf85d3a5f53f_description": {
+      "field": "description",
+      "part_name": "radialWeightMount",
+      "source": "A mount point for radial weights"
+    },
+    "#KerbaLoc_Part_ce5b76ce30aec85a5cec3d9a3cd825bfb01d162587f3c106a7c5165f28af9fe5_title": {
+      "field": "title",
+      "part_name": "radialWeightMount",
+      "source": "Radial Weight Mount"
+    },
+    "#KerbaLoc_Part_d366df1ae9db0ec0c68be1e9e382a0b83adb38a35a578998d5b7f38642c036fb_description": {
+      "field": "description",
+      "part_name": "1m_InlineWeightMount",
+      "source": "A medium-height decoupling mount for medium-height inline weights"
+    },
+    "#KerbaLoc_Part_d7cad13e90a94b6403cb23f27913a965d5a21de84af4ba0ad685dfb9f8cafbda_description": {
+      "field": "description",
+      "part_name": "0.5m_RadialWeight",
+      "source": "A tall radial weight that can be attached to a ship using a mount"
+    },
+    "#KerbaLoc_Part_e7e41d35587a811c3b30b04649324fd676b0a1f9bbc87942ab746c2b292e5e1f_description": {
+      "field": "description",
+      "part_name": "2m_InlineWeightMount",
+      "source": "A tall decoupling mount for tall inline weights"
+    },
+    "#KerbaLoc_Part_f831f2f984f8e99ba5d3824ebcef65634cee9bedd3129c6d06bdf7cf48781cfe_title": {
+      "field": "title",
+      "part_name": "weightedNosecone1.25m",
+      "source": "1.25m Heavy Nosecone"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:18b4e02b6dd7aeac71b92b27fb28ad8e8705bc19819455afffe3e05afd44abbf",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

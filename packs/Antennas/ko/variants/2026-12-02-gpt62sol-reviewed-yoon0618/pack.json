@@ -1,0 +1,72 @@
+{
+  "keys_target": 12,
+  "keys_translated": 12,
+  "lang": "ko",
+  "mod_id": "Antennas",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_01105ff4a64d1ea6ef655cb1e8d9eda5d3c86d583f3840326de79b5fa9ab6a81_title": {
+      "field": "title",
+      "part_name": "vhfBlade",
+      "source": "V17-7 \"Scimitar\" Antenna"
+    },
+    "#KerbaLoc_Part_1ab74a261482a819a1e553ffdf211c6df764bccd5aaf2eb37fe752e433c0324d_title": {
+      "field": "title",
+      "part_name": "yagiActual",
+      "source": "YA-6 \"Yagi Antenna\""
+    },
+    "#KerbaLoc_Part_3d66899ebf80fdea37b66d6cc231dfd7137dd34f8c202d91d70dc1751728947b_description": {
+      "field": "description",
+      "part_name": "yagiActual",
+      "source": "An actual Yagi Antenna, this antenna is perfect for keeping in contact with the inner solar system.  Also establishes data links with Telemachus Network."
+    },
+    "#KerbaLoc_Part_4029f4d34069be48724ad0671628e7f64cf525a6a092401bcae7f12806681a2f_title": {
+      "field": "title",
+      "part_name": "yagiAntenna",
+      "source": "LA7 \"Log-Periodic\""
+    },
+    "#KerbaLoc_Part_687373a1ca078b82bf10fbc566742c3127098268931fc5cddf8d2a76b7beda4c_description": {
+      "field": "description",
+      "part_name": "quadHelix",
+      "source": "A Quadrifilar Helix Antenna, a good Omnidirectional antenna for starting your space program.  This unit is primarily designed to send Telemachus data back to your HQ but also allows a limited range Remote Tech connection."
+    },
+    "#KerbaLoc_Part_7a821f7c4950b20f0a63cfa716337b184736ec900a057b844aac652b5875321f_description": {
+      "field": "description",
+      "part_name": "yagiAntenna",
+      "source": "A Log Periodic Antenna for mid range wide angle communications.  Though not as long ranged as traditional dish type antenna's this antenna has a wider angle of radiation.  Also useful for relaying Telemachus Data Link information."
+    },
+    "#KerbaLoc_Part_96937ba24b9024246d00e4edc2d82ef8174609821dd8a365d4cc66dbd8aaf7f3_description": {
+      "field": "description",
+      "part_name": "helixAntenna",
+      "source": "A Helical Antenna for long range communications.  Our engineers assure us that the gold and silver foil makes it \"spacier\"."
+    },
+    "#KerbaLoc_Part_a4e6225f3fb439166197216f8a0f4575423d038342a8628a96267281b72d080e_title": {
+      "field": "title",
+      "part_name": "hu6s125",
+      "source": "HU6S - 125 \"Twin Loop\" Antenna"
+    },
+    "#KerbaLoc_Part_d5cacb9dc6baba724a45252316677ae1f7752c08dece25c54b6eaf33d35f209c_description": {
+      "field": "description",
+      "part_name": "hu6s125",
+      "source": "An antenna designed to wrap around your 1.25m rocket and serve as an omni antenna.  It doesn't need to be deployed so you can use it in the atmosphere.  Also serves as a downlink for the Telemachus network."
+    },
+    "#KerbaLoc_Part_d7a5d1028a922e1f1db14c945a89e24d8b7c247e402c785740dc644a75ab38cf_title": {
+      "field": "title",
+      "part_name": "quadHelix",
+      "source": "Q4-4 \"Quad Helix\""
+    },
+    "#KerbaLoc_Part_e0da437e8d88f22440a3e8466332a5ac3a322e1e3e33a530a5f6a1101985856b_title": {
+      "field": "title",
+      "part_name": "helixAntenna",
+      "source": "H1X \"Helical Antenna\""
+    },
+    "#KerbaLoc_Part_ec5c79410c75abd667dbd9057278b37f7b98bd9a3a232034eacca88acb5f3ea3_description": {
+      "field": "description",
+      "part_name": "vhfBlade",
+      "source": "A low profile VHF Scimitar antenna compatible with the Telemachus data link system, as well as serving as a 300km omni antenna for Remote Tech.  Rumour has it these are left over from the Apollo Program where they served as VHF Communication Antennas."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:e086d1ac62d6b6861ae2abcf13e4056d69a3772568a833b3ec66e1b8bfe7104e",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

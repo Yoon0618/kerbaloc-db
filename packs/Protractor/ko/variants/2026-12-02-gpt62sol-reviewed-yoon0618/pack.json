@@ -1,0 +1,32 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "Protractor",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_3316dfdfe9d31109bbdd9c1605ac962ba28b66acdb013b1195eb6d8645f61867_title": {
+      "field": "title",
+      "part_name": "protractor_plain",
+      "source": "Protractor"
+    },
+    "#KerbaLoc_Part_3fc2c079237192f05a78fdc18fb47ff79ec85145f036082ee7e350cbfcf68fc4_description": {
+      "field": "description",
+      "part_name": "protractor_plain",
+      "source": "Tired of holding a protractor up to your screen? Use this instead!"
+    },
+    "#KerbaLoc_Part_aed7f97cc5827c81964ccd77e1496a0e8932c6e942bdfb1c05bf22757cd297e0_title": {
+      "field": "title",
+      "part_name": "protractor_tape",
+      "source": "Protractor"
+    },
+    "#KerbaLoc_Part_f1b6635319692a65e1e6d9fa8139dd10b86255552499cd2d49d7302ac54e85cb_description": {
+      "field": "description",
+      "part_name": "protractor_tape",
+      "source": "Tired of holding a protractor up to your screen? Use this instead! Now with tape to keep it from flying off!"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:995ec711ea07e7e2d410840a4dd9bf952e57dd054b41bef46e626f11c5debbcb",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

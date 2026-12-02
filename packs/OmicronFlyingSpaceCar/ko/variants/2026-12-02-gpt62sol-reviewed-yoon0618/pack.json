@@ -1,0 +1,832 @@
+{
+  "keys_target": 164,
+  "keys_translated": 162,
+  "lang": "ko",
+  "mod_id": "OmicronFlyingSpaceCar",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_008c9e4e5aa216dc5b8287a92a3506bcf39f0f23db5828820cec6a2eb08932ad_description": {
+      "field": "description",
+      "part_name": "O_omni_light",
+      "source": "Omni Light from Omicron pack. Can be used inside and outside parts."
+    },
+    "#KerbaLoc_Part_01e8c390a4fce432572018b7c73e26679e852622af3997c8daed77cd3aecdc15_title": {
+      "field": "title",
+      "part_name": "O_intake_B",
+      "source": "Omicron Intake B"
+    },
+    "#KerbaLoc_Part_02a886b0b99fff0b850a7a8ac2400a7e1f26ee6d8337857c35b2fc92813a49fd_title": {
+      "field": "title",
+      "part_name": "O_wing_c3",
+      "source": "Omicron Wing Type C3"
+    },
+    "#KerbaLoc_Part_0521cdd1689d223d5b795e72ced8b467455a229fe9a9052d75a6dc65fbfe2083_description": {
+      "field": "description",
+      "part_name": "O_aerobrake",
+      "source": "Airbrake from Omicron pack. Stack outside your ship to slow down on reentrys."
+    },
+    "#KerbaLoc_Part_05b03ba22e013da91a00f654508ad8c235ba2520dc48a619722e897d2763d2f5_title": {
+      "field": "title",
+      "part_name": "O_fuel_tank_medium_H",
+      "source": "Omicron Fuel Tank Medium H"
+    },
+    "#KerbaLoc_Part_05c5c672d0e00a6c06604658c62a827981dafbd5a4f3bdf0a64909b28dada6c7_title": {
+      "field": "title",
+      "part_name": "O_back_docking",
+      "source": "Omicron Back Docking Port"
+    },
+    "#KerbaLoc_Part_05f103279e991056900228e4c80c1544265921c2df7b8c864ce889dda90edf0b_description": {
+      "field": "description",
+      "part_name": "O_stair_side",
+      "source": "This is the Stair to access the ship from the sides."
+    },
+    "#KerbaLoc_Part_081edcf7928dc9c1b9e700168580b5492425ff1feb60648e0eac93766db7ab26_description": {
+      "field": "description",
+      "part_name": "O_intake_B",
+      "source": "This is a nose cone for Omicron. This model have Air intake."
+    },
+    "#KerbaLoc_Part_0c6d00f305a3c7e2b10bf28679c2e6025f4f4f5cb7ad2e2896c7eaff6819525f_title": {
+      "field": "title",
+      "part_name": "O_back_closed",
+      "source": "Omicron Back Closed"
+    },
+    "#KerbaLoc_Part_0c7892e8314d6ec083db1dd8a90ad2057f5a99a5e5cf4861e6fb965ddbef6c6a_description": {
+      "field": "description",
+      "part_name": "O_cargo_fuel_large",
+      "source": "This is the cargo bay large, with space for fuel too. But don't explode your Kerbin's cargo."
+    },
+    "#KerbaLoc_Part_0c9f45559ae2d5054ff38d667af78d9bc4ca5b7379961bf6fad4285853c89b9a_description": {
+      "field": "description",
+      "part_name": "O_fuel_tank_small_H",
+      "source": "This is a small fuel tank. The H is for hole Type, because it have the hole to pass Kerbals from Hatch to Hatch. There are the F type, without holes on center."
+    },
+    "#KerbaLoc_Part_0d39fd838fdbbd5bb54a7bc4ada2753052729e2cb85b994dcf666a50a4880cbc_title": {
+      "field": "title",
+      "part_name": "O_rcs_tank",
+      "source": "Omicron RCS tank"
+    },
+    "#KerbaLoc_Part_0e05a36f183fa1267191e568a41d89a5aab02211f1cb5652710a491500d931f5_title": {
+      "field": "title",
+      "part_name": "O_aerobrake_black",
+      "source": "Omicron Airbrake Black"
+    },
+    "#KerbaLoc_Part_0ee78ad464e8abdd00dc7274efb8f6a2f37ffee35971e7fb367e71eebe17251c_description": {
+      "field": "description",
+      "part_name": "O_egg_crew_three",
+      "source": "This is Crew Module of Egg Type, Model Three, convertible (version with and without hatch doors and TAC. There are two other variants of this model, Crew One (plus Windows) and Crew Two (plus Windows and Docking Port). Kerbals go wild inside it. Alert: Don't use outside Atmosphere, your Kerbals maybe burned."
+    },
+    "#KerbaLoc_Part_0f841639a8379803b283b5fc0283cfd6756aff8cb97a833ef1989ee3c7473daf_description": {
+      "field": "description",
+      "part_name": "O_back_engine_medium",
+      "source": "This is the back cover for one engine. Normaly you use it to cover JVxx engines."
+    },
+    "#KerbaLoc_Part_1042b8dd5116aea6e9c145b2ebce2ef71a47451cc6d47c5bd2484988034d0c27_description": {
+      "field": "description",
+      "part_name": "O_wall_hatch",
+      "source": "This is hatched wall part. Normaly used on one side of a cargo bay, close to crew part."
+    },
+    "#KerbaLoc_Part_108f9e2c07c07b61618fd8266de500034215f65eff9a75745651c8ec20d7bdc8_title": {
+      "field": "title",
+      "part_name": "O_mk2_adapter",
+      "source": "Omicron Mk2 Adapter"
+    },
+    "#KerbaLoc_Part_12d463a0d783f2620e47c304d1cbd9f8837df51d4e7e7bb2986dfdb55204d108_description": {
+      "field": "description",
+      "part_name": "O_aerobrake_black",
+      "source": "Airbrake from Omicron pack. This is the black version. Stack outside bal your ship to slow down on reentrys."
+    },
+    "#KerbaLoc_Part_1794389e3438c9c8281495dd529ed6aa435980aafa8a9439acaf131ab24b760b_description": {
+      "field": "description",
+      "part_name": "O_seat",
+      "source": "This is a Seat for Crew Module. Be aware that the seat ejection system will troll you out of the craft, even with windows closed."
+    },
+    "#KerbaLoc_Part_181214da6a761b6a3948c1615c8798affb37f576d8be8fdefb3d93029f9f28c2_title": {
+      "field": "title",
+      "part_name": "O_cargo_fuel_small",
+      "source": "Omicron Cargo Fuel Small"
+    },
+    "#KerbaLoc_Part_183e9309881dae0e5361964274e26cea46d4b1f2c8e2de59fa69be6f9067182f_description": {
+      "field": "description",
+      "part_name": "O_fuel_tank_medium_F",
+      "source": "This is a medium fuel tank. The F is for full Type, because it won't have the hole to pass Kerbals from Hatch to Hatch. There are the H type, with holes on center, that Kerbals can pass by."
+    },
+    "#KerbaLoc_Part_1c1a3ba31e83c5a2788555e848355d05c005a4a1bc8ea730df971e70bce03b26_description": {
+      "field": "description",
+      "part_name": "O_egg_crew_one",
+      "source": "This is Crew Module of Egg Type. Model One, with windows. There are two other variants of this model, Crew Two (Windows+Docking port) and Crew Three (Convertible). Kerbals go wild on this third one."
+    },
+    "#KerbaLoc_Part_1e01219e0f4db0d8e1d51b92191898bd44e0fe551838d044d2bcd065ac78bf08_title": {
+      "field": "title",
+      "part_name": "O_wing_c1",
+      "source": "Omicron Wing Type C1"
+    },
+    "#KerbaLoc_Part_1e5b75872a5fc48e4acff10ce5c7dfd60555e538b77158fb341a5e9742dc6da5_title": {
+      "field": "title",
+      "part_name": "O_wing_a3",
+      "source": "Omicron Wing Type A3"
+    },
+    "#KerbaLoc_Part_1f0f9eba8718dd1ef3c8243e05bde188a1be42e7ef6f23fca3885e92e293a7af_description": {
+      "field": "description",
+      "part_name": "O_vtol_engine",
+      "source": "Vtol engine for Omicron back. This engine is a fine engineering of an supercompact hibrid rocket/sabre jet. Is capable of doing supersonics speeds and then put your baleanced ship into space. Use it wisely and don't put your nose near exaustor."
+    },
+    "#KerbaLoc_Part_1ff23a467a35ffd83e8100e750926f47468511bd09c09245510db68acf7b0a7e_description": {
+      "field": "description",
+      "part_name": "O_wing_d4",
+      "source": "Just a Wing type D4 for Omicron. Enjoy."
+    },
+    "#KerbaLoc_Part_21166fef1c9cb28193495c82a6e6c325cef2a4e495a2eefb591e8eb6a1753710_title": {
+      "field": "title",
+      "part_name": "O_wing_a4s",
+      "source": "Omicron Wing Control Surface Type A4s"
+    },
+    "#KerbaLoc_Part_23a3f250f3082bea5e2043ffbbd857bc38a93c6fc3d87d12d1ef9b2e6707f5a3_description": {
+      "field": "description",
+      "part_name": "O_front_light_large",
+      "source": "Omicron front light large size. To be used in front of vehicles."
+    },
+    "#KerbaLoc_Part_251835826d30c43c758def5389f766cabc731f055a6a1b0105a532a5161c2065_description": {
+      "field": "description",
+      "part_name": "O_wing_c2",
+      "source": "Just a Wing type C2 for Omicron. Enjoy."
+    },
+    "#KerbaLoc_Part_253813b5e8a0deafbbeaaacc650d270c03599fa75274ab8055704c06bd7e370c_description": {
+      "field": "description",
+      "part_name": "O_reaction_wheels",
+      "source": "This is a Reaction wheel made specialy for Omicron. Powerfull and compact."
+    },
+    "#KerbaLoc_Part_26878eda12c671160426a11b4020d8d6722e4931627fb94dc7cccb628c3f944a_title": {
+      "field": "title",
+      "part_name": "O_cockpit_window_B",
+      "source": "Omicron Cockpit Window B"
+    },
+    "#KerbaLoc_Part_26d0743e67b4c7af87b76ccc2d0cb97586da9db529bb0695125e64a87924be6d_description": {
+      "field": "description",
+      "part_name": "O_fuel_tank_large_F",
+      "source": "This is a large fuel tank. The F is for full, because it won't have the hole to pass Kerbals from Hatch to Hatch. There are the H type, with holes on center, that Kerbals can pass by."
+    },
+    "#KerbaLoc_Part_294aed3ac8b7a829df47ab82abfb8984c7c0f1b7854ee5016381c54a3d942b18_description": {
+      "field": "description",
+      "part_name": "O_intake_A",
+      "source": "This is a nose cone for Omicron. This model don't have Air intake."
+    },
+    "#KerbaLoc_Part_2d5ae71ab70c01cd747a94f5df23975da3219bcc655c8cf0c496754f53efe0a6_description": {
+      "field": "description",
+      "part_name": "O_back_docking",
+      "source": "This is the back cover but now with a docking port. To comunicate with other vessels using the same type of port."
+    },
+    "#KerbaLoc_Part_30a6a58294f3e394d162a31117ba4ffd1a21b4f86fca3942dc044dcae2ce1350_title": {
+      "field": "title",
+      "part_name": "O_egg_crew_three",
+      "source": "Omicron Crew Module Three"
+    },
+    "#KerbaLoc_Part_30ec20e5a853c464f8f3d532526b6ed09721452c7a492d9d133f7d092ac844c7_title": {
+      "field": "title",
+      "part_name": "O_egg_crew_one",
+      "source": "Omicron Crew Module One"
+    },
+    "#KerbaLoc_Part_33d3197fd634c5ae6ff2f4254874d150eed4d9260268db268f2038a946dbedb7_title": {
+      "field": "title",
+      "part_name": "O_back_engine_long",
+      "source": "Omicron Back Engine Long"
+    },
+    "#KerbaLoc_Part_342efc6e17c6192c2061c763c10a7e1821a6e820070618bfa334002e51495f20_title": {
+      "field": "title",
+      "part_name": "O_fuel_tank_large_H",
+      "source": "Omicron Fuel Tank Large H"
+    },
+    "#KerbaLoc_Part_3a3321d78508e69c7a3d62bd95077ea08e6a089f948cf7270fbe26bebfdec22a_description": {
+      "field": "description",
+      "part_name": "O_adapter_2m",
+      "source": "This is an adapter for the new egg type. When you need some boost on your flights, these adapter make possible the connection to size2 parts."
+    },
+    "#KerbaLoc_Part_3a60c47868dccfcfdd827be28306c44270caa6a8109e9899fa069c55106affcd_title": {
+      "field": "title",
+      "part_name": "O_wing_c2",
+      "source": "Omicron Wing Type C2"
+    },
+    "#KerbaLoc_Part_3ab828a130cbdd6d504dbed0d7292649d21ed9350cfdba45b238c996a12863aa_title": {
+      "field": "title",
+      "part_name": "O_wing_b2",
+      "source": "Omicron Wing Type B2"
+    },
+    "#KerbaLoc_Part_3ae678e211cc333a430909566b4d7fd85b83cb46793e48e4cc5ac2ea39269b72_description": {
+      "field": "description",
+      "part_name": "O_wing_d2",
+      "source": "Just a Wing type D2 for Omicron. Enjoy."
+    },
+    "#KerbaLoc_Part_3b2636576076ce9957c268ddc14151f3d7633e6493ca2dc42caa3a319378376a_title": {
+      "field": "title",
+      "part_name": "O_intake_A",
+      "source": "Omicron Intake A"
+    },
+    "#KerbaLoc_Part_3d134ae5558c46ba40471b4ecb304f18f0a1a7c3b2e8aac35df57fa3cc4dc386_title": {
+      "field": "title",
+      "part_name": "O_back_strut",
+      "source": "Omicron Back Strut"
+    },
+    "#KerbaLoc_Part_3f6f6b805fbfaaa01510d250b6b96db493bf9f04a28514e0de8612d699103670_description": {
+      "field": "description",
+      "part_name": "O_mk2_adapter",
+      "source": "This is an adapter for the new egg type. Little chickens can appear out of nowhere when used."
+    },
+    "#KerbaLoc_Part_40e093738c7dd76eff9504d0c3e4600bf944200b2a03e94e79b082b957618d71_description": {
+      "field": "description",
+      "part_name": "O_rudder_A1s",
+      "source": "Just a Rudder Wing type A1 for Omicron. Enjoy."
+    },
+    "#KerbaLoc_Part_45371f6834c96555b70836560c2d105ecdf3ed19df23e67aad87eb373afcef45_title": {
+      "field": "title",
+      "part_name": "O_gridfin",
+      "source": "Omicron Gridfin"
+    },
+    "#KerbaLoc_Part_45ab658bec45444b0bd7679e3c7abe8e958635d5f64ec653e4f969c3ac67f1d6_description": {
+      "field": "description",
+      "part_name": "O_wing_a3",
+      "source": "Just a Wing type A3 for Omicron. Enjoy."
+    },
+    "#KerbaLoc_Part_464d6d08f2eda5b09520ae1693c3e5358c3eac86f965de2307d69c3bf94a086a_title": {
+      "field": "title",
+      "part_name": "O_wing_a1",
+      "source": "Omicron Wing Type A1"
+    },
+    "#KerbaLoc_Part_4de5a657c8c37424971facad3af76fb88bd73f5972c7112e0c113d1c1e52f739_title": {
+      "field": "title",
+      "part_name": "O_wing_a2",
+      "source": "Omicron Wing Type A2"
+    },
+    "#KerbaLoc_Part_50f897d3705f4daee1a3755f6e65403178a4242f40f27a93d8ba0b6cc815cd56_description": {
+      "field": "description",
+      "part_name": "O_cargo_fuel_medium",
+      "source": "This is the cargo bay medium, with space for fuel too. But don't explode your Kerbin's cargo."
+    },
+    "#KerbaLoc_Part_55b4467273912b084fe168031529740f9a3a2de17b4db11156323a551acdcc26_description": {
+      "field": "description",
+      "part_name": "O_fuel_tank_size2_medium",
+      "source": "This is a medium fuel tank of size2. Mean to be used as a booster tank in rocket formation."
+    },
+    "#KerbaLoc_Part_587d9feae1de7e444160b9f43026f1c0f0badfd32bcaf6d53229b7af2c9ade72_title": {
+      "field": "title",
+      "part_name": "O_RCS_thruster_A",
+      "source": "Omicron RCS Thruster A"
+    },
+    "#KerbaLoc_Part_5d9566760f31ae3d4dccac021d396fe864bc92839ba65a2090c6420e8b93d0e9_title": {
+      "field": "title",
+      "part_name": "O_cargo_fuel_medium",
+      "source": "Omicron Cargo Fuel Medium"
+    },
+    "#KerbaLoc_Part_5e18ae322b2a3c6aa65fab1ed2ed3edef4a300bae0d5cc29ba152d50a3eef9dc_title": {
+      "field": "title",
+      "part_name": "O_back_engine_medium",
+      "source": "Omicron Back Engine Medium"
+    },
+    "#KerbaLoc_Part_5eb923a13d55094231737806c718fae3b509519cab79f0a17cc652294c069337_description": {
+      "field": "description",
+      "part_name": "O_intake_D",
+      "source": "This is a nose cone for Omicron. This model have Air intake. And are pointy so better aerodynamics"
+    },
+    "#KerbaLoc_Part_5f58fdc5d384cfbca46673d29f04bd1e8f79a618b2ea61ea3abbed6ed7587349_title": {
+      "field": "title",
+      "part_name": "O_RCS_thruster_B",
+      "source": "Omicron RCS Thruster B"
+    },
+    "#KerbaLoc_Part_61f23082fb2fb57bdb40a35f9e3a739847d3fcd4587c68b04c80dcc34c02a27d_description": {
+      "field": "description",
+      "part_name": "O_antenna",
+      "source": "Omni Antenna for Omicron parts. Have a extended range of comunnication with a relative small size."
+    },
+    "#KerbaLoc_Part_637d518820983f270ae93561fc5c80ca6772f42534f639c5c2b877ad4aa7bba8_title": {
+      "field": "title",
+      "part_name": "O_reaction_wheels",
+      "source": "Omicron Reaction Wheels"
+    },
+    "#KerbaLoc_Part_64319aa9bb4594c9cff66f221f1e9220556a79795612bd465f43389e7eb2226c_description": {
+      "field": "description",
+      "part_name": "O_cockpit_panel",
+      "source": "This is the cockpit panel for Omicron parts. Autonomous control so your commander now can take a nap."
+    },
+    "#KerbaLoc_Part_67ffbac9703e2fdf0a80fe291be4cb7472140c93a4c5ca8e2ebf7f85a16cb891_title": {
+      "field": "title",
+      "part_name": "O_docking_port_crew",
+      "source": "Omicron Docking Port Crew"
+    },
+    "#KerbaLoc_Part_69904162116a578e8c0f6a22f411b1b6ddf3649926ba8056d8fd27f1e0a3c151_description": {
+      "field": "description",
+      "part_name": "O_rcs_tank",
+      "source": "This is a RCS tank made for omicron. Light and can hold a lot of pressure."
+    },
+    "#KerbaLoc_Part_69e028392f7ebe195a9ad96f9e960e9ab868e2bc02c68a01f619d5b7ccf8b134_description": {
+      "field": "description",
+      "part_name": "O_cockpit_window_B",
+      "source": "This is the cockpit window B. Safe use to protect Kerbals from Flies but not fires. This is the convertible one. Avoid space."
+    },
+    "#KerbaLoc_Part_6b16f0b9ddec876aadff3d76b3bb49aac24893f34fcda9e9108081af2a167e87_title": {
+      "field": "title",
+      "part_name": "O_Omicron_Camera",
+      "source": "O_Omicron_Camera"
+    },
+    "#KerbaLoc_Part_6d55fc259551b6c0e52c3317557a96c50b5fd8ed6a0291b370e0467b6e5e5f13_title": {
+      "field": "title",
+      "part_name": "O_wing_c4",
+      "source": "Omicron Wing Type C4"
+    },
+    "#KerbaLoc_Part_6e7764f18b9086522bbe12544cd3f840513106820f7af9a33565cc424efb98c1_description": {
+      "field": "description",
+      "part_name": "O_wing_b3s",
+      "source": "Just a Control Surface Wing type B3s for Omicron. Enjoy."
+    },
+    "#KerbaLoc_Part_7177e95d48938f1b9432a39ce66fbba858f2e4beaaeb0bc52293fa411b708a6b_title": {
+      "field": "title",
+      "part_name": "O_fuel_tank_size2_short",
+      "source": "Omicron Fuel Tank Size2 Short"
+    },
+    "#KerbaLoc_Part_727acc823c1cfdb7d7575804b70ccd22781b189e554ca3cb363cd6c29ed9492f_description": {
+      "field": "description",
+      "part_name": "O_back_engine_long",
+      "source": "This is the back cover for one engine. Normaly you use it to cover Atomic engines."
+    },
+    "#KerbaLoc_Part_73263614affd9d5833cd63c74527aea493e26322de08b87b66dab8c6b69cf0f6_description": {
+      "field": "description",
+      "part_name": "O_RCS_thruster_A",
+      "source": "RCS Thruster from Omicron pack. Used to control the ship in space (and atmo too)."
+    },
+    "#KerbaLoc_Part_73eded8a6e8af8a18ff5fa7a6bd606a98eeb30f4dc8515b2cd74a476bcd0babc_title": {
+      "field": "title",
+      "part_name": "O_wall_hatch",
+      "source": "Omicron Wall Hatch"
+    },
+    "#KerbaLoc_Part_74afeb42d33597060d90ca0c8349a036bc2067326371c57a6416ec90c0e77eca_title": {
+      "field": "title",
+      "part_name": "O_cargo_fuel_large",
+      "source": "Omicron Cargo Fuel Large"
+    },
+    "#KerbaLoc_Part_75496141c84bd6a5154ee02e517fea8f623d527cee5ced69440d3f611dbf56b3_title": {
+      "field": "title",
+      "part_name": "O_RCS_thruster_C_Black",
+      "source": "Omicron RCS Thruster C Black"
+    },
+    "#KerbaLoc_Part_768b61d2c1cdbae288ec9825d0bb0ff8430babf097c69e5ce9029fccd57e0c56_description": {
+      "field": "description",
+      "part_name": "O_wing_b2",
+      "source": "Just a Wing type B2 for Omicron. Enjoy."
+    },
+    "#KerbaLoc_Part_7704d8207ac5245ed2fb4ba6fe4caa9c41eaf02fb0274a1f83c58f5a4fea37a8_title": {
+      "field": "title",
+      "part_name": "O_wing_d1",
+      "source": "Omicron Wing Type D1"
+    },
+    "#KerbaLoc_Part_7715b037c8b9c9a8edc4978e8cf331cbcd813884bc6c7556e2952c24fce90faa_description": {
+      "field": "description",
+      "part_name": "O_cockpit_window_A",
+      "source": "This is the cockpit window A. Safe use to protect Kerbals from Flies and Fires."
+    },
+    "#KerbaLoc_Part_778d51dea78361bad1cd0753c5fa33a1d9f6dbc5272163550ae29653b5c85223_title": {
+      "field": "title",
+      "part_name": "O_RCS_thruster_B_Black",
+      "source": "Omicron RCS Thruster B Black"
+    },
+    "#KerbaLoc_Part_788386b37263d9367747d7bfb0da6126a6c8912993fa5971fc05c76846ac42f5_title": {
+      "field": "title",
+      "part_name": "O_intake_D",
+      "source": "Omicron Intake D"
+    },
+    "#KerbaLoc_Part_79881d05cb4958f7039302502977d4beca41dfd4d538a34e5d46ea562084d133_description": {
+      "field": "description",
+      "part_name": "O_wing_c1",
+      "source": "Just a Wing type C1 for Omicron. Enjoy."
+    },
+    "#KerbaLoc_Part_7b3722bd7457554f473ec4a52204dcc139f35ad64a9bac99e81c3ef5425f45c3_title": {
+      "field": "title",
+      "part_name": "O_vtol_engine",
+      "source": "Omicron Vtol Sabre"
+    },
+    "#KerbaLoc_Part_7bc9ba58ebdeaaebae4516e0f44f4cca164045df2c7a44de2d7fdfff76af46cb_title": {
+      "field": "title",
+      "part_name": "O_adapter_2m",
+      "source": "Omicron Size2 Adapter/Decoupler"
+    },
+    "#KerbaLoc_Part_7c2a8d25f1bbc24ba4ef34ca73d624d669a94661d8493ff466bd3f9494a0a518_description": {
+      "field": "description",
+      "part_name": "O_wing_a1",
+      "source": "Just a Wing type A1 for Omicron. Enjoy."
+    },
+    "#KerbaLoc_Part_7dd906a64bb5b970ae3300d0d46c49f1b1d895cf2a9927c46f20f7dce04e8765_description": {
+      "field": "description",
+      "part_name": "O_RCS_thruster_A_Black",
+      "source": "RCS Thruster from Omicron pack. Used to control the ship in space (and atmo too)."
+    },
+    "#KerbaLoc_Part_7f3f77b55e674920184ed67df754ba3356c77a308d645239002bb0332702fa23_description": {
+      "field": "description",
+      "part_name": "O_cockpit_window_C",
+      "source": "This is the cockpit window C. Safe use to protect Kerbals from Flies and Fires. and have independent windows, but don't open if the Kerbal in your side is without helmet!"
+    },
+    "#KerbaLoc_Part_8039e06bd5fb3f587e6794e0d4d41023acd4a59e71d942b1155e2cae1de8ac7e_description": {
+      "field": "description",
+      "part_name": "O_back_drop",
+      "source": "This is the back drop cover closed with better aerodynamics. if you want more rounded surfaces."
+    },
+    "#KerbaLoc_Part_82c81936767b5609bb45dbcfc8ca21ac94ce56102fbfcd73b09fa9149b0d05e3_title": {
+      "field": "title",
+      "part_name": "O_intake_C",
+      "source": "Omicron Intake C"
+    },
+    "#KerbaLoc_Part_884c404a17966b237562dc7ef6274d560fc8b685f27c314d20a896933c551041_description": {
+      "field": "description",
+      "part_name": "O_back_ramp",
+      "source": "This is the back cover with a ramp to access cargo bay. Don't run."
+    },
+    "#KerbaLoc_Part_89b326d70330cfa7b5d4212c6b5b662f517940a7a40e3c9af012cba292c7c791_description": {
+      "field": "description",
+      "part_name": "O_cargo_shell_small",
+      "source": "This is the cargo bay small, without space for fuel. Normaly used to hold engines and resources."
+    },
+    "#KerbaLoc_Part_8a4a172477fb7627ca1aef68ab8f38c53c07adaa69b54dde9da39368609e2e25_description": {
+      "field": "description",
+      "part_name": "O_back_strut",
+      "source": "This is a hollow strut cover, so you can fill with what ever you want, normaly used to extend the engine cover."
+    },
+    "#KerbaLoc_Part_8a8621933cf751368f25c54742981142aa8bef4effd1f20a032dd16931ccc3c9_title": {
+      "field": "title",
+      "part_name": "O_wing_d4",
+      "source": "Omicron Wing Type D4"
+    },
+    "#KerbaLoc_Part_8f89e20f7995365669e33d61f53fa14735905c98dfad776aabba394edad4d1a8_title": {
+      "field": "title",
+      "part_name": "O_cargo_shell_medium",
+      "source": "Omicron Cargo Shell Medium"
+    },
+    "#KerbaLoc_Part_8fdb7181a8e0b671d0e6bbc7e2d10fe3e13575ef1a27ecd2faf605213736f120_title": {
+      "field": "title",
+      "part_name": "O_engine_adapter",
+      "source": "Omicron Engine Adapter"
+    },
+    "#KerbaLoc_Part_92fe68830040ff1017c4210e0e62a55319b78ca851b117af321fea4053f035da_description": {
+      "field": "description",
+      "part_name": "O_cargo_shell_medium",
+      "source": "This is the cargo bay medium, without space for fuel. Normaly used to hold engines and resources."
+    },
+    "#KerbaLoc_Part_96d941eb01559d06d5588286ccbb299c2a5bd33afedf0685941cbacb0f427af9_title": {
+      "field": "title",
+      "part_name": "O_fuel_tank_large_F",
+      "source": "Omicron Fuel Tank Large F"
+    },
+    "#KerbaLoc_Part_96f04a181df56d8a3bb24aaecd1ff60f3b106fd6afb5a065bb5d12a99aa9a53b_description": {
+      "field": "description",
+      "part_name": "O_back_short_ion",
+      "source": "This is the back cover for three ion engines."
+    },
+    "#KerbaLoc_Part_9715718fe2eaa2d8d2032f52a6762c3ae6aa509312eba729e3a18e205802770b_title": {
+      "field": "title",
+      "part_name": "O_seat",
+      "source": "Omicron Seat"
+    },
+    "#KerbaLoc_Part_9c720f1db523e1e0f9e03d326712b9c47d50596b9bb0f66e30004d431f0ad39a_description": {
+      "field": "description",
+      "part_name": "O_fuel_tank_size2_short",
+      "source": "This is a short fuel tank of size2. Mean to be used as a booster tank in rocket formation."
+    },
+    "#KerbaLoc_Part_9c92ec194301f3884242b327f3993a778c434db4c6b27a5384aae7dd7f8eb659_description": {
+      "field": "description",
+      "part_name": "O_dock_resource",
+      "source": "Docking port for resources transfer between ships. Only resources."
+    },
+    "#KerbaLoc_Part_9d5feb0834a757bb329671ec901598f9c7c9383892f9bc4966a109e87c70c43a_title": {
+      "field": "title",
+      "part_name": "O_back_light",
+      "source": "Omicron Back Light"
+    },
+    "#KerbaLoc_Part_9f212089f5badfa6639f978c9964a96f3c49c3c042460174e9c52da45e7429c9_title": {
+      "field": "title",
+      "part_name": "O_cockpit_one",
+      "source": "Omicron Cockpit One"
+    },
+    "#KerbaLoc_Part_9fcecf183b96da0bb16e65803a21ffe92078ccf18a58c5bfbc052773d2dbab57_title": {
+      "field": "title",
+      "part_name": "O_landing_gear",
+      "source": "Omicron Landing Gear"
+    },
+    "#KerbaLoc_Part_a0054ff8e0c4b913f03de67910c7ad444e23d1ec9b0ec657ae85e332f24f6f45_title": {
+      "field": "title",
+      "part_name": "O_RCS_thruster_A_Black",
+      "source": "Omicron RCS Thruster A Black"
+    },
+    "#KerbaLoc_Part_a17a9d947e146d4af74fefad5918ec4cc24527c53b745ef94d4ab03e7b6f7e2a_title": {
+      "field": "title",
+      "part_name": "O_fuel_tank_size2_medium",
+      "source": "Omicron Fuel Tank Size2 Medium"
+    },
+    "#KerbaLoc_Part_a4a74094863c484fa3c1863000b0039e17736d24ddc626fe064ceff0d918c265_title": {
+      "field": "title",
+      "part_name": "O_cargo_shell_small",
+      "source": "Omicron Cargo Shell Small"
+    },
+    "#KerbaLoc_Part_a6330d2acb026666951dddf8ff18cc774f0dd18f356c55b2a0061e5a7c27bbbf_description": {
+      "field": "description",
+      "part_name": "O_wing_a4s",
+      "source": "Just a Control Surface Wing type A4s for Omicron. Enjoy."
+    },
+    "#KerbaLoc_Part_a71f1554985a884f9be1c321bf0762310fe7ac32672d0b5ed6f488b5e981c589_title": {
+      "field": "title",
+      "part_name": "O_cockpit_panel",
+      "source": "Omicron Cockpit Panel"
+    },
+    "#KerbaLoc_Part_a9001eb32ff5927e28ab3692abe29705afac8c9351cfb2eb48c2efd05ddbbf95_description": {
+      "field": "description",
+      "part_name": "O_RCS_thruster_B",
+      "source": "RCS Thruster from Omicron pack. Used to control the ship in space (and atmo too)."
+    },
+    "#KerbaLoc_Part_ab34cb81ee56a527c43bb68c8d21f958a82605736ede44cfc9eddcdfddbce7a9_title": {
+      "field": "title",
+      "part_name": "O_RCS_thruster_C",
+      "source": "Omicron RCS Thruster C"
+    },
+    "#KerbaLoc_Part_aed9c51e88a29a4d652761c6f8e0ef6b5b0bff6ed53d22c232ae4c9dbff70b93_description": {
+      "field": "description",
+      "part_name": "O_fuel_tank_medium_H",
+      "source": "This is a medium fuel tank. The H is for hole Type, because it have the hole to pass Kerbals from Hatch to Hatch. There are the F type, without holes on center."
+    },
+    "#KerbaLoc_Part_b06e682d9c7eb7cdb9bcad16ecb4891be5512e2a277c594db975d35c7b122b53_description": {
+      "field": "description",
+      "part_name": "O_back_light",
+      "source": "Back Light from Omicron pack. Used to show when kerbals press the break, so you don't hit then."
+    },
+    "#KerbaLoc_Part_b216823e54ac241f33105e8cd5fb4b63d364391047dc9add03c931105b940b63_title": {
+      "field": "title",
+      "part_name": "O_cargo_shell_large",
+      "source": "Omicron Cargo Shell Large"
+    },
+    "#KerbaLoc_Part_b230349c371510698585b873f831c6bc7436d4d450ad1f835adad8cdfe6b3482_title": {
+      "field": "title",
+      "part_name": "O_fuel_tank_small_H",
+      "source": "Omicron Fuel Tank Small H"
+    },
+    "#KerbaLoc_Part_b2650a136e6436c05abc960b1290dd6a36ebecf6ecc9ed8205ff9be0dfdd17f7_description": {
+      "field": "description",
+      "part_name": "O_cargo_shell_large",
+      "source": "This is the cargo bay large, without space for fuel. Normaly used to hold engines and resources."
+    },
+    "#KerbaLoc_Part_b38288f4c5a7e69576793d72cbc7c7ff3f8d29a2b92ff92141752c0067e0d1a1_title": {
+      "field": "title",
+      "part_name": "O_fuel_tank_medium_F",
+      "source": "Omicron Fuel Tank Medium F"
+    },
+    "#KerbaLoc_Part_b50058c3cbe27d64b181c749be37e876949500789c3f6c69eca87e315a0bfc0f_description": {
+      "field": "description",
+      "part_name": "O_mr_fusion",
+      "source": "Back from the Future, this is the the cream of the coffee for energy generation. But don't be fool, it's expensive!"
+    },
+    "#KerbaLoc_Part_b5c2c4cccae6d05fb243509bbf0dda6670c5a7bcd5d3795dac8a694252b6dc57_title": {
+      "field": "title",
+      "part_name": "O_aerobrake",
+      "source": "Omicron Airbrake"
+    },
+    "#KerbaLoc_Part_b6f6eb230e88bacb44c49956aa38ea1f00f4936e41c100684aaa389c875fb454_description": {
+      "field": "description",
+      "part_name": "O_wing_d1",
+      "source": "Just a Wing type D1 for Omicron. Enjoy."
+    },
+    "#KerbaLoc_Part_b76680317b8e9eaaac4b00c9038d0cc527bbf0d6294021be3a0b0f79d493eb1e_description": {
+      "field": "description",
+      "part_name": "O_cockpit_one",
+      "source": "This is the cockpit for Omicron parts, with variant from closed to open back. Feel free to walk around before take off."
+    },
+    "#KerbaLoc_Part_b78759bd9bb5d169ed8d20d3e19442708f1cdaa0c93dccc38706c1741d6af395_title": {
+      "field": "title",
+      "part_name": "O_mr_cooler",
+      "source": "Omicron Mr Cooler"
+    },
+    "#KerbaLoc_Part_ba0638a6998f4bba17d1c3fb228b58a5e0485cae3fa5c70f180e659e09f5bc58_description": {
+      "field": "description",
+      "part_name": "O_docking_port_crew",
+      "source": "This is a stand alone docking port size1, that can pass crew inside, done to be used with sotch and other mod parts. Use as you wish."
+    },
+    "#KerbaLoc_Part_be2be117531930ba113d92cd9af1d29560d5613059148fce88fdf7e7ddddeb25_description": {
+      "field": "description",
+      "part_name": "O_landing_gear",
+      "source": "And Finaly some thing we can land off. Here the Omicron Landing Gears, solid, and with good damping to help on those hard landings..."
+    },
+    "#KerbaLoc_Part_c42b1bee07544a7a5d2c2b1c352313bc524e40b283570d85be66fb1144f3b682_description": {
+      "field": "description",
+      "part_name": "O_cargo_fuel_small",
+      "source": "This is the cargo bay small, with space for fuel too. But don't explode your Kerbin's cargo."
+    },
+    "#KerbaLoc_Part_c576e339d8fc1fc72c6b84fad9e89cb973896cc58c7051ccd9a493762b980ea0_title": {
+      "field": "title",
+      "part_name": "O_antenna",
+      "source": "Omicron Antenna Standard"
+    },
+    "#KerbaLoc_Part_c86a5b1f7191db3a8c987986fb9a8a59273329fb2c513a429b5fa61ed39baeb9_description": {
+      "field": "description",
+      "part_name": "O_front_light_small",
+      "source": "Omicron front light small size. To be used in front of vehicles."
+    },
+    "#KerbaLoc_Part_ca3ea92ecf4a803d78593ac7b5a51776ed5057f6d76cc6ad8a35ac473500a0cd_description": {
+      "field": "description",
+      "part_name": "O_RCS_thruster_C_Black",
+      "source": "RCS Thruster from Omicron pack. Used to control the ship in space (and atmo too)."
+    },
+    "#KerbaLoc_Part_cc702b95e28b48248e05c7242d16ef912c626015ea880ee0a75835809621b232_title": {
+      "field": "title",
+      "part_name": "O_wing_b3s",
+      "source": "Omicron Wing Control Surface Type B3s"
+    },
+    "#KerbaLoc_Part_cccdc53ed6400992162d8ae40df7d0651659434d1353088bdf9b1f357776ffeb_title": {
+      "field": "title",
+      "part_name": "O_back_twin_engine",
+      "source": "Omicron Back Twin Engine"
+    },
+    "#KerbaLoc_Part_cda6ff20c69c31ee4aed0832c88cb851f0b584d9d86cf95fecc402ea1dd7a638_title": {
+      "field": "title",
+      "part_name": "O_back_short_ion",
+      "source": "Omicron Back Short Ion"
+    },
+    "#KerbaLoc_Part_cdcf0b96ee2803e13b2ffa20716d2bdb56764a7acf378e862fb56327ea5b7713_title": {
+      "field": "title",
+      "part_name": "O_back_ramp",
+      "source": "Omicron Back Ramp"
+    },
+    "#KerbaLoc_Part_cecdfa71dcc0641f084266cd49651c58de8b538e603d49e926bae68e853fc20c_title": {
+      "field": "title",
+      "part_name": "O_adapter_hollow",
+      "source": "Omicron Mk2 Hollow Adapter"
+    },
+    "#KerbaLoc_Part_cf67100936e7baa9b216a19c5f459ac129315f35c120a0ee2c07ce2f36256b4d_title": {
+      "field": "title",
+      "part_name": "O_rudder_A1s",
+      "source": "Omicron Wing Rudder Type A1"
+    },
+    "#KerbaLoc_Part_cfcffbeb7628e36b24839e26a6c35d07c460c27cf51e0ed2b2a7e990912eac9a_title": {
+      "field": "title",
+      "part_name": "O_fuel_tank_small_F",
+      "source": "Omicron Fuel Tank Small F"
+    },
+    "#KerbaLoc_Part_d471507b18a0504159db431d84c3604e0d901a2691f466ed957fa01a2dc9f8ef_description": {
+      "field": "description",
+      "part_name": "O_back_twin_engine",
+      "source": "This is the back cover for Two engines. Normaly you use it to cover JVxx engines."
+    },
+    "#KerbaLoc_Part_d4ff98b8a30c0c5801070959c5b4698e377adc9c8aa92251ed91a7b9fa2bb07a_description": {
+      "field": "description",
+      "part_name": "O_fuel_tank_large_H",
+      "source": "This is a large fuel tank. The H is for hole Type, because it have the hole to pass Kerbals from Hatch to Hatch. There are the F type, without holes on center."
+    },
+    "#KerbaLoc_Part_d563b55e78337270723fbf8d5aead7539d07765e338da58c916a8fc26980db02_description": {
+      "field": "description",
+      "part_name": "O_wing_b1",
+      "source": "Just a Wing type B1 for Omicron. Enjoy."
+    },
+    "#KerbaLoc_Part_d7b742da6a9185fa825ec550532f6b83a95b08673fb098454be8c016bd9ce049_description": {
+      "field": "description",
+      "part_name": "O_engine_adapter",
+      "source": "This is an Universal Engine Adapter. Can be used with all sort of stock engines. Will have some exclusive Omicron engines too in near future. Remember to toggle snap off to attach it to internals. Especial parts for this connection are cargo shell bays and back strut."
+    },
+    "#KerbaLoc_Part_d87b58d4768b26d012637efca2671cfc45aadfc4ba08bc34c559fb3bb464bebd_description": {
+      "field": "description",
+      "part_name": "O_RCS_thruster_C",
+      "source": "RCS Thruster from Omicron pack. Used to control the ship in space (and atmo too)."
+    },
+    "#KerbaLoc_Part_d919237a347caad967d16cebbb6f84b9b27b76dd9872c8d67855e83fffa9ed43_description": {
+      "field": "description",
+      "part_name": "O_intake_C",
+      "source": "This is a nose cone for Omicron. This model have air intake capabilities. And are heavy dutty."
+    },
+    "#KerbaLoc_Part_d98920ef9920548a4fdff2a2811977ecd05b26d508352b0e3e9886fe6f4a033e_title": {
+      "field": "title",
+      "part_name": "O_wing_d3",
+      "source": "Omicron Wing Type D3"
+    },
+    "#KerbaLoc_Part_daaf251da7913a11238cf3c44027532bccf5d4e1a4edc1f9f6fb5943ce21e255_description": {
+      "field": "description",
+      "part_name": "O_gridfin",
+      "source": "Gridfin from Omicron pack. Stack outside bal your ship to slow down on reentrys."
+    },
+    "#KerbaLoc_Part_dd15d9dd596b3dcf86179758f2b69c2275f8fefc92b59efdf7939c833ebbdb58_title": {
+      "field": "title",
+      "part_name": "O_front_light_small",
+      "source": "Omicron Front Light Small"
+    },
+    "#KerbaLoc_Part_dd97ab6489dd7ed5c0af30ca1d7c17d299be0bdfc26d693276324b696ce07ec4_description": {
+      "field": "description",
+      "part_name": "O_wall_closed",
+      "source": "This is closed wall part. Normaly used on both sides of a cargo bay."
+    },
+    "#KerbaLoc_Part_ddccaa129785d5f26bbb87c6969e8f6702c086de6ce11672e69cf5ee68b29f0b_description": {
+      "field": "description",
+      "part_name": "O_wing_c4",
+      "source": "Just a Wing type C4 for Omicron. Enjoy."
+    },
+    "#KerbaLoc_Part_e2709f68fa11daff87b50dfb7bf0b670682c8b2b3abdac352f9112d70f9ee3fe_description": {
+      "field": "description",
+      "part_name": "O_back_closed",
+      "source": "This is the back cover closed. Serve it's purpose."
+    },
+    "#KerbaLoc_Part_e509c04d84fa8eccae515b56c8cae315baaf1c059d0768156a47a182d8d0b8fa_description": {
+      "field": "description",
+      "part_name": "O_wing_c3",
+      "source": "Just a Wing type C3 for Omicron. Enjoy."
+    },
+    "#KerbaLoc_Part_e511dd87fff95d8225a558b05aa305f1b913ee5dd58f4ada90ce1b987ec06ccd_title": {
+      "field": "title",
+      "part_name": "O_mr_fusion",
+      "source": "Omicron Mr Fusion"
+    },
+    "#KerbaLoc_Part_e58500c9a01613961b351689605bc19b3ad6004c3573d3e32cbdd5134b6f423a_description": {
+      "field": "description",
+      "part_name": "O_egg_crew_two",
+      "source": "This is Crew Module of Egg Type, Model Two, with windows plus a top docking port. There are two other variants of this model, Crew One (Windows without Docking port) and Crew Three (Convertible). Kerbals go wild on this third one."
+    },
+    "#KerbaLoc_Part_e74869e301d40405a6bfbe97f1dd8f1a50ccafeaa309474635ea37370cb3c0f7_description": {
+      "field": "description",
+      "part_name": "O_RCS_thruster_B_Black",
+      "source": "RCS Thruster from Omicron pack. Used to control the ship in space (and atmo too)."
+    },
+    "#KerbaLoc_Part_e8e9f69818699259ecb1d1d171922d249d2d9e67bdbcd04c6b6840bbe1001d17_title": {
+      "field": "title",
+      "part_name": "O_cockpit_window_A",
+      "source": "Omicron Cockpit Window A"
+    },
+    "#KerbaLoc_Part_ea086659729b019a0c6ca94390a25f9df509c7dc87e25fc7c61b21c7dcf31a4c_title": {
+      "field": "title",
+      "part_name": "O_wing_b1",
+      "source": "Omicron Wing type B1"
+    },
+    "#KerbaLoc_Part_ed536d048b696fff0edf28ccae6f1622d90c23b500708de3f7d2a697571ff9f7_description": {
+      "field": "description",
+      "part_name": "O_wing_d3",
+      "source": "Just a Wing type D3 for Omicron. Enjoy."
+    },
+    "#KerbaLoc_Part_ee675959281f14dd7a0eab03767eb892fac9e9094266720f62efb87bbba54834_title": {
+      "field": "title",
+      "part_name": "O_front_light_large",
+      "source": "Omicron Front Light Large"
+    },
+    "#KerbaLoc_Part_eede1cb0c62a573c2211cf4337988df4dd5335bf1b8a91b01041d2e03ded4326_title": {
+      "field": "title",
+      "part_name": "O_stair_side",
+      "source": "Omicron Stair Side"
+    },
+    "#KerbaLoc_Part_f15b56c7186399e17e46fbf46e21b5b7fc337e26c6739e9d5247b49e838b2b39_title": {
+      "field": "title",
+      "part_name": "O_omni_light",
+      "source": "Omicron Omni Light"
+    },
+    "#KerbaLoc_Part_f25a1e26cfac67ac03d767fec4d22c24f8154b54aa6e9339e2fc71366912c6b7_title": {
+      "field": "title",
+      "part_name": "O_wing_d2",
+      "source": "Omicron Wing Type D2"
+    },
+    "#KerbaLoc_Part_f3b369d89ea8e8fcd3bf59c463b18c3a8cd21faf497083ebfe7172dfb111bf00_description": {
+      "field": "description",
+      "part_name": "O_Omicron_Camera",
+      "source": "A Camera for Omicron parts. Have field of view adjustment."
+    },
+    "#KerbaLoc_Part_f605d75754ba9192f308e0200ceb9e981737ca3503371eb83b2cad88ff327029_description": {
+      "field": "description",
+      "part_name": "O_fuel_tank_small_F",
+      "source": "This is a small fuel tank. The F is for full Type, because it won't have the hole to pass Kerbals from Hatch to Hatch. There are the H type, with holes on center, that Kerbals can pass by."
+    },
+    "#KerbaLoc_Part_f6aab4b60a8bdb289bffdba31517c557287a0415b1e0354db73f0d99755e07df_title": {
+      "field": "title",
+      "part_name": "O_egg_crew_two",
+      "source": "Omicron Crew Module Two"
+    },
+    "#KerbaLoc_Part_f73d34faf3bf0681c91d53f2ef802769a98b1a0b99056162fa82f82b39fdf6de_description": {
+      "field": "description",
+      "part_name": "O_mr_cooler",
+      "source": "Back from the Future, this is the the ultimate cooling system for your space car. Be aware, the air conditioning can be addictive."
+    },
+    "#KerbaLoc_Part_fa71940fcf305a7c9f3100cffcf5736463d099032db3cd08224426d05e3f4bc2_title": {
+      "field": "title",
+      "part_name": "O_cockpit_window_C",
+      "source": "Omicron Cockpit Window C"
+    },
+    "#KerbaLoc_Part_fb7874f8051a9470d53eb43b95551c0ae65c9d8f6de2dfeb22921af0207fd839_title": {
+      "field": "title",
+      "part_name": "O_wall_closed",
+      "source": "Omicron Wall Closed"
+    },
+    "#KerbaLoc_Part_fbd7be47b7b8cd4eda1c96ba57023bfe51739c0de6f3137e750f2e85866337b8_title": {
+      "field": "title",
+      "part_name": "O_back_drop",
+      "source": "Omicron Back Drop"
+    },
+    "#KerbaLoc_Part_fda69506d36dacc5c025c06da212c8c1f7967b94bf036de0dc5b162d40379981_description": {
+      "field": "description",
+      "part_name": "O_wing_a2",
+      "source": "Just a Wing type A2 for Omicron. Enjoy."
+    },
+    "#KerbaLoc_Part_fe0251efa7a2e840f729fe6873f6bd811775cd5f713581037be62598686d2e76_title": {
+      "field": "title",
+      "part_name": "O_dock_resource",
+      "source": "Omicron Stair Side"
+    },
+    "#KerbaLoc_Part_ff2bcb2523344e10111cd68fd49fd5a1d800ed25d83d5ccb03e25f219bd41f67_description": {
+      "field": "description",
+      "part_name": "O_adapter_hollow",
+      "source": "This is an adapter for the new egg type in it's hollow version. Little mouses can appear out of nowhere when used."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:b5429296b13dab3d2b77cfd5679b0ce2f1113c8ee229e6510839fe0789d369a5",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "AirParkContinued",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_8eccfecd04f7157358b2c2ea9767a0df4f994700b23ab52569b3acdd2b373464_description": {
+      "field": "description",
+      "part_name": "Airpark_InfoDrive",
+      "source": "AirPark module, needed to trigger with Action Groups"
+    },
+    "#KerbaLoc_Part_d08601c1036dd435bb2aa5108af273731a28f572ce5a5513c6a32cbf5bdfc8c2_title": {
+      "field": "title",
+      "part_name": "Airpark_InfoDrive",
+      "source": "Airpark Drive"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:ebb727200cf87504e8dde8359c15be40117bd83ec60ed3548c4c722da3f6a528",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

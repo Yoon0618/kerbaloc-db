@@ -1,0 +1,172 @@
+{
+  "keys_target": 32,
+  "keys_translated": 32,
+  "lang": "ko",
+  "mod_id": "KWSKerbalWeaponsSystem",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_03394e41dd00e3f84a599f4ae9f3fb1b8fee70bedc762e24520792e39c80d160_title": {
+      "field": "title",
+      "part_name": "bahaOMillennium100",
+      "source": "KS-19 100mm AAA"
+    },
+    "#KerbaLoc_Part_0b81f02097177365678ead582e5cd283d11a16b4a204d195263fe1b20deb635f_description": {
+      "field": "description",
+      "part_name": "aa2",
+      "source": "Short range rear-aspect heat seeking missile."
+    },
+    "#KerbaLoc_Part_0db5e21306ead55922843b33ed0d995cd0eb9b621ddb74de61d7bee3e65484e1_description": {
+      "field": "description",
+      "part_name": "Aim7M",
+      "source": "Medium range radar guided SARH missile."
+    },
+    "#KerbaLoc_Part_1126d3887fec2f1bdb970348f7844fa608b1e0fa17ca16a8c6bc8df2201a6fa3_title": {
+      "field": "title",
+      "part_name": "bahaAGM122",
+      "source": "AGM-122 Sidearm Missile"
+    },
+    "#KerbaLoc_Part_1dabd3f155bd0f7dda1e2078c2eb6c7deabebddee30c93e9bbf5c31ca59149ff_description": {
+      "field": "description",
+      "part_name": "bahaAim7",
+      "source": "Medium range radar guided SARH missile."
+    },
+    "#KerbaLoc_Part_36cf43e8cd2c3ef7c51ac4b7af8aefe554484f5e48d24aadf756f0dbc0bb5389_description": {
+      "field": "description",
+      "part_name": "bdRadome70",
+      "source": "A forward facing, aerodynamically housed radar. It can scan and lock targets within a 120 degree field of view. It is optimized for air-to-air combat, but can also lock surface targets reasonably well."
+    },
+    "#KerbaLoc_Part_3c7d0a6d3c9b8a7b739860421c96d343fd06a838b686b01f7340ace9d7bd5b10_description": {
+      "field": "description",
+      "part_name": "bdRadomeCORDS",
+      "source": "A forward facing, aerodynamically housed radar. It can scan and lock targets within a 100 degree field of view. It is optimized for air-to-air combat, and has difficulties locking surface targets."
+    },
+    "#KerbaLoc_Part_3c93be56568041033bc6f9adba0ccbf7997012c72a9845a7c41fedd4f63bcd68_description": {
+      "field": "description",
+      "part_name": "bahaSpyBall",
+      "source": "A camera used for satellite surveillance.  Equipped with a high resolution camera with surface and horizon stabilization, and an infrared laser for painting targets, this pod allows you to spy on your enemies from SPACE."
+    },
+    "#KerbaLoc_Part_48a38df27e23c259196694f8d2561b1550fb60d6c36b208e6b77e34bdc231d74_description": {
+      "field": "description",
+      "part_name": "bahaMk84Bomb",
+      "source": "2000lb unguided bomb."
+    },
+    "#KerbaLoc_Part_5159b9445162e1cd686be513e3dabe92cf3a562fb70fcc40eae596e62ab9171d_title": {
+      "field": "title",
+      "part_name": "bahaMk83Bomb",
+      "source": "Mk83 Bomb"
+    },
+    "#KerbaLoc_Part_5b0ded17a8abc02475560bab6ada499e9fe18a8bb31edfb1677981670b22f3da_description": {
+      "field": "description",
+      "part_name": "bahaOMillennium100",
+      "source": "100 mm air defense gun KS-19 was a Soviet anti-aircraft gun. Following the end of the Second World War the Soviet Union introduced into service the 100 mm KS-19 and 130 mm KS-30."
+    },
+    "#KerbaLoc_Part_636171a06c978cc26a11e873dd57d58db187fd469f24058cdaff2c1209638488_description": {
+      "field": "description",
+      "part_name": "bdRadome16",
+      "source": "A forward facing, aerodynamically housed radar. It can scan and lock targets within a 120 degree field of view. It is optimized for air-to-air combat, and has difficulties locking surface targets."
+    },
+    "#KerbaLoc_Part_6e262ada23a45bee89dc8e8900d9fca586815b1abeecbc86d3602670afe2dc1a_description": {
+      "field": "description",
+      "part_name": "bahaHiddenVulcan25",
+      "source": "A single barrel 25x115mm cannon.  20x102Ammo"
+    },
+    "#KerbaLoc_Part_75471d0fbcdeaf90c65d97305c17f661a63d11c75ef5f496569766f5a5d0c61f_title": {
+      "field": "title",
+      "part_name": "bdRadome16",
+      "source": "AN/APG-68(V)9 F-16C Radome"
+    },
+    "#KerbaLoc_Part_85bcdfc848fc8bceffa4cf9f622283f15ddae0622f008bd00be6deb552b532be_title": {
+      "field": "title",
+      "part_name": "bahaMk84Bomb",
+      "source": "Mk84 Bomb"
+    },
+    "#KerbaLoc_Part_8975f287a74cb17554dd9626ad26f42f89b64f935e4a38841494776fbded1a1d_title": {
+      "field": "title",
+      "part_name": "bdRadome70",
+      "source": "AN/APG-70 F-15E/C MSIP Radome"
+    },
+    "#KerbaLoc_Part_996c8cab962f678581b607dd9b06750833c1da92d674e6aec3f93c790d465149_description": {
+      "field": "description",
+      "part_name": "bahaAGM122",
+      "source": "Short range anti-radiation missile."
+    },
+    "#KerbaLoc_Part_9b722f1c0380ae03ef73d1c6837521a256fa19373a96bed97ef33bb345507499_description": {
+      "field": "description",
+      "part_name": "bahaAim9E",
+      "source": "Short range rear-aspect heat seeking missile."
+    },
+    "#KerbaLoc_Part_a17d1a7a50dfd0e78658c4e5399967d40dbbc53eccd1a316bc86fc6301dee9b4_title": {
+      "field": "title",
+      "part_name": "bahaSpyBall",
+      "source": "Spy Satellite Camera"
+    },
+    "#KerbaLoc_Part_a80620c63823839687f06f8b7e6e929d4fee703d6fac91c5fa8fe544d6f562cd_description": {
+      "field": "description",
+      "part_name": "bahaMk83Bomb",
+      "source": "1000lb unguided bomb."
+    },
+    "#KerbaLoc_Part_b04feaa94f4d066cedf8250e6a3467220806894e009c5d40d79a0ce4ab30240c_description": {
+      "field": "description",
+      "part_name": "gunradar",
+      "source": "This gun radar can lock only at short range, and is very useful during gunfights to acquire a lead indicator. 90 degree FOV"
+    },
+    "#KerbaLoc_Part_b561371fa59fe23a23af67597f1214e517b3656c373b321bb99cc322057d066f_description": {
+      "field": "description",
+      "part_name": "bahaAim120c-5",
+      "source": "Medium range radar guided active radar homing missile."
+    },
+    "#KerbaLoc_Part_bb68240b15cf6fee0cb1096cb242c44f01f2bd70a1eaeda91014389d05315776_title": {
+      "field": "title",
+      "part_name": "bahaAim7",
+      "source": "AIM-7E Sparrow Missile"
+    },
+    "#KerbaLoc_Part_c992fda0871ca4d43f199236f38d1859d0acabee0182dc168eab3809edfb3a81_title": {
+      "field": "title",
+      "part_name": "bahaHiddenVulcan25",
+      "source": "25mm Cannon"
+    },
+    "#KerbaLoc_Part_cd5025930fbafead652985dc2c943f096a05e2073ef6cf8f3da238428d35ec2a_title": {
+      "field": "title",
+      "part_name": "gunradar",
+      "source": "Gun Radar"
+    },
+    "#KerbaLoc_Part_cddb7a879c5895e8a90b1b5876c3467d51a4b112771efaa960ebeb99c98a0cc7_description": {
+      "field": "description",
+      "part_name": "bahasa-2",
+      "source": "The S-75 Dvina (Russian: С-75; NATO reporting name SA-2 Guideline) is a Soviet-designed, high-altitude air defence system, built around a surface-to-air missile with command guidance. Since its first deployment in 1957 it became one of the most widely deployed air defence systems in history. It scored the first destruction of an enemy aircraft by a surface-to-air missile, shooting down a Taiwanese Martin RB-57D Canberra over China, on 7 October 1959, hitting it with three V-750 (1D) missiles at an altitude of 20 km (65,600 ft)."
+    },
+    "#KerbaLoc_Part_d03adb1f875c8e6bbd58ccd2d8418870e6d36e04520b483dbde8b232925f6161_title": {
+      "field": "title",
+      "part_name": "bahaAim9E",
+      "source": "AIM-9E Sidewinder Missile"
+    },
+    "#KerbaLoc_Part_d1d54ded7f3f83a2125d0591e1b1d208ed750147ed891078c98eb1e67c8d1cab_title": {
+      "field": "title",
+      "part_name": "aa2",
+      "source": "K-13 (AA-2 \"Atoll\") Missile"
+    },
+    "#KerbaLoc_Part_e4935fa1690789bae4f3ba60eeef2a9b5ec669b0a9fbcefddc520151da20d84e_title": {
+      "field": "title",
+      "part_name": "bdRadomeCORDS",
+      "source": "AN/APQ-109/CORDS F-4E Radome"
+    },
+    "#KerbaLoc_Part_ec522da7edfcbf7df9c9ce7996f38f9fc0abda0568e116b9e5bfc0f345347e82_title": {
+      "field": "title",
+      "part_name": "bahaAim120c-5",
+      "source": "AIM-120C-5 AMRAAM Missile"
+    },
+    "#KerbaLoc_Part_eed815a7bf6193c9fa4bac6002a0c61341bc060365c39f94aa4b7685afc0bdf6_title": {
+      "field": "title",
+      "part_name": "bahasa-2",
+      "source": "SA-2(S-75 Dvina) SAM Missile"
+    },
+    "#KerbaLoc_Part_f2f471bc940ad85e3092f96a574a3b87dcf33ee84f40c9cd8fd002eb55492d74_title": {
+      "field": "title",
+      "part_name": "Aim7M",
+      "source": "AIM-7M Sparrow Missile"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:ba95f51a2c13cddf2755cb7beb15c2d2f56e21cdc8e4557088d60b247f303b19",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

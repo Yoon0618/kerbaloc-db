@@ -1,0 +1,82 @@
+{
+  "keys_target": 14,
+  "keys_translated": 14,
+  "lang": "ko",
+  "mod_id": "SimpleLife",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0e52caa8f20ae89b9a69f8e6b969b1e1fa0c945ee0ed36189f053169c5119d6f_title": {
+      "field": "title",
+      "part_name": "Recycler",
+      "source": "Modular Recycler"
+    },
+    "#KerbaLoc_Part_2916af6832d82561c631b07602019d1daadea47f8db4e5d84253bd6a529bce2a_title": {
+      "field": "title",
+      "part_name": "Regenerator",
+      "source": "Modular Regenerator"
+    },
+    "#KerbaLoc_Part_44698afb2214b7724dfc8d8b022cc247c0a6a95de6ca8b464ea0bc0da5ec334a_title": {
+      "field": "title",
+      "part_name": "ColonyHabitat",
+      "source": "Colony Habitat"
+    },
+    "#KerbaLoc_Part_4a91c94ca038aa08c939ed96ac4164b3741f02f123768306165a6cfa339335c9_description": {
+      "field": "description",
+      "part_name": "Regenerator",
+      "source": "The Modular Regenerator can be added to any spacecraft to quadruple mission endurance. Requires Fertilizer and a lot of electricity. Best used for missions longer than 166 days per Kerbal. Can support up to 5 Kerbals at once."
+    },
+    "#KerbaLoc_Part_76067858800f39810c56c3136e14908c1a8ee82675269de6b0495ab03e0dfe48_description": {
+      "field": "description",
+      "part_name": "LSStorage80R",
+      "source": "A radially attached life support tank containing enough to extend a Kerbal's mission by 20 days."
+    },
+    "#KerbaLoc_Part_7cbda492653ee103a329cc402d0489678c092ad15f78c2419dac0c32f8deb8de_description": {
+      "field": "description",
+      "part_name": "RLSStorage750",
+      "source": "The largest life support tank. Can hold 1000 supplies, mulch or fertilizer, enough to support 1 Kerbal for 250 days."
+    },
+    "#KerbaLoc_Part_8e6df1813792571f6809f061aea23cbcdbb91def6872721794bc4f435b19f2ef_description": {
+      "field": "description",
+      "part_name": "ColonyHabitat",
+      "source": "The hub around which a new colony will revolve. Handles the production of new Supplies and Fertilizer, and adds new members to the colony!"
+    },
+    "#KerbaLoc_Part_91a3bd5d5c0ea57c72e27d44bb3101aa9390b38a495739b8b6eb27843b3f1a1c_description": {
+      "field": "description",
+      "part_name": "Recycler",
+      "source": "A simple recycler that can easily be added to any spaceship to double mission endurance. Best used on missions longer than 100 days per Kerbal. Can support up to 10 Kerbals."
+    },
+    "#KerbaLoc_Part_958e98738568254bb31d399b146563555b9bdc307c803241a97ca39cee3db2b3_title": {
+      "field": "title",
+      "part_name": "LSStorage80R",
+      "source": "Life Support Tank - 80R"
+    },
+    "#KerbaLoc_Part_b15696d871ba343fd4534b0ef66eb8cfc991ec316212149f06e5faa3de00f1c1_title": {
+      "field": "title",
+      "part_name": "RLSStorage750",
+      "source": "Life Support Tank - 1000"
+    },
+    "#KerbaLoc_Part_ba13522106e69cfc01af04db0224cce908aa1ad3a67d3236576def483d548f0b_description": {
+      "field": "description",
+      "part_name": "LSStorage80",
+      "source": "A small life support tank containing enough to extend a Kerbal's mission by 20 days."
+    },
+    "#KerbaLoc_Part_e630b43396db2258419295f1e344103060d330e94c13f40708f5b91bf9f692bc_title": {
+      "field": "title",
+      "part_name": "LSStorage300",
+      "source": "Life Support Tank - 300"
+    },
+    "#KerbaLoc_Part_e81261f77a40d7d9e37b5465e4bc94e3c550adaeced9a332cf537ebd4796103e_title": {
+      "field": "title",
+      "part_name": "LSStorage80",
+      "source": "Life Support Tank - 80"
+    },
+    "#KerbaLoc_Part_f0e1bceb2d48860ba93ad71c6693638178a2bcb61ec9df79553d6b9b9d33ad4d_description": {
+      "field": "description",
+      "part_name": "LSStorage300",
+      "source": "The medium-sized life support tank. Can hold 300 supplies, mulch or fertilizer, enough to support 1 Kerbal for 75 days."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:3cfa32ed67d725d68e902fe957f4c8a13c3a88530743c09c4576f31a615b8d0e",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

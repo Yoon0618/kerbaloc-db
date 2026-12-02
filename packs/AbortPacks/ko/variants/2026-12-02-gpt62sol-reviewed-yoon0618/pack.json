@@ -1,0 +1,27 @@
+{
+  "keys_target": 9,
+  "keys_translated": 9,
+  "lang": "ko",
+  "mod_id": "AbortPacks",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_373d0044be0e4845a6bc6d7f4551b223f81819ac3cbf18b6ff237f4335b2b5cf_title": {
+      "field": "title",
+      "part_name": "bwi_abp_187",
+      "source": "Abort Pack 1.875m"
+    },
+    "#KerbaLoc_Part_73a27216d33379070e4bd9ec5e89c6ce5cfc3fd742398cc4d48cfa41d89881bb_title": {
+      "field": "title",
+      "part_name": "bwi_abp_125",
+      "source": "Abort Pack 1.25m"
+    },
+    "#KerbaLoc_Part_e0960c0ed0a0d2995bb996206cf874e1d30bd82e7bd3c7325bb16a2a230afedb_title": {
+      "field": "title",
+      "part_name": "bwi_abp_250",
+      "source": "Abort Pack 2.5m"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:4f4defc03b657818ea46016758e58094dd4fcad8e3a6602bfc4616f241818979",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

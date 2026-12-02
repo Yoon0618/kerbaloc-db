@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "MSP3000a",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_e7cb68dfd6cb70d59b403d683bde8c9a0f5fb13a0f0cad982cd3730c61f1d56b_title": {
+      "field": "title",
+      "part_name": "MSP3000a",
+      "source": "MSP-3000-A Material Science Pod"
+    },
+    "#KerbaLoc_Part_e93c38ce9c2dd6f4c407a2c0c4f1318b5118bd5445408753e13810155512b946_description": {
+      "field": "description",
+      "part_name": "MSP3000a",
+      "source": "TykoTek scientists subjected their sample container to too much heat and it shrank, or so the story goes. Rumors have spread that some twisted genius, named Lisias Kerman, was actually experimenting with some sort of shrink ray and aimed it at the SC-9001 Science Jr. The resulting hunk of plastic was quickly converted into the commerically viable product before you! Please take special care to not consume anything that may come out of the machine."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:a595d9d82cf2a71c2f9a0249720214f432318b091f887b325880fd5ac2a4b511",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

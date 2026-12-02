@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "AirTunnels",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_324c1bf22024e93e4668615ff1c08a86533df50392c77fc8059fe3d473ece758_title": {
+      "field": "title",
+      "part_name": "AT2_The_Swinger",
+      "source": "AT-2 \"Swinger\""
+    },
+    "#KerbaLoc_Part_b9cf0800850d4ff7e72ef0381f5c8c97d2d4d53096a8fd85e3257ccae5c04c47_description": {
+      "field": "description",
+      "part_name": "AT2_The_Swinger",
+      "source": "You always wanted to test your skill, Well here is your chance."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:57f69a7cb08e92dbf5f55be68048f64a47911f0ee4cc8202371db1e611c7c31c",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

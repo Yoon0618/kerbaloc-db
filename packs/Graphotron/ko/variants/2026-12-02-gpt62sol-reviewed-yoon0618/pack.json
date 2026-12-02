@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "Graphotron",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_2ec45d70790a971d65d1b2aaffbe49b6565d329013a02c83e22d33901c9e41b3_description": {
+      "field": "description",
+      "part_name": "graphotron",
+      "source": "Creates a plotted chart of various data in flight."
+    },
+    "#KerbaLoc_Part_79346e0c0ec5249110b1fb46b85d4a48e3fd7d4b82dd48888f152c1048517791_title": {
+      "field": "title",
+      "part_name": "graphotron",
+      "source": "Graphotron Instrument"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:3cc6b533c5b6137fd61403af4675e447fc0a34ac891d006088205cd7896b76ab",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

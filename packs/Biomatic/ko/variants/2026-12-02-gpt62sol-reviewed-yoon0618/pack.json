@@ -1,0 +1,22 @@
+{
+  "keys_target": 28,
+  "keys_translated": 26,
+  "lang": "ko",
+  "mod_id": "Biomatic",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_15ece08b520092112ee745544b3c9be888170078b49a57f2e9265c9818a50d3c_description": {
+      "field": "description",
+      "part_name": "Biomatic",
+      "source": "In-flight biome identifier"
+    },
+    "#KerbaLoc_Part_3f037144e910c218eb06792401d7def0db5a4406ea8a645d5ba3387689c70d57_title": {
+      "field": "title",
+      "part_name": "Biomatic",
+      "source": "Biomatic"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:22eb52b44b326cc0e935b7146d8dad59903eb16201697e30be8796cf8b249584",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

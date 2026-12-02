@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "InsightLander",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_4794a18e1ae3b9d5c966fadb34cf8ae82b5927954094babbc7533d6da53a3fcc_description": {
+      "field": "description",
+      "part_name": "inSight",
+      "source": "InSight is a robotic lander designed to study the interior of the planet Mars. The mission launched on 5 May 2018 at 11:05 UTC and is expected to land on the surface of Mars (landing site: Elysium Planitia) on 26 November 2018, where it will deploy a seismometer and burrow a heat probe. It will also perform a radio science experiment to study the internal structure of Mars."
+    },
+    "#KerbaLoc_Part_d5cee86c9a48a25e1ecc9a321c99abcfebf7aac9a8d73f6c02fdeb2ef6d562ec_title": {
+      "field": "title",
+      "part_name": "inSight",
+      "source": "insight"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:5993b02d551825820e8a3ba32aa10c267da434e8a1718adb904241280f7f6c10",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

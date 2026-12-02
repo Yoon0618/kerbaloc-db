@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "TacAtomicClockIrradiated",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_888b65b27088c6c40fcc4e19e2ae8e1febfac01ad782384b9b6cbe0ff1c427a4_title": {
+      "field": "title",
+      "part_name": "TacAtomicClock",
+      "source": "AT-1100 Atomic Clock"
+    },
+    "#KerbaLoc_Part_d86a1870bffdfa4d3aa53b7faa84871c2c2d5821d91e56bb461d5e0fcfd70de4_description": {
+      "field": "description",
+      "part_name": "TacAtomicClock",
+      "source": "Shows the current time. Guaranteed to be accurate to the microsecond for the next fifty million years. Warranty void if shaken or exposed to acceleration."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:c40cbaa3223ccbee201648ebe2c4d24b849e1f5b7ae48cce885dbdf796cc852a",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

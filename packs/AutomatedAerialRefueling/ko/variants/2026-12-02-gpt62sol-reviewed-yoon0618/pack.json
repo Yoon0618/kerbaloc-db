@@ -1,0 +1,252 @@
+{
+  "keys_target": 107,
+  "keys_translated": 106,
+  "lang": "ko",
+  "mod_id": "AutomatedAerialRefueling",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_012fad921b9b5bb11ea7162c911f960b55ba0f79c1ff9b94e93e335a2f05abf4_description": {
+      "field": "description",
+      "part_name": "DroguePod6",
+      "source": "The \"Really Cool Conformal Buddy Refueling Pod With Indicator Light\" is a new invention of the engineer, you also can call it \"R.C.C.B.R.P.W.I.L.\"."
+    },
+    "#KerbaLoc_Part_0165e77f8fb98d3f005926f63bc8b27a7f4cfb2d3b0e96a9da0eea95c0328c19_title": {
+      "field": "title",
+      "part_name": "AcceptOil_3",
+      "source": "AARS-Probe-Type-B"
+    },
+    "#KerbaLoc_Part_09e7dbeb559b2ee6e7da3ac274e161ea02356b47e9e658f6b484d01012a0d13b_description": {
+      "field": "description",
+      "part_name": "DroguePod3",
+      "source": "Type-C is converted from Type-A, smaller, lighter, it can even mount on the end of the wing."
+    },
+    "#KerbaLoc_Part_0d13c9c61904c266ac4359518040d2af6e28f26e2678e824c4398f8a3b99ba54_title": {
+      "field": "title",
+      "part_name": "AcceptOil_1",
+      "source": "AARS-Probe-Type-A"
+    },
+    "#KerbaLoc_Part_0de9e7c1b92e7225f9a00cd25913a2483f4d4ed7f7c09780a628eae6ac069696_title": {
+      "field": "title",
+      "part_name": "DroguePod2",
+      "source": "AARS-Drogue Pod-Type-B"
+    },
+    "#KerbaLoc_Part_11bc2a2e01c6192fe4439aed8c5d66a6b94912a093db156d8e781c78e63abb09_description": {
+      "field": "description",
+      "part_name": "GrantOil_3",
+      "source": "The contradiction from the Air Force and the Navy has finally been resolved, that is this."
+    },
+    "#KerbaLoc_Part_126517544ca8c16ef42ad8c10f0e80e6f7a0ac83a97eef88a6ceb7887888d132_title": {
+      "field": "title",
+      "part_name": "AcceptOil_Mk1",
+      "source": "AARS-Fuel Port-Mk1"
+    },
+    "#KerbaLoc_Part_16d19f0fa8763482dda758fdd9a44f5a2716758fb1c9c69deb12de9b601d6b12_title": {
+      "field": "title",
+      "part_name": "DroguePod5",
+      "source": "AARS-Drogue Pod-Type-E"
+    },
+    "#KerbaLoc_Part_18754284fff608d1a1dc5cb2d36c2541d68a18ec9f655d9791ecad2d9769d034_title": {
+      "field": "title",
+      "part_name": "DroguePod6",
+      "source": "AARS-Drogue Pod-Type-F"
+    },
+    "#KerbaLoc_Part_20dc773e31c4e4f34b5c17bc3eac8856ba2765fd15aaaf007ea6f938f6d2d4e4_title": {
+      "field": "title",
+      "part_name": "GrantOil_3",
+      "source": "AARS-Boom-Type-C"
+    },
+    "#KerbaLoc_Part_27390d36055898fd0a5e986da4cbc0d1f22f8bafca6bf11901e5298307d43a06_description": {
+      "field": "description",
+      "part_name": "AcceptOil_Mk2",
+      "source": "\"We need some more beautiful Fuel Port, and it has to be Mk2 size,\" said another worker, and then there is this stuff. And it has high loading speed, beautiful and practical."
+    },
+    "#KerbaLoc_Part_27a36434cf93b012ed28f0507e53731983523bad521f787f19c58f2f829482c4_description": {
+      "field": "description",
+      "part_name": "AcceptOil_3",
+      "source": "This time engineers not only erased the text on the tube, but also wrote some new texts, and they also added two lids so that it will not be broken by high speed."
+    },
+    "#KerbaLoc_Part_2e49d11e293ca7c024ca8e23aa720b1d7ba76477d25523afbb3468f3d6832ec1_description": {
+      "field": "description",
+      "part_name": "AARSDroptank4",
+      "source": "This drop tank doesn't has splitter, it can even mount on the end of the wing, and is also has a probe."
+    },
+    "#KerbaLoc_Part_310abae27dbcc0f4097df254a9b465fee0b020923eb763aefdf4373219f553ac_description": {
+      "field": "description",
+      "part_name": "DroguePod5",
+      "source": "This buddy refueling pod has some indicator lights, even at night you also can have aerial refueling."
+    },
+    "#KerbaLoc_Part_371c5a47175ac6058598c3a7e67ce8224751a414f77e400693974bf40a042d6f_description": {
+      "field": "description",
+      "part_name": "AcceptOil_Mk2B2",
+      "source": "This flip structure isn't just to make it look more cooler, engineers say this design can enable it to be stealth from radar. And it has high loading speed."
+    },
+    "#KerbaLoc_Part_3f132d2f40f3f829979db29ff9a2f5314948cd5e406644f330652862a9d1cfda_description": {
+      "field": "description",
+      "part_name": "AARSDroptank2",
+      "source": "A large tank, representing more fuel. Warranty void if careless start splitter."
+    },
+    "#KerbaLoc_Part_455e8e007f81417ebed25ba886083d13aa20a2bb55c0ad28715dea38b6b0dfc8_title": {
+      "field": "title",
+      "part_name": "AARSDroptank3",
+      "source": "AARS-Drop tank-Type-C"
+    },
+    "#KerbaLoc_Part_480836c89d3e0cd906b9965eaf16623f56ed8e88f2df4ae5e9e19905ca26dbd8_title": {
+      "field": "title",
+      "part_name": "DroguePod",
+      "source": "AARS-Drogue Pod-Type-A"
+    },
+    "#KerbaLoc_Part_497cd80aa5cc34a9c2b5c7cdb95f75ff115711069cdb459ae7c0488f29d2368a_title": {
+      "field": "title",
+      "part_name": "AcceptOil_2",
+      "source": "AARS-Fuel Port-Type-B"
+    },
+    "#KerbaLoc_Part_4ef696bc1277b3f7543b4043b9d4bdc3ef0aab5c7d29b3874ed2ae0db1eccc7d_description": {
+      "field": "description",
+      "part_name": "AcceptOil_Mk1",
+      "source": "\"We need some more beautiful Fuel Port,\" said a worker, and then there is this stuff. And it has high loading speed, beautiful and practical."
+    },
+    "#KerbaLoc_Part_561c9830d2ebe7daeb1d176e60e3dc128c493878684442cdb17e6b449686033d_description": {
+      "field": "description",
+      "part_name": "AcceptOil_6",
+      "source": "This improved version removed the sawtooth design since many kermans were afraid of it. But it still has high loading speed."
+    },
+    "#KerbaLoc_Part_5d724bf95ef2093172d5ed3e059923bb9a7b33f59d08b599537c7eba8ce70e2e_description": {
+      "field": "description",
+      "part_name": "AARSDroptank3",
+      "source": "Another large tank, but longer then the other one. Warranty void if careless start splitter."
+    },
+    "#KerbaLoc_Part_5d7b53f56528aba09b315790f4d54fee64ee1f0c5c9e753aea96c68fde84f508_title": {
+      "field": "title",
+      "part_name": "AARSDroptank4",
+      "source": "AARS-Drop tank-Type-D"
+    },
+    "#KerbaLoc_Part_5e8036e17c8cb3df02a602dceb5b435a6e7de8c980c084c5697b0e0caa9732e3_title": {
+      "field": "title",
+      "part_name": "GrantOil_1",
+      "source": "AARS-Boom-Type-A"
+    },
+    "#KerbaLoc_Part_6370e7e99a83d9a0a11d457d4d4c384ed17e080bfeb755c811206eeae9e766ed_description": {
+      "field": "description",
+      "part_name": "GrantOil_2",
+      "source": "Modern stealth design, and supports higher fuel loading speed. Koeing Inc. produced."
+    },
+    "#KerbaLoc_Part_6ebf92f01b9a516b37b138d064d384928fc363ed3f2dbed7c11474b3ce347275_title": {
+      "field": "title",
+      "part_name": "AcceptOil_Mk2B2",
+      "source": "AARS-Fuel Port-Mk2B2"
+    },
+    "#KerbaLoc_Part_727d716a7292c8213c699f1389a1c2657fba91574aa2ab9faa31f271aa39fa48_description": {
+      "field": "description",
+      "part_name": "AcceptOil_5",
+      "source": "Type-D's scalable design makes the engineers realize that now we can have aerial refueling with a larger helicopter. \"We absolutely didn't cut a flagpole,\" said the project manager."
+    },
+    "#KerbaLoc_Part_7ba2372dd33764bbd4f5d423cb8664e65fa6db114c0e9a5c0d447b94b9c4d505_title": {
+      "field": "title",
+      "part_name": "GrantOil_2",
+      "source": "AARS-Boom-Type-B"
+    },
+    "#KerbaLoc_Part_7cdb0227bde221ed2cf8127fa7594e1687ab5608972461d7b976710bae5fdc0d_description": {
+      "field": "description",
+      "part_name": "AcceptOil_2",
+      "source": "This stuff has terrible sawteeth and a deep dark hole. Engineers say these designs can enable it to be stealth from radar, that only means after disintegration. And it has high loading speed."
+    },
+    "#KerbaLoc_Part_7f8d5636485a6a8ad6e7a4bdd8d30d52018e9e643674c0a93bcdbf0edc3a4917_description": {
+      "field": "description",
+      "part_name": "DrogueModule",
+      "source": "Project manager insist this isn't a modified product of an umbrella, it is small equipment, and has a petals-unfolded-like drogue."
+    },
+    "#KerbaLoc_Part_81390914d640944f944a4e3c4a49e0a52e60dd544e8e225fcb4eba300c029dbd_description": {
+      "field": "description",
+      "part_name": "DroguePod4",
+      "source": "When your teammates do not have fuel, you'd better hope that the Type-D buddy refueling pod didn't fall off from the belly."
+    },
+    "#KerbaLoc_Part_87797fe863a723dd2b6552eb51f6da613fbca90a4aa27d465b14a7c4f08f10f4_title": {
+      "field": "title",
+      "part_name": "DrogueModule",
+      "source": "AARS-DrogueModule"
+    },
+    "#KerbaLoc_Part_98477f4823a20ae89dc9a55a97f87175a5d7c2cf3c95805be668c7edfc5011f4_description": {
+      "field": "description",
+      "part_name": "DroguePod2",
+      "source": "A pod which is definitely not converted from a drop tank, it has a petals-unfolded-like drogue and a Ram Air Turbine for providing electricity and pressure to pump fuel."
+    },
+    "#KerbaLoc_Part_9d145d5e7fac947d6031b2350d8054bf9ca9a811243d601bedc78c6508a529a2_description": {
+      "field": "description",
+      "part_name": "GrantOil_1",
+      "source": "This stuff supports higher fuel loading speed! Inspired by Kesla Inc.'s automated car charging equipment. \"Very cool,\"said the project manager."
+    },
+    "#KerbaLoc_Part_a5760cb908338ebad047063f133967fda2b7546eace830df23c96292f5719534_title": {
+      "field": "title",
+      "part_name": "AARSDroptank1",
+      "source": "AARS-Drop tank-Type-A"
+    },
+    "#KerbaLoc_Part_acc0ded9e974ff1d0d693bc0a9392a64134898eaae13fd1ce51ea79eab134588_title": {
+      "field": "title",
+      "part_name": "AcceptOil_4",
+      "source": "AARS-Probe-Type-C"
+    },
+    "#KerbaLoc_Part_b58f0e816e6f2b1f38281c46b6cbd7f6572845a74514a063788979935bf2c078_description": {
+      "field": "description",
+      "part_name": "DroguePod",
+      "source": "A pod which is definitely not converted from a drop tank. It has a petals-unfolded-like drogue, some indicator lights, and a Ram Air Turbine for providing electricity and pressure to pump fuel."
+    },
+    "#KerbaLoc_Part_bd5e0b9f67f256756e8df311c6fc1ebca45b1e69282da2748eef0b44678ae89d_description": {
+      "field": "description",
+      "part_name": "AARSDroptank1",
+      "source": "Some times, using a retro style drop tank to decorate your fighter is also a good choice. Warranty void if careless start splitter."
+    },
+    "#KerbaLoc_Part_c40f851f03d7f53c534ed634c35da07ea50c5e4382053f1e7a14bef297bc1d8a_description": {
+      "field": "description",
+      "part_name": "AcceptOil_1",
+      "source": "Engineers insist this isn't a modified product of Vodka's brewing equipment, but apparently, they forgot to erase some words on the tube."
+    },
+    "#KerbaLoc_Part_c77552ce21dfabf9cd09140a5c70c0ed554c83229545c251b13546e5190fb692_description": {
+      "field": "description",
+      "part_name": "AcceptOil_Mk1A10",
+      "source": "An unnamed Acea Kerman customized this terrible nose, it has Radar Warning Receiver, Wing Commander, AI Pilot, and a huge 30mm ammunition box. It Also has a terrible shark face and high loading speed. Warranty void if used with no BDA."
+    },
+    "#KerbaLoc_Part_cf235c9550a7c300b919eeffba53432fbad9cc2b321309e6bee17d869426380a_title": {
+      "field": "title",
+      "part_name": "DroguePod4",
+      "source": "AARS-Drogue Pod-Type-D"
+    },
+    "#KerbaLoc_Part_d64a389cd47da73bcbe4651d58580cedbd0df18cfa94c16b3e35f8611a3a737b_title": {
+      "field": "title",
+      "part_name": "AcceptOil_Mk1A10",
+      "source": "AARS-Fuel Port-Mk1A10"
+    },
+    "#KerbaLoc_Part_d806c48106f4df2a2a76142caa37661cfce8729603c2695374e6bac2c440b9ef_title": {
+      "field": "title",
+      "part_name": "DroguePod3",
+      "source": "AARS-Drogue Pod-Type-C"
+    },
+    "#KerbaLoc_Part_d8d6776225faee7bd5ddbbda570dbf5bd139de1e3a5314c5df6eaa66446a221f_title": {
+      "field": "title",
+      "part_name": "AARSDroptank2",
+      "source": "AARS-Drop tank-Type-B"
+    },
+    "#KerbaLoc_Part_dad1cb05f44060791c366f4be9326e1f1c70a3ce0c92e3c91525012107d18d04_description": {
+      "field": "description",
+      "part_name": "AcceptOil_4",
+      "source": "Engineers find some longer tube for making a probe, they think it can be used on helicopters, so that the hose will not be accidentally cut off."
+    },
+    "#KerbaLoc_Part_f3d0461d72e9fb32d9e8d4bf5f96cc988ef1795a370342901b8b5a483073d55e_title": {
+      "field": "title",
+      "part_name": "AcceptOil_Mk2",
+      "source": "AARS-Fuel Port-Mk2"
+    },
+    "#KerbaLoc_Part_f563d5dd07deed28fa857661095e0c81507c36422fa3293b00d75fc8b532039b_title": {
+      "field": "title",
+      "part_name": "AcceptOil_5",
+      "source": "AARS-Probe-Type-D"
+    },
+    "#KerbaLoc_Part_fa9e3705b3198cab93ef8659acbc6fb2670f2d346202adba88b86fbe87052baf_title": {
+      "field": "title",
+      "part_name": "AcceptOil_6",
+      "source": "AARS-Fuel Port-Type-A"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:044bf458b103f8853953f538b51478240a64965c15831c6ec0b0165589976d6c",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

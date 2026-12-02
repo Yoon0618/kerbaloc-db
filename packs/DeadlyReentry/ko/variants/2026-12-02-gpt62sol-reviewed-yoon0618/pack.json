@@ -1,0 +1,95 @@
+{
+  "schema": "kerbaloc/pack@1",
+  "lang": "ko",
+  "mod_id": "DeadlyReentry",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
+  "src_sha256": "v1:sha256:73549e86cae17396a471c3b32c5516ef5ad2514f46d96ae079a82e6d22ae44fe",
+  "keys_translated": 16,
+  "keys_target": 16,
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_1e53d4b46a8ac08a587dd885eef4fce1e2baa574651f39b57dab9172d66bc918_title": {
+      "part_name": "3.75_Heatshield",
+      "field": "title",
+      "source": "3.75m Heatshield"
+    },
+    "#KerbaLoc_Part_208952c56d1d34e689436d89345aeadf27f28c5be604450a626c2812378cc879_description": {
+      "part_name": "decoupler_ftr_4m",
+      "field": "description",
+      "source": "This decoupler is designed for the 3.75m heat shield."
+    },
+    "#KerbaLoc_Part_26c6ca9ba501e64901c30600a3b019bebce1915b4d5234f13111a6934be9fe8c_description": {
+      "part_name": "3.75_Heatshield",
+      "field": "description",
+      "source": "Sturdy thermal shield to keep the fiery death on the outside of the pod. Make sure the shield points to the travel direction while reentering, or the pod may still get heated up. Recommended for any pods reentering atmospheres."
+    },
+    "#KerbaLoc_Part_3106845e493bde9a8c21513867b9aab24f3afd1603034a805bdd9f243a21e105_title": {
+      "part_name": "decoupler_ftr_small",
+      "field": "title",
+      "source": "UP125 Decoupler"
+    },
+    "#KerbaLoc_Part_45478b13183b52d5f1e3a8ac79c21ffdcae8abd754dd88ef62f68f8bfca5caee_description": {
+      "part_name": "decoupler_ftr_small",
+      "field": "description",
+      "source": "This decoupler is designed for use with the 1.25m heat shield."
+    },
+    "#KerbaLoc_Part_7439c517e964766d7471e3afe7ed6822dcb8f80925224f50decde8f911ea0cb5_description": {
+      "part_name": "1.25_Heatshield",
+      "field": "description",
+      "source": "Sturdy thermal shield to keep the fiery death on the outside of the pod. Make sure the shield points to the travel direction while reentering, or the pod may still get heated up. Recommended for any pods reentering atmospheres."
+    },
+    "#KerbaLoc_Part_751e8eb5fe5653c8aa1f9400b7ba83219e22ee18ee11363f384cfad65d9f9d8d_title": {
+      "part_name": "decoupler_ftr_4m",
+      "field": "title",
+      "source": "UP375 Decoupler"
+    },
+    "#KerbaLoc_Part_82eb9faeb1b396491f949ca92b82268df99855304976254b2bc9e03e8943a2f5_title": {
+      "part_name": "2.5_Heatshield",
+      "field": "title",
+      "source": "Heat Shield for Mk 1-2 Pod"
+    },
+    "#KerbaLoc_Part_8ae138166b77455e210f36757a3ec2c1697eb13be6fc6f6e0a29a6e7862e3985_description": {
+      "part_name": "decoupler_ftr",
+      "field": "description",
+      "source": "This decoupler is designed for the 2.5m heat shield. (for the Mk1-2 Pod)"
+    },
+    "#KerbaLoc_Part_9feed1ded77e77aab9462c769b30a533669d0b3133b899eee78b22a81e5179d2_description": {
+      "part_name": "0625_Heatshield",
+      "field": "description",
+      "source": "Sturdy thermal shield to keep the fiery death on the outside of the pod. Make sure the shield points to the travel direction while reentering, or the pod may still get heated up. Recommended for any pods reentering atmospheres."
+    },
+    "#KerbaLoc_Part_a3f5ef8f247b7d92733932b224d05137fd62f8cac5ed1972d1a560eb4b81ba52_title": {
+      "part_name": "1.25_Heatshield",
+      "field": "title",
+      "source": "1.25m Heatshield"
+    },
+    "#KerbaLoc_Part_ba68294fa7ce08a01c31c759471db30ca79199f3794f338179c6d4f522779a1e_title": {
+      "part_name": "decoupler_ftr",
+      "field": "title",
+      "source": "UP250 Decoupler"
+    },
+    "#KerbaLoc_Part_c93b7ff893846b57ee743dfc7d48570e4dbc965a3cdda56f5fdc3b7f17ea5b3a_description": {
+      "part_name": "decoupler_ftr_smaller",
+      "field": "description",
+      "source": "This decoupler is designed for use with the 0.625m heat shield."
+    },
+    "#KerbaLoc_Part_ec72f1f115f41ea79bac67eb6e2240ceb3ddd291ad385e524166c3458a82511e_title": {
+      "part_name": "0625_Heatshield",
+      "field": "title",
+      "source": "0.625m Heatshield"
+    },
+    "#KerbaLoc_Part_efe4c5c62d39468446230f60adfc5968799c627559ff83fd96672dc13e791749_title": {
+      "part_name": "decoupler_ftr_smaller",
+      "field": "title",
+      "source": "UP0625 Decoupler"
+    },
+    "#KerbaLoc_Part_f6de984aa972095523b0e56aace61b12422bda3d6c0df67257fb477ee64dd266_description": {
+      "part_name": "2.5_Heatshield",
+      "field": "description",
+      "source": "Apparently this was originally supposed to be delivered with the Mk 1-2 Pod, but it slipped between the seats."
+    }
+  },
+  "scan_scope": "collected_inputs_only",
+  "requires_full_gamedata_source_match_before_install": true,
+  "install_ready": false
+}

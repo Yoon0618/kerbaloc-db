@@ -1,0 +1,17 @@
+{
+  "keys_target": 1,
+  "keys_translated": 1,
+  "lang": "ko",
+  "mod_id": "AdditionToTantaresSP",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_09d553373c78122b35df562c600432b73ee03f1200fc15d72471a85d4436e439_title": {
+      "field": "title",
+      "part_name": "_ye8_rover_base_s0_1",
+      "source": "Emerald 12-A \"Skilpadde\" Wheel Base"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:025a983f4e7523e4784fae16da70ff2ba7b6078d430f1b2f16073cd47608b554",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

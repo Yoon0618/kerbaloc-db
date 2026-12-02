@@ -1,0 +1,177 @@
+{
+  "keys_target": 33,
+  "keys_translated": 32,
+  "lang": "ko",
+  "mod_id": "KipardSkylon",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0169f7a3f6d7c060d595afe004b0bb8086a4a82687398b6c112cc7d40c9f0300_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonCommand",
+      "source": "Skylon Control Core"
+    },
+    "#KerbaLoc_Part_16f37b0c8f4317c3a34770b73952052e51e752e1bd51c7d1a8a3573abc8d1992_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonSideDoor",
+      "source": "Skylon Payload Bay Side Door"
+    },
+    "#KerbaLoc_Part_1a444952173b36989713ee893f57e3c5edd5e291653e1aa9c8b67cf546ea24ba_description": {
+      "field": "description",
+      "part_name": "KipUpgradePower",
+      "source": "Your PARTUPGRADE now looks like this. Have a nice day."
+    },
+    "#KerbaLoc_Part_2364e8fa340763ecead3d9ed417d1ac3bb4577cd14e9882cfe1199c0afa74b81_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonAUXBay",
+      "source": "Skylon Auxiliary Payload Bay"
+    },
+    "#KerbaLoc_Part_24d38c7a11e8d1e5e31cf1c613250a4fd19620fd418d315daa7e50620157c57e_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonCanardLeft",
+      "source": "Skylon Canard - Left"
+    },
+    "#KerbaLoc_Part_27c8ca2b66497a72440262cf6ef28b00f1fccff7be1b861499fa6f472ac7d574_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonTailFuel",
+      "source": "Skylon Tail Fuel Tank"
+    },
+    "#KerbaLoc_Part_332bc0498cce7737759c7c37a1cefecba655221a2068b2e57cab793bb607beec_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonPayloadBay",
+      "source": "Skylon Payload Bay"
+    },
+    "#KerbaLoc_Part_347747f6de31e9c5e82a08dac04ffb38888a35b1003aaaf07da5d1f46a898aca_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonSabreEngine",
+      "source": "Skylon SABRE"
+    },
+    "#KerbaLoc_Part_47cebb2a3873b56f6edb395781a812e78c4fc78845f77fc5ca9695bac3cdc68d_description": {
+      "field": "description",
+      "part_name": "KipEngSkylonPrecooler",
+      "source": "The precooler is the true heart of SABRE. At the end of the day, an engine is an engine, but this revolutionary device is specifically able to flash cool air from its firey plasma state into cryo liquid state which can then be burned directly or pumped into the tanks to burn later."
+    },
+    "#KerbaLoc_Part_48f18098cd7e75f24170e54c0bb53c74de26bd41fd95ad0de921f293b54a8fe3_description": {
+      "field": "description",
+      "part_name": "KipEngFillPayloadBay",
+      "source": "Since the original custom wheels are broken, their covers were extracted to make a filler part. Please apply to exposed underside area and hold firmly for 5 minutes."
+    },
+    "#KerbaLoc_Part_4d1c066a3a2ef110ec58a5034cf719591a820c35628ed98931be77cf8019b86d_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonPrecooler",
+      "source": "Skylon Precooler"
+    },
+    "#KerbaLoc_Part_4f6f24da5c45a15b9f4a724a79409653dc4833af05526aeb56304fbc80d8ae5b_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonWingLeft",
+      "source": "Skylon Wing - Left"
+    },
+    "#KerbaLoc_Part_50199a79ebc306e939043ad2cfe536664327dc43fd0edbb203fc214553794f78_description": {
+      "field": "description",
+      "part_name": "KipEngSkylonOrbitalEngine",
+      "source": "A small but very capable vacuum engine."
+    },
+    "#KerbaLoc_Part_6549aa7f6799cc12698e1e5b9533eb7cae282c7448a25717d287c86f5715691c_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonWingRight",
+      "source": "Skylon Wing - Right"
+    },
+    "#KerbaLoc_Part_75cae54e6b1489639f5e309fe9adf661c11e76a1d9c46a519e05dad731669e82_description": {
+      "field": "description",
+      "part_name": "KipEngSkylonNoseFuel",
+      "source": "The primary forward propellant tank. <color=\"yellow\">Attention!</color> Use the weird stack node to place a 3.75m nose cone to deal with this part's drag cube problem."
+    },
+    "#KerbaLoc_Part_78b7f89073efa7228fcf5824dabc7acd4588161236ebf3ee2029c71b03e992f6_description": {
+      "field": "description",
+      "part_name": "KipEngSkylonAUXBay",
+      "source": "A cargo bay leased from Talisar's Cargo Solutions and incorporated into the Skylon frame. Its main purpose is to provide extra mount points for things appropriate for a service bay and not a payload bay."
+    },
+    "#KerbaLoc_Part_80eef094884be3ef2c81c18e534b59c7068dff9347189c4241951243951f925c_title": {
+      "field": "title",
+      "part_name": "KipEngFillPayloadBay",
+      "source": "Skylon Static Payload Bay Wheel Doors"
+    },
+    "#KerbaLoc_Part_893ecaae7c27633f4514e511fdd798e7d4931ad3f81b5cb047d16da483b765c6_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonIntake",
+      "source": "Skylon Shock Cone Intake"
+    },
+    "#KerbaLoc_Part_8e8efa9e59a95f4f78106d1177d4884656efe4cc79eb5c871ff9b2d098b0cc20_description": {
+      "field": "description",
+      "part_name": "KipEngSkylonCommand",
+      "source": "This nose cone contains the avionics system for the Skylon C2. It provides four control point orientations for ease of control of the Skylon craft while in vacuum."
+    },
+    "#KerbaLoc_Part_92545a7dbb48ee95013ec6f61cc541df04d1e64eb52d2430a984b78ae62eaa29_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonTailAUX",
+      "source": "Skylon Tail Auxiliary Tank"
+    },
+    "#KerbaLoc_Part_99d3cda3c0ca340b07d4e724c71c6d04e273c1cb18e29b092478374e82f14cf7_description": {
+      "field": "description",
+      "part_name": "KipEngSkylonTailFuel",
+      "source": "The primary rear propellant tank. <color=\"yellow\">Attention!</color> Use the weird stack node to place a 3.75m nose cone to deal with this part's drag cube problem."
+    },
+    "#KerbaLoc_Part_9b4644087a05524e5bb13cee4d056a48e682ce14f87c778ed81e1f697dd1964e_description": {
+      "field": "description",
+      "part_name": "KipEngSkylonIntake",
+      "source": "This powerful intake not only is able to control and funnel lots of incoming air but sifts precious Oxygen for the precooler in the speed range of Mach 1.2 ~ 6. Hey, it animates too!"
+    },
+    "#KerbaLoc_Part_ab6cca74306c7876cef6a11303ff4c177db5ec77b669153f1dddb4234c65653f_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonStabiliser",
+      "source": "Skylon Vertical Stabiliser"
+    },
+    "#KerbaLoc_Part_c3f10cce3368ab36f135062c466df6c1a257a797b90eacfa8f44ce14d642310c_description": {
+      "field": "description",
+      "part_name": "KipEngSkylonSabreEngine",
+      "source": "This extrordinary rare breed \"turbo-rocket\" engine uses Oxidizer to supplement its IntakeAir demand and retain great performance above other air-breathing engines in thin atmosphere."
+    },
+    "#KerbaLoc_Part_c83b8104a38d8e9bcc6bba97fada6a737650d8f9ce61847cce585fb8def386e4_title": {
+      "field": "title",
+      "part_name": "KipUpgradePower",
+      "source": "Upgrade Party"
+    },
+    "#KerbaLoc_Part_c98dda136f6527e3384195185bc82eedadcc29f1dfa02207c50bb70a26e311ae_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonNoseFuel",
+      "source": "Skylon Nose Fuel Tank"
+    },
+    "#KerbaLoc_Part_d0064070a46fe486a264980f84a2da41d05610f95ffaae2c61bef3a0a5c92b53_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonOrbitalEngine",
+      "source": "Skylon OMS Engine"
+    },
+    "#KerbaLoc_Part_d10820347ac8125bf7dd3535bd2b9b34665df59cd18da0653febd3a378815910_description": {
+      "field": "description",
+      "part_name": "KipEngSkylonNoseAUX",
+      "source": "The forward auxiliary propellant tank. In practice this is reserved to feed the RCS and OMS, but in a kerbal universe that distinction is not necessary."
+    },
+    "#KerbaLoc_Part_db5564b4f89cd45c24edfa339858cea7f3e419612d85338b6cc03c0e1a36b8ae_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonCanardRight",
+      "source": "Skylon Canard - Right"
+    },
+    "#KerbaLoc_Part_e28f80a98cc5add2850ff6ae04e158c5c8b89aeedccae5a848dec9b985afe41a_title": {
+      "field": "title",
+      "part_name": "KipEngSkylonNoseAUX",
+      "source": "Skylon Nose Auxiliary Tank"
+    },
+    "#KerbaLoc_Part_e3236ce8a3ed12f83509b362625d65ea440a123c8b4829cece1c17ee4fefca9b_description": {
+      "field": "description",
+      "part_name": "KipEngSkylonPayloadBay",
+      "source": "the payload bay houses the majority of Skylon C2's functional abilities, most notably the fuel cell and SAS. There is some supplemental tankage as well."
+    },
+    "#KerbaLoc_Part_eb1a2570eb133628f628908a252ab936720c370b1fc910b79d160d04e5ac338f_description": {
+      "field": "description",
+      "part_name": "KipEngSkylonTailAUX",
+      "source": "The rear auxiliary propellant tank. In practice this is reserved to feed the RCS and OMS, but in a kerbal universe that distinction is not necessary."
+    },
+    "#KerbaLoc_Part_fd4356edf1c45d410ac6b8b76d8e1d1c60644d36cd541da0bf38b471eb7dde3c_description": {
+      "field": "description",
+      "part_name": "KipEngSkylonSideDoor",
+      "source": "Service access door for the payload bay. The bay itself <color=\"yellow\">requires 2</color> of these doors."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:c7ef0ba768f77997d0255f1aeabcb0428dc26531c22ed0fca8d0a4ff903cacef",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

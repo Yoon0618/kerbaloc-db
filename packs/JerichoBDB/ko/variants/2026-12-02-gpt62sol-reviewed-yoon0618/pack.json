@@ -1,0 +1,132 @@
+{
+  "keys_target": 24,
+  "keys_translated": 24,
+  "lang": "ko",
+  "mod_id": "JerichoBDB",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_01fe2aadb50b0997dc0feb124d56ae9ef786d9739cfc5fcf6cbee6b4bbb7c1f6_description": {
+      "field": "description",
+      "part_name": "jericho_fin_fore",
+      "source": "Original fin geometry from the supplied Jericho STL ZIP, uniformly scaled and aligned to the circular body. Use four complete ZIP Original Fin Assemblies on the engine mount nodes for the reference outline. The four individual pieces are also available."
+    },
+    "#KerbaLoc_Part_0411839361e6a55c4ffd55934dfd44801884900d77617cab6b82fe203ca41ba5_description": {
+      "field": "description",
+      "part_name": "jericho_fin_tail",
+      "source": "Original fin geometry from the supplied Jericho STL ZIP, uniformly scaled and aligned to the circular body. Use four complete ZIP Original Fin Assemblies on the engine mount nodes for the reference outline. The four individual pieces are also available."
+    },
+    "#KerbaLoc_Part_1d9f8e80662414bf25bca0a561ea1edb4896f18b334f84f2ca5ff36c4fb7265c_title": {
+      "field": "title",
+      "part_name": "jericho_fin_aft",
+      "source": "Jericho ZIP Aft Fin Piece"
+    },
+    "#KerbaLoc_Part_26946dcdc564fe734e9d897cc95d3332c4df6ae3f3d2c9560329ee594d7b2342_description": {
+      "field": "description",
+      "part_name": "jericho_fin_aft",
+      "source": "Original fin geometry from the supplied Jericho STL ZIP, uniformly scaled and aligned to the circular body. Use four complete ZIP Original Fin Assemblies on the engine mount nodes for the reference outline. The four individual pieces are also available."
+    },
+    "#KerbaLoc_Part_2c0638c3ff43b3fd7f3ba989cc571dae1492d3d22ad86b2fb5b97cbdf012bb1e_title": {
+      "field": "title",
+      "part_name": "jericho_fin_tail",
+      "source": "Jericho ZIP Tail Fin Piece"
+    },
+    "#KerbaLoc_Part_3b572f4b36796b88cb64892228b085e4c8728f3714fa91a3dba7c2f9faddbc15_description": {
+      "field": "description",
+      "part_name": "jericho_reactor",
+      "source": "Exposed version of the reactor fitted inside the Jericho nose: ten copper coils, circular accelerator ring, cyan core and support cage. Start from the part menu to generate 60 EC/s from sealed Badassium fuel. Fictional game-balanced technology."
+    },
+    "#KerbaLoc_Part_462e5fdf950960eff5155e3f289c8c00f2aa7704631a7d647f7be3dfe5b7bb00_description": {
+      "field": "description",
+      "part_name": "jericho_payload_adapter1875",
+      "source": "Circular payload adapter: 0.177763m lower attachment fits the reactor housing and the 0.266644m upper attachment accepts a matching fairing base or payload stack. No decoupler is built in; add a suitable separator when needed."
+    },
+    "#KerbaLoc_Part_4b52733d1dc7d80db902a484b77ce99589b0762297dd121c6cdf16e4360891f8_title": {
+      "field": "title",
+      "part_name": "jericho_fin_fore",
+      "source": "Jericho ZIP Fore Fin Piece"
+    },
+    "#KerbaLoc_Part_50ae9976769ed587308c828134c0bf3403af3900fc5693a9baf5dea8f3005e8f_title": {
+      "field": "title",
+      "part_name": "jericho_payload_adapter1875",
+      "source": "Jericho JX-P 0.177763m to 0.266644m Payload Adapter"
+    },
+    "#KerbaLoc_Part_66d73fc3b2d27b3ae21435a561ef32ad9b88daa44d6350b97bfadfb3f1882e5a_description": {
+      "field": "description",
+      "part_name": "jericho_fin_zip",
+      "source": "Original fin geometry from the supplied Jericho STL ZIP, uniformly scaled and aligned to the circular body. Use four complete ZIP Original Fin Assemblies on the engine mount nodes for the reference outline. The four individual pieces are also available."
+    },
+    "#KerbaLoc_Part_6825f2c489051d79aa111e0451921470afc8f481b2a328b0b245aa44a3b1f3ca_title": {
+      "field": "title",
+      "part_name": "jericho_nose",
+      "source": "Jericho JX-AR Payload-Ready Reactor Housing"
+    },
+    "#KerbaLoc_Part_818e91f44d693dc1d33b9654d35ea46cc0fe2d3a54bbc2303eac3c31a6bf128d_description": {
+      "field": "description",
+      "part_name": "jericho_adapter1875",
+      "source": "Round 0.266644m lower / 0.177763m upper adapter for BDB stacks. Staging releases the TOP node and leaves the adapter on the lower vehicle. Do not install between the Jericho nose and tank."
+    },
+    "#KerbaLoc_Part_9d78d13a2e7e1fda6202172bd0d026aae5e9dc309624bfd238075ab80336f52e_description": {
+      "field": "description",
+      "part_name": "jericho_engine",
+      "source": "Circular Jericho aft casing with the nozzle reversed and resized to a 0.177763m shoulder tapering down to a 0.0888814m aft exit. 0.603966 kN vacuum thrust; 310/270 s vacuum/sea-level Isp. Powered by LiquidFuel and Oxidizer. Attach four ZIP Original Fin Assemblies to its fin nodes."
+    },
+    "#KerbaLoc_Part_9dbeb003f95d54ce1024b39d363153259779dea0ee1d0fee130cac9911d83fce_title": {
+      "field": "title",
+      "part_name": "jericho_fin_mid",
+      "source": "Jericho ZIP Mid Fin Piece"
+    },
+    "#KerbaLoc_Part_9e0e1f7e9b970798d7fa99c4de02f473fef38697d2e3d68d274193e179529f40_title": {
+      "field": "title",
+      "part_name": "jericho_separator",
+      "source": "Jericho JX-S 0.177763m Circular Decoupler"
+    },
+    "#KerbaLoc_Part_a22042cdc51e88acb6464b434c80d7c86c0b71bea190d507b188dd6a84209111_title": {
+      "field": "title",
+      "part_name": "jericho_tank",
+      "source": "Jericho Cylindrical Tank"
+    },
+    "#KerbaLoc_Part_a89f1c1126687efa9f846cb9c8c848b0f8e15be96ecd852c3ba4093f8b17961a_title": {
+      "field": "title",
+      "part_name": "jericho_adapter1875",
+      "source": "Jericho JX-A 0.266644m BDB Adapter Decoupler"
+    },
+    "#KerbaLoc_Part_b1bec88b34bca97b4dea6ca1195c647b1ca24fe58d4e24ccdc4b41fbccbb6c2a_title": {
+      "field": "title",
+      "part_name": "jericho_engine",
+      "source": "Jericho Cylindrical Engine"
+    },
+    "#KerbaLoc_Part_c15f23feefb351d4d2c906bd0bcaa15b4031d434db563ee0e345be391e04adeb_title": {
+      "field": "title",
+      "part_name": "jericho_fin_zip",
+      "source": "Jericho ZIP Original Fin Assembly"
+    },
+    "#KerbaLoc_Part_c9187592fdd7115313404bfb75f45c3230f740ec954acba329684bb379671dd9_description": {
+      "field": "description",
+      "part_name": "jericho_tank",
+      "source": "24-sided circular 0.177763m pressure body with smooth shading and desert camouflage. LiquidFuel/Oxidizer tankage with 0.177763m stack nodes. Use an adapter for larger BDB hardware. Fit four ZIP Original Fin Assemblies on the engine nodes for the reference profile."
+    },
+    "#KerbaLoc_Part_d1b82214974acca2c6e447b4869ea4df84c538b730617b4ac20926357ae81256_title": {
+      "field": "title",
+      "part_name": "jericho_reactor",
+      "source": "ARC-60 Badassium Arc Reactor"
+    },
+    "#KerbaLoc_Part_d408fea065e5684360e2ee1928c9efb055b52c02992d1ecc532af57978a59013_description": {
+      "field": "description",
+      "part_name": "jericho_nose",
+      "source": "Cylindrical 0.177763m reactor housing with four curved inspection windows. The pointed cap is removed; its flat top node accepts a payload adapter or a 0.177763m fairing base. The internal Badassium arc reactor supplies 60 EC/s when activated. Includes SAS, reaction wheels, a 600 EC buffer, and an internal antenna. Start the reactor from the part action menu."
+    },
+    "#KerbaLoc_Part_f16224fd9eb1a95c136b28d6383ede46030f3db2e17be629fdfdec063ef36e77_description": {
+      "field": "description",
+      "part_name": "jericho_separator",
+      "source": "Thin circular separator between the reactor nose and tank. Staging releases the TOP node; the ring remains with the booster."
+    },
+    "#KerbaLoc_Part_f8ece8423ea7cb20993d2e028ad3a115602f9c912469680b09292480977631b6_description": {
+      "field": "description",
+      "part_name": "jericho_fin_mid",
+      "source": "Original fin geometry from the supplied Jericho STL ZIP, uniformly scaled and aligned to the circular body. Use four complete ZIP Original Fin Assemblies on the engine mount nodes for the reference outline. The four individual pieces are also available."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:c42992764a5fab116155afe3f488f32e64243c2341ec455f01b7d4358d5c64a1",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

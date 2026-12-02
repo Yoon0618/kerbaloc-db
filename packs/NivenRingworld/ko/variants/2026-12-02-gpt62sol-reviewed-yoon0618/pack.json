@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "NivenRingworld",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_35a6a2165c1a07074d7f2cdd119f66eaeaf6406942bc2e968b81e739365d02ba_title": {
+      "field": "title",
+      "part_name": "ringworldSurveyor",
+      "source": "RW-1 Ringworld Surveyor"
+    },
+    "#KerbaLoc_Part_43fa53265f36d79c99e65eee24055514c22228d9ecd2df11c266ac5a6cd1d9f4_description": {
+      "field": "description",
+      "part_name": "ringworldSurveyor",
+      "source": "A reusable scanner for the artificial habitat. Records terrain and landmark surveys within 120 metres of the ring floor in expedition mode. Uses the installed stock thermometer model."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:695a77969cff396781ded0b846a815bea111c0e0866c2ba2ea8fa96c8dcd4027",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

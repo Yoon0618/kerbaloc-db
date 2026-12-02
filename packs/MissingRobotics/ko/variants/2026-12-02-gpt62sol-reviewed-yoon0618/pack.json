@@ -1,0 +1,157 @@
+{
+  "keys_target": 29,
+  "keys_translated": 24,
+  "lang": "ko",
+  "mod_id": "MissingRobotics",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_00a4f2f2e9fd1124a90ebdd9986ce60eb432a8163fbceef288e849a008164152_title": {
+      "field": "title",
+      "part_name": "DC_doorhinge_2m",
+      "source": "Flat Hinge (2m)"
+    },
+    "#KerbaLoc_Part_0211f303d891dfcba09d2b02c4e99efabf82e1ac2a0f136257c4668ce391d27d_title": {
+      "field": "title",
+      "part_name": "DC_doorhinge_075m",
+      "source": "Flat Hinge (1m)"
+    },
+    "#KerbaLoc_Part_086e2093cbd6b9b31aa8486caa8f16d6b03cb98f0b2cea13f2bcd45441d34145_title": {
+      "field": "title",
+      "part_name": "DC_Arm_turn",
+      "source": "RvR-LBow 44"
+    },
+    "#KerbaLoc_Part_12f1cac1dc817f6cbcc72a266dc8beb7715ee9ab7564efa85d012f42972b7834_title": {
+      "field": "title",
+      "part_name": "DC_Arm_turn_02",
+      "source": "RvR-LBow 32"
+    },
+    "#KerbaLoc_Part_13409c1c337a6cdcc6ee4dd75b225bf16b0fa1d1a4506d6f1f69be57574d01f9_description": {
+      "field": "description",
+      "part_name": "DC_GANTRY_03_2Xs",
+      "source": "Double, double size rolling ganty."
+    },
+    "#KerbaLoc_Part_18915a3c489afd096b7e17bf7d57ad113595d5aa7631fce4652c16e6904bc069_title": {
+      "field": "title",
+      "part_name": "DC_GANTRY_02_2Xs",
+      "source": "115Z Rolling Gantry"
+    },
+    "#KerbaLoc_Part_24a31ca548f38a3547498500b827a67a0f1ec3fb9c7ad503bdab104e8b77d707_description": {
+      "field": "description",
+      "part_name": "DC_doorhinge_0075m",
+      "source": "Hinge that folds 90 degrees onto itself, flat and 60 degrees more! That's a total of 210 degrees you'll love."
+    },
+    "#KerbaLoc_Part_357a009804a25bff919cc8038644fbec7bea37a74772ff7a8d75cc02b1c414af_title": {
+      "field": "title",
+      "part_name": "DC_doorhinge_0075m",
+      "source": "Flat Hinge (0.5m)"
+    },
+    "#KerbaLoc_Part_37e9ac2a0561817b25aca6bd0b255c07a39f7ec28fb2f30fecd41e7a92a4d614_description": {
+      "field": "description",
+      "part_name": "DC_doorhinge_2m",
+      "source": "Hinge that folds 90 degrees onto itself, flat and 60 degrees more! That's a total of 210 degrees you'll love."
+    },
+    "#KerbaLoc_Part_3b696627f12b782fc1e55c4da3a0bd8e294bb16af30feafa27177579e6ebe098_title": {
+      "field": "title",
+      "part_name": "DC_GANTRY_02s",
+      "source": "05Z Rolling Gantry"
+    },
+    "#KerbaLoc_Part_4e80147464fc77ed48a74baebb58536fcf0357e4ef0c34f7e63cb0ddec97baa8_title": {
+      "field": "title",
+      "part_name": "DC_Arm_arm",
+      "source": "RvR-toob 150"
+    },
+    "#KerbaLoc_Part_544191bd9b3853c49dc31539b7deae76ecca44d12b01676cb7456f33413c4256_description": {
+      "field": "description",
+      "part_name": "DC_GANTRY_02s",
+      "source": "Half, standard size rolling ganty."
+    },
+    "#KerbaLoc_Part_58cb45d1b13ac75b859adbf103174750382eb9944209094be28e58060b78b86a_description": {
+      "field": "description",
+      "part_name": "DC_Arm_turn_02",
+      "source": "Light and small joint."
+    },
+    "#KerbaLoc_Part_59486f99bcf6e33671abed02e2fba9588263159b3b8f071a0740afcd6ff97202_title": {
+      "field": "title",
+      "part_name": "DC_Arm_arm3",
+      "source": "RvR-toob 45"
+    },
+    "#KerbaLoc_Part_7952811dea9c7c181684a9504b18a66ca7b8d5451c6602bdcfcf3ee0af0bf796_description": {
+      "field": "description",
+      "part_name": "DC_Arm_turn",
+      "source": "Small and sturdy joint."
+    },
+    "#KerbaLoc_Part_7d909bb2b61bc2e8d0841fd8c674ed2792619d96378f53447d8cda2c106243d2_description": {
+      "field": "description",
+      "part_name": "DC_Arm_rotor",
+      "source": "Very small and very slow motor."
+    },
+    "#KerbaLoc_Part_80871259b1c68776b18892b0182e694b85beb22c9a1a4b660ee86ead569122f0_title": {
+      "field": "title",
+      "part_name": "DC_Pivot_01",
+      "source": "77C Pivot"
+    },
+    "#KerbaLoc_Part_80cd3b662ca65b13bddda1286f380af97ef7bd4684816e528df7aafe8d5c7713_title": {
+      "field": "title",
+      "part_name": "DC_Arm_arm2",
+      "source": "RvR-toob 80"
+    },
+    "#KerbaLoc_Part_a7ff2d6d78f7b743db4dcae138180362d66c210f1a8d1d23bce50676704afc00_description": {
+      "field": "description",
+      "part_name": "DC_Arm_arm",
+      "source": "Light tube meant for robotic arms."
+    },
+    "#KerbaLoc_Part_bd84c38f9133bffb7e62bdc3b9d9f1afef4fae4ab0a1ad2f03f6db1364542820_title": {
+      "field": "title",
+      "part_name": "DC_GANTRY_01_2X",
+      "source": "23Z Rolling Gantry"
+    },
+    "#KerbaLoc_Part_ce0961a36740d6e8128d4852d7dd0a81fb2e3f01b4d0ec2243301c77707ea8ac_description": {
+      "field": "description",
+      "part_name": "DC_Arm_arm2",
+      "source": "Light tube meant for robotic arms but shorter."
+    },
+    "#KerbaLoc_Part_d3aa63c9cde819f5190422fc33554f4d23f04d56f6802a576321357c43a12293_title": {
+      "field": "title",
+      "part_name": "DC_GANTRY_03_2Xs",
+      "source": "40Z Rolling Gantry"
+    },
+    "#KerbaLoc_Part_d7789772a7e69d1a284d25b2603061bbd381b8891e029dcf2001f48557ef9ef2_description": {
+      "field": "description",
+      "part_name": "DC_GANTRY_02_2Xs",
+      "source": "Half, double size rolling ganty."
+    },
+    "#KerbaLoc_Part_d9f91cc32330b0d5f3d96c871d3afbab207563ecf192a6f7c75b70ca517e66cd_title": {
+      "field": "title",
+      "part_name": "DC_Arm_rotor",
+      "source": "Micro Motor"
+    },
+    "#KerbaLoc_Part_de3c106d385cf883839398c67bc726c8a3d1b5a572563fe455e7cfee93fbe99a_title": {
+      "field": "title",
+      "part_name": "DC_GANTRY_01",
+      "source": "23Z Rolling Gantry"
+    },
+    "#KerbaLoc_Part_deb027cb9206f60d2e89934679e4f27abf42928cfc56599cc2a6236c4c30ffb9_description": {
+      "field": "description",
+      "part_name": "DC_Arm_arm3",
+      "source": "Light tube meant for robotic arms but even more shorter."
+    },
+    "#KerbaLoc_Part_f60004701cb0e41342b375b18c3573c4f39260e935a228daeeb62fe12e660410_description": {
+      "field": "description",
+      "part_name": "DC_GANTRY_01",
+      "source": "Standard size rolling ganty."
+    },
+    "#KerbaLoc_Part_f7262c8bedaad484922828d2feb005ec11c5e086395e9ec139b4b1b702262995_description": {
+      "field": "description",
+      "part_name": "DC_GANTRY_01_2X",
+      "source": "Double size rolling ganty."
+    },
+    "#KerbaLoc_Part_face1ff6c8c5c7c018c586cdce9f8bb6c880dadd3562bb04315ee59feffd20f1_description": {
+      "field": "description",
+      "part_name": "DC_doorhinge_075m",
+      "source": "Hinge that folds 90 degrees onto itself, flat and 60 degrees more! That's a total of 210 degrees you'll love."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:b84d7eab0a813169159fac39a1aad2aa04cdc986cf7e1dda4c3cccbe88965ab3",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

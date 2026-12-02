@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "BZ1RadialAttachmentPoint",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_145e1173be44ffbbf75d25da8178441fea61d298f5906913302d67d16b276408_description": {
+      "field": "description",
+      "part_name": "BZ-1",
+      "source": "Tiny version of the BZ-52 Radial Attachment Point."
+    },
+    "#KerbaLoc_Part_3594730f2275fc330363754e01fe560e83ccd2b35d8039ad1c56f1cb0d3ee0db_title": {
+      "field": "title",
+      "part_name": "BZ-1",
+      "source": "BZ-1 Radial Attachment point"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:5c0055083f7ff543c93f955a07a4e94b666aedafb6b8fccf9341152e21db20f7",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

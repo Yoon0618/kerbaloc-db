@@ -1,0 +1,2342 @@
+{
+  "keys_target": 466,
+  "keys_translated": 466,
+  "lang": "ko",
+  "mod_id": "ModularLaunchPads",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_027d495e8c945b65a6040623c65d468a579e9613ff14f2a7847e5c53ac9e3404_title": {
+      "field": "title",
+      "part_name": "MountPlatform_MLP",
+      "source": "General Mounting Platform"
+    },
+    "#KerbaLoc_Part_033157cb21a5cf83883833139a2deb02ae67ae4c242ac50977fcbd05fb5e3567_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralServiceTowerMediumTop",
+      "source": "General Service Tower Medium Top"
+    },
+    "#KerbaLoc_Part_03f62743f49f4b2ac25bec4e8e82f41790570575af9f7e9156108b18869c6dc8_description": {
+      "field": "description",
+      "part_name": "AM_MLP_AtlasUmbilicalArmCentaur1",
+      "source": "Separate version of the tall animated vertical retracting umbilical arm for the Centaur upper stage used on the Atlas SLV-3 rocket, for attaching to the top plates or nodes of other towers. This arm normally straddled the Centaur tank-fairing junction. The arm beam has 8 color options. The arm can be retracted either by manual toggling the animation or by staging. The retractor device behind the arm can be toggled on/off."
+    },
+    "#KerbaLoc_Part_046d6a4742129c1b7c536cc9e8292e90f54c10f2f170641bc90a69ba528b4ac1_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SpecialServiceTowerDeltaIITop",
+      "source": "The top plate for the modular version of the Delta II-style service tower. Attach the to the top of a tower section. The top has two switchable styles of mast, or it can be turned off. There is also a toggleable detail. Eight color options for the railings and detail are available."
+    },
+    "#KerbaLoc_Part_048dfa38a05a1962f91dbe165258546406319e78999ee3a9c141842b0a1df376_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchRailMini",
+      "source": "Add-on part for launch bases and stands that provides a rotatable launch rail for angled launching of rockets. This is the Mini size rail (actually a rod), sized for 0.3125m and 0.625m rockets; the rod can be moved with the deploy limit slider.  Rockets can be only surface-attached to the rail, and the rail has a built-in decoupler. Rotating the rail can be done with the B9PD switcher or optionally with Animated Attachment installed via the deploy limit slider animation.  The Animated Attachment method requires that the rail or launch base/stand be the root part in order to move the attached rocket. The rail part however can not be the root part after rotation or it will not decouple from the rocket. The rail can be rotated 100 degrees in the forward direction or 20 degrees in the reverse direction."
+    },
+    "#KerbaLoc_Part_051bb780082672cd6f180b0c607490281315694782adf0eb1b061001f6c948a0_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerBaseSquare",
+      "source": "Saturn Modular Tower Base - Square, with Hatches"
+    },
+    "#KerbaLoc_Part_05b9b639535d3c5bffcc4084210ac3be72f886a35e2c12521f3233f232f367c2_title": {
+      "field": "title",
+      "part_name": "AM_MLP_TitanIIServiceTowerMast",
+      "source": "Titan II Service Tower Mast"
+    },
+    "#KerbaLoc_Part_06eb320447b9408af5b830f8d6e5aff0f8fdec38996b3caaf04356babdde3553_title": {
+      "field": "title",
+      "part_name": "AM_MLP_MilkstoolMini3S",
+      "source": "Mini Milkstool Decoupler Size 3 Short"
+    },
+    "#KerbaLoc_Part_070255019116f93b87dc8a02095507ba24a4f04d9fdda48fda411e82d6d4111e_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralFallbackUmbilicalTower",
+      "source": "General Fallback Umbilical Tower"
+    },
+    "#KerbaLoc_Part_0759d0dacbb2d6e5e880ab4801d872a05e27d5587bbc14a839cbf25efd24c83e_description": {
+      "field": "description",
+      "part_name": "AM_MLP_TitanIIServiceTowerSingle",
+      "source": "A single-piece version of the Titan II GLV Service Tower, sized and customized for the Bluedog Design Bureaau Titan II GLV rocket. Uses separate Titan II Tower umbilicals or the General Umbilicals. Use with the Titan II Launch Stand for the full LC-19 recreation."
+    },
+    "#KerbaLoc_Part_075e3167c4db95d2239f8dc84bec5613494e06a5941e01df23c3489868297ccb_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerCrewFloor",
+      "source": "Saturn Tower Crew Section Floor"
+    },
+    "#KerbaLoc_Part_0770edb22a70c2e06f99aed8a8351ae4f89814b5d53374cf49a01413e5fff5f0_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralServiceTowerMediumTop",
+      "source": "The top plate for the Medium General Modular Service Tower. The railings and an optional antenna mast can be toggled on or off."
+    },
+    "#KerbaLoc_Part_07fa825ef4b40eb0bbe5a2c331d0d5eb098910cd61ececd5c5a560d2c15ef7f8_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GenBaseSmall",
+      "source": "Launch Base 3 - Small"
+    },
+    "#KerbaLoc_Part_0896e00b31c9f308d5e07537ebd1c79e893689147499f05405657f12a1cd9acd_title": {
+      "field": "title",
+      "part_name": "AM_MLP_HoldArmSaturnIB",
+      "source": "Saturn Launcher Hold-Down - Saturn IB"
+    },
+    "#KerbaLoc_Part_098ac443d76ccb3fae731b986807ffcf68c39f6df186d4e7f2089b7f48cb27ae_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleSLC6TowerTop",
+      "source": "The top (upper) section for the SLC6 Shuttle tower. It attaches to the top of the crew section. Has 3 height variants, though the default height matches the IRL tower. The mast base has 6 height variants, with 4x matching the IRL one. The LOX Vent Arm attaches to the node in the top front, while the mast attaches to the node on top of the square-sided mast base."
+    },
+    "#KerbaLoc_Part_09c53adb63eed85f03df843ffab650d1fb38bd991f987c02277e70e25dc8587b_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GenBaseMicro",
+      "source": "Launch Base 1 - Micro"
+    },
+    "#KerbaLoc_Part_0a1167ec9604e19df4460c64a83512cabf655f6e0c3314ce52c59016393e688d_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopAtlas2",
+      "source": "Droop-style animated drop umbilical for the Atlas I/II Tower, with 5 color options. This is an asymmetrical umbilical that is mounted near the top of the tower and connects with the upper part of the Atlas 4m fairing. It can be lengthened by adjusting the deploy limit slider, and there is also an adjustable-length extension tube. The mount has 8 color options. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_0a4ab3a80fea23fc663ec37a60997df4c01fdb6a8834d2de6916853c6e06071c_title": {
+      "field": "title",
+      "part_name": "AM_MLP_CrewElevatorXLargeSec",
+      "source": "Crew Elevator Extra Large Section"
+    },
+    "#KerbaLoc_Part_0abbf728a3bb5db48f69dec0c95884439869fce25782e30f194f558d28259054_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralHold1",
+      "source": "General animated side-arm style cosmetic hold-down for use with any launch base. Three sizes and two colors are available."
+    },
+    "#KerbaLoc_Part_0b243059cea422602fed8d2637aa4a66395f6d40bb7dc95dc9d011211a85b91e_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralCrewElevatorSmall",
+      "source": "Crew Elevator Small Base with Hatch"
+    },
+    "#KerbaLoc_Part_0c5bb919fc43ad2032423f33481fe07a2433a1da736d6baa904d15d31dd9ed01_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SpecialServiceTowerAtlasVBase",
+      "source": "Atlas V Modular Service Mast Base"
+    },
+    "#KerbaLoc_Part_0c90bb7cd6ff181573f805ba30e854c28c650a7c3a08c013b54cacfc87522b19_title": {
+      "field": "title",
+      "part_name": "AM_MLP_CrewElevatorLargeSec1",
+      "source": "Crew Elevator Large Section"
+    },
+    "#KerbaLoc_Part_0d6f679543b8d09e63fd9d57b696a0c6c72421613e3735458a06e7d13e4f5388_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleSLC6TowerIntertank",
+      "source": "SLC-6 Shuttle Tower Intertank Structure"
+    },
+    "#KerbaLoc_Part_0d7a1d6d90394d63b41b8310b094eb087e961a0cd5d5feae9d8f747e64d646a1_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleTowerArmHydrogen",
+      "source": "Shuttle Tower Arm: Hydrogen Vent"
+    },
+    "#KerbaLoc_Part_0de72519e515eeec37ee9997929f92b71f7cf26f0e31b23b3a98bb9e8c2a6511_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralServiceTowerSmallSec1",
+      "source": "General Service Tower Small Section"
+    },
+    "#KerbaLoc_Part_0de929d7c53f49c0bf168c13dedd4edb86495501ee3bc3aaf875105b31e7e5e8_description": {
+      "field": "description",
+      "part_name": "AM_MLP_AtlasSepClampArm",
+      "source": "Separate standalone version of the Atlas Side Clamp Arm, for use as a hold-down with other launch bases and plates. The arm has 2 color options, and the mount can be turned off for use with the separate Atlas Side Umbilical. The retraction animation can be be done manually or via staging."
+    },
+    "#KerbaLoc_Part_0e4235e875bd29fbacc72775bf420fba80a6027756cee9236c3c90278027e66a_description": {
+      "field": "description",
+      "part_name": "AM_MLP_FlatSlabServiceTower",
+      "source": "A flat slab service mast styled after that used for the Ariane V rocket, with multiple height options and available in 3 colors. Both the lower and upper sections can be switched from zero to 10 meters in height. Use with the General Umbilicals and Swing Arms."
+    },
+    "#KerbaLoc_Part_0e7156b612888c21da76589a80265df1667f60d9ff143babe0e94f59fdacdb5c_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerSwingArm7",
+      "source": "Saturn Tower swing arm #7 for the Saturn V. This is the S-IVB Forward arm, which includes the LM umbilical. Two sizes for 3.75m and 4.25m tanks, and two color options are available from the right-click menu."
+    },
+    "#KerbaLoc_Part_0ee15a6029580bf8f669a5359520561bf8a97ce76ae3e95ffaa193b4f7c85b4e_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleLauncherTSM",
+      "source": "Shuttle Launcher Tail Service Mast"
+    },
+    "#KerbaLoc_Part_0f4c62554afd8dc3e7dc1ada4b32bc7390c65fb215c55f6041c909b07a92f7f3_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchPlateEnergia",
+      "source": "A specialized rectangular launch plate for the new TantaresLV Energia rocket. It sits flush with the launch pad; put the dark lower section under the VAB floor to ensure proper positioning. The Plate has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_10ec684deea324cb37bfeb91d9918d29d3fc657b36f0c35306a6f93cc33dd46f_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchStandCrewElevatorGemini",
+      "source": "Crew Elevator Gemini, with Hatch"
+    },
+    "#KerbaLoc_Part_112e0f5cd459a8afa59756751e0e37a763841df5b3ff64b5533a70a0d2d69c44_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopB4",
+      "source": "Tower Umbilical Droop 2B - Small"
+    },
+    "#KerbaLoc_Part_11589e461c14aaf8a356397dea85c2cc57ee8dbc6a07ecfb53e4560292679c92_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerSwingArm2",
+      "source": "Saturn Tower swing arm #2 for the Saturn V. This is the S-IC Forward arm. Two sizes for 5.625m and 6.4m tanks, and two color options are available from the right-click menu."
+    },
+    "#KerbaLoc_Part_11848e8edc1c3b78cf9fbefc9eb4f5815fc1ab9d354a77ad32fcf5a100ef7042_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchStandCrewWalkwayMercury",
+      "source": "Crew Elevator Walkway Mercury-Atlas"
+    },
+    "#KerbaLoc_Part_12597d910f62e6361a8559649649d5455df73388d9d72729719a18e8c8c20d1d_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleSLC6TowerTop",
+      "source": "SLC-6 Shuttle Tower Top"
+    },
+    "#KerbaLoc_Part_129ff5731d42280cd22a36201491bea55027085e11c0c949fb9d9cf91a765011_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerSwingArm0",
+      "source": "Swing Arm Saturn IB S-IB"
+    },
+    "#KerbaLoc_Part_12d9e62f07cac376c45812c17e37c6e4abd1e3b1825538a5c5d25c1a81cc8e91_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralServiceTowerXLBase",
+      "source": "The core for the Titan III and IV Modular Service Tower, containing the base and a 10m tower section. Attach additional tower sections to the top of the tower. The tower base can be turned off to allow stacking of additional core sections. The front structure can be toggled on or off. Available in 8 color options."
+    },
+    "#KerbaLoc_Part_12df177b94a61d541854ffca28d0e4c9638e9b72c0000a459491a1ff5bf31b94_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopC4",
+      "source": "Tower Umbilical Droop 3B - Medium"
+    },
+    "#KerbaLoc_Part_133cefa00da994c3b1995f166741ab49002500c3e1337c1385691f6ded6d63dd_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchStandServiceTower2",
+      "source": "Mini Modular Service Tower Type 2"
+    },
+    "#KerbaLoc_Part_13fbae7d0f994e8da881de887a0f3cda26751825847d43470d25e824905b9768_description": {
+      "field": "description",
+      "part_name": "AM_MLP_MilkstoolMini3T",
+      "source": "A stand-alone mini milkstool part for use with launch plates and launch bases, to raise a rocket up off the deck of the base or plate. Has 8 color options. Use with the separate hold-downs."
+    },
+    "#KerbaLoc_Part_1490df355c52ee9e304a584e6578c3b66dcb74686580a2b0398fcf0fb0cb53a8_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleTowerArmIntertank",
+      "source": "Shuttle Tower Arm: Intertank Access"
+    },
+    "#KerbaLoc_Part_153f5910d6156b1a969010f648e3f1aa0c82410c8bb83cb6be7bf71127c6a2c9_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralModularMultiTowerSmall",
+      "source": "The core for the Small General Modular Service Tower, containing the base and a 10m tower section. Attach additional tower sections to the top of the towwr. The tower base can be turned off to allow stacking of additional core sections. Available in 8 color options."
+    },
+    "#KerbaLoc_Part_15a66d3378571eea4a2017171e99b5714bfc82c8d8ce454372d085453c3dc346_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchRailMedium",
+      "source": "Add-on part for launch bases and stands that provides a rotatable launch rail for angled launching of rockets. This is the Medium size rail, meant for larger rockets of size 0.937m and up.  Rockets are only surface-attached to the rail, and the rail has built-in a decoupler. The rail can also be switched between the default forward direction and reverse. Rotating the rail can be done with the B9PD switcher or optionally with Animated Attachment installed via the deploy limit slider animation.  The Animated Attachment method requires that the rail or launch base/stand be the root part in order to move the attached rocket. The rail part however can not be the root part after rotation or it will not decouple from the rocket. The rail can be rotated 100 degrees in the forward direction or 20 degrees in the reverse direction."
+    },
+    "#KerbaLoc_Part_1645db7a397ce8f554074d9d87cd3e8145fdc49e6da44f7960c732e093f80a3a_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleSLC6LaunchMount",
+      "source": "SLC-6 Shuttle Launch Mount"
+    },
+    "#KerbaLoc_Part_16c59ee33b6056e4e2e4a11ac1ba1cc6f98b68a081f814660e98e456384a5c3e_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerMultiSection",
+      "source": "Saturn Modular Tower Core Section"
+    },
+    "#KerbaLoc_Part_175d89f99c3d62191fe4cc167dc4cee298a00f6f1ef19a7aa9c398734ba295c0_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GenBaseMedium",
+      "source": "Medium size General Launch Base, a node-attached launch clamp platform, with mobile wheel style. Has three different shapes for 4m and 6m exhaust hole widths. The base frame has 9 color options. Optional support pads for hold-downs cane be configured in various ways. The ladders can be toggled in various configurations, and are available in 5 colors. Has manually operated Electric Charge and Fuel Generators, these must be turned on to operate, but can be switched off as well."
+    },
+    "#KerbaLoc_Part_181189eabf4a6682aa2f9590067c9381e85b4b1c6125ef4f91abc5c437bd9d2b_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SmallTowerSwingArmLarge",
+      "source": "Tower Swing Arm Basic 3 - Large"
+    },
+    "#KerbaLoc_Part_1872e6e7c581b4a23a0fa05dda217363d6c7ad9a8cf639e2c125c7c088f94f47_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralTowerDeltaII",
+      "source": "A single-part version of the Delta II-style unmanned service tower, with 5 height variants. Various structural details can be configured in different ways to create alternate versions of the tower for earlier Deltas. Default color is \"Delta Blue\", but 7 others are also available. Uses the General Umbilicals and Swing Arms."
+    },
+    "#KerbaLoc_Part_18f22aacf828c272b8eddce21e3990f8e5fa0f4fa9c006f930c332ac7d3ecc9d_description": {
+      "field": "description",
+      "part_name": "AM_MLP_CrewElevatorSmallTop",
+      "source": "The top plate for the Small General Crew Elevator tower. There are two styles of the plate, a full-size one and a U-shaped one. The railings and an antenna mast (different for each style of plate) can be toggled on or off."
+    },
+    "#KerbaLoc_Part_193912fe8fd6fe5081fceb0b47a6ef37fb9f4443355231e088d61b151fdb98bb_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchStandSmallPole",
+      "source": "Redstone Umbilical Pole"
+    },
+    "#KerbaLoc_Part_199079fac383f5e8a337abecd75f36802ee40e4eac732e3513de8b9f213c3f0c_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchStandCrewWalkwayMini",
+      "source": "A short flip-up crew access walkway for the Mini General Crew Elevator. It attaches to one of the large center nodes on the elevator tower. Has 8 color options."
+    },
+    "#KerbaLoc_Part_1b332bc5c9e37d9f238740126cabc50d04cc04503e285bb4308242445410e9c2_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerDamperArm",
+      "source": "Saturn Tower Damper Arm"
+    },
+    "#KerbaLoc_Part_1be2d1a6649610b57f2edacd4db93ede9aaed99d4499659c354af7c43fae2eb8_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchRailLarge",
+      "source": "Launch Rail 4 - Large Size"
+    },
+    "#KerbaLoc_Part_1ce84710449d9347a28b27339e81fbdd5bc6c9624864dc131db5238037d55782_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralLaunchBaseMedium",
+      "source": "DEPRECATED, will  ot be in version 3"
+    },
+    "#KerbaLoc_Part_1d08833215ad8e6ba94e0ddfcb78730f57481ac595d0f4951b8622bdb203ff31_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerMultiSection",
+      "source": "Modular multi-height core section of the Saturn launch tower. Seven heights of the section are available, each with two color options: default Saturn red and alternate new gray. Nodes for attaching the swing arms are located on the mount rail on the front side of the sections."
+    },
+    "#KerbaLoc_Part_1d125450c358539042423d3405ae539c70f714a40b6e41800407a163d4f54b1e_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SpecialServiceTowerAtlasVSec1",
+      "source": "A 2m high core section for the modular version of the Atlas V angled-style service mast. Attach the mast core sections to the top of the base. Eight color options are available. Use with the General Umbilicals and Swing Arms and the Small Umbilical."
+    },
+    "#KerbaLoc_Part_1deb77739310d3378864d5f32f1e4ca4728270edd582d41c912b66c6fa962d50_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SoyuzLaunchBase",
+      "source": "Soyuz Launch Base"
+    },
+    "#KerbaLoc_Part_1e8a5b98600d09e5bf220cac1f593f7e8c93b03dc9c56c69354d5474f4e955f5_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerSwingArm3",
+      "source": "Saturn Tower swing arm #4 for the Saturn V. This is the S-II Aft arm. Two sizes for 5.625m and 6.4m tanks, and two color options are available from the right-click menu."
+    },
+    "#KerbaLoc_Part_1fb092e31d779a4962aae6307a4b1a3c626c964b237dab47865cec98d93a99c0_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SpecialServiceTowerAtlasVTop",
+      "source": "The large angled top section for the modular version of the Atlas V angled-style service mast. Attach to the highest core section. Eight color options are available. Use with the General Umbilicals and Swing Arms and the Small Umbilical."
+    },
+    "#KerbaLoc_Part_201edb824975ab5b586374c0be1b4bc9308de8ea4ef25b0e52da2dabb4c05ebe_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchStandCrewWalkwayMercury",
+      "source": "The flip-up crew access walkway for the Mercury-Atlas Crew Elevator. It also has optional mounts for use with the Mini and Small General Crew Elevators. It attaches to one of the front center nodes on the elevator tower. Has 8 color options and three configurations of the capsule hatch interface plate."
+    },
+    "#KerbaLoc_Part_206870f0e46363df9b900f2b8a02de76928a4794cc48eb73fc8a3eff7325cca8_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleLauncherFSSBase",
+      "source": "The base section for the Shuttle Launcher's Fixed Service Structure (FSS) tower. It ataches to a large node off to the side of the shuttle launcher base. Two different height variants allow it to be used with the stock Tier 2 launch pad or the LC-39 pad from KSC Extended. Base has two independent elevators with multiple height options; each elevator can alos be turned off. Elevators have to be brought down first, then can be raised. Adjust the maximum stopping height with the deploy limit slider. There are also optional side panels, with each side separately toggleable. Hatches on the elevator cars allow an alternate method of travel."
+    },
+    "#KerbaLoc_Part_215f0fd3b79e15497d1d908f115d1426081af4cbba0043242c3f5a10ec1ca8f4_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GenBaseSmall",
+      "source": "Small size General Launch Base, a node-attached launch clamp platform, with mobile wheel style. Has two special exhaust hole variants for the BDB Atlas V and KNES Ariane 5, plus other shapes in 2m, 3m and 4m widths. The base frame has 9 color options, and the side panels have 2 color options. Optional support pads for hold-downs cane be configured in various ways. The ladders can be toggled in various configurations, and are available in 5 colors. Has manually operated Electric Charge and Fuel Generators, these must be turned on to operate, but can be switched off as well."
+    },
+    "#KerbaLoc_Part_216b7c30880ca5de6b47a6316722b0b6baf4b28480bc34f40e2f863a17405557_title": {
+      "field": "title",
+      "part_name": "AM_MLP_TitanIIServiceTowerUmbilicalGem2",
+      "source": "Titan II Umbilical Gemini - Droop Style"
+    },
+    "#KerbaLoc_Part_22d165da4bfe38ebda852f2145e9fc72d525ee1a9a4b75879dd065828880353f_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LargeLaunchStand",
+      "source": "A large launch stand styled after the concrete \"stool\" used at the original LC-34/37 for the Saturn I and IB rockets. Has switchable hold-down arm configurations in 4.25m, 3.75m, 3.125m, 2.5m and 1.875m. Integrated hold-down arms have switchable configurations, and can be turned off. Optional base block for the tower is available in four different positions."
+    },
+    "#KerbaLoc_Part_2464182de885215a456b39ddfb4b31aac91a6afce7a2cf814119342010517958_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralStrongbackTowerMicro",
+      "source": "A very slim and tapered fallback-type service tower.  It has two methods of fallback retraction:  A simple one-step type which fully retracts the tower, activated by staging only, and a two-step manual method in which the tower can be first partially retracted by a small amount before launch, followed by a seprate fallback retract for liftoff. The tower has only one 15m height option and two color options. The upper clamp has three size options, or can be turned off, and can be adjusted up-and-down with a deploy limit slider. The fixed umbilicals can be adjusted vertically separately from the clamp, and can be adjusted in length with their deploy limit slider, or be turned off."
+    },
+    "#KerbaLoc_Part_24da9bf9b72b39280a7ac51648e94079fa7a2a0e17d83ea067c5b539a1f79d89_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleSLC6LaunchMount",
+      "source": "Small size launch base for the Space Shuttle, made for smaller flat launch pads, and inspired by the launch mount for the shuttle at Vandenberg's SLC-6 pad. The base attaches to the shuttle's External Tank via the large node in the center, and requires a free attach node below the center of the shuttle's External Tank in order to be attached.  Service towers are attached to the nodes around the outside of the mount. SRB hold-downs are integrated into the base and are adjusted with the deploy limit sliders. The shuttle tail service masts attach on the sides of the square main engine exhaust hole, either with the two nodes or by surface attach. The whole base can be rotated via the switcher to keep the support legs in the right place."
+    },
+    "#KerbaLoc_Part_24fb5c01902e64388382aa58ccb35ed722f87d4e36a92f5bf82c1b14e1d56399_title": {
+      "field": "title",
+      "part_name": "AM_MLP_TestStandTower",
+      "source": "Static Test Stand - Tower Type"
+    },
+    "#KerbaLoc_Part_259de97c37baaff9a7823287cc2d8290d52d9ca61eadf401b75c4594287c90bb_description": {
+      "field": "description",
+      "part_name": "AM_MLP_VanguardLaunchStand",
+      "source": "A specialty square node-attached launch clamp designed for the Vanguard and Scout rockets from Bluedog Design Bureau. The hold-down structure in the center has configurations for the BDB Vanguard shrouded engine (2 types), bare engine/0.9375m tank and 1.25m tank; the structure can also be turned off so other hold-downs can be used instead. Optional nodes for the separate Redstone Umbilical Pole can be turned on. The stand has two manual generators that output electric charge and fuel resources. Use with the Vanguard Service Tower for the full LC-18A recreation."
+    },
+    "#KerbaLoc_Part_25c2e857ebb6d5221c5f4fe1ce9e40762d818de6f88b15257e05d194d3c70588_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchStandSmallUmbilical",
+      "source": "Small-size animated drop umbilical for small service towers and crew elevators, with 4 color options for the pipe. The the mount can be switched between the standard short type and a long beam type for more clearance, and both have 8 color options. The pipe can be adjusted in length by using the deploy limit slider. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_2600df880b8d6fdb6080a54c8c0c7a28bd091e858348837586ce0abfcfa21740_description": {
+      "field": "description",
+      "part_name": "AM_MLP_AtlasUmbilicalArmAgena",
+      "source": "Animated vertical retracting umbilical arm for the Atlas-Agena. Designed to mount on the Atlas-Agena Service Tower, but can be used with other towers as well. The arm's umbilical section has two height variants. It has four integrated animated drop umbilicals (with one being a pair), each with separate color options, and each can be turned off as well. Each umbilical is adjusted vertically and horizontally the associated deploy limit sliders. The arm also has 8 color options. The arm can be retracted either by manual toggling the animation or by staging. Use with the Atlas Launch Stand for best effect."
+    },
+    "#KerbaLoc_Part_2700a45c0c59927bc7ea6e388cdfd6aca54ba524b3e2fd4d8f898973b91b217a_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralStrongbackTowerFull",
+      "source": "A large-size fallback-type service tower inspired by the transporter-erector used for the Falcon 9. It has two methods of fallback retraction:  A simple one-step type which fully retracts the tower, activated by staging only, and a two-step manual method in which the tower can be first partially retracted by a small amount before launch, followed by a seprate fallback retract for liftoff. The tower has 3 height and 2 color options. The upper clamp has two size options, or can be turned off, and can be adjusted vertically with its deploy limit slider. The fixed umbilicals are moved vertically with the upper clamp, and their length can be adjusted with their deploy limit slider, or turned off."
+    },
+    "#KerbaLoc_Part_27fa458d6a1d3ea23159e2a312f858178fd8ad7212d0491f357219863e70f662_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleSLC6TowerCrewArm",
+      "source": "Crew access arm for the SLC-6 Shuttle tower, allowing for crew boarding of the orbiter. It is attached to a node on the front of SLC-6 tower crew section, with the walkway lining up with the orbiter's hatch. The arm retracts backwards into the tower, it does not swing."
+    },
+    "#KerbaLoc_Part_28bbab54ab453674d475014774ecd4fcb35f43acc705205f13ab80810e441bc4_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchPlateSqr2",
+      "source": "Launch Plate Size 2 Square"
+    },
+    "#KerbaLoc_Part_28e112bccc88eb704d48d21a0bc90cf6225a723bdcb9694db98564c7abf55f16_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnMobileLauncherBaseFree",
+      "source": "This is the free-standing base for the Saturn Mobile Launcher. The base attaches to a free node in the center of a rocket's lower or core stage using the size 5 node at the top of the exhaust hole opening. The tower base section attaches to the size 5 node on the other end of the launcher base.  Includes a built-in decoupler and an elevator for crew access from the ground to the top deck. For best results, put the front legs so that they are inside the white part of the big circle on the VAB floor. No launch clamps are necessary. Includes a manually-activated generator for electric charge. The base's exhaust hole can be configured for three sizes of rockets: Saturn V (6.4/5.625m), SLS (5m) and the Saturn IB (4.25/3.75m), with various square and rectangular shapes for either single-core or tri-core rockets.  A variety of switchable hold-down arm support configurations are available, along with optional center-mount hold-down and Saturn V tail service mast attach nodes."
+    },
+    "#KerbaLoc_Part_29293e173dec26e411c5fffb016848f7039fb2b13eb9bcb7b193f3ead4535bb2_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerSwingArm7",
+      "source": "Swing Arm Saturn V #7 S-IVB Forward"
+    },
+    "#KerbaLoc_Part_297a13b0868b253f6589899e11688fb7dc5a5c176750908af2750a9e66b14037_description": {
+      "field": "description",
+      "part_name": "AM_MLP_MilkstoolLaunchStand2",
+      "source": "A tall node-attached launch clamp for raising small rockets up from the ground. Has two height variants and 8 color options. The hold-down bolts at the top can be configured for 0.9375, 1.25m or 1.5m diameter rockets, with vertical or horizontal styles; the bolts can also be turned off. The stand has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_2b65594626bcb62805027cf625437647d8889c9171150b453fc9a7ec57c76276_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleTowerArmIntertank",
+      "source": "The intertank access arm for the Shuttle Launcher's FSS Tower. It was used to allow pad technicians access to the External Tank's intertank and to attach the hydrogen vent arm. The arm attaches to the intertank access structure, on the node at the front and to the side, pointing towards the external tank."
+    },
+    "#KerbaLoc_Part_2b697ae2bd58a999cc6cda9ae9dd270d90dfa2906d0934decd75691cbfa558f8_description": {
+      "field": "description",
+      "part_name": "AM_MLP_Delta4ModTowerCore",
+      "source": "Stackable multi-height core section for the modular Delta IV service tower. It has six height options, and additional sections can be stacked by turning off the base frame. Optional side panels in three styles can be selected. The base frame has no colliders on it, so it can be pushed under the VAB floor to help align the tower with the Delta IV rocket."
+    },
+    "#KerbaLoc_Part_2bdb45e37126a14fb4f978b7e47656773bc953ee45d9b42310c4e619582b39d4_title": {
+      "field": "title",
+      "part_name": "AM_MLP_AtlasUmbilicalArmAgena",
+      "source": "Atlas-Agena Umbilical Arm"
+    },
+    "#KerbaLoc_Part_2c730bb5dcab7375e72438581d07cfde3f1932b48053dd765a19014fc8e79d39_title": {
+      "field": "title",
+      "part_name": "AM_MLP_VanguardLaunchStand",
+      "source": "Vanguard Launch Stand / 0.9375m"
+    },
+    "#KerbaLoc_Part_2cb6d2206d59ee2f66fce3601e0a7de2c67e4b94fc7321de7d436f611731831b_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralCrewArmSmallMount",
+      "source": "Crew Access Arm Large - Small Mount"
+    },
+    "#KerbaLoc_Part_2d3465bbec3a4695026d8f00429650364e69a99ca91b4553b5ad53cb6e68cccd_description": {
+      "field": "description",
+      "part_name": "AM_MLP_MilkstoolMini1T",
+      "source": "A stand-alone mini milkstool part for use with launch plates and launch bases, to raise a rocket up off the deck of the base or plate. Has 8 color options. Use with the separate hold-downs."
+    },
+    "#KerbaLoc_Part_2d77ae2857cebd51ad69c5358ae7cd646399b83378ee34b8b135af5c23332a8f_description": {
+      "field": "description",
+      "part_name": "AM_MLP_TestStandSmall",
+      "source": "General cradle-type test stand for doing horizontal static fire testing of smaller rocket stages. The stand has two size and eight color options. The cradle can be configured with tank rings of various sizes or with a beam of fixed clamp supports. The side support clamp positions can be adjusted horizontally and vertically with their respective deploy limit sliders, or turned off."
+    },
+    "#KerbaLoc_Part_2de9dab261f5ccf3deccbaf3de693698d5c65716ee748255eb20c8ca934560e8_title": {
+      "field": "title",
+      "part_name": "AM_MLP_N1ModularTower",
+      "source": "N1 Basic Modular Tower"
+    },
+    "#KerbaLoc_Part_2e59e4458688844a8ab67034918b863e5468cc1cc267a4c9c30e74b483d88846_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ThorServiceTowerFallback",
+      "source": "Thor/Delta Service Tower - Fallback Type"
+    },
+    "#KerbaLoc_Part_2e7a43d3be91d045de2128b38018a68fcfe546f5efac2342810d2019153540fa_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralFallbackUmbilicalTower",
+      "source": "Animated general-use truss-type fallback tower with multiple height variants and three integrated animated drop umbilicals. Each umbilical has three size variants and 5 color options, and can be separately moved down up to 15 meters and adjusted horizontally with the deploy limit sliders, and can be turned off as well. The tower also has 8 color options. The tower can be retracted either by manual toggling the animation or by staging."
+    },
+    "#KerbaLoc_Part_302d6bc886e7ddfadf8dec845b1a794cb3910c1fdc86faec7a0d5abaee253a15_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralServiceTowerSmallTop",
+      "source": "General Service Tower Small Top"
+    },
+    "#KerbaLoc_Part_307a83ea30aea423cfcdf58d6c8418943d120b460b40ddf425fc4bdc4e3273af_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleTowerCrewSection",
+      "source": "Shuttle Modular FSS Tower Crew Section"
+    },
+    "#KerbaLoc_Part_31c39f59fbdc0c9c54185fdc87f429698396d0dfc15cb4c39c3a396758851d9d_title": {
+      "field": "title",
+      "part_name": "AM_MLP_Delta4TowerArm1",
+      "source": "Delta IV Swing Arm 1 - Core Tanks"
+    },
+    "#KerbaLoc_Part_3230b0edaddbef83a37816de7f850d716ea6737723f62d5aaa94cb9a16e0effc_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SpecialServiceTowerAtlasVSec2",
+      "source": "A multi-height core section for the modular version of the Atlas V angled-style service mast. Attach the mast core sections to the top of the base. Four height variants and eight color options are available. Use with the General Umbilicals and Swing Arms and the Small Umbilical."
+    },
+    "#KerbaLoc_Part_326d4d14cb9bfcb3de52ea80258edb985db97e86506124bafa0ee6de9f282759_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleSLC6TowerIntertank",
+      "source": "The Intertank Structure for the SLC-6 shuttle tower. It attaches to one of the nodes on the side of the tower opposite the crew arm. The main structure can be adjusted sideways with the deploy limit slider. The one thing that was mounted on this structure was the Hydrogen Vent Arm, which attaches to the node at the end of the main structure."
+    },
+    "#KerbaLoc_Part_3375a02b5610d99a50dd117d0578b13c6fda40bdb3d4435aee09d3947dfea0d6_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchStandCrewElevatorMercury",
+      "source": "Crew Elevator Mercury-Redstone, with Hatch"
+    },
+    "#KerbaLoc_Part_33b734c10442b05f67123c3ed49e35f90bc45814aa79bb95c26bbe7a95a54df7_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchStandCrewElevatorMercury",
+      "source": "A crew access elevator for small manned spacecraft, inspired by the rollback gantry used for Mercury-Redstone and designed for the Tier 1 launch pad and the Redstone Launch Stand, but can be used with some other launch bases and stands.  The elevator tower is an animated rollback type, with 8 colors available. The stopping height of the elevator car is adjusted with a deploy limit slider. Hatch on the elevator car allows an alternate method of travel."
+    },
+    "#KerbaLoc_Part_33daeff0a53690a1b6fee984ff90dac169148efd1a1798ff22e4fa7029928ac7_description": {
+      "field": "description",
+      "part_name": "AM_MLP_MilkstoolLaunchStand1",
+      "source": "A tall node-attached launch clamp for raising tiny rockets up from the ground. Has two height variants and 8 color options. The hold-down bolts at the top can be configured for 0.3125m or 0.625m diameter rockets, with vertical or horizontal styles; the bolts can also be turned off. The stand has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_33dfcb321301a582198e52584256c35a8e08986661e346568b882a119509561e_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnLaunchStandPedestal",
+      "source": "The optional tower pedestal for the Saturn Launch Stand, upon which the service tower was mounted. It attaches to one of the nodes around the Saturn Launch Stand. It is not a launch clamp, so it only has a fixed height. There is a working ladder on the front side."
+    },
+    "#KerbaLoc_Part_340f22e8e4a98b9569499a2a56df60270b2547e7b9452a95da1a793bd4741113_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerSwingArm6",
+      "source": "Swing Arm Saturn V #6 S-IVB Aft"
+    },
+    "#KerbaLoc_Part_3448cfb3981827a23ae272f621c90f83d8b9ca36c95cf5b3158dfd349eda6261_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GenBaseXLarge",
+      "source": "Launch Base 6 - Extra Large"
+    },
+    "#KerbaLoc_Part_34d11389e90c96f7aef274ea74df1c0d724cc31989b1fb2a2b9d8a23d7ebebbe_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchPlateRnd3",
+      "source": "A very low profile minimalist round launch clamp base, the launch plate sits flush with the launch pad; put the dark lower section under the VAB floor to ensure proper positioning. The Plate has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_34e078ad92990d7b63c3beb3e2a902dbe0c455b6a572967463452d420c1d71f0_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchStandCrewWalkwayMini",
+      "source": "Crew Elevator Walkway Mini"
+    },
+    "#KerbaLoc_Part_34fc3de7322a18160e20b8f233e327e2e5de710ce399d52f1c1846ab028bac6c_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralHold1",
+      "source": "General Hold-Down Type 1: Side-Arm"
+    },
+    "#KerbaLoc_Part_35122e560c5cd0a9a59ade529ed1130b4a1bca339d65136d0a0402dc7d78837b_description": {
+      "field": "description",
+      "part_name": "AM_MLP_CrewElevatorLargeTop",
+      "source": "The top plate for the Large General Crew Elevator tower. The railings and an antenna mast can be toggled on or off."
+    },
+    "#KerbaLoc_Part_354e6065821884044e4f04fab44cf291f293799f8fbd16b3834c679ee1295d7e_description": {
+      "field": "description",
+      "part_name": "AM_MLP_CrewElevatorLargeSec1",
+      "source": "A multi-height section for the Large General Crew Elevator tower, switchable between regular tower core and crew-access types. The section has 8 color options and two toggleable styles of truss: General and Saturn types. Optional side panels in multiple configurations are also available. The side pipes can also be turned off in different ways for use with the Extra Large General Crew Elevator."
+    },
+    "#KerbaLoc_Part_36257885ac13fba6f8d90b2cef782ee09f6453a8a687016f9d1a10f76f1eb889_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralModularMultiTowerMast",
+      "source": "Modular Multi Tower Top Mast"
+    },
+    "#KerbaLoc_Part_366927d74c6ea0e7cb6a9a41503c7cceb29e48deb6033ce3b9d6926b410f9b61_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleTowerArmLOX",
+      "source": "Shuttle Tower Arm: LOX Vent"
+    },
+    "#KerbaLoc_Part_372576557435820f5f778ac0fafd830d4dadea0f730a97e3c5fa00f9d790ceb2_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchPlateFalcon9",
+      "source": "A specialized rectangular launch plate designed for Falcon 9 and Falcon Heavy-style rockets. Insert sections can be turned off for Falcon Heavy/tri-core rockets. The plate can accomodate the Large General Fallback Tower, attached to the node on the wider side of the plate. Use the Medium General Drop-Arm Hold-Downs for Falcon 9-sized (2.5m) rockets. There is also a special tower attach node for the Shuttle FSS Tower with Rodan Crew Arm. The plate also has rotattion options, to enable proper rotation of a non-square launch clamps. The plate has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_373c373f37118ecee61c93061044a3152e9799f4988c287fbaee9850fe2ae12d_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SoyuzLaunchBaseClampArm",
+      "source": "Animated retracting clamp arm for the Soyuz Launch Base or other launch base/plate, styled after the actual Soyuz support arms . It surface attaches to the clamp arm pads or the deck of the base, not the auxiliary nodes. There are three color options available. The arm end pad can be adjusted in size with the deploy limit slider. Retraction of the arm can be done manually or by staging."
+    },
+    "#KerbaLoc_Part_3766c1f12d4f192f1aa46eeac5daa0287b797f0ae6bfb2aac128e596c5720aa4_description": {
+      "field": "description",
+      "part_name": "AM_MLP_TestStandEngine",
+      "source": "General test stand for doing static fire testing of smaller liquid fuel engines. The stand has four sizes of mount plates for attaching engines to and eight color options. Has fuel generators and on-board fuel capacity to fuel engines during testing."
+    },
+    "#KerbaLoc_Part_38bf59d2861b62d805be5283875639f1e1a2ece067903339e5a1c09a5741090a_description": {
+      "field": "description",
+      "part_name": "AM_MLP_Delta4TowerArm3",
+      "source": "Specialized animated swing arm for the Delta IV rocket. This is the upper arm, which provides umbilicals for the fairing. The arm's length and vertical angle can be adjusted with the deploy limit sliders. The length of the umbilical can also be adjusted.  The arm has 8 color options, and the two sets of arm pipes can be separately switched among 5 colors. Arm retraction is in only one direction."
+    },
+    "#KerbaLoc_Part_38d4713728df9170b9e2d4aba5747e12391304dcbff2534cb75ec57774453c5e_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SmallTowerSwingArm",
+      "source": "Small-size simple beam-type animated swing arm for small service towers and crew elevators, with 4 color options for the pipe. The the mount can be switched between the standard short type and a long beam type for more clearance, and arm beam and mount have 8 color options. The arm can be adjusted in length by using the deploy limit slider. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_392ba94b599c9176927adabe7bb42b6bda63cb180f3e1ea5c837722868408e94_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralModularMultiTowerMedium",
+      "source": "The core for the Medium Modular Multi Service Tower, containing the base and a 10m tower section. Attach additional tower sections to the top of the towwr. The tower base can be turned off to allow stacking of additional core sections. Available in 8 color options."
+    },
+    "#KerbaLoc_Part_39cba39aa9bf888bc54829f28da71be76fbc2eedc66dd9ce80c74c637d4ea7bf_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleTowerCrewSection",
+      "source": "Modular crew access section of the Shuttle Launcher's FSS tower, used to allow boarding of spacecraft via a crew access arm and the separate crew access floor. Section has two height options for greater room to align the arm and floor, and two color otions: default gray and alternate black and white. A separate crew access floor is attached to the node inside the section, which then can be moved up and down to align the floor with the elevator exit and the crew arm. There are also optional side panels, with each side separately toggleable."
+    },
+    "#KerbaLoc_Part_39deabc31ba7e57cc446c5d18eda06ffc8b52a0896bc854bbb716dcfed282f37_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralLaunchBase",
+      "source": "Old Launch Base 3 *** DEPRECATED ***"
+    },
+    "#KerbaLoc_Part_3ab8595432210c827736f8cd6b1a0da262a357e5fc97fda8179b7d0c7785927f_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopD4",
+      "source": "Droop-style animated drop umbilical with 5 color options. The umbilical can be lengthened by adjusting the deploy limit slider, and there is also an adjustable-length extension tube. The mount has 8 color options. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_3ace25002ccc851e42f32e8876f2e8efd3883299f0d33faf09846dfc8bcbc13f_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SmallTowerSwingArmLarge",
+      "source": "Large-size simple beam-type animated swing arm for small service towers and crew elevators, with 4 color options for the pipe. The the mount can be switched between the standard short type and a long beam type for more clearance, and arm beam and mount have 8 color options. The arm can be adjusted in length by using the deploy limit slider. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_3ec25e40020e49e737bbed8c7b3da6706b5606352c45f47542140ec6f86415ed_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralTowerSwingArm",
+      "source": "Small-size animated general swing arm for the general and specialty towers, available in 8 colors. The arm swing can be done in the default or alternate direction by using the appropriate toggle; arm swing done by staging is only in the default direction. The umbilical connectors can be switched between conventional end type and Delta IV side type; side type can be on either side of the arm depending on arm swing direction. The end connecters have 5 style options, and the side connectors can be tall or short, with the center and outer sets separately toggleable. Each of the arm pipes can be switched among 4 colors. The arm can be adjusted in length by using the deploy limit slider. The spacing of the outer umbilical rails for the side style can be decreased using its deploy limit slider."
+    },
+    "#KerbaLoc_Part_3ef1d7d2e028d40f43777dad951fa3b0d41c3557f70c00b98c93613fbdf47adb_title": {
+      "field": "title",
+      "part_name": "AM_MLP_TitanIIServiceTowerUmbilical2",
+      "source": "Titan II Umbilical - Droop Style"
+    },
+    "#KerbaLoc_Part_3fbc2df049feaf04c0d94f4adf5f940d9f5fdfa0c7bd3f1689858687327df68b_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralTowerSwingArmLarge",
+      "source": "Tower Swing Arm Full 3 - Large"
+    },
+    "#KerbaLoc_Part_3fdbe513c9ccfe5649b299d26aa33ea5e74093b927d9b03aaabe408b4460b391_title": {
+      "field": "title",
+      "part_name": "AM_MLP_Atlas2UmbilicalArm3",
+      "source": "Atlas-Centaur I/II Wind Damper Arm 3"
+    },
+    "#KerbaLoc_Part_411a676e8e332c58c682f05f014b52d98c05cd67c2e520c18afad317ac8ae44a_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralModularMultiTowerLarge",
+      "source": "The core for the Large Modular Multi Service Tower, containing the base and a 10m tower section. Attach additional tower sections to the top of the towwr. The tower base can be turned off to allow stacking of additional core sections. Available in 8 color options."
+    },
+    "#KerbaLoc_Part_4121e3b6d7cee1db4c6b84cc86f5507ba9cac2d3f05380ac419782b255742d68_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralCrewElevatorSmall",
+      "source": "The base section for the Small General Crew Elevator tower with a 50m high elevator car. The separate elevator tower sections are attached to to the top. The base section has 8 color options, and the front wall can be either partially turned off (leaving the horizontal beam), or fully removed, allowing a short elevator to be made for ground access to the deck of a launch base. The elevator car's stopping height can be moved downward with the deploy limit slider. The elevator car can also be turned off. Hatch on the elevator car allows an alternate method of travel."
+    },
+    "#KerbaLoc_Part_41a1d96b40a5720dbdce6bcd3d56b05e372db19c68c15aeeb6a7690741abb1a6_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopA",
+      "source": "Tower Umbilical Droop 1A - Mini"
+    },
+    "#KerbaLoc_Part_41a8786ff46b9a56c3a74bef0dae5a3b152434c8adf145aff5e80974bc82bf1a_title": {
+      "field": "title",
+      "part_name": "AM_MLP_HoldArmSaturnV",
+      "source": "Saturn Launcher Hold-Down - Saturn V"
+    },
+    "#KerbaLoc_Part_4254b63570da71285592a0ae4961825011e5180922b5b7b41307f79b9b00b9be_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleLauncherSRBHold",
+      "source": "Shuttle Launcher SRB Hold-Down"
+    },
+    "#KerbaLoc_Part_42ee52c51fd9fca00ab350adb920ad363db1608257393d0674b04c913aab4747_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchStandServiceTower4",
+      "source": "A mini-size modular truss-type service tower with two style variants. The tower section has 6 height options, and the base pad can be turned off, allowing multiple sections to be stacked for a taller tower. The front details can be toggled off in different ways to have a space for the Atlas-Agena Umbilical Arm to retract into. The tower section has 8 color options as well. Uses the separate Small Drop Umbilicals which are node-attached to the front of the tower."
+    },
+    "#KerbaLoc_Part_43d3fd3a3f28860cd2b27d52b48e3e8e0f4e1cbc875beb89f40f9f3ba6fcfc68_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerBaseSquare",
+      "source": "Square base section of the modular Saturn launch tower, with two color options: classic red and new gray. The base has two independent crew elevators, each with four switchable maximum height options; elevators can also be turned off. Adjust the deploy limit of the elevators to make them stop at a lower height than the maximum.  Elevators start at the highest point and have to be brought down first. Hatches on the elevator cars allow an alternate method of travel."
+    },
+    "#KerbaLoc_Part_44af0fbc8671fc7df21467cffab9228b442140bc1a940c44d1d9af6ccf8fcf32_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GenBaseLarge",
+      "source": "Large size General Launch Base, a node-attached launch clamp platform. Has different shapes for 6m and 8m exhaust hole widths. The base frame has 9 color options, and the sides have 3 color options. Optional support pads for hold-downs cane be configured in various ways. The ladder can be toggled in 2 height variants, and the ladder and railings are available in 5 colors. Has manually operated Electric Charge and Fuel Generators, these must be turned on to operate, but can be switched off as well."
+    },
+    "#KerbaLoc_Part_466a8dd9f99eabfcdb54811382d72a153f93c37055363ad34b9b1047a1991273_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchPlateEnergia",
+      "source": "Launch Plate Energia"
+    },
+    "#KerbaLoc_Part_46cce610fced4b7a85ff822d11f2f9cbdd23dae7eb78dbec7b5d327444a3fccb_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralStrongbackTowerMicro",
+      "source": "Generaral Strongback Tower 4 - Micro"
+    },
+    "#KerbaLoc_Part_476b13c661d949a30a68cb556633106b4a55e4a1d8c6ef627a17df26661d2c2e_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerSwingArm4",
+      "source": "Swing Arm Saturn V #4 S-II Intermediate"
+    },
+    "#KerbaLoc_Part_4775a7b4ee80d92669971096c754171743c80949b4784f3bdfa3b189413b4683_description": {
+      "field": "description",
+      "part_name": "AM_MLP_AtlasUmbilicalArmCentaur",
+      "source": "Animated twin vertical retracting umbilical arms for the Centaur upper stage used on the Atlas SLV-3 Centaur D rocket. The arms bracket the Centaur stage, with the bottom arm straddling the interdstage-tank division, and the upper arm stradding the tank-fairing junction. Designed to mount on the Atlas-Centaur Service Tower, but can be used with other towers as well. The whole arm frame assembly can be adjusted upward by using the offset gizmo for fine positioning. The upper tall arm (Arm 1) can be adjusted in both horizontal and vertical position using the deploy limit sliders. The lower flat arm can be adjusted horizontally with its slider. The arms and frame also have 8 color options. The arms can be retracted either by manual toggling the animation or by staging. Use with the Atlas Launch Stand for best effect."
+    },
+    "#KerbaLoc_Part_47e260bff758ba3396b5fe741851084e9446116bfcaedb123b7d7d6685d087cd_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchStandServiceTower3",
+      "source": "An alternate mini-size modular truss-type service tower for the launch stands and smaller rockets, with 3 height options. Additional tower sections can be stacked to create taller towers, with the base pad turned off.  There are also optional platforms available in multiple configurations. The tower section has 8 color options as well. Uses the separate Small Drop Umbilicals which are node-attached to the front of the tower."
+    },
+    "#KerbaLoc_Part_493b93e580fe451619c5be73b187051d3ff540adf4286262e7baa2369bd6873a_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchPlateSqr3",
+      "source": "Launch Plate Size 3 Square"
+    },
+    "#KerbaLoc_Part_49ef203eeeca5845987dde2d52f0cfaeacd94b749d1d52d771df1fe944b6f9fa_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralServiceTowerSmallSec1",
+      "source": "A multi-height additional section for the Small General Modular Service Tower, available in 8 colors. Optional side panels in multiple configurations are also available. Use with the General Umbilicals and Swing Arms."
+    },
+    "#KerbaLoc_Part_4a440dc0554f52e723f1c5f352ac77084686629da2571ab9ad0a68ad469a65cd_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SmallLaunchStandRect",
+      "source": "A general rectangular node-attached launch clamp, intended for early career, that can accomodate rockets of 2.5m, 1.875m, 1.5m, 1.25m, 0.9375m and 0.625m diameters with two small side boosters. Center and optional outer hold-down support plates can be adjusted in length with their deploy limit sliders. There are different combinations of integrated hold-down bolts and clamp arms, each of which can be adjusted inwards with their deploy limit slider to align with the bottom of a tank or engine mount. The bolts can also be switched between short, tall and extended heights. The extended height bolts have an additional height adjust slider. The stand also has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_4ab47b5f329b055ab74f032bdb5beeebe977ba7582588166933e34deb4e09ff9_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralTowerSwingArmLarge",
+      "source": "Large-size animated general swing arm for the general and specialty towers, available in 8 colors. The arm swing can be done in the default or alternate direction by using the appropriate toggle; arm swing done by staging is only in the default direction. The umbilical connectors can be switched between conventional end type and Delta IV side type; side type can be on either side of the arm depending on arm swing direction. The end connecters have 5 style options, and the side connectors can be tall or short, with the center and outer sets separately toggleable. Each of the arm pipes can be switched among 4 colors. The arm can be adjusted in length by using the deploy limit slider. The spacing of the outer umbilical rails for the side style can be decreased using its deploy limit slider."
+    },
+    "#KerbaLoc_Part_4b83c02c5b9ebe2f1c058d6c820ce108b3196111f45c5d3eca5e2fc60818f3e0_title": {
+      "field": "title",
+      "part_name": "AM_MLP_MilkstoolMini3T",
+      "source": "Mini Milkstool Decoupler Size 3 Tall"
+    },
+    "#KerbaLoc_Part_4be609078f9ac5494d26313dbfd73a7a5462c6efc16e543528f803d46572c1a8_title": {
+      "field": "title",
+      "part_name": "AM_MLP_Delta4TowerArm2",
+      "source": "Delta IV Swing Arm 2 - DCSS"
+    },
+    "#KerbaLoc_Part_4c0607c18da4a7f1d5627fc92eaeb724269b3c88378d165b5dedc2f42ab5e6bd_description": {
+      "field": "description",
+      "part_name": "AM_MLP_CentaurServiceTower2",
+      "source": "A specialized single-piece service tower for the Atlas I and II rocket. The tower section has 4 height options and 9 color options as well. Uses the separate Atlas-Centaur I/II Umbilical Arms, which attach to the two nodes on the sides of the tower. The Atlas I/II Wind Damper Arm attaches to the lower center node. The uppermost node on the Mast 3 pipe is for a drop umbilical, there is a specialized Atlas I/II umbilical available but the general umbilicals will work also. There are also optional general arm attach nodes."
+    },
+    "#KerbaLoc_Part_4c18bb898511768038f728c54cd29e55f05b8918dfa7880ab0edf14d6c496a27_title": {
+      "field": "title",
+      "part_name": "AM_MLP_TestStandEngine",
+      "source": "Static Test Stand - Engine Type"
+    },
+    "#KerbaLoc_Part_4c27a0ece43a6eaec402087b4a66ef180b0f7348c3fdb058bfcb7153cc8fc70a_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralServiceTowerXLTop",
+      "source": "Titan III Modular Service Tower Top"
+    },
+    "#KerbaLoc_Part_4d3179d307cf29e7404d583395a7b2d798801febed4580a114d09c049b5e7b1a_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnHammerheadCrane",
+      "source": "Saturn Tower Hammerhead Crane"
+    },
+    "#KerbaLoc_Part_4d650390bb656e2a90a0e7c70c6bb65f6f23ad3c0be3d443e1717f85fe41d8ce_description": {
+      "field": "description",
+      "part_name": "AM_MLP_AtlasSepSideUmb",
+      "source": "Separate standalone version of the Atlas Side Umbilical, for use with other launch bases and plates. The umbilical has 2 color options. The retraction animation can be be done manually or via staging."
+    },
+    "#KerbaLoc_Part_4d9518754d9494c70a59a6f9a2ff6aa36851f7009c08b8bebb5406f1995fa852_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SpecialServiceTowerDeltaIIBase",
+      "source": "The base section for the modular version of the Delta II-style service tower. Attach the tower core sections to the top of the base. Eight color options are available."
+    },
+    "#KerbaLoc_Part_4ddfabdf4da37227564b0b9b7a49e032f4bfa05dfa7c2e23aeea9f6433e10cc3_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerSwingArm4",
+      "source": "Saturn Tower swing arm #4 for the Saturn V. This is the S-II Intermediate arm. Two sizes for 5.625m and 6.4m tanks, and two color options are available from the right-click menu."
+    },
+    "#KerbaLoc_Part_4deb563ac20617d0cfc2ba84bc99cdbd379e5ea7b806dd24f4b41176595bd708_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralUmbilicalDrop",
+      "source": "Medium-size animated drop umbilical pipe for the general and specialty towers, available in 4 colors. The mount also has 2 size options, the normal short one and an extended beam long version, both with 8 color options. The umbilical can be adjusted in length by using the deploy limit slider. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_4e87691ccd2243b512454061a961961f9371f2da4bcfdede3f0077d86632a55d_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralHoldSRB",
+      "source": "General animated side-arm style cosmetic hold-down for use with any launch base. Three sizes and two colors are available."
+    },
+    "#KerbaLoc_Part_4e8c9860523fb364e14b42c9c869fb00ab49cdc572df48cf8852cce5febba906_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnLauncherMilkstool",
+      "source": "The \"Milkstool\", as it was nicknamed, was a stand created to allow the Saturn IB-Apollo to use the Saturn V's Launch Umbilical Tower on LC 39. The three Skylab crews and the Apollo CSM for the Apollo-Soyuz Test Project were launched from LC 39 with the milkstool.  In reality it was a gray color, but a red variant is also available as an alternative. Attach the milkstool to a bottom center node of a rocket, then attach the launcher base to the bottom node of the milkstool. The center ring at top has switchable hold-down arm support and node arrangements. There is a built-in decoupler for separating the milkstool from a rocket for liftoff."
+    },
+    "#KerbaLoc_Part_4ed670ee74eef6c9e6b6d7a4bea88231ec80204ef01b8cf54a49848446fb71f9_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleLauncherRSS",
+      "source": "The Rotating Service Structure (RSS) for the Shuttle Launcher Base, used to access and change out the orbiter's payload bay IRL; this version can not be used for that. It attaches to a large node located on the top of the RSS Hinge's central pole. The RSS support legs can be switched between the default height for the stock tier 3 pad and a shorter height for the larger LC-39 pad in Tundra's Space Center/KSC Extended. The RSS can be closed and rolled out via an animation...a slow animation, as this thing is huge after all!"
+    },
+    "#KerbaLoc_Part_4ed9b65893e30fb140d3d33969f00ed13beaf569db6ec7fc86caace08e5798be_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopE",
+      "source": "Tower Umbilical Droop 5A - Extra Large"
+    },
+    "#KerbaLoc_Part_4ee003b8cfcd0f10af38f7eab3b0581987605fe457af77680e1a1369fd8bcb89_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SoyuzLaunchBaseElevator",
+      "source": "Soyuz Solo Crew Elevator with Hatches"
+    },
+    "#KerbaLoc_Part_4ef541381d50a5587125436862c8ab05af9eb6b5bf7e634cdaea3a1e0def613f_description": {
+      "field": "description",
+      "part_name": "AM_MLP_AtlasLaunchStand",
+      "source": "A specialized launch stand for the Atlas SLV and derivatives from Bluedog Design Bureau, based on the real launch mount that the Atlas used. The stand has 8 color options, and the clamp arms and side umbilicals have 2 color options. The side umbilicals and Atlas pipe connectors can be toggled off for use with other 1.875m diameter rockets. The stand also has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_50d416a3c71f878606c9f6e9bcf2753608574bff18b43633fe8f2e3549b0398a_title": {
+      "field": "title",
+      "part_name": "AM_MLP_TestStandSmall",
+      "source": "Static Test Stand - Cradle Type"
+    },
+    "#KerbaLoc_Part_5110d0a4825415235f6f02e1929c43e8f8fbabddacea2345c06324a1d0314216_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralCrewElevatorMini",
+      "source": "The Core section of the Mini General Crew Elevator tower for use with all launch bases, with a 32.0m high elevator car. The core has three height options; add additional Mini Crew Elevator Tower Sections to increase the core's height. The front wall can be partial on, full on or off. Uses the Small General Crew Arm - Mini mount, the Mercury-Atlas Crew Walkway or the Mini Crew Walkway for crew access to a spacecraft. Also has 8 color options. Adjust the height of the elevator car downward with the deploy limit slider to match the height of the crew arm or walkway and to use with the Tier 1 launch pad. Hatch on the elevator car allows an alternate method of travel."
+    },
+    "#KerbaLoc_Part_5127e3f26f8a40e89ce66e7a8aea101b007757098a2e6f9b053eaaf6e22bd0a0_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopB",
+      "source": "Droop-style animated drop umbilical with 5 color options. The umbilical can be lengthened by adjusting the deploy limit slider, and there is also an adjustable-length extension tube. The mount has 8 color options. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_52c09ff59230dd150f119968a492da2e0e8dcadf57481ccb1c3dcc870514bf0e_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerSwingArmBDB",
+      "source": "Swing Arm Saturn V #1 S-IC Intertank"
+    },
+    "#KerbaLoc_Part_5315a162891340e2783a4d5e7f6b24ba3f6c2282f9d2365a20b13b2dbf710e23_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleTowerTopSection",
+      "source": "The top section of the Shuttle Launcher's FSS tower, with two color options: default gray and alternate black and white. A node for attaching the LOX Vent Arm (beanie cap) is located on mount rail on the front; the rail can also be turned off. There are also optional side panels, with each side separately toggleable."
+    },
+    "#KerbaLoc_Part_54d055923bba0139b55ebcef424ca67e0bdee0f33a2b0812c32359281a63d4d8_title": {
+      "field": "title",
+      "part_name": "AM_MLP_FlatLaunchBaseSmall",
+      "source": "Flat Launch Base 2 - Small Frame"
+    },
+    "#KerbaLoc_Part_5565470f1d41117ce078e7ab52e5bdc2e6742f83a509a094d423d0c0aa0d6143_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleTowerCrewArm",
+      "source": "Shuttle Tower Crew Access Arm: Orbiter"
+    },
+    "#KerbaLoc_Part_559cba843be7aff3e0d200ca95ad7e0c6fa3d975a82e1e0c9b4cfd9ffc0e0097_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralServiceTowerSmall",
+      "source": "The core for the Small General Modular Service Tower, containing the base and a 10m tower section. Attach additional tower sections to the top of the towwr. The tower base can be turned off to allow stacking of additional core sections. Available in 8 color options."
+    },
+    "#KerbaLoc_Part_55df70ccb42a2a66f0cde7ba4d972223a7f4d373ed9ea38a0422812fb423bfc4_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralStrongbackTowerSmall",
+      "source": "General Strongback Tower 2 - Small"
+    },
+    "#KerbaLoc_Part_56591fcfacae33afa6d6fb4ccb183b74cc9f067df634f4dc15b6c25575c56080_title": {
+      "field": "title",
+      "part_name": "AM_MLP_AgenaServiceTower",
+      "source": "Atlas-Agena Service Tower"
+    },
+    "#KerbaLoc_Part_566289a245ac4fc12781b196c2358777f9f808c031dd99336786d8c1ae76b5f7_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleLauncherRSSHinge",
+      "source": "The Hinge for the Shuttle Launcher Rotating Service Structure (RSS). The hinge attaches to a large node located on the FSS Tower's base section. The RSS itself is then attached to the hinge. The hinge has two color options, default gray and alternate black&white. The hinge details (the platforms and discs) can also be turned off."
+    },
+    "#KerbaLoc_Part_56c960f3620da1f9d8a3204201e939069c11425dc5433ed94edd877e34476b71_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralModularMultiTowerTop",
+      "source": "Modular Multi Tower Top"
+    },
+    "#KerbaLoc_Part_5815ebf6738d5de05e75bb24015e31f92a33f4711e1c68ef054f09c24af3368e_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralTowerSwingArmMedium",
+      "source": "Tower Swing Arm Full 2 - Medium"
+    },
+    "#KerbaLoc_Part_58b064fd97f80de1dace72a37c47670e849c0af8961b12aec0681d23d71bee88_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GenBaseMedium",
+      "source": "Launch Base 4 - Medium"
+    },
+    "#KerbaLoc_Part_5934bbd2c8bf85021a35f99052c4dc897af76d18a5a05b2209cb50c92650a01c_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralModularMultiTowerSmall",
+      "source": "Modular Multi Tower 1 - Small"
+    },
+    "#KerbaLoc_Part_594c5c3b2c17781eeef9837a5675093cb2c61203e9d7df71bd52309b1b07c128_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralServiceTowerXLBase",
+      "source": "Titan III Modular Service Tower Core"
+    },
+    "#KerbaLoc_Part_59f95e77ddfcf3ef76d34f682b6e01a544d60ac75eb93436fff007223cb05913_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopB",
+      "source": "Tower Umbilical Droop 2A - Small"
+    },
+    "#KerbaLoc_Part_5a8b6e0f1cb84b4a05b1eee3e9c84459e786fcdb90dfcc782eff4dfa23793394_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralTowerAtlasV",
+      "source": "A single-part version of the Atlas V angled-style service mast, with multiple height variants. Eight color options are also available. Uses the General Umbilicals and Swing Arms"
+    },
+    "#KerbaLoc_Part_5aa68c5e597b3f8273d7a7933511ba3d7500ba377cea7437165fdc994f1a25f0_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopD",
+      "source": "Tower Umbilical Droop 4A - Large"
+    },
+    "#KerbaLoc_Part_5b35494379b73c9dee8920f2d63fc7fe9544b1bf3fc8c717962da6a1951fbf45_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SoyuzLaunchBaseClampArm",
+      "source": "Soyuz Launch Base Clamp Arm"
+    },
+    "#KerbaLoc_Part_5b649e25e9588dea9d80131e794351d32c85278f733c8120485861f094778b2f_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerSwingArm8",
+      "source": "Saturn Tower swing arm #8 for the Saturn V. This is the Service Module arm. It has only one size for 2.5m Apollo CSM parts. Two color options are available from the right-click menu."
+    },
+    "#KerbaLoc_Part_5becb65a689825240917ec8605a732a44f9170e126c52fbe419ef1fff289a749_description": {
+      "field": "description",
+      "part_name": "AM_MLP_N1TowerPlatform",
+      "source": "Add-on multi-configurable platform for the N1 Tower, which didn't use swing arms or umbilicals as it was not a launch tower. There are 2 size and 5 length variants for the main structure. The walkway has 4 styles, and can be extended in length with the slider. Optional top railings are available as well, and all railings have 9 color options. The walkway can be retracted by staging or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_5d0869eb17d88484c28b0d8b327e9ecfd3b8e0bc8cd280fb38393cbb4c34c2d5_title": {
+      "field": "title",
+      "part_name": "AM_MLP_MilkstoolMini1S",
+      "source": "Mini Milkstool Decoupler Size 1 Short"
+    },
+    "#KerbaLoc_Part_5d6f012d616c5e605382d9758524c11e7fdc9de02ac3e70a9bada4618a8ebfd2_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralHoldSRB",
+      "source": "General Hold-Down Type SRB"
+    },
+    "#KerbaLoc_Part_5d745d64d44f13b823b64666d1a2c4a0ae013865e880023e8d643eb04e228b6c_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnLightningMastAlt",
+      "source": "This is the Shuttle FSS tower lightning mast that was first used for the AS-210 Saturn IB launch (ASTP Apollo), mounted on the hammerhead crane. The crane with the mast was also used for a time with the Space Shuttle's FSS tower, then the crane was removed and the mast mounted directly on the top of the tower. This mast has switchable mount styles: FSS Tower, Hammerhead Crane and a General Tower mount. It attaches to the top node on a tower top section or on the top of the Hammerhead Crane."
+    },
+    "#KerbaLoc_Part_5dfcb49a62cffbe6f2081abae8f2e964331ef456f3e1233762a4eeadc3677c87_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleTowerIntertankStructure",
+      "source": "The Intertank Access Structure for the Shuttle Launcher FSS tower. This attaches to a side node on the FSS tower, and was used to access the External Tank's intertank. The intertank access arm is attached to the front node off to the sie, and the hydrogen vent arm are attached to to the top node on the walkway."
+    },
+    "#KerbaLoc_Part_5e128aef6bdaeeee3abaaa589aa2ec2333576b396b259de4b4d6c42b22137d53_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchStandCrewElevatorAtlas",
+      "source": "Crew Elevator Mercury-Atlas, with Hatch"
+    },
+    "#KerbaLoc_Part_5eda5c63b654057104ca0ab2d3034ab40b71fc9afeedca13ecf5ca87bcf44148_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchStandServiceTower3",
+      "source": "Mini Modular Service Tower Type 3"
+    },
+    "#KerbaLoc_Part_5f880c6c06f602e57c4fb8657dd2ab8783095eaae399231cea9460a538965f54_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralCrewElevatorMini",
+      "source": "Crew Elevator Mini Core with Hatch"
+    },
+    "#KerbaLoc_Part_5fa0cff5d129618e31b7ebaabd05e5d0ce32419e25147361466c677ddcbcccf5_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralHold4",
+      "source": "General animated tripod vertical bolt type cosmetic hold-down for use with any launch base. Three sizes are available."
+    },
+    "#KerbaLoc_Part_5fa51bbed47ea90070352a31c21eb7e6182370efcd5700faf610ece56b237f2b_title": {
+      "field": "title",
+      "part_name": "AM_MLP_Delta4ServiceTower",
+      "source": "Delta IV Service Tower - Single Piece"
+    },
+    "#KerbaLoc_Part_5fc8ffa16998246cada25221a4b139cca93acc56ed800f7837d12387f52da962_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SoyuzLaunchBaseArmSM",
+      "source": "Small Fuel Arm for the Soyuz Launch Base and other bases, styled after the actual Soyuz arm which serviced the core stage. Three color options are available. It attaches to one of the auxiliary nodes on the Soyuz base ring or a tower node on other bases. Six height options are available, and the umbilical can be adjusted horizontally with the deploy limit slider. Arm retraction can be either done manually or by staging."
+    },
+    "#KerbaLoc_Part_60b15ca6f155076c92ff24e8530888b638fc9ac86da4e1f33496dade76c7ebc3_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnMobileLauncherBaseFree",
+      "source": "Saturn Mobile Launcher Base - Free-Standing"
+    },
+    "#KerbaLoc_Part_61b421cd1ab1982d99bed6c88d37553d7c0b071d85b659b18f254a7e99d67fcc_title": {
+      "field": "title",
+      "part_name": "AM_MLP_TitanIIServiceTowerUmbilicalGem",
+      "source": "Titan II Umbilical Gemini - Straight Style"
+    },
+    "#KerbaLoc_Part_63d2c31a9246d01a87cc958419d63e4b73ece8670a8071cebec43a0b05184d9f_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GenBaseLarge",
+      "source": "Launch Base 5 - Large"
+    },
+    "#KerbaLoc_Part_640e705e63b0df71a44eec5c7605f576231b050d2895d3cf9806bcc174034fd3_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleTowerTopSection",
+      "source": "Shuttle Modular FSS Tower Top Section"
+    },
+    "#KerbaLoc_Part_664170564046ef7f521e222abc62a03160473c0e28e14737d2798b8d0538530b_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopC4",
+      "source": "Stretched droop-style animated drop umbilical with 5 color options. The umbilical can be lengthened by adjusting the deploy limit slider, and there is also an adjustable-length extension tube. The mount has 8 color options. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_66710765d1e29bbc42f685e7862551537b6f6fc97f1ca1612c180a4b6a96cec0_description": {
+      "field": "description",
+      "part_name": "AM_MLP_TitanIIServiceTowerUmbilicalGem2",
+      "source": "A special droop-style Gemini Spacecraft umbilical for the Titan II GLV Service Tower. It attaches to the top of the large angled arm style of the Titan II Tower Umbilical. Umbilical has an extension tube that is adjustable in length using the deploy limit slider."
+    },
+    "#KerbaLoc_Part_673802b9e784f2ad4381c9754ab1b17d0943bcabfa8acb1f104f3a2a1059a57d_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerTopSection",
+      "source": "Saturn Modular Tower Top Section"
+    },
+    "#KerbaLoc_Part_68f9825d15a9876aaf997ac987c3fb316bf330f2cf174094cca4ddcded141059_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopD",
+      "source": "Droop-style animated drop umbilical with 5 color options. The umbilical can be lengthened by adjusting the deploy limit slider, and there is also an adjustable-length extension tube. The mount has 8 color options. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_69c43550a4dab6fecfe6ace78086c4d131c6d3b99f1c0ddc5f746f4b426739fc_description": {
+      "field": "description",
+      "part_name": "AM_MLP_Delta4TowerArm1",
+      "source": "Specialized animated swing arm for the Delta IV rocket. This is the lowest arm, which provides umbilicals for the core tanks. The arm's length and spread of the outer umbilical rails can be adjusted with the deploy limit sliders. The length of the umbilicals can also be separately adjusted, and the truss block spacers can be turned off as well, or the whole umbilical assembly can be turned off completely. The arm has 8 color options, and the two sets of arm pipes can be separately switched among 4 colors. Arm retraction is in only one direction."
+    },
+    "#KerbaLoc_Part_6a292fc0799a0a2555c57b2bd02d818cda9f10a121b7ec0dab92f7752c5da34c_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralModularMultiTowerLarge",
+      "source": "Modular Multi Tower 3 - Large"
+    },
+    "#KerbaLoc_Part_6a3949cb13436cabf2232bd9a75e37c63736c34aba98fdd929c53108b63611df_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleSLC6TowerMast",
+      "source": "SLC-6 Shuttle Tower Top Mast"
+    },
+    "#KerbaLoc_Part_6ab00bd2cd37e2a8f514947f33cd2269e2b395998c7cad04bdd1bed35898276b_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralCrewElevatorMiniArm",
+      "source": "The Small General Crew Access Arm with a mount for the Mini General Crew Elevator, available in 8 colors. Has 4 length variants, each with end or side hatch access styles. The end hatch access section can be adjusted inward using the deploy limit slider."
+    },
+    "#KerbaLoc_Part_6c0264eb310741ca3db93b61733c02953db25ed4872529e76bc81c7f90ceccb5_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopE4",
+      "source": "Droop-style animated drop umbilical with 5 color options. The umbilical can be lengthened by adjusting the deploy limit slider, and there is also an adjustable-length extension tube. The mount has 8 color options. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_6c32b500fc9826c9d8e1015070f14e8659e5e5b618098b4edb88acf815f0eb19_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralLaunchBase",
+      "source": "DEPRECATED, will not be in version 3"
+    },
+    "#KerbaLoc_Part_6c5dffabde391699c365a6c1b26175b3b3762038e815d4e3c1c72e7bbafd8c0e_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralLaunchBaseSmall",
+      "source": "DEPRECATED, will not be in version 3"
+    },
+    "#KerbaLoc_Part_6c7b4524d92bdea3bcecb800b79254804da6ccec7cc9c3a098e0b3845e780035_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopE",
+      "source": "Droop-style animated drop umbilical with 5 color options. The umbilical can be lengthened by adjusting the deploy limit slider, and there is also an adjustable-length extension tube. The mount has 8 color options. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_6d0b13cc07c1e797fa31faa77fe965f25a88bcd9529f4f3cf06c9976d6ef5294_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralHold5",
+      "source": "General animated vertical bolt arm type cosmetic hold-down for use with any launch base. Three sizes are available."
+    },
+    "#KerbaLoc_Part_6ff0c910eee81bbab3a349eadc50e13005b91298fbb2bb5537652e6b843ed9a3_description": {
+      "field": "description",
+      "part_name": "AM_MLP_MilkstoolMini2S",
+      "source": "A stand-alone mini milkstool part for use with launch plates and launch bases, to raise a rocket up off the deck of the base or plate. Has 8 color options. Use with the separate hold-downs."
+    },
+    "#KerbaLoc_Part_70b3a63da969cb5c6b308bced759d8103a9866faa9314b316bd97e2dd808220d_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopA4",
+      "source": "Stretched droop-style animated drop umbilical with 5 color options. The umbilical can be lengthened by adjusting the deploy limit slider, and there is also an adjustable-length extension tube. The mount has 8 color options. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_721e0eb287369d7e22425bfd1af156d0c8e201e1ac783a9db70fd88bee8fac88_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchPlateSqr1",
+      "source": "A very low profile minimalist square launch clamp base, the launch plate sits flush with the launch pad; put the dark lower section under the VAB floor to ensure proper positioning. Square or rectangular exhust hole configurations can be selected. The Plate has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_721f4246f9c819e93095eda833a6bdc16947377a8d7876b27b1e7570ce92cf90_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SpecialServiceTowerDeltaIIBase",
+      "source": "Delta II Modular Service Tower Base"
+    },
+    "#KerbaLoc_Part_72bec3a7d2bb997671bb7a5cab0946d691791c3842534413be286d2693761d95_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralCrewElevatorMiniArmS",
+      "source": "Crew Access Arm Small - Small Mount"
+    },
+    "#KerbaLoc_Part_72e69fa32320547bfdd67879d4014c95d640b96e443b2677c3a3920a69118fb1_title": {
+      "field": "title",
+      "part_name": "AM_MLP_Delta4ModTowerTop",
+      "source": "Delta IV Modular Service Tower Top"
+    },
+    "#KerbaLoc_Part_7309243c5cb6d2216611ec41a2f22cd9613f4a5e087f702bc468a8aa45e430bb_description": {
+      "field": "description",
+      "part_name": "AM_MLP_HoldArmSaturnIB",
+      "source": "Saturn IB animated retracting hold-down arm. Eight were used on the Milkstool, with the arm positioned at the base of the fin. Retraction can be done manually or by staging with Animated Decouplers."
+    },
+    "#KerbaLoc_Part_739f14c5dc3cce8256589d4d01009c3bd3090a88c192197efed2aa639bdd2ba7_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SmallLaunchStand",
+      "source": "A general round node-attached launch clamp, intended for early career, that can accomodate rockets of 2.5m, 1.875m, 1.5m, 1.25m, 0.9375m and 0.625m diameters. The stand can be configured as the base flat ring or with a conical extension. Support plates for the integrated hold-downs are configured separately, allowing a mix of bolts and clamp arms. The hold-down bolts are non-animated and have 4 configurations and 3 heights, and can be adjusted inwards with their deploy limit slider to align with the bottom of a tank or engine mount. The extended height bolts have an additional height adjust slider. There are optional integrated side clamps available in different configurations, and are also adjusted with their deploy limit slider. The stand also has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_73f417f148445ea066b9427456ccc75a68a450d3ed7432e055344b58623285fd_description": {
+      "field": "description",
+      "part_name": "AM_MLP_TitanIIServiceTowerModSec2",
+      "source": "The multi-height core section for the modular version of the Titan II GLV Service Tower. Attach the tower core sections to the top of the base. There are 4 height options for the core section. Umbilical attach nodes can be toggled between the Titan II Tower and General types."
+    },
+    "#KerbaLoc_Part_740da64bbc151d2a4eb9b4a5dade51f94c4539fbd1369d53beb966a91a99cbba_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleLauncherRSS",
+      "source": "Shuttle Rotating Service Structure"
+    },
+    "#KerbaLoc_Part_7452d5b7df661f03c6b9bb3cce7986b710490ab9586c09533ec21999b84af979_title": {
+      "field": "title",
+      "part_name": "AM_MLP_TitanIIITowerMast",
+      "source": "Titan III Mast"
+    },
+    "#KerbaLoc_Part_75be1de9ea5a5b4def0fa36b341ca713b8f4b8215dfc94f4018e543d7a3d0591_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnHammerheadCrane",
+      "source": "A distinctive feature of the Saturn tower was this hammerhead crane that sat on the very top.  This crane has no hoist capability, but it can be rotated up to 180 degrees via an animation; set the rotation limit to 50 to rotate only 90 degrees to the launch position. For launches, the crane was rotated 90 degree in the clockwise direction. A gray variant is also available. The lightning mast on top can be switched between the original Saturn tower mast or the new Shuttle mast, which was first used for the ASTP Saturn IB launch, or can be turned off."
+    },
+    "#KerbaLoc_Part_7636fa68ef641b183111822f5f1c8463a4294dd04758b0dec33a8fec8a25aed5_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleSLC6TowerCrew",
+      "source": "The crew (middle) section for the SLC6 Shuttle tower. It ataches to the top of the core section. Has two crew access height variants plus optional extra core levels on top. Includes an adjustable integrated floor to align with the SLC6 crew arm and the orbiter. The crew arm attaces to the node on the front. A node on the side is for attaching the SLC-6 Shuttle Intertank Structure."
+    },
+    "#KerbaLoc_Part_764ef6f166ee41540194696147c8400975a3e5306de3c14570769308c55ea36d_title": {
+      "field": "title",
+      "part_name": "AM_MLP_AtlasLaunchStandAlt",
+      "source": "Atlas Launch Stand Alternate"
+    },
+    "#KerbaLoc_Part_76dcdb5d3058b950a123bf47f39500be190d2907bff817812b10166d741b2d74_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralUmbilicalDrop",
+      "source": "Tower Umbilical Straight 2 - Medium"
+    },
+    "#KerbaLoc_Part_770f0efce743ddef4b05691ebb68e1b03ad8125a8b25f7e46d6f800e84ebc767_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralROFI",
+      "source": "Multi-configurable Radial Outward Firing Initiator (ROFI)--\"sparker\"--for use with all the launch bases.  The number of nozzles can be switched between 1, 2 or 3, and has switchable heights."
+    },
+    "#KerbaLoc_Part_77210503537a753efb4a01d94fa1da1bf81cb735f2e5f50bd1414f35ae3eafaa_description": {
+      "field": "description",
+      "part_name": "AM_MLP_Delta4ModTowerTop",
+      "source": "Stackable top section for the modular Delta IV service tower. It has optional side panels in three styles. Both the Delta IV tower side detail and front truss structure can be toggled on or off. The attach node at top is for the Delta IV Swing Arm 3."
+    },
+    "#KerbaLoc_Part_77d0a0866808c25d65666d2b8be73ffd65606bc15d11191c8bca21b9caf8a4d3_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerSwingArm0",
+      "source": "Saturn Tower swing arm for the Saturn IB's first stage (called the S-IB). Two sizes for 3.75m and 4.25m tanks, and two color options are available from the right-click menu."
+    },
+    "#KerbaLoc_Part_78149a22f2c1b3e7695adf282b317a4861e837c431511b19eb700eaa310c1357_description": {
+      "field": "description",
+      "part_name": "AM_MLP_MilkstoolMini3S",
+      "source": "A stand-alone mini milkstool part for use with launch plates and launch bases, to raise a rocket up off the deck of the base or plate. Has 8 color options. Use with the separate hold-downs."
+    },
+    "#KerbaLoc_Part_7a4dfe6289b2afa4eef4a0f5689af85d38ec05dbdd87406cd761afcfc80b3f87_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ThorLaunchStand",
+      "source": "Thor/Delta Launch Stand / 1.5m"
+    },
+    "#KerbaLoc_Part_7a50c50f557e9de70e1213eef48d16579e156705977204750bd11c0daad90049_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerSwingArm3",
+      "source": "Swing Arm Saturn V #3 S-II Aft"
+    },
+    "#KerbaLoc_Part_7a73317337f065f5ef25c404fdaebe43f6cd4010865173173494d8c790d75866_description": {
+      "field": "description",
+      "part_name": "AM_MLP_AtlasLaunchStandAlt",
+      "source": "A modified version of the Atlas Launch Stand without a frame and with separately adjustable center and side section. The stand has 8 color options, and the clamp arms and side umbilicals have 2 color options. The side umbilicals and Atlas pipe connectors can be toggled off for use with other 1.875m diameter rockets. The stand also has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_7a8beaa399e7e75304e93ec68143518db4576c6c5a03331118653c10ce33af26_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ScissorArmUmbilical",
+      "source": "Multi-configurable twin-arm umbilical that retracts in a folding motion, styled after the one used for the Ariane V rocket. Deploy limit sliders are used to adjust the arm spread, inner and outer arm lengths, and the rotation of the arms. The arms havr 8 color options, and each of the arm pipes have 5 color options. The umbilical retraction can be done manually or by staging."
+    },
+    "#KerbaLoc_Part_7aca5a387122f79d762e24ebf5b921c359df87addd9e800b5d528420aca78de9_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralUmbilicalDropLarge",
+      "source": "Large-size animated drop umbilical pipe for the general and specialty towers, available in 4 colors. The mount also has 2 size options, the normal short one and an extended beam long version, both with 8 color options. The umbilical can be adjusted in length by using the deploy limit slider. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_7aec328bff032b604ba1d496bae223e74a60d3610492bddd28af95b1d4c0839b_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SpecialServiceTowerDeltaIISec2",
+      "source": "Delta II Modular Service Tower Core Section"
+    },
+    "#KerbaLoc_Part_7af7b8500c3dc19cea1be85923d3d33e43354ee076635e29c070ed81e2b14658_description": {
+      "field": "description",
+      "part_name": "AM_MLP_VanguardServiceTower",
+      "source": "The companion service tower for the Vanguard Launch Stand, attaching to one of the outer nodes. The tower is sized for the BDB Vanguard rocket with the stand placed at ground level, with half-height (9m) and full-height (18m) variants. The base frame and top beam can be toggled off to allow stacking of multiple tower sections. The front detail structure can also be turned off. 9 color options are also available. Uses separate umbilicals which are node-attached."
+    },
+    "#KerbaLoc_Part_7c17ebc58c936eb653e3a41c33e89278f62c881a96da7d52fb263b2eccc1a84f_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SoyuzLaunchBaseGantry",
+      "source": "Soyuz Launch Base Gantry with Hatches"
+    },
+    "#KerbaLoc_Part_7cddd839512c1f58d12e8f0d4dfb322f47f143cf23d64608653467a3b150cb4c_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnLauncherTSM",
+      "source": "Saturn Launcher Tail Service Mast"
+    },
+    "#KerbaLoc_Part_7ce241078dd2a19d126955efc49ee9b760308dbe20ce93fe07239eba7661b717_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchRailSmall",
+      "source": "Add-on part for launch bases and stands that provides a rotatable launch rail for angled launching of rockets. This is the Small size rail, meant for smaller rockets.  Rockets are only surface-attached to the rail, and the rail has built-in a decoupler. The rail can also be switched between the default forward direction and reverse. Rotating the rail can be done with the B9PD switcher or optionally with Animated Attachment installed via the deploy limit slider animation.  The Animated Attachment method requires that the rail or launch base/stand be the root part in order to move the attached rocket. The rail part however can not be the root part after rotation or it will not decouple from the rocket. The rail can be rotated 100 degrees in the forward direction or 20 degrees in the reverse direction."
+    },
+    "#KerbaLoc_Part_7ce5ee4c78f585d4fc05c952d1ad6f78795ed2c18336ad4a1192a05601660701_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopAtlas2",
+      "source": "Atlas-Centaur I/II Umbilical Droop"
+    },
+    "#KerbaLoc_Part_7e30a9418c12120f5e7955bd6cbc8ba2cc588db5c7a36422c52556ab2e4b8f5c_description": {
+      "field": "description",
+      "part_name": "AM_MLP_AtlasUmbilicalArmCentaur2",
+      "source": "Separate version of the short animated vertical retracting umbilical arm for the Centaur upper stage used on the Atlas SLV-3 rocket, for attaching to the top plates or nodes of other towers. This arm normally straddled the Centaur interstage-tank junction. The arm beam has 8 color options. The arm can be retracted either by manual toggling the animation or by staging. The retractor device behind the arm can be toggled on/off."
+    },
+    "#KerbaLoc_Part_7e6482bb0247107cb636e059179b05e8c5d553f48260c0b5050e1c6a66a166d9_title": {
+      "field": "title",
+      "part_name": "AM_MLP_CrewElevatorAtlasUmbilical",
+      "source": "Crew Elevator Mercury-Atlas Umbilical"
+    },
+    "#KerbaLoc_Part_7fcb8e910abec5d3fd7cc177292f5441c8c0ea2a6554c87dcccc7a8f064dc1f2_description": {
+      "field": "description",
+      "part_name": "AM_MLP_CrewElevatorAtlasUmbilical",
+      "source": "A special Mercury Spacecraft umbilical for the Mercury-Atlas Crew Elevator, which also doubled as the Launch Umbilical Tower. It attaches to the node on top of the pipe that sits just above the front platform of the elevator tower.  The umbilical can be adjusted in lenght with the deploy limit slider. Retraction can be done manually or via staging with Animated Decouplers."
+    },
+    "#KerbaLoc_Part_8052c503f922a691e9f1f30cec864c141b68dfbbfd4ecee353114476118d625d_description": {
+      "field": "description",
+      "part_name": "AM_MLP_TitanIIServiceTowerModSec1",
+      "source": "The 3m short section for the modular version of the Titan II GLV Service Tower with optional details. Attach the tower core sections to the top of the base. The section has 3 optional platforms that can be moved down up to 6m using the deploy limit sliders, or be turned off. A structural detail pole also can be turned on and moved up 6m with its deploy limit slider. Umbilical attach nodes can be toggled between the Titan II Tower and General types."
+    },
+    "#KerbaLoc_Part_808f1460dd8c8f5b97a554c41637f4c09c8f784b3773e7378f937eb789bb1251_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerSwingArm2",
+      "source": "Swing Arm Saturn V #2 S-IC Forward"
+    },
+    "#KerbaLoc_Part_808f3674c65796a98256a71291e4562f119ab397ab1c8fe08522587278194154_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SpecialServiceTowerAtlasVBase",
+      "source": "The base section for the modular version of the Atlas V angled-style service mast. Attach the mast core sections to the top of the base. Eight color options are available."
+    },
+    "#KerbaLoc_Part_8095f5dee72bda12bd1dc6e325b7ccb54b2795c45863094ccadac517b269f9bf_title": {
+      "field": "title",
+      "part_name": "AM_MLP_AtlasLaunchStand",
+      "source": "Atlas Launch Stand"
+    },
+    "#KerbaLoc_Part_8126a845a03dcf294e4a9cb6c66b614ac91baa4d0ce24372170a2d885a932acd_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnMobileLauncherClampBase",
+      "source": "This is the base for the Saturn Mobile Launcher. The base attaches to a free node in the center of a rocket's lower or core stage using the size 5 node at the top of the exhaust hole opening. The tower base section attaches to the size 5 node on the other end of the launcher base.  Includes an elevator for crew access from the ground to the top deck. For best results, put the front legs so that they are inside the white part of the big circle on the VAB floor. Includes manually-activated generators for electric charge and fuel resources. The base's exhaust hole can be configured for three sizes of rockets: Saturn V (6.4/5.625m), SLS (5m) and the Saturn IB (4.25/3.75m), with various square and rectangular shapes for either single-core or tri-core rockets.  A variety of switchable hold-down arm support configurations are available, along with optional Saturn V tail service mast attach nodes."
+    },
+    "#KerbaLoc_Part_81ec76d9234bf777c84a45314d3395b0643d3336960a0c6aeb1b4ddf3e07a2e6_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopC",
+      "source": "Droop-style animated drop umbilical with 5 color options. The umbilical can be lengthened by adjusting the deploy limit slider, and there is also an adjustable-length extension tube. The mount has 8 color options. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_827ac96c99f8a4739633e2b70c9bc138d8778bf02d01477dd8fc7ca1c9428377_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SpecialServiceTowerDeltaIISec1",
+      "source": "A 2.5m high section for the modular version of the Delta II-style service tower. Attach the tower sections to the top of the base. This section has multiple detail options, with the side panels, platforms, front poles and back detail all swichable among various settings. Eight color options are available. Use with the General Umbilicals and Swing Arms and the Small Umbilical."
+    },
+    "#KerbaLoc_Part_827c1e7364508d5ee672fca71230ace5c931dbb5450196fb6f4e516bcbf838b7_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopB4",
+      "source": "Stretched droop-style animated drop umbilical with 5 color options. The umbilical can be lengthened by adjusting the deploy limit slider, and there is also an adjustable-length extension tube. The mount has 8 color options. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_82a4796886a30bf208bba5c4d3a0cee585c1b0f7d25f1bcd0c6efc1527773507_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralStrongbackTowerMini",
+      "source": "Generaral Strongback Tower 3 - Mini"
+    },
+    "#KerbaLoc_Part_82d95f78747ea89c99acbad2cbab539a09232461813f737ca3da70531ab7b6ce_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchStandServiceTower4",
+      "source": "Mini Modular Service Tower Type 4"
+    },
+    "#KerbaLoc_Part_833ff32fbaaf12797f93f2a4b5d8177db9db0c8b2d29f3a2f3c6ee9f88f4e925_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralLaunchBaseSmall",
+      "source": "Old Launch Base 1 *** DEPRECATED ***"
+    },
+    "#KerbaLoc_Part_838bf48173310a360efad9f396360514c662e0277dde188290e4727c7e90bb32_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SmallTowerSwingArmMedium",
+      "source": "Tower Swing Arm Basic 2 - Medium"
+    },
+    "#KerbaLoc_Part_841eb482d541087b42bc59d801c91eb88e07607fed00151ee78087529d718b25_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralServiceTowerLargeTop",
+      "source": "General Service Tower Large Top"
+    },
+    "#KerbaLoc_Part_8486b124c4226f0fe3f25c4fb3b37a39d29e7f390386fa7275523b56586df39e_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleTowerCrewFloor",
+      "source": "A separate crew access floor for the crew access tower section of the Shuttle Launcher's FSS tower, used to provide access from the tower elevator to the crew access arm when a command pod's hatch does not align with the bottom of the crew access section. Attach the floor to the node in the elevator shaft of the crew access section, and adjust its height with the offset gizmo. The floor has three configurations: Shuttle Arm access, Rodan Arm access and Launch Platform access. The floor also has two color options, default gray and alternate black&white."
+    },
+    "#KerbaLoc_Part_850e1700020ba1a538d8eb624768964c433841b3a8d01831938f205110fadf4a_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchStandSmallUmbilical",
+      "source": "Tower Umbilical Straight 1- Small"
+    },
+    "#KerbaLoc_Part_854f20f295c0ba86553be9d2720a92160dc3155a54d362295109d3f771b3e254_description": {
+      "field": "description",
+      "part_name": "AM_MLP_Atlas2UmbilicalArm3",
+      "source": "Animated retracting wind damper arm for the Atlas-Centaur I/II Service Tower. This is the lower arm, and the end connector is placed just above the bottom of the Atlas I/II interstage. This arm retracts downwards at launch. The arm beam has 8 color options. The arm can be retracted either by manual toggling the animation or by staging."
+    },
+    "#KerbaLoc_Part_855bf9ef15d5a53709c2fc91e15dd27c42215c7a61c680787c6d21aa9282cfb9_description": {
+      "field": "description",
+      "part_name": "AM_MLP_TitanIIITowerMast",
+      "source": "The auxiliary structure used for the Titan II and IV, mounted on the mobile launch platform and positioned to be directly in front of the main fixed tower. The mast has multiple height variants and 8 color options. The top portion can be swutched between the older solid structure type, the later open-truss type, and the open-truss with a small plate on the front. The center trusses have attach nodes for attaching umbilicals and swing arms if desired."
+    },
+    "#KerbaLoc_Part_876432bb1044ef53fff83afb5ee5f44496719d3190495cb28943768672fb9096_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SmallLaunchStand",
+      "source": "General Round Launch Stand"
+    },
+    "#KerbaLoc_Part_8793db4bf14681e0ac132aeb0edf6d9b2f45c42d2694c886abd676fd068bc828_title": {
+      "field": "title",
+      "part_name": "AM_MLP_VanguardServiceTower",
+      "source": "Vanguard Service Tower"
+    },
+    "#KerbaLoc_Part_87cbf5d4f5e4c2ff6854d73683b58a383145ef0f39728e24efdf9daf70486a0f_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchPlateSqr1",
+      "source": "Launch Plate Size 1 Square"
+    },
+    "#KerbaLoc_Part_87f1d481b84a5b8e9e0bf3800de3c584c16de4a4a31b9942e6b63213a19e5e1e_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralCrewArm",
+      "source": "Crew Access Arm Large - Large Mount"
+    },
+    "#KerbaLoc_Part_884f99f541f62149281d6eb55ee6e3fd01ada83d5514f8c21d319c481274086b_title": {
+      "field": "title",
+      "part_name": "AM_MLP_AtlasSepClampArm",
+      "source": "Atlas Side Clamp Arm"
+    },
+    "#KerbaLoc_Part_8877e3678a4e3564404dd000bca2de4a17560da5f8f4b5a0f5be205082c53503_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralServiceTowerXLSec1",
+      "source": "Titan III Modular Service Tower Section"
+    },
+    "#KerbaLoc_Part_887e5cbbaf6c00e5f8de13357a52e45bdd328ae401ab1528823f9f9d74d0fead_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralHold6",
+      "source": "General animated small clamp arm type cosmetic hold-down, in classic red and yellow color, for use with any launch base. Three sizes are available."
+    },
+    "#KerbaLoc_Part_889e73e3a2865d11e178ab8e6372eb2fc5892f1dc525f47f86c9c635bd1f9ffc_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleTowerCrewArm",
+      "source": "Crew access arm for the shuttle FSS tower, allowing for crew boarding of the orbiter. It is attached to the crew access section type of the FSS tower, with the walkway lining up with the railing opening in the crew section floor's orbiter variant."
+    },
+    "#KerbaLoc_Part_89060ddd0c96070860955f7be8949905943936cb7c6dc714b63cb5605addc1c2_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchRailSmall",
+      "source": "Launch Rail 2 - Small Size"
+    },
+    "#KerbaLoc_Part_8912642ccabcb56644a72ae549a669ef119fbf0a31acd7e49cff1514e9f39a83_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralROFI",
+      "source": "Multi ROFI Sparker"
+    },
+    "#KerbaLoc_Part_8939ed1c0aa0f94a86903d6559f7512bea3a190b43289c03553d0ebc60d40faa_title": {
+      "field": "title",
+      "part_name": "AM_MLP_CrewElevatorLargeTop",
+      "source": "Crew Elevator Large Top"
+    },
+    "#KerbaLoc_Part_89e353698d61e7b599ea58d1adebb39a8e02646fc53d1603b8f77354564f5c7b_description": {
+      "field": "description",
+      "part_name": "AM_MLP_N1ModularTower",
+      "source": "Multi-height stackable section for the N1 basic tower, which is fixed in place. The separate tower platforms are attached to the front nodes. 9 color options are available."
+    },
+    "#KerbaLoc_Part_8a734c9188d7b40ef117d5cdcc59f1f18c6e0d1e86e911d2771a23fe686a8c49_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchRailMedium",
+      "source": "Launch Rail 3 - Medium Size"
+    },
+    "#KerbaLoc_Part_8c2e09cf224121253609e1eee349d4101301aa224b6fa072adde4a5a1168cde9_title": {
+      "field": "title",
+      "part_name": "AM_MLP_AtlasUmbilicalArmCentaur2",
+      "source": "Centaur Separate Umbilical Arm 2 - Short"
+    },
+    "#KerbaLoc_Part_8e0be24cec2f63a46620336551ced7d44df4d3f8713e594fe682d9c88843b59a_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralHold7",
+      "source": "General Hold-Down Type 7: Clamp Arm Large"
+    },
+    "#KerbaLoc_Part_8ec3a94f25b219f11fbe7341e8478a712102205bbaa918c30dd8ab11f88847f8_title": {
+      "field": "title",
+      "part_name": "AM_MLP_FlatLaunchBaseMini",
+      "source": "Flat Launch Base 1 - Mini Frame"
+    },
+    "#KerbaLoc_Part_8f21eb5b8b3d2d30c4ca57cf5a2beb3f7d0094c07f5e9bd786399fdf563de41d_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchPlateRnd2",
+      "source": "A very low profile minimalist round launch clamp base, the launch plate sits flush with the launch pad; put the dark lower section under the VAB floor to ensure proper positioning. The Plate has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_8f3ed7ab9167971e1e97a6bb2595b80f512806a4845871629e0166673ff939a8_title": {
+      "field": "title",
+      "part_name": "AM_MLP_MilkstoolMini1T",
+      "source": "Mini Milkstool Decoupler Size 1 Tall"
+    },
+    "#KerbaLoc_Part_90121168c210dd7e8cd5715835a9cb533fe2eea01fbc0b5f08279d82c880f47f_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralTowerSwingArm",
+      "source": "Tower Swing Arm Full 1 - Small"
+    },
+    "#KerbaLoc_Part_905937c9f25289092c9992848b24c3f69bd92b67ebfb392ce5d75476684af152_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralStrongbackTowerMini",
+      "source": "An even shorter and smaller fallback-type service tower.  It has two methods of fallback retraction:  A simple one-step type which fully retracts the tower, activated by staging only, and a two-step manual method in which the tower can be first partially retracted by a small amount before launch, followed by a seprate fallback retract for liftoff. The tower has 5 height and two color options. The upper clamp has three size options, or can be turned off, and can be adjusted up-and-down with a deploy limit slider. The fixed umbilicals can be adjusted vertically separately from the clamp, and can be adjusted in length with their deploy limit slider, or be turned off."
+    },
+    "#KerbaLoc_Part_908bfcbc5a179a3a29bab22cc2e00129769b5d99690e99ca26e8cf21e510aa96_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleSLC6TowerLOXArm",
+      "source": "SLC-6 Shuttle Tower Arm: LOX Vent"
+    },
+    "#KerbaLoc_Part_90dd63ccb65781d4f54edde52c3518c72a1c458fccebeb982137be35440d4fa3_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerCrewSection",
+      "source": "Modular crew access section of the Shuttle Launcher's FSS tower, used to allow boarding of spacecraft via a crew access arm and the separate crew access floor. Section has two height options for greater room to align the arm and floor, and two color otions: default gray and alternate black and white. A separate crew access floor is attached to the node inside the section, which then can be moved up and down to align the floor with the elevator exit and the crew arm. There are also optional side panels, with each side separately toggleable."
+    },
+    "#KerbaLoc_Part_91adfec4d1828a3a0101eec45a5c8ca09d5782c5931bd7a4be62210d63861dc6_description": {
+      "field": "description",
+      "part_name": "AM_MLP_CrewElevatorXLargeSec",
+      "source": "A multi-height section for the Extra Large General Crew Elevator tower, switchable between regular tower core and crew-access types. The section has 8 color options and two toggleable styles of truss: General and Saturn types. Optional side panels in either 3 or 4-side configurations are also available."
+    },
+    "#KerbaLoc_Part_91ed8ec3fdc7e309b5612bc6b1dad1c6da03328e18e199952fb7c7ea84ce4239_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchPlateRnd3",
+      "source": "Launch Plate Size 3 Round"
+    },
+    "#KerbaLoc_Part_923ed58b9071e574c4debefad52e5b6cabfd05827741aebb8f057d0c1e972470_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SpecialServiceTowerDeltaIISec2",
+      "source": "A multi-height core section for the modular version of the Delta II-style service tower. Attach the tower sections to the top of the base. This section only has a toggle for the side panels, as it is for the main part if the tower. Add the detail section to get switchable detail options. Eight color options are available. Use with the General Umbilicals and Swing Arms."
+    },
+    "#KerbaLoc_Part_92ccca99446499246c848ee1b55c00ad5b0fc50814403d2035e1254c26956ab1_title": {
+      "field": "title",
+      "part_name": "AM_MLP_MilkstoolMini2S",
+      "source": "Mini Milkstool Decoupler Size 2 Short"
+    },
+    "#KerbaLoc_Part_93ac1dfb193dabc1aea2dc9a81718100b5dc1df7c7b3b5b7ef2ab0fbe2776df6_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralCrewElevator2",
+      "source": "Crew Elevator Extra Large Base - 130m with Hatch"
+    },
+    "#KerbaLoc_Part_940c2814dc2deceb548abd40477e5e6ca2890529c881ceb8ff5206025a2dcac1_description": {
+      "field": "description",
+      "part_name": "AM_MLP_Delta4ServiceTower",
+      "source": "A specialized service tower for the Delta IV, styled after the actual Delta IV Fixed Service Tower at the Cape. It has two height options, default Delta IV height and a 6m extended variant. The front part of the upper external trusswork can be turned off, which all replaces the default Delta IV swing arm nodes with 7 general-type nodes. The base frame has no colliders on it, so it can be pushed under the VAB floor to help align the tower with the Delta IV rocket."
+    },
+    "#KerbaLoc_Part_961d45f14fd7e9ba9da331824d9806ad2211c21c73c6638b9d32baf13ed5656d_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleTowerArmHydrogen",
+      "source": "Gaseous Hydrogen Vent Arm for the Shuttle Launcher's FSS Tower. This arm was used to vent hydrogen gas boiling up into the intertank area, and was dropped at liftoff. The arm attaches to the intertank access structure, on the node at the top, with the umbilical touching the External Tank's intertank at about the middle."
+    },
+    "#KerbaLoc_Part_966f6e0c4d7711df0bd696b1fd786badd96e73556cee3726084d3a24cab2723a_title": {
+      "field": "title",
+      "part_name": "AM_MLP_AtlasUmbilicalArmCentaur1",
+      "source": "Centaur Separate Umbilical Arm 1 - Tall"
+    },
+    "#KerbaLoc_Part_9672c156b5af41401706a901dc935108036919067569e7008dcec9a96ca8d974_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleSLC6TowerCrew",
+      "source": "SLC-6 Shuttle Tower Crew Section"
+    },
+    "#KerbaLoc_Part_9696a874635e9399a53be2f60f0b006be2423f02ae5ace72a50b5c6c7a2f4e96_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleSLC6TowerLOXArm",
+      "source": "The \"beanie cap\" Liquid Oxygen Vent Arm for the SLC-6 shuttle tower. Has 3 color variants; the IRL arm was still mostly gray with some red beams at the rear. The arm is attached to a node on the front of top section, not on the square-sided mast base, with the cap centered over the top of the shuttle's External Tank and almost touching the tank. The arm was retracted at around the T-2 minute point in the countdown."
+    },
+    "#KerbaLoc_Part_96e0eece89e937d54c4faacc4979be70f0fe57e4b8c12efc6cc058bb5605be59_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GenBaseMini",
+      "source": "Mini size General Launch Base, a node-attached launch clamp platform, with mobile wheels or fixed footing styles. Has a 3 shapes of exhaust holes in 1.5m and 2.5m widths, and a 3.5m square hole. The base frame has 8 color options. Optional support pads for hold-downs cane be configured in various ways. The ladders can be toggled in various configurations, and are available in 5 colors. Has manually operated Electric Charge and Fuel Generators, these must be turned on to operate, but can be switched off as well."
+    },
+    "#KerbaLoc_Part_97807b4ed7202ef83936296bee58b4aa441142d4d4bba13d0c5d994c119aa363_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SoyuzLaunchBase",
+      "source": "Soyuz Launch Base, a node-attached launch clamp pad styled after the actual Soyuz launch pad facility at Baikonur. Three color options are available.  It attaches via the upper larger node in the central hole to a center node at the bottom of a rocket. The clamp arms, service gantry, large fuel arm, and small fuel arm are separately attached. The clamp arm pads can be switched among several options. 8 auxiliary nodes for the fuel arms or other tower are on the deck. Has two manual fuel and electric charge generators."
+    },
+    "#KerbaLoc_Part_98fa6064a4b63a9424d412eb8153e813aa8c8f17c4cc22547597d3eb282ad398_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerCrewSection",
+      "source": "Saturn Modular Tower Crew Section"
+    },
+    "#KerbaLoc_Part_99917de8376dae495dcbf662607942150ee05a9190c6d4a73836c9cdb4d13725_description": {
+      "field": "description",
+      "part_name": "AM_MLP_Delta4LaunchStand",
+      "source": "A specialty launch stand for the Delta IV rocket, both the single and triple-core versions. By default it is set up for the Delta IV from Bluedog Design Bureau, which has 3.125m diameter core tanks. By adjusting the positions and width of the umbilical masts and hold-down posts with the deploy limit sliders, tank sizes of 2.5m can be accomodated as well. The stand is designed to sit flush on the launch pad surface, so move the stand down until the dark band on the bottom of the large corner support columns is on or slightly extending into the floor of the VAB. The stand has two manual generators that output electric charge and fuel resources. Use with the Delta IV Service Tower for the full LC-37 Delta IV recreation."
+    },
+    "#KerbaLoc_Part_99ba7bcc87f3718b513426730eefd6fe7a8c97f86f1557691ff0566771e3cb6b_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralServiceTowerLargeTop",
+      "source": "The top plate for the Large General Modular Service Tower. The railings and an optional antenna mast can be toggled on or off."
+    },
+    "#KerbaLoc_Part_9ac7440b67ecc3013b05d931b7e956a7f10e8c468ee9e232baba4dfb07d03fc1_title": {
+      "field": "title",
+      "part_name": "AM_MLP_TitanIIServiceTowerModSec1",
+      "source": "Titan II Modular Service Tower Detail Section"
+    },
+    "#KerbaLoc_Part_9ae98eb176fbb005aeb5eb10b89da4cfa5caa7f17c902e16d86915a706265b3b_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleSLC6TowerCrewArm",
+      "source": "SLC-6 Shuttle Tower Crew Access Arm"
+    },
+    "#KerbaLoc_Part_9b3adda9c90ffeba7145041ec89674fa6e847efd3649833872249836dc7aae32_title": {
+      "field": "title",
+      "part_name": "AM_MLP_FlatSlabServiceTower",
+      "source": "Ariane V Service Mast"
+    },
+    "#KerbaLoc_Part_9b745482a3e7b7395a3cc6cfd583915c00a74b9111b49c5cd8db2507d4ec12b1_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerBase",
+      "source": "Angled base section of the modular Saturn launch tower, with two color options: classic red and new gray. The base has two independent crew elevators, each with four switchable maximum height options; elevators can also be turned off. Adjust the deploy limit of the elevators to make them stop at a lower height than the maximum.  Elevators start at the highest point and have to be brought down first. Hatches on the elevator cars allow an alternate method of travel."
+    },
+    "#KerbaLoc_Part_9bd900c8303245674f34e5404bf7345c78e3c4b24ee3a9b9ad69a52fad48a726_title": {
+      "field": "title",
+      "part_name": "AM_MLP_N1TowerPlatform",
+      "source": "N1 Tower Platform"
+    },
+    "#KerbaLoc_Part_9cb5d03459cec9d434b3fad04bddf726d1806890c17bf05c97cd2e7023bc8d1b_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralServiceTowerSmallTop",
+      "source": "The top plate for the Small General Modular Service Tower. The railings and an optional antenna mast can be toggled on or off."
+    },
+    "#KerbaLoc_Part_9d329968a9a67264768580c667ca0b6f519491371c3cbae65c40d2c7f641f260_description": {
+      "field": "description",
+      "part_name": "AM_MLP_MilkstoolMini2T",
+      "source": "A stand-alone mini milkstool part for use with launch plates and launch bases, to raise a rocket up off the deck of the base or plate. Has 8 color options. Use with the separate hold-downs."
+    },
+    "#KerbaLoc_Part_9d53b12cb569f15c8d2da11fe20366414a7732c3624610dd26db8e99948fe6a0_description": {
+      "field": "description",
+      "part_name": "AM_MLP_MilkstoolLaunchStand3",
+      "source": "A tall node-attached launch clamp for raising medium rockets up from the ground. Has three height variants and 8 color options. The hold-down bolts at the top can be configured for 1.875m or 2.5m diameter rockets, with vertical or horizontal styles; the bolts can also be turned off. The stand has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_9d80d93413821d566f086dfbceba341ca1b3a705e6e3687422d9b8c3986aad92_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerSwingArmGen",
+      "source": "Saturn Tower Swing Arm - General"
+    },
+    "#KerbaLoc_Part_9d9af00ce94405caa209ff37dca78e73eb3c795103347d2f0fdcc7497810df75_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ThorServiceTowerFallback",
+      "source": "Animated fallback tower for the Thor-Able/Delta rockets, though it was most used with the Able-derived upper stages (Able, Ablestar and Delta).  It has three integrated animated drop umbilicals, each with separate color options, and each can be turned off as well. Each umbilical is adjusted vertically and horizontally the associated deploy limit sliders. The tower also has 9 color options. The tower can be retracted either by manual toggling the animation or by staging. Use with the Thor/Delta Launch Stand for best effect."
+    },
+    "#KerbaLoc_Part_9eaf3859ce7f2e1c7bea8aab7deb31371346f985fe6d167f64fdd7babf27ace6_description": {
+      "field": "description",
+      "part_name": "AM_MLP_TitanIIServiceTowerUmbilicalGem",
+      "source": "A special Gemini Spacecraft umbilical for the Titan II GLV Service Tower. It attaches to the top of the large angled arm style of the Titan II Tower Umbilical. Umbilical pipe is adjustable in length using the deploy limit slider."
+    },
+    "#KerbaLoc_Part_9ec06400f84b33e1ea39bd645264ebd3dd5935180d1fbb22a9d4f945de3b34f5_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleSLC6TowerMast",
+      "source": "This is the SLC-6 Shuttle tower mast. It attaches to the node on the SLC-6 Tower Top Section's Mast Base. Has 2 color options."
+    },
+    "#KerbaLoc_Part_a119108b11dbb7a457db02a1402eb4b2214293289633c1aa352fa43995ba7b74_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnMilkstoolClamp",
+      "source": "A standalone launch clamp version of the Saturn \"Milkstool\", with two height variants: the regular tall version and an alternate short one, both with two color options. The center ring at top has switchable hold-down arm support pads, which can be adjusted horizontally with the deploy limit slider. The railings on the ring can also be turned off."
+    },
+    "#KerbaLoc_Part_a19e43dac8c80de25de8df074c6a2dfd771caece30965e0151af18251c75451f_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchPlateN1",
+      "source": "Launch Plate N1"
+    },
+    "#KerbaLoc_Part_a1d3f2bb2088adfc249accd19d06bed4b73491ddecbe90fdb7187786f24c4295_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleTowerMultiSection",
+      "source": "Modular multi-height core section of the Shuttle Launcher's FSS tower. Six heights of the section are available, each with two color options: default gray and alternate black and white. Nodes for attaching the Intertank Access Structure (only one is needed) are located on the right side of the tower core. There are also optional side panels, with each side separately toggleable."
+    },
+    "#KerbaLoc_Part_a1d704d0125ab4873e1bda35d465b4340ec17de8c977bf0953b17b49049be7ec_description": {
+      "field": "description",
+      "part_name": "MountPlatform_MLP",
+      "source": "Not a launch base. A slim general-use clamp platform for mounting and attaching ground structures. The suppport beams extend downwards for a long distance for use on uneven terrain. Comes in 8 frame color options."
+    },
+    "#KerbaLoc_Part_a233e57cd31a627739a54568a5fe179b4cce414d11e3b4c9a3846e271de4a4c7_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SoyuzLaunchBaseArmLG",
+      "source": "The Large Fuel Arm for the Soyuz Launch Base and other bases, styled after the actual Soyuz arm which serviced the third stage and spacecraft. Three color options are available. It attaches to one of the auxiliary nodes on the Soyuz base or a tower node on other bases. Six height options are available, and the umbilical can be adjusted horizontally and vertically with the deploy limit sliders. Arm retraction can be either done manually or by staging."
+    },
+    "#KerbaLoc_Part_a4690a1caf9ce6926d0264c2d6b4b215fb1ab97d08ed3896a56e7cb55a586349_description": {
+      "field": "description",
+      "part_name": "AM_MLP_AerobeeLaunchStand",
+      "source": "A specialty launch stand for the Aerobee and other small sounding rockets, inspired by two versions of the real Aerobee launch tower.  The Aerobee was indeed placed inside the tower onto a rail.  This is actually a launch clamp, and the clamp parts can be turned off for a better look. The tower has both triangular and square styles with multiple height variants. The launch rail inside is purely cosmetic with no collider, and its position can be adjusted with the slider. The optional cover structure has 4 height variants. Tower has 9 color options."
+    },
+    "#KerbaLoc_Part_a48b50548cb5f485403e2ec1e1228dfe21d0ced8028c3e274781751c30180db2_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralServiceTowerMediumSec1",
+      "source": "General Service Tower Medium Section"
+    },
+    "#KerbaLoc_Part_a597295a2b0a04debaf7d64385db45b4fc64939f32e4a16e66032c7276908efa_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnLaunchStandPedestal",
+      "source": "Saturn IB Launch Stand Tower Pedestal"
+    },
+    "#KerbaLoc_Part_a5b24ee09a515a8d7760c270c22db372e392c52467bc56b5ff0d12ad796567f0_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopD4",
+      "source": "Tower Umbilical Droop 4B - Large"
+    },
+    "#KerbaLoc_Part_a6496d9c8688eb370673b033cfe60e46b0a0175159a5d50bf5619a5e36f0c534_title": {
+      "field": "title",
+      "part_name": "AM_MLP_TitanIIServiceTowerUmbilical",
+      "source": "Titan II Umbilical - Straight Style"
+    },
+    "#KerbaLoc_Part_a70d78dbfc340653821d39f4404f8cbebd8722374bd0b94cfa1f06c1e750a5cb_description": {
+      "field": "description",
+      "part_name": "AM_MLP_HoldArmSaturnV",
+      "source": "Saturn V animated retracting hold-down arm. Four were used on the Saturn Launcher Base, placed in between the F-1 engine fairings. Retraction can be done manually or by staging with Animated Decouplers."
+    },
+    "#KerbaLoc_Part_a77e335871882a37fc95f61213949dd1fdc2209633208f7258e2a044b0acfa7f_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralHold2",
+      "source": "General Hold-Down Type 2: Drop-Arm"
+    },
+    "#KerbaLoc_Part_a7a6fd51ab79a96df53cc848c385810d21051818812786a92d2a32301bbf97ef_description": {
+      "field": "description",
+      "part_name": "AM_MLP_TitanIILaunchStand",
+      "source": "A specialty round quad-tripod node-attached launch clamp designed for the Titan II rocket from Bluedog Design Bureau. It's meant to sit flush with the top of the static launch pad, so move the stand down until the bottom edge is just below the floor of the VAB. The hold-down bolts on the top blocks have configurations for the BDB LR-87 engine or standard 1.875m tanks. The stand has two manual generators that output electric charge and fuel resources. Use with the Titan II Service Tower and Titan II Crew Elevator for the full LC-19 recreation."
+    },
+    "#KerbaLoc_Part_a7de162527a37c8ee6be8e030741aab9e3eedb568d98a4596afb73348c0280c0_title": {
+      "field": "title",
+      "part_name": "AM_MLP_TitanIIServiceTowerModBase",
+      "source": "Titan II Modular Service Tower Base"
+    },
+    "#KerbaLoc_Part_a8863ec2c6d8b5f90094d5d6056bc3f76c9b7588569beabe528c5d5d0c1ea1a9_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralServiceTowerXLTop",
+      "source": "The top plate for the Titan III and IV Modular Service Tower. The railings and an optional structural details can be toggled on or off."
+    },
+    "#KerbaLoc_Part_a89832a56a20dfc5da6fec54b27f46f3c618c230ab74fa28ec2b7577ba68bce8_title": {
+      "field": "title",
+      "part_name": "AM_MLP_Delta4ModTowerCore",
+      "source": "Delta IV Modular Service Tower Core"
+    },
+    "#KerbaLoc_Part_a9538f7a0760e6f847c5417fcc54a2903a54bb1742d4e81aba3ad7623979ff1a_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchStandCrewElevatorGemini",
+      "source": "A crew access elevator for Gemini spacecraft, inspired by the erector used for the Titan II-Gemini. Designed for use with the mtaching Titan II Launch Stand, but also can be used with other Launch Stands, Plates and Bases.  The elevator tower fits around the Titan II or other rocket, with the access floor in the top white room fitting close to the capsule. Both the elevator car maximum height and the access floor height can be adjusted with their deploy limit sliders so they match up with each other. The elevator tower has three height variants, and is a downward rotating type, with an exterior elevator car. The front white panels on the tower can be retracted if desired. There is only one color option for the tower. Hatches on the elevator car allow an alternate method of travel."
+    },
+    "#KerbaLoc_Part_aa2885c7a9bb3067ee5b0d24be7394f5d42d12d653a1707fe3c5f619b06f2b42_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchStandServiceTower2",
+      "source": "A mini-size modular pole-type service tower for the launch stands and smaller rockets, with 3 height options. There are 2 pole width options and 3 styles of pole details. The sections can be stacked in various ways to create taller towers, with the base pad disabled on the additional sections; the large size sections go on the bottom part of the tower. The tower sections have 8 color options as well. Uses the separate Small Drop Umbilicals which are node-attached to the front of the tower."
+    },
+    "#KerbaLoc_Part_abed1d76c13265a4b8d8e8d04fc27f885e5de2e8884b9d84fa520fef72eadaa0_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchPlateSqr2",
+      "source": "A very low profile minimalist square launch clamp base, the launch plate sits flush with the launch pad; put the dark lower section under the VAB floor to ensure proper positioning. Square or rectangular exhust hole configurations can be selected. The Plate has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_ac3f068eed3ca591eba9161e6906b34d5a00d955fbb499bd0f38c6a2ae47a60a_description": {
+      "field": "description",
+      "part_name": "AM_MLP_MilkstoolMini1S",
+      "source": "A stand-alone mini milkstool part for use with launch plates and launch bases, to raise a rocket up off the deck of the base or plate. Has 8 color options. Use with the separate hold-downs."
+    },
+    "#KerbaLoc_Part_ad364140f9c6af9eb82f7c45870fcd225f4ae34b96cc5dddab39e6461281b5ba_description": {
+      "field": "description",
+      "part_name": "AM_MLP_TestStandTower",
+      "source": "General tower-type test stand for doing vertical static fire testing of larger and/or longer rocket stages. The stand has five tower height sizes and eight color options; the tower can also be turned off. The bottom hold-downs can be switched between side-clamp and vertical bolt types. The bottom hold-down and the top clamp positions can be adjusted with their respective deploy limit sliders."
+    },
+    "#KerbaLoc_Part_ae164083f458d51ffd1d14e623023649b56655809e5152402d04399a1143eb89_description": {
+      "field": "description",
+      "part_name": "AM_MLP_CrewElevatorSmallSec1",
+      "source": "A multi-height section for the Small General Crew Elevator tower, switchable between regular tower core and crew-access types. The section also has 8 color options."
+    },
+    "#KerbaLoc_Part_ae309242f8fd519eec2b827e66de63e46dc6051de99e1f4b31d0a23cba78d1dc_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralServiceTowerMedium",
+      "source": "The core for the Medium General Modular Service Tower, containing the base and a 10m tower section. Attach additional tower sections to the top of the towwr. The tower base can be turned off to allow stacking of additional core sections. Available in 8 color options."
+    },
+    "#KerbaLoc_Part_aefa237dff76cfa3b432b2f7a0f9a10fbf46f63fcbff1d8367d94e3a0e723eaa_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralServiceTowerMedium",
+      "source": "General Service Tower Medium Core"
+    },
+    "#KerbaLoc_Part_aeffd702a94ffb9080e63e31a7bc26d703eed60d946a445ebb75ec8efbf4f557_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralServiceTowerXLSec1",
+      "source": "A fixed 2.5m high additional section for the Titan III and IV Modular Service Tower, available in 8 colors. The front mount rail can be toggled on or off. Optional side panels in multiple configurations are also available. Use with the General Umbilicals and Swing Arms"
+    },
+    "#KerbaLoc_Part_af7605a66fc025a4382bca20f20f77e4d1853209c895f66ccc3c446d3f52df15_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleLauncherFSSBase",
+      "source": "Shuttle Modular FSS Tower Base, with Hatches"
+    },
+    "#KerbaLoc_Part_b0f6d25312bef6f28a2be64827f297a923933c21a6e6a8da2eeccbb1afff0555_description": {
+      "field": "description",
+      "part_name": "AM_MLP_Titan3LaunchStand",
+      "source": "A specialty launch stand for the Titan III and Titan IV, inspired by the real one.  The center section can be switched between Titan II style (flat) and Titan IV style (elevated). Integrated hold-down bolts in short and tall variants for both the core and side boosters can be adjusted with the deploy limit sliders or separately turned off. The 4-corner support columns and the side wheels can be separately turned on/off. Special attach nodes for the Titan III Auxiliary Mast and Service Tower are located on the stand proper; other attach nodes are also available. The stand also has two manual generators that output electric charge and fuel resources, and 8 color options are available."
+    },
+    "#KerbaLoc_Part_b14e6e9a2df487faace39d0dcd54bc7ad1b3134b3b1634c1efe0354d63b08df4_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchPlateRnd2",
+      "source": "Launch Plate Size 2 Round"
+    },
+    "#KerbaLoc_Part_b2e6a3a0a137305571fe0dbaaa8897037470fb3586c23698c6c524d4503b97c2_description": {
+      "field": "description",
+      "part_name": "AM_MLP_TitanIIServiceTowerUmbilical2",
+      "source": "A custom droop-style umbilical for the Titan II GLV Service Tower, with three switchable arm styles. For reference, from the top down, there were two large angled arms, then two large straight arms, then a small beam arm, then at the bottom another large straight arm. The separate Gemini Spacecraft umbilical attaches to the top of the large angled arm style. Umbilical has an extension tube that is adjustable in length using the deploy limit slider."
+    },
+    "#KerbaLoc_Part_b38851d1a9bacb0d9fd270e0633cdd918f9894b417fa8245a7c0a18643bd7b91_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopC",
+      "source": "Tower Umbilical Droop 3A - Medium"
+    },
+    "#KerbaLoc_Part_b39c76d03910a32b4094604bec84304d0d02ec1d2b8cc6eae33c04edebd8895c_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleLauncherSRBHold",
+      "source": "Cosmetic hold-down assembly for the space shuttle's SRBs. These attach to the nodes in the launcher base's two SRB exhaust holes. Use mirror symmetry when attaching them to the nodes. They have animated retracting bolts."
+    },
+    "#KerbaLoc_Part_b3f7dee9e5a8828cd26a7e8bc5991113e978caa10849866619409104297fbdd0_title": {
+      "field": "title",
+      "part_name": "AM_MLP_CentaurServiceTower1",
+      "source": "Atlas-Centaur D Service Tower"
+    },
+    "#KerbaLoc_Part_b6520e38193d44272282e9b5ee152edff8a4fde4383ec41061ce76d415d2409b_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchPlateSqr3",
+      "source": "A very low profile minimalist square launch clamp base, the launch plate sits flush with the launch pad; put the dark lower section under the VAB floor to ensure proper positioning. Square or rectangular exhust hole configurations can be selected. The Plate has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_b6f8340795625c5dd1eb9441f54a3c3550a6557c5984f79d2ed586c2d8057a88_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerSwingArm5",
+      "source": "Saturn Tower swing arm #5 for the Saturn V. This is the S-II Forward arm. Two sizes for 5.625m and 6.4m tanks, and two color options are available from the right-click menu."
+    },
+    "#KerbaLoc_Part_b817d1cf4e7ab5453625ff03cdc50485ccb4596148e7a38cbc9ef6e90ac5f7e4_description": {
+      "field": "description",
+      "part_name": "AM_MLP_FlatLaunchBaseMini",
+      "source": "A slimline general-use launch clamp platform, in between the integrated launch stands and the larger general launch bases. This is the mini frame type, and has multiple sizes of both square and rectangular exhaust holes. Uses separate towers and hold-downs. Built-in ladders can be switched both in height (short or tall) or color (default or yellow)."
+    },
+    "#KerbaLoc_Part_b9305437e8f182435e01a1657dddfea14f9fdd9e43c129e756a52e885260339a_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchPlateRnd1",
+      "source": "A very low profile minimalist round launch clamp base, the launch plate sits flush with the launch pad; put the dark lower section under the VAB floor to ensure proper positioning. The Plate has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_bafefe5bfd7882b8ffad1b3472cdea6e8a137d30b76de7e56c28295978495823_title": {
+      "field": "title",
+      "part_name": "AM_MLP_TitanIIServiceTowerModTop",
+      "source": "Titan II Modular Service Tower Top"
+    },
+    "#KerbaLoc_Part_bc6dcae5dbf548b2568b6b3ca1b4f96b8696bfe84758d3dc3a1820af0f375e61_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchStandServiceTower1",
+      "source": "A mini-size modular truss-type service tower for the launch stands and smaller rockets, with 3 height options. Additional tower sections can be stacked to create taller towers, with the base pad turned off.  There are also optional side panels available in multiple configurations. The tower section has 8 color options as well. Uses the separate Small Drop Umbilicals which are node-attached to the front of the tower."
+    },
+    "#KerbaLoc_Part_bcd87528d81a3095deff86114170b9ad723c0eee62d71290fc334b4e8e38e3d8_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralServiceTowerSmall",
+      "source": "General Service Tower Small Core"
+    },
+    "#KerbaLoc_Part_be135b4a647569693bf9032edf0056e32c58630d29db670d5a5562a28a9a397d_title": {
+      "field": "title",
+      "part_name": "AM_MLP_Delta4LaunchStand",
+      "source": "Delta IV Launch Stand / 3.125m-2.5m"
+    },
+    "#KerbaLoc_Part_be65a90aa0768770816f3b8369db1466071414b889060614e10d93c828b076ff_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralTowerAtlasV",
+      "source": "Atlas V Service Mast - Single Piece"
+    },
+    "#KerbaLoc_Part_beba0fcecd7d4178e7d25cd06143497a862ec3d67210d2e04710625c60d192fb_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleTowerRodanCrewArm",
+      "source": "SpaceX-inspired crew access arm for the Tundra Exploration Rodan (Crew Dragon) command pod, designed to fit on the Shuttle FSS tower crew access section. The arm uses the Rodan Crew Arm setting in the FSS crew access section, and attaches on the left main vertical beam of the section. The arm only has one retraction direction. There are 4 arm length variants, and the end section can be adjusted inward up to 1.25m with the deploy limit slider. The end section also has 2 types of pod hatch interfaces. How far the arm retracts can be adjusted using the arm's deploy limit sider."
+    },
+    "#KerbaLoc_Part_c0d5cdb232df5eab81cb6c433815bfb5bef8060fbac419d7134fe41597e5e7c4_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleTowerCrewFloor",
+      "source": "Shuttle Modular FSS Tower Crew Section Floor"
+    },
+    "#KerbaLoc_Part_c10a57d26b6d64cffca7a5ca591a45d93391fe854bd8325188ba9924de6765e6_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralCrewElevator",
+      "source": "Crew Elevator Large Base - 70m with Hatch"
+    },
+    "#KerbaLoc_Part_c117cba9d54e77c229f4b57d57f75923c364db796a0c189330b7ff3d95068773_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerCrewFloor",
+      "source": "A separate crew access floor for the crew access tower section of the Saturn tower, used to provide access from the tower elevator to the crew access arm when a command pod's hatch does not align with the bottom of the crew access section. Attach the floor to the node in the elevator shaft of the crew access section, and adjust its height with the offset gizmo. The floor has two configurations: Saturn Crew Arm access from the back with the walkway or Milkstool access from the front. The floor also has two color options, default red and alternate gray."
+    },
+    "#KerbaLoc_Part_c23a3585e705cbdaa757e71dd9f630b803062fe7ac927ca052c7fc05c4c8ec3e_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralLaunchPlate",
+      "source": "Flat Launch Base 3 - Medium Frame"
+    },
+    "#KerbaLoc_Part_c30847d4096c24d17f77cdefa13109ec447f5c683dc333f9d74f920d398d8865_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SpecialServiceTowerDeltaIISec1",
+      "source": "Delta II Modular Service Tower Detail Section"
+    },
+    "#KerbaLoc_Part_c42c8837dfb7eb158089f7e235f6bf325c2c9e189ee0045d37d149bea0dd7e33_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnMilkstoolClamp",
+      "source": "Saturn Milkstool Launch Stand"
+    },
+    "#KerbaLoc_Part_c4c7060355240d74da309e3ece3e25f361ba6bb80e713363aa270031ae03e1fc_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralCrewArm",
+      "source": "The Large General Crew Access Arm with a mount sized for the Large General Crew Elevator, with three style variants. The arm can be retracted either to the right (default) or left (alternate) by toggling the swing direction button. There are 6 arm length variants, and the end section can be adjusted inward up to 2.5m with the deploy limit slider. The end section also has 3 types of pod hatch interfaces. There is also an optional \"transfer airlock\" that can be boarded and used to transfer crew to a spacecraft inside a fairing."
+    },
+    "#KerbaLoc_Part_c59317296587e3922937777f699ccd4edbc0827d2234c1efb7c2e2c53f276445_title": {
+      "field": "title",
+      "part_name": "AM_MLP_TitanIIServiceTowerModSec2",
+      "source": "Titan II Modular Service Tower Core Section"
+    },
+    "#KerbaLoc_Part_c82e7485af63f0657892f9ed99fe697630cfa40414ffebe09418d86afaa02b64_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SpecialServiceTowerDeltaIITop",
+      "source": "Delta II Modular Service Tower Top"
+    },
+    "#KerbaLoc_Part_c848f52b08e5bda2d88a843988d7a7b054543509ac85ebe6af629b7a3147424e_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnLightningMastAlt",
+      "source": "Shuttle Tower Lightning Mast"
+    },
+    "#KerbaLoc_Part_c941dfc85b17f0aa7e0aee2526a85dc6cd2e7324056d8af334e47733cb57ab5a_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralHold4",
+      "source": "General Hold-Down Type 4: Vert Bolt Tripod"
+    },
+    "#KerbaLoc_Part_c9989bddc2922503a9851dc43007a0056b6ff0fd0df3dc75c46be429cf71fbd5_description": {
+      "field": "description",
+      "part_name": "AM_MLP_TitanIIServiceTowerMast",
+      "source": "The antenna mast for the Titan II GLV Service Tower. It attaches to a small node on the top of the tower, on the top of the arm mount rail."
+    },
+    "#KerbaLoc_Part_c9fac82fc4d35e8a7bf1ee7b18dd9499961c51fecc7017fba473cee57231c77c_description": {
+      "field": "description",
+      "part_name": "AM_MLP_TitanIIServiceTowerModTop",
+      "source": "The top section for the modular version of the Titan II GLV Service Tower. Attach to the top node of a core section. Umbilical attach node can be toggled between the Titan II Tower and General types. There is also an attach node on top of the umbilical mount rail for the Titan II Tower Mast."
+    },
+    "#KerbaLoc_Part_cb94640a811252a024841686aa7b81a56da77d91b9f7201cfa855d0c395d2b9a_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralLaunchBaseMedium",
+      "source": "Old Launch Base 2 *** DEPRECATED ***"
+    },
+    "#KerbaLoc_Part_cbd9b97476de92307ddbfc0714d949c8a82018a06fa5cce50d9b19dd0eaed13b_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralCrewElevatorMiniArm",
+      "source": "Crew Access Arm Small - Mini Mount"
+    },
+    "#KerbaLoc_Part_cc85c35673f7b6decba4f483393bc7f3aec8bc459f849403446ec9de7417322c_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SmallLaunchStandRect",
+      "source": "General Rectangular Launch Stand"
+    },
+    "#KerbaLoc_Part_cd266518b8074cfd332483316be2be00dd4e5374e0afd1a49594a00316828a62_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralCrewElevatorMiniSec1",
+      "source": "Crew Elevator Mini Section"
+    },
+    "#KerbaLoc_Part_cf60da4823456bbc350ee59d0c60d5cc1df5ec7eec74f132800dc58ca086c0ec_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SpecialServiceTowerAtlasVSec2",
+      "source": "Atlas V Modular Service Mast Core"
+    },
+    "#KerbaLoc_Part_d0e6cd89cfab04fbb20ffa1859da469c4f9efa824cad10074fda0ad088d60f22_description": {
+      "field": "description",
+      "part_name": "AM_MLP_TitanIIServiceTowerModBase",
+      "source": "The base section for the modular version of the Titan II GLV Service Tower. Attach the tower core sections to the top of the base."
+    },
+    "#KerbaLoc_Part_d223ce143aee7ece1a693a94c33c3bf132c5e1f5fa7dc3da1f0ee19e4a2d5848_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralModularMultiTowerTop",
+      "source": "A matching top for the Modular Multi Tower, with a base plate variant for each tower size and 3 optional masts. The masts have various height and size combinations, and the top detail cab configured in 3 ways as well. The center mast is fixed, and the two outer masts can be adjusted in horizontal position in both the X and Z axis with the deploy limit sliders, and all three masts can be turned off individually as well. The masts also have 9 color options."
+    },
+    "#KerbaLoc_Part_d2311e2a1cc1f3f126c8729f3a2ef182d7bbe5441cfa09712cfc5b386b6fe7fe_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralHold2",
+      "source": "General animated drop-arm style cosmetic hold-down for use with any launch base. Three sizes and two colors are available."
+    },
+    "#KerbaLoc_Part_d25d473883cead12a9b3756855ebfe8cc054685103d2f77446abd526b5237e3a_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchPlateN1",
+      "source": "A specialized giant-sized round launch plate for the new TantaresLV N1 rocket. It sits flush with the launch pad; put the dark lower section under the VAB floor to ensure proper positioning. The Plate has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_d274144fd65b346c460122dff92072f5766b577d8709ff42504afe38ee560a40_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralServiceTowerLargeSec1",
+      "source": "General Service Tower Large Section"
+    },
+    "#KerbaLoc_Part_d2904bb4b972e0ad733e37d504e896bcab39cfa1a8eda0627367a04232427652_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleLauncherRSSHinge",
+      "source": "Shuttle Rotating Service Structure Hinge"
+    },
+    "#KerbaLoc_Part_d355de52afb817e287e470d208eb04785f8bb39152121a9f260fc01bf4dfa5ac_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralStrongbackTowerSmall",
+      "source": "A small-size fallback-type service tower inspired by the transporter-erector used for the Falcon 9, but in a shorter, slimmer form. It has two methods of fallback retraction:  A simple one-step type which fully retracts the tower, activated by staging only, and a two-step manual method in which the tower can be first partially retracted by a small amount before launch, followed by a seprate fallback retract for liftoff. The tower has 4 height and 2 color options. The upper clamp has three size options, or can be turned off, and can be adjusted vertically with its deploy limit slider. The fixed umbilicals are moved vertically with a separate slider, and their length can be adjusted with their deploy limit slider, or turned off."
+    },
+    "#KerbaLoc_Part_d357aad1ce9fe90422eac63f8b1f31c9ab386bc9d77a54fef4daaf61aefcdfd9_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralModularMultiTowerMedium",
+      "source": "Modular Multi Tower 2 - Medium"
+    },
+    "#KerbaLoc_Part_d3599ec7e3085bdd68031257fcb6bae5e31136dde4394732d99bbf031ac58349_title": {
+      "field": "title",
+      "part_name": "AM_MLP_Delta4TowerArm3",
+      "source": "Delta IV Swing Arm 3 - Fairing"
+    },
+    "#KerbaLoc_Part_d40bb22cef1fb4387b3cf780de221e4fca544ea0fe5957d533562dd33c490e22_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralHold7",
+      "source": "General animated large clamp arm type cosmetic hold-down for use with any launch base. Three sizes are available."
+    },
+    "#KerbaLoc_Part_d4675987c2083b6d22b8820685a569b1251b0199928643408c02da2fafe03b1c_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchStandSmallPole",
+      "source": "A separate version of the animated fallback umbilical pole from the Redstone Launch Stand.  The pole has 9 height options and the umbilical at the end has three length variants. Drop the pole either by manual toggling the animation or by staging."
+    },
+    "#KerbaLoc_Part_d4a29c0a87e8b91747a3bfab30d07eaded4d2f27bf49c3753b32544dc6d9d7f5_title": {
+      "field": "title",
+      "part_name": "AM_MLP_MilkstoolLaunchStand2",
+      "source": "Mini Milkstool Launch Stand 2 / 0.9375m, 1.25m, 1.5m"
+    },
+    "#KerbaLoc_Part_d54a88bb5e577cc84d633666e960fa3b7217421e485a01e36ffb6bcf58e25b0c_title": {
+      "field": "title",
+      "part_name": "AM_MLP_MilkstoolMini3M",
+      "source": "Mini Milkstool Decoupler Size 3 Medium"
+    },
+    "#KerbaLoc_Part_d55d6fbf078d27fe2fbaff536f2f83c7af3ebe9b40b67a49049035c9b387acd2_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchRailMini",
+      "source": "Launch Rail 1 - Mini Size"
+    },
+    "#KerbaLoc_Part_d5eda04aca79f5f829485b294963b63c83caf8c6e546ccaa5736ae42ccef2a97_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SoyuzLaunchBaseArmLG",
+      "source": "Soyuz Launch Base Large Fuel Arm"
+    },
+    "#KerbaLoc_Part_d5f2c427aa2952a5ab1b2a91ccc592e1cf73a13bdd805848da2b20935dfd16fc_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralLaunchPlate",
+      "source": "A slimline general-use launch clamp, in between the integrated launch stands and the larger general launch bases. This is the medium frame type, and has multiple sizes of both square and rectangular exhaust holes. Uses separate towers and hold-downs. Built-in ladders can be switched both in height (short or tall) or color (default or yellow)."
+    },
+    "#KerbaLoc_Part_d652d4c3b584e7c0bf600a497a6611d1974f0c2544b9c71c6e1cd6fdd42a4b79_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LargeLaunchStand",
+      "source": "Saturn IB Launch Stand"
+    },
+    "#KerbaLoc_Part_d668abab823fe8811e51f6a65db3cefd161b278b96bbc9b50269946dbe24b740_title": {
+      "field": "title",
+      "part_name": "AM_MLP_AtlasUmbilicalArmCentaur",
+      "source": "Atlas-Centaur D Umbilical Arms"
+    },
+    "#KerbaLoc_Part_d713871c76d250753b5f04a5c2eda435377f68d33d0e038b287d25adca197354_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchStandCrewElevatorAtlas",
+      "source": "A crew access elevator for small manned spacecraft, inspired by the emergency egress and umbilical tower used for Mercury-Atlas and designed for the Tier 1 launch pad and the Atlas Launch Stand, but can be used with some other launch bases and stands.  The elevator tower is a fixed type, with 8 colors available. The stopping height of the elevator car is adjusted with a deploy limit slider. Use with the Mercury-Atlas Elevator Crew Walkway, which attaches to one of the front nodes, and flips up to retract. The separate Mercury Umbilical Mast attaches to a node on the front platform of the tower. Hatch on the elevator car allows an alternate method of travel."
+    },
+    "#KerbaLoc_Part_d7152482dfea7d26713659e65ca3dda4dfadd56feb5d135cceaf7d9698faf2bb_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleTowerIntertankStructure",
+      "source": "Shuttle Tower Intertank Structure"
+    },
+    "#KerbaLoc_Part_d7f7c10c3a0c0e8eb17c6b3d2255726963011b07321cd5119e586c8bd14c94b1_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GenBaseMini",
+      "source": "Launch Base 2 - Mini"
+    },
+    "#KerbaLoc_Part_d7fca982eff67cbe7f9758e16f127eb35ba8a532023e1b8aa904fb32fd0a5a34_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GenBaseMicro",
+      "source": "Micro size General Launch Base, a node-attached launch clamp platform. Has a two 1.5m wide exhaust holes with square and rectangular shapes, and a 2.5m wide square shape. The base frame has 8 color options. The ladders can be toggled on or off, and are available in 5 colors. Has manually operated Electric Charge and Fuel Generators, these must be turned on to operate, but can be switched off as well."
+    },
+    "#KerbaLoc_Part_d89fa15535a71087bfe7ad7bd704f50ca2e13e6941726593ecf4d6ac2f30f169_title": {
+      "field": "title",
+      "part_name": "AM_MLP_MilkstoolMini2T",
+      "source": "Mini Milkstool Decoupler Size 2 Tall"
+    },
+    "#KerbaLoc_Part_d97e11d6b2dc50278fe393856279c4594bfc31895fedd9e21d2c43a54c7f5487_description": {
+      "field": "description",
+      "part_name": "AM_MLP_MilkstoolMini3M",
+      "source": "A stand-alone mini milkstool part for use with launch plates and launch bases, to raise a rocket up off the deck of the base or plate. Has 8 color options. Use with the separate hold-downs."
+    },
+    "#KerbaLoc_Part_d98f68c8386940d11fd869a389dbd0e85455d09c6e49d0ea178c7866e292c395_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerSwingArm6",
+      "source": "Saturn Tower swing arm #6 for the Saturn V. This is the S-IVB Aft arm. Two sizes for 3.75m and 4.25m tanks, and two color options are available from the right-click menu."
+    },
+    "#KerbaLoc_Part_daaa5ab8c1a2103222deb5aff6d4575f4a368183f79c2e735bed50d89086b443_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SoyuzLaunchBaseArmSM",
+      "source": "Soyuz Launch Base Small Fuel Arm"
+    },
+    "#KerbaLoc_Part_dbfad350bfa7572ee11864a211b7dd12f12f0be9a7149f678a34d4033d2a6e3e_title": {
+      "field": "title",
+      "part_name": "AM_MLP_AtlasSepSideUmb",
+      "source": "Atlas Side Umbilical"
+    },
+    "#KerbaLoc_Part_dc127f8a7a4284e11472dde23b0a62c2623a5879ace73665a6c3e3c283170d42_description": {
+      "field": "description",
+      "part_name": "AM_MLP_Atlas2UmbilicalArm1",
+      "source": "Animated retracting umbilical arm for the Atlas-Centaur I/II Service Tower. This is the upper arm, and the umbilicals are placed on the flared base of the 4m fairing that was also used with the Atlas V. Alternate straight-on umbilical ends are also available. This arm retracts to the left when looking at the rocket from the tower. The arm beam has 8 color options. The arm can be retracted either by manual toggling the animation or by staging."
+    },
+    "#KerbaLoc_Part_dd289f50be0552c426eb5af5218e7d8ef2d58947c35e0a660ac98e0d852ccc70_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleLauncherBaseClamp",
+      "source": "Shuttle Launcher Platform Base"
+    },
+    "#KerbaLoc_Part_dd64e888ad6ae66298f0ed9cbeea694420b98befa92f07363f1a0047fa811cdd_title": {
+      "field": "title",
+      "part_name": "AM_MLP_Titan3LaunchStand",
+      "source": "Titan III Launch Stand / 1.875m"
+    },
+    "#KerbaLoc_Part_dda10553247643d354c84023cee856848142009394ec09dfbc679d1cb0cffb41_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GenBaseXLarge",
+      "source": "BIG Extra Large size General Launch Base, a node-attached launch clamp platform. Wider than the Sandbox/Tier 3 launch pad static, the support columns will sit in the ground. Has different shapes for 10m, 14m and 18m exhaust hole widths. The base frame has 9 color options. Optional support pads for hold-downs cane be configured in various ways. The ladders and railings are available in 5 colors. Has manually operated Electric Charge and Fuel Generators, these must be turned on to operate, but can be switched off as well."
+    },
+    "#KerbaLoc_Part_ddc70007b0c7284179ed84be2a8284268b2dba9d4119812066528dbbd0cceb33_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleTowerRodanCrewArm",
+      "source": "Shuttle Tower Crew Access Arm: Rodan"
+    },
+    "#KerbaLoc_Part_ddf7bf5fa1de21be062bd16749ed078320d632952054c3509f2d9d710a4b24da_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralModularMultiTowerMast",
+      "source": "A single separate mast from the full Modular Multi Tower Top, this mast has the same featiures and is able to be surface attached."
+    },
+    "#KerbaLoc_Part_e047abfd5dc8f2a76c8ce196d5c7f29ae1bd7b832242eeda507b6101b29af8e5_description": {
+      "field": "description",
+      "part_name": "AM_MLP_RedstoneLaunchStand",
+      "source": "A specialty round node-attached launch clamp designed for the Redstone rocket from Bluedog Design Bureau, but also with optional hold-down bolt positions for standard 1.25m and 1.5m fuel tanks. There is also an integrated version of the Redstone Umbilical Pole, available in 6 heights at either 1.25m and 1.5m tank positions. The pole is dropped with the launch clamp release. The stand has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_e2bed22172cace956e680acc0c51c33a9229077ee13d77b0e64b982dfa59034b_title": {
+      "field": "title",
+      "part_name": "AM_MLP_CentaurServiceTower2",
+      "source": "Atlas-Centaur I/II Service Tower"
+    },
+    "#KerbaLoc_Part_e36ee9167519decc43d8891cb5d2b5a9e8f8996665d3f31522d4057d63ebaaa6_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleLauncherTSM",
+      "source": "Two of these tail service masts are mounted on the Shuttle Launcher Base, one on each side of the orbiter's engine section. Use mirror symmetry to orient them properly so the umbilicals face towards the shuttle. The umbilicals have an animated retraction. The sparkers have to be started manually with an action group."
+    },
+    "#KerbaLoc_Part_e37315c6953ba80326097f1b7872ac846b68bb1c6eae89c37d657836132da589_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchStandServiceTower1",
+      "source": "Mini Modular Service Tower Type 1"
+    },
+    "#KerbaLoc_Part_e3d1d7fdb70dd0d5094c377044c7f6911a5b3ca864b9e41f8b10b49652894ca5_description": {
+      "field": "description",
+      "part_name": "AM_MLP_CentaurServiceTower1",
+      "source": "A specialized single-piece service tower for the Atlas-SLV Centaur D rocket. The tower section has 5 height options. The tower has 9 color options as well. Uses the separate Atlas-Centaur Umbilical Arms, which attaches to the node on the top of the tower."
+    },
+    "#KerbaLoc_Part_e4d7046479c9d226f771128bbb8f5b28e172c4a97de9c1de14f653e8d027082e_description": {
+      "field": "description",
+      "part_name": "AM_MLP_Atlas2UmbilicalArm2",
+      "source": "Animated retracting umbilical arm for the Atlas-Centaur I/II Service Tower. This is the middle arm, and the umbilicals are placed so they are straddling the bottom of the Centaur stage and the top of the interstage. This arm retracts to the right when looking at the rocket from the tower. The arm beam has 8 color options. The arm can be retracted either by manual toggling the animation or by staging."
+    },
+    "#KerbaLoc_Part_e5b38917bdecffc57e2be1e3c63f115627bcb7fde1d6a704fce35f41e5266006_title": {
+      "field": "title",
+      "part_name": "AM_MLP_CrewElevatorLargeExt",
+      "source": "Crew Elevator Large Side Extension"
+    },
+    "#KerbaLoc_Part_e6249905ac3f0147f2c713dea5574a4cfd01c8dab63d767365b51529e2be4c06_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerSwingArmBDB",
+      "source": "Saturn Tower swing arm #1 for the Saturn V. This is the S-IC Intertank arm. Two sizes for 5.625m and 6.4m tanks, and two color options are available from the right-click menu."
+    },
+    "#KerbaLoc_Part_e7b3b89e3cebd6589f377a3bca4e2440a424b4ba4ef42970ec3c1626584f880c_description": {
+      "field": "description",
+      "part_name": "AM_MLP_JupiterPetalCover",
+      "source": "Animated \"petal\" cover used for the deployed Jupiter IRBM sites. It is sized for 1.5m diameter rockets, namely the Jupiter from Bluedog Design Bureau. It attaches to an optional node in the Redstone Launch Stand; adjust the height until the base ring sits on the ground. The opening animation can be be done manually or via staging."
+    },
+    "#KerbaLoc_Part_e7bb1cfbbe80f93cc921356367f92f94ceab2873bcb8ade8b667bed0e4a64d5d_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralCrewElevatorMiniSec1",
+      "source": "Extra multi-height section for the Mini General Crew Elevator tower. Uses the Small General Crew Arm - Mini mount, the Mercury-Atlas Crew Walkway or the Mini Crew Walkway for crew access to a spacecraft. Also has 8 color options."
+    },
+    "#KerbaLoc_Part_e8be9aaae26e0b80bfdb44892f22f081af1f9042ff7ff6ae40855ceb1e500616_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ThorLaunchStand",
+      "source": "Node-attached launch clamp styled after various hold-down assemblies used by the Thor/Delta/Delta II rockets, sized for 1.5m diameter rockets. It is designed to sit flush with the ground, so move it down so the bottom sits slightly below the VAB floor. It has three style variants: Thor type, Delta II type and a mini type with just the hold-down mounts, and 8 color options. Each style has three hold-down bolt height options: short, tall and extra-tall, the latter two for use with SRB-using Thor/Delta variants. The bolts have two position options, either for the BDB LR-79 engine (early Thors and Deltas) or the RS-27 engine (later Deltas and all Delta IIs). The stand has two manual generators that output electric charge and fuel resources."
+    },
+    "#KerbaLoc_Part_e91681e5011ba8f1f32d6465417033f5aacbc1537165ed1bd0fc1423e02f033c_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SpecialServiceTowerAtlasVTop",
+      "source": "Atlas V Modular Service Mast Top"
+    },
+    "#KerbaLoc_Part_e971f9f2ac0e3dd2522dd23992924543b807b8529515cbcb68451e85d92b84f0_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerBase",
+      "source": "Saturn Modular Tower Base - Angled, with Hatches"
+    },
+    "#KerbaLoc_Part_e9d67b0f5b6442f8432db740f85ba11e8bda5c6c2732d7ce3532eb788b2d06bc_title": {
+      "field": "title",
+      "part_name": "AM_MLP_JupiterPetalCover",
+      "source": "Redstone Launch Stand Petal Cover / 1.5m"
+    },
+    "#KerbaLoc_Part_e9d7d74f0d13565c5bd441b62bafe7c3f6a7098791de37cd442583979f0beb74_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralHold6",
+      "source": "General Hold-Down Type 6: Clamp Arm Small"
+    },
+    "#KerbaLoc_Part_e9dc6a2c868a42184b8e1afc8f6ab56b240cd6a0051803b434c21223ab8761ff_title": {
+      "field": "title",
+      "part_name": "AM_MLP_AerobeeLaunchStand",
+      "source": "Aerobee Launch Stand"
+    },
+    "#KerbaLoc_Part_ea50c6a3c27156106ce1a9c9601f3328160ba6421d33fbae2ab8c9306363c5c7_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleSLC6TowerCore",
+      "source": "The core (lower) section for the SLC6 Shuttle tower. It ataches to a large node off to the side of the SLC6 Shuttle Launch Mount. Has multiple height variants, and two color options. A node on the side is for attaching the SLC-6 Shuttle Intertank Structure. Has one crew elevator, which has to be brought down first, then can be raised. Adjust the maximum stopping height with the deploy limit slider. A hatch on the elevator car allows an alternate method of travel."
+    },
+    "#KerbaLoc_Part_ea50dae76ce6237b34805fc71468033b7f04577b6b420b6c785b4530a7ca6a10_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SoyuzLaunchBaseGantry",
+      "source": "Gantry arm assembly for the Soyuz Launch Base. Three color options are available.  It attaches to the auxiliary node in the center of the Soyuz base. There are multiple height options for the arms, and the full arms can be turned off so only the crew elevator is visible. The gantry platform stack has three height variants, and the whole stack can be moved down up to 2.4m with the deploy limit slider. The crew elevator pad's height, the walkway platform's height and platform extension's length can be adjusted with the deploy limit sliders. Optional transfer airlocks can be turned on to allow crew boarding of a spacecraft inside a fairing via the crew transfer function. Hatches on the elevator car and at the bottom of the tower allow an alternate method of travel."
+    },
+    "#KerbaLoc_Part_eb46307e888784f144794686347a118f158099c5e5bf3c21159a0e30133b033c_title": {
+      "field": "title",
+      "part_name": "AM_MLP_Atlas2UmbilicalArm2",
+      "source": "Atlas-Centaur I/II Umbilical Arm 2"
+    },
+    "#KerbaLoc_Part_ec8747ba76ad15fa5a23d072c3467b1ce304cf61da7a615f614fb0e2ec0ceddf_description": {
+      "field": "description",
+      "part_name": "AM_MLP_TitanIIServiceTowerUmbilical",
+      "source": "A custom umbilical for the Titan II GLV Service Tower, with three switchable arm styles. For reference, from the top down, there were two large angled arms, then two large straight arms, then a small beam arm, then at the bottom another large straight arm. The separate Gemini Spacecraft umbilical attaches to the top of the large angled arm style. Umbilical pipe is adjustable in length using the deploy limit slider."
+    },
+    "#KerbaLoc_Part_ec9946c6bb603aac218e72de7a120f4d2362bfa9f16e2575fba1faf0f95696c4_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerCrewArm",
+      "source": "Saturn Tower Crew Access Arm"
+    },
+    "#KerbaLoc_Part_eca58ad865c342a5cdf853593baf3ed11ae0d8b09394240960ce4e332c72fb2a_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleTowerArmLOX",
+      "source": "The \"beanie cap\" Liquid Oxygen Vent Arm for the shuttle launcher's FSS tower. The arm is attached to a side node on the FSS top section, with the cap centered over the top of the shuttle's External Tank and almost touching the tank. The arm was retracted at around the T-2 minute point in the countdown"
+    },
+    "#KerbaLoc_Part_ecfbd1bfc712846f4fdbfcc93e2b279580d6ae44d9878756a12669353ae8c584_title": {
+      "field": "title",
+      "part_name": "AM_MLP_CrewElevatorSmallTop",
+      "source": "Crew Elevator Small Top"
+    },
+    "#KerbaLoc_Part_ede923ea21ae19ca917c32a171193e07771a54cde2dd8250215295e5c9fb6c35_title": {
+      "field": "title",
+      "part_name": "AM_MLP_Atlas2UmbilicalArm1",
+      "source": "Atlas-Centaur I/II Umbilical Arm 1"
+    },
+    "#KerbaLoc_Part_ee67daac5c65217fae471e9132f3532eace5bcca8b92ed5ce5b981a9cf1efd83_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralCrewElevatorMiniArmS",
+      "source": "The Small General Crew Access Arm with a mount for the Small General Crew Elevator, available in 8 colors. Has 5 length variants, each with end or side hatch access styles. The end hatch access section can be adjusted inward using the deploy limit slider."
+    },
+    "#KerbaLoc_Part_ee9a418f8bb36eb5152c7f488432faebdda6f83854a45d5ff93b50a2ee0db249_description": {
+      "field": "description",
+      "part_name": "AM_MLP_CrewElevatorLargeExt",
+      "source": "A side-mount walkway extension section for the Large General Crew Elevator. It attaches to one of the center nodes on the front of a tower section, or onto the tower section's optional side nodes, or onto the top of a tower section. The top floor is accessible, and there are optional middle and bottom floors as well. The four walls can be independently switched off to creat different walkway types. The wall trusses have two switchable styles: General and Saturn types. Optional bottom brace beams can also be separately switched on. There are also 8 color options."
+    },
+    "#KerbaLoc_Part_ee9d9fb34cd598748fa8e3f5a51170bfe35025f5d068173dd797322171c321c0_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralTowerMulti",
+      "source": "The core for the Large General Modular Service Tower, containing the base and a 10m tower section. Attach additional tower sections to the top of the towwr. The tower base can be turned off to allow stacking of additional core sections. Available in 8 color options."
+    },
+    "#KerbaLoc_Part_eeba404f3d90b76475cc842056121c7cf049767a801b8fb1a8df506b1ee4031c_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralCrewArmSmallMount",
+      "source": "The Large General Crew Access Arm with a mount sized for the Small General Crew Elevator, with three style variants. The arm can be retracted either to the right (default) or left (alternate) by toggling the swing direction button. There are 3 arm length variants, and the end section can be adjusted inward up to 2.5m with the deploy limit slider. The end section also has 3 types of pod hatch interfaces. There is also an optional \"transfer airlock\" that can be boarded and used to transfer crew to a spacecraft inside a fairing."
+    },
+    "#KerbaLoc_Part_ef01737b5c82d6b563acecb0f2178fb9002ee8a5672559e39d4ab1f5a39cafa2_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralUmbilicalDropLarge",
+      "source": "Tower Umbilical Straight 3 - Large"
+    },
+    "#KerbaLoc_Part_ef58dcff3cc394e855fdd65316c4b15e3c04879fa0bbb1258d0533f6a32948c7_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SmallTowerSwingArmMedium",
+      "source": "Medium-size simple beam-type animated swing arm for small service towers and crew elevators, with 4 color options for the pipe. The the mount can be switched between the standard short type and a long beam type for more clearance, and arm beam and mount have 8 color options. The arm can be adjusted in length by using the deploy limit slider. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_ef61d9fba54f219f1cae1bb33fbedf0815538405bb14b1d53db355912bcfe111_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerSwingArm5",
+      "source": "Swing Arm Saturn V #5 S-II Forward"
+    },
+    "#KerbaLoc_Part_efade4311a855bdf4dcb84f59f0d6b8b89b87c092549db3cb4507206797ada16_title": {
+      "field": "title",
+      "part_name": "AM_MLP_TitanIILaunchStand",
+      "source": "Titan II Launch Stand / 1.875m"
+    },
+    "#KerbaLoc_Part_efca7d86698a7a8e7cc04cb254678da789b6b2174ead1e66780a6e57cbcc8c18_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopA",
+      "source": "Droop-style animated drop umbilical with 5 color options. The umbilical can be lengthened by adjusting the deploy limit slider, and there is also an adjustable-length extension tube. The mount has 8 color options. Animation can be either staged or done manually/action-grouped."
+    },
+    "#KerbaLoc_Part_f00364b3736daa86f25341fc75698400691d5c9836a19331e2b30fed40d98f4a_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralHold3",
+      "source": "General animated flat vertical bolt type cosmetic hold-down for use with any launch base. Three sizes are available, with two heights of the bolt and an optional extended base."
+    },
+    "#KerbaLoc_Part_f078ca6cff2517eb54991eb066cb4f17ecb8bc8a281843d540689a79b916d875_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralTowerMulti",
+      "source": "General Service Tower Large Core"
+    },
+    "#KerbaLoc_Part_f080e139b1237620c07aa61a21293e0f458ef410fac1a37d44880373687dbe49_description": {
+      "field": "description",
+      "part_name": "AM_MLP_ShuttleLauncherBaseClamp",
+      "source": "This is the base for the Shuttle Launch Platform, and can be also used with an accurate SLS recreation. The base attaches to the shuttle's External Tank via the large node in the center, and requires a free attach node below the center of the shuttle's External Tank in order to be attached.  The base attaches to the SLS via the large attach node on the deck in the area of the SSME exhaust hole. The Fixed Service Structure Tower (FSS) base attaches to the large node off to the side of the launch base. The SLS tower base attaches to the 3rd large node opposite the SSME hole. There are 3 deck variants for different kinds of shuttle stacks and a 4th variant for the SLS. SRB hold-downs are integrated into the base and are adjusted with the deploy limit sliders. The shuttle tail service masts attach on the sides of the square main engine exhaust hole, either with the two nodes or by surface attach. The whole base can be rotated via the switcher to keep the support legs in the right place."
+    },
+    "#KerbaLoc_Part_f0c00cfbcee4a33ddd1bd166b7bcca4094ac193b9faf48d4f90a1a868fb29e7a_title": {
+      "field": "title",
+      "part_name": "AM_MLP_TitanIIServiceTowerSingle",
+      "source": "Titan II Service Tower - Single Piece"
+    },
+    "#KerbaLoc_Part_f0d5f83c5dcce4270f395985f37fa12f975410502076be44751d3582c4f47cc1_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralCrewElevator2",
+      "source": "The base section for the Extra Large General Crew Elevator tower with a 130m high elevator car. The separate elevator tower sections are attached to to the top. The base section has 8 color options and optional side panels in multiple configurations; the panel color can also be changed. The elevator car's stopping height can be moved downward with the deploy limit slider. The elevator car can also be turned off. Hatch on the elevator car allows an alternate method of travel."
+    },
+    "#KerbaLoc_Part_f1fbac7e4b0ce059b669af89c5c62cf985a9d1de5d0c9d39c609cdb611538a9e_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ScissorArmUmbilical",
+      "source": "Ariane V Scissor Arm Umbilical"
+    },
+    "#KerbaLoc_Part_f23fc2126a44af760fa8022da925cc8804c34ec9a82f83019f50fa4c2f3a62f9_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchPlateFalcon9",
+      "source": "Falcon 9 Launch Plate"
+    },
+    "#KerbaLoc_Part_f2aa56827990a87ad55f41e90b30a63743fd8332774df67ea99ed8b057fc72ba_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralCrewElevator",
+      "source": "The base section for the Large General Crew Elevator tower with a 70m high elevator car. The separate elevator tower sections are attached to to the top. The base section has 8 color options and two toggleable styles of truss: General and Saturn types. Optional side panels in either 3 or 4-side configurations are also available. The elevator car's stopping height can be moved downward with the deploy limit slider. The elevator car can also be turned off. Hatch on the elevator car allows an alternate method of travel."
+    },
+    "#KerbaLoc_Part_f2b2f2c6f4c8adf8a33f437a02ec4ea43d8453d3380ad2174fc87f2de71d3120_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnMobileLauncherClampBase",
+      "source": "Saturn Launcher Base"
+    },
+    "#KerbaLoc_Part_f3911a853cfd795259ad36c4d5d8c20214925b037c950d8a7de1ec9ccf4dd9b6_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleTowerMultiSection",
+      "source": "Shuttle Modular FSS Tower Core Section"
+    },
+    "#KerbaLoc_Part_f3a0e004b410065c3771a055cdc59b702a75b58d13f614e8b8e4f56b7e415bd1_title": {
+      "field": "title",
+      "part_name": "AM_MLP_ShuttleSLC6TowerCore",
+      "source": "SLC-6 Shuttle Tower Core Section"
+    },
+    "#KerbaLoc_Part_f3ab56f11c083a1772f2ec2f768d1204721c36971b386ec2bcacb6c888150ca5_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralHold3",
+      "source": "General Hold-Down Type 3: Vert Bolt Flat"
+    },
+    "#KerbaLoc_Part_f3c06ae3d26e694ebff2827716735c2f30daf09e39d7c00841e7417064b0dfaa_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralStrongbackTowerFull",
+      "source": "General Strongback Tower 1 - Large"
+    },
+    "#KerbaLoc_Part_f3dfd4e33a06ee5f3aac833b749ed4d3ecfcf40e83078225ea63580c39ce1f72_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralHold5",
+      "source": "General Hold-Down Type 5: Vert Bolt Arm"
+    },
+    "#KerbaLoc_Part_f3e53cd2f7be7c21d59f9c18485561a46e0406f4c4dfb1c72df8a16ead2e125d_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralServiceTowerLargeSec1",
+      "source": "A multi-height additional section for the Large General Modular Service Tower, available in 8 colors. Optional side panels in multiple configurations are also available. Use with the General Umbilicals and Swing Arms."
+    },
+    "#KerbaLoc_Part_f5642d5cd55b23c55fc2ec44fca5616477a64ff42affed6cd3036b31467f5e3a_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerCrewArm",
+      "source": "Saturn Tower Crew Access arm, allowing for crew boarding of the command pod. This arm's length is sized for 2.5m command pods."
+    },
+    "#KerbaLoc_Part_f5d827e1e00762c8d2f4c724490a1f76d0f7544ebae4e0a1be5e19698db31f26_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnTowerSwingArm8",
+      "source": "Swing Arm Saturn V #8 Serv Mod"
+    },
+    "#KerbaLoc_Part_f64650ab01e07f0ff7469dc91bb8fb4fdbb23592fd0973325ea6bc4fa84218a2_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerTopSection",
+      "source": "The top section of the Saturn tower, with two color options: default red and alternate gray. An optional roof railing can be turned on if the hammerhead crane is not attached."
+    },
+    "#KerbaLoc_Part_f7cd25ab2a72557a31b80ab1fb1508acceb22e93001c8ab1dcbdf4c8b5657076_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopE4",
+      "source": "Tower Umbilical Droop 5B - Extra Large"
+    },
+    "#KerbaLoc_Part_f8a3a3d3becd716ef0e395dd08babc773667961d415a568177bc8fa5fd28ef6d_title": {
+      "field": "title",
+      "part_name": "AM_MLP_MilkstoolLaunchStand1",
+      "source": "Mini Milkstool Launch Stand 1 / 0.3125m, 0.625m"
+    },
+    "#KerbaLoc_Part_f91aff851b1b8fab9b17018e81f1141b51515cd872f46ed7fbde9ddbe7d5eb28_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnLauncherMilkstool",
+      "source": "Saturn Launcher Milkstool"
+    },
+    "#KerbaLoc_Part_f94ac5d7c32f6cc88433d0e2440318173a5ba45108ee6972dec2d320b35d7979_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnLightningMast",
+      "source": "A separate version of the original Saturn tower lightning mast that was mounted on the hammerhead crane, for use with other towers. Red and gray versions can be selected, and the mounting plate can be turned off."
+    },
+    "#KerbaLoc_Part_f990cd3231c90baae443cc03d5c7aa2d205cf00249a4d3fc6dc378b654b98b56_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralUmbilicalDroopA4",
+      "source": "Tower Umbilical Droop 1B - Mini"
+    },
+    "#KerbaLoc_Part_f9f3f85840758747e698803aa1676f17ce77f1f49442cbbdc9ae8109a4fc053c_description": {
+      "field": "description",
+      "part_name": "AM_MLP_AgenaServiceTower",
+      "source": "A specialized single-piece service tower for the Atlas-Agena rocket. The tower section has 6 height options. The tower has 8 color options as well. Uses the separate Atlas-Agena Umbilical Arm, which attaches to the node on the cut-out on the front of the tower."
+    },
+    "#KerbaLoc_Part_f9fa06975eeaec82d8b0be27edb8accd15a6454ee280f122a89aa43661b51dc6_title": {
+      "field": "title",
+      "part_name": "AM_MLP_GeneralTowerDeltaII",
+      "source": "Delta II Service Tower - Single Piece"
+    },
+    "#KerbaLoc_Part_fab73541149fc28ee50c59c239ccd2cf4e9599c92d93d59e4c0c8459445fa831_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SpecialServiceTowerAtlasVSec1",
+      "source": "Atlas V Modular Service Mast Short Section"
+    },
+    "#KerbaLoc_Part_fabd57783013a221484ae2bbbf17a239175f498202c57e5d9b3d6b691dce72a7_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SmallTowerSwingArm",
+      "source": "Tower Swing Arm Basic 1 - Small"
+    },
+    "#KerbaLoc_Part_fc95562dbae4ac9dea2d097202ade2ddb6b818bc9351057f2ac7ab226a4c875a_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SoyuzLaunchBaseElevator",
+      "source": "A separate version of the Soyuz Gantry crew elevator only. Elevator tower has 7 height options and two color options. The crew elevator pad's height, the walkway platform's height and platform extension's length can be adjusted with the deploy limit sliders. Optional transfer airlock can be turned on to allow crew boarding of a spacecraft inside a fairing via the crew transfer function. Hatches on the elevator car and at the bottom of the tower allow an alternate method of travel."
+    },
+    "#KerbaLoc_Part_fca268abf303f9c0410866ca35293f819e9d8debacd84b2a16dc6c4b2622f384_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerDamperArm",
+      "source": "Saturn V tower damper arm. This V-shaped arm connected to the Apollo LES tower, and was used to stabilize the Saturn V during rollout and times of high winds. Two color options are available from the right-click menu. Arm was retracted before launch. ** Disable staging if retracting manually **"
+    },
+    "#KerbaLoc_Part_fce05b028842078fb6fb8543f4db2b10f2203e0a3ebb1c37f15a2ca5333814e3_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralTowerSwingArmMedium",
+      "source": "Medium-size animated general swing arm for the general and specialty towers, available in 8 colors. The arm swing can be done in the default or alternate direction by using the appropriate toggle; arm swing done by staging is only in the default direction. The umbilical connectors can be switched between conventional end type and Delta IV side type; side type can be on either side of the arm depending on arm swing direction. The end connecters have 5 style options, and the side connectors can be tall or short, with the center and outer sets separately toggleable. Each of the arm pipes can be switched among 4 colors. The arm can be adjusted in length by using the deploy limit slider. The spacing of the outer umbilical rails for the side style can be decreased using its deploy limit slider."
+    },
+    "#KerbaLoc_Part_fd4df143b4a2739f3cdfb21817f028e6846f4ef97189391400d1f0c0d92e0976_title": {
+      "field": "title",
+      "part_name": "AM_MLP_RedstoneLaunchStand",
+      "source": "Redstone Launch Stand / 1.25m, 1.5m"
+    },
+    "#KerbaLoc_Part_fd7d25f71bc546dc284e2a8a48a8e6ccb76a60873b08db36ea50ae59322b825a_title": {
+      "field": "title",
+      "part_name": "AM_MLP_LaunchPlateRnd1",
+      "source": "Launch Plate Size 1 Round"
+    },
+    "#KerbaLoc_Part_fdb3b4aac84fe3ef9f88adb519d64c5537d99fd542d784995e658acaf77e0db8_title": {
+      "field": "title",
+      "part_name": "AM_MLP_MilkstoolLaunchStand3",
+      "source": "Mini Milkstool Launch Stand 3 / 1.875m, 2.5m"
+    },
+    "#KerbaLoc_Part_fddb42bfba5ee770aa9cb76d8d6c33719840c3bd5915f312235d726aadc041ad_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnLauncherTSM",
+      "source": "Three of these tail service masts were located on the launcher base, connected to the lower part of the S-IC stage of the Saturn V, and were retracted at liftoff. These have to be placed separately, and attach to nodes right outside the flame hole, two on one side, and one on the other side. Rotate them 5 degrees to have them properly aligned with the S-IC."
+    },
+    "#KerbaLoc_Part_fdeca91b3fac5121640cdf02e936093cc0c8f60cc4d588641e16932acf1b7b62_description": {
+      "field": "description",
+      "part_name": "AM_MLP_FlatLaunchBaseSmall",
+      "source": "A slimline general-use launch clamp platform, in between the integrated launch stands and the larger general launch bases. This is the small frame type, and has multiple sizes of both square and rectangular exhaust holes. Uses separate towers and hold-downs. Built-in ladders can be switched both in height (short or tall) or color (default or yellow)."
+    },
+    "#KerbaLoc_Part_fdf4b0ac230a965ae88b78685deaf084e3b59e780149abad7005b8435184a980_title": {
+      "field": "title",
+      "part_name": "AM_MLP_SaturnLightningMast",
+      "source": "Saturn Tower Lightning Mast"
+    },
+    "#KerbaLoc_Part_fe709d42cfb5a5a5e484e2472ca7443056c597339d7137cb8ff670e88e202ad8_description": {
+      "field": "description",
+      "part_name": "AM_MLP_SaturnTowerSwingArmGen",
+      "source": "Saturn Tower general swing arm for use with non-Saturn rockets. The arm's length can be adjusted with the deploy limit slider. 7 different umbilical connector types,  15 pipe styles and 2 color options are available from the right-click menu."
+    },
+    "#KerbaLoc_Part_fee1068bcbcb32228d017d1918c4da6cb46f813f0e3eb9e00349d4eabeafd1c9_title": {
+      "field": "title",
+      "part_name": "AM_MLP_CrewElevatorSmallSec1",
+      "source": "Crew Elevator Small Section"
+    },
+    "#KerbaLoc_Part_ff42fe3718da7d7d508c5bc6086d0b5fe137f9632ef702022849bfbab18fb7a4_description": {
+      "field": "description",
+      "part_name": "AM_MLP_Delta4TowerArm2",
+      "source": "Specialized animated swing arm for the Delta IV rocket. This is the middle arm, which provides umbilicals for the DCSS upper stage. The arm's length can be adjusted with the deploy limit slider. The length of the umbilical can also be adjusted.  The arm has 8 color options, and the two sets of arm pipes can be separately switched among 4 colors. Arm retraction is in only one direction."
+    },
+    "#KerbaLoc_Part_ffcbdfe90ec89fa42dbacd047d985bec0b1ad8ad023fc02ad40d17f4e996ec3b_description": {
+      "field": "description",
+      "part_name": "AM_MLP_GeneralServiceTowerMediumSec1",
+      "source": "A multi-height additional section for the Medium General Modular Service Tower, available in 8 colors. Optional side panels in multiple configurations are also available. Use with the General Umbilicals and Swing Arms."
+    },
+    "#KerbaLoc_Part_ffe0788e0c1f5a9c84cd7ddf7678c8095e8c33e4bf7474b86071b7f762eac7cf_description": {
+      "field": "description",
+      "part_name": "AM_MLP_LaunchRailLarge",
+      "source": "Add-on part for launch bases and stands that provides a rotatable launch rail for angled launching of rockets. This is the Large size rail, meant for larger rockets of size 1.25m and up.  Rockets are only surface-attached to the rail, and the rail has built-in a decoupler. The rail can also be switched between the default forward direction and reverse. Rotating the rail can be done with the B9PD switcher or optionally with Animated Attachment installed via the deploy limit slider animation.  The Animated Attachment method requires that the rail or launch base/stand be the root part in order to move the attached rocket. The rail part however can not be the root part after rotation or it will not decouple from the rocket. The rail can be rotated 100 degrees in the forward direction or 20 degrees in the reverse direction."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:0de7f11fc792afa5d83922a925ac832afd566bb93532e833ce847bcc984c0013",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

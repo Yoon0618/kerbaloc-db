@@ -1,0 +1,92 @@
+{
+  "keys_target": 16,
+  "keys_translated": 15,
+  "lang": "ko",
+  "mod_id": "OScienceLaboratories",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_03f6985049e5a953afcdfcc7e14f82e6defee5e137202f4d42a88209bbcbb07f_title": {
+      "field": "title",
+      "part_name": "peeContainer",
+      "source": "KP-907"
+    },
+    "#KerbaLoc_Part_1abe1207215c1b2841794822396741036d0b864cea525b5f988c5b2d2a7a8f62_description": {
+      "field": "description",
+      "part_name": "scienceLab",
+      "source": "You no longer have to put all those annoying parts on the outside of your lab because they are included inside! Includes Mystery Goo, Science Jr., a Sonic Emitter, temperature, and others."
+    },
+    "#KerbaLoc_Part_28b9f485eb273b34dac995195294390d595d3305b71eeee6bf9f7e46b6987b10_description": {
+      "field": "description",
+      "part_name": "radioDecay",
+      "source": "Coming soon."
+    },
+    "#KerbaLoc_Part_2cb7f021677deaf4203a9a9a54ab7f76bd1e377ecd5b428a7da9302107846035_title": {
+      "field": "title",
+      "part_name": "radioDecay",
+      "source": "Radioactive Decay Experiment OS-8"
+    },
+    "#KerbaLoc_Part_58ca01b41e28dbf6d6063be3c39ee545f9162415d5ebb9760f504e51b1710f2e_title": {
+      "field": "title",
+      "part_name": "alphaSpectrometer",
+      "source": "Alpha Magnetic Spectrometer"
+    },
+    "#KerbaLoc_Part_69ec734074a81be57bc6b418907df1dca4769b41349bba8d1f875171dad7ad53_description": {
+      "field": "description",
+      "part_name": "peeContainer",
+      "source": "A small radial tank you're suppose to pee into. Somehow."
+    },
+    "#KerbaLoc_Part_6ed337cba550f28ac087e744a24497b82d1384faeda2afcb4e13b2ed7f3cc278_title": {
+      "field": "title",
+      "part_name": "scienceLab",
+      "source": "Lab OS-123"
+    },
+    "#KerbaLoc_Part_7d1b498836c7a92ae31aaee154fe62506f4a28ab6332aad6b8c6f8ac44a2b1a2_description": {
+      "field": "description",
+      "part_name": "electroAnalyzer",
+      "source": "A set of coils designed to measure something. You know, I'm not sure what this thing even does. The boys in the lab gave it to us, so it must work. Try it out!"
+    },
+    "#KerbaLoc_Part_85d638ae14ca051336f6b5af69adedc3f02c666ca59853526cc07796fe617196_description": {
+      "field": "description",
+      "part_name": "alphaSpectrometer",
+      "source": "Coming soon."
+    },
+    "#KerbaLoc_Part_ab99e702a809b2b508564515c4033878c0be4014e44951e8b16c9c93879763cd_description": {
+      "field": "description",
+      "part_name": "peeExperiment",
+      "source": "A centrifuge designed to measure how much protein is lost in kerbal pee. Container not included."
+    },
+    "#KerbaLoc_Part_cd96a733bd6df0bc0e5aab5f520208b8aa0ef779b74b42243819a85d03abdb4b_title": {
+      "field": "title",
+      "part_name": "sonicEmitter",
+      "source": "Radial Sonic Emitter"
+    },
+    "#KerbaLoc_Part_d23f6ed8cf129f71a64f817b1aa67fd505f2f315d374977562733c6be261f877_title": {
+      "field": "title",
+      "part_name": "peeExperiment",
+      "source": "Experiment PE-165"
+    },
+    "#KerbaLoc_Part_d36da70de4a2578e953804c1d2c96e984e03195c2cb6a0e748b5b28d0303a290_title": {
+      "field": "title",
+      "part_name": "electroAnalyzer",
+      "source": "Electro Static Analyzer"
+    },
+    "#KerbaLoc_Part_d37d48320c5ea3e28d8efef32e3e526d143be027057b1fd7eff051ed5456ca9d_title": {
+      "field": "title",
+      "part_name": "radialScoop",
+      "source": "Radial Atomspheric Scoop"
+    },
+    "#KerbaLoc_Part_d6eb73e1446474a2425ea37b4002a53905dce00017a3ef341a732002ffbd5b44_description": {
+      "field": "description",
+      "part_name": "radialScoop",
+      "source": "Now you with the new Radial Atomspheric Scoop, you can collect that wonderful air, and learn its compositon FOR SCIENCE!"
+    },
+    "#KerbaLoc_Part_f04f0d76114e1786667c9cd4b10852e22b700a405701b39ba59b5c8ffc1d5eed_description": {
+      "field": "description",
+      "part_name": "sonicEmitter",
+      "source": "A set of speakers the measure the density of the air."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:9bd4093b35dd0388ee5336227f311ad35730949612649ed91e8134406b7907b5",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

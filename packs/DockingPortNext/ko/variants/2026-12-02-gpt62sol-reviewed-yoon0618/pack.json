@@ -1,0 +1,42 @@
+{
+  "keys_target": 6,
+  "keys_translated": 6,
+  "lang": "ko",
+  "mod_id": "DockingPortNext",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_2784662a7b921e6b71dbe01db39de85a24da4d6348af585fdf804ef79b6c829f_title": {
+      "field": "title",
+      "part_name": "SCS-DP1",
+      "source": "Docking port with SCS system"
+    },
+    "#KerbaLoc_Part_40d309df2a38c528d0f511434c91fba7563450982a4578fed5ccd0d41d3b889a_description": {
+      "field": "description",
+      "part_name": "SCS-DP1",
+      "source": "Kerbal Docking System Standart is a unified androgynous docking system, recommended for all international space projects."
+    },
+    "#KerbaLoc_Part_8af11eddaa880a45d94a3bdf7fa0a08ad9c7cdb98248d0aeeca1c8a92e9e37a9_description": {
+      "field": "description",
+      "part_name": "IRtestdock",
+      "source": "Kerbal Docking System Standart is a unified androgynous docking system, recommended for all international space projects."
+    },
+    "#KerbaLoc_Part_8dd6bf93fe9009772f7aa82b4921fe8bd8971361160ca9c49946543d3f338a6e_description": {
+      "field": "description",
+      "part_name": "B10_APASv2_TestDock",
+      "source": "This intermediate-sized docking mechanism is great for bringing people together. - With TestDock!!"
+    },
+    "#KerbaLoc_Part_a2b83bdeda1654d61503d3b7a74f4b2e08bba856525992c6e53a5027752121a2_title": {
+      "field": "title",
+      "part_name": "IRtestdock",
+      "source": "Test Dock for IR"
+    },
+    "#KerbaLoc_Part_eac35178e30da039bf7853b31a731686aaf462edeb7ec8ee11af4f4809cfdeb3_title": {
+      "field": "title",
+      "part_name": "B10_APASv2_TestDock",
+      "source": "C-100 Androgynous Docking Mechanism"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:9db5d42ace2c675d84d210b78e7cbe879608976a25afc4b26e084c65495d85d1",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

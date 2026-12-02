@@ -1,0 +1,72 @@
+{
+  "keys_target": 12,
+  "keys_translated": 12,
+  "lang": "ko",
+  "mod_id": "KerbalPublicRadioServiceKPRS",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_06e764ea3be8192b64c064844a0a4181522b5c27c2b7421f45aad3b6b277d443_description": {
+      "field": "description",
+      "part_name": "RadioMastTowerA",
+      "source": "After being contracted out to SpaceTux Industries due to strikes at AtomicTech Inc. over radiation exposure insurance, the AMTUX-AT \"Risinger\" Mark III Structural Antenna Tower Segment is the third level of transmitter tower. Due to various government mandates from taking federal money, this module can also be a base for a smaller tower.  Notes from the field: Can be used with the stock inventory system."
+    },
+    "#KerbaLoc_Part_1a3c6db3a4e91f681a1d744ec92ea6437d63da4f8af92bd539bcfa3ec5c02e6e_title": {
+      "field": "title",
+      "part_name": "RadioMastTowerC",
+      "source": "AMTUX-AT \"Thompson\" Mark I Structural Antenna Tower Segment"
+    },
+    "#KerbaLoc_Part_1d3ceeca263c4f33942fef5a76722c8bafb740dc520c732aafa9cd186205c6dc_description": {
+      "field": "description",
+      "part_name": "RadioMastComposite",
+      "source": "Fully contracted out to Alphadyne Construction Group, the AMTUX-AT \"Dudley\" Complete Broadcast Antenna Tower is the complete/real deal. Wanna start your own radio station? You're in luck! (Just don't take it to your destination in one piece. It's highly recommended that you use SimpleConstruction or Extraplanetary Launchpads to build this at your destination.) WARNING: The Kerbin Communications Commission hasn't completed its EMR exposure review of this tower so be sure to keep your Kerbals away while it's transmitting.  Notes from the field: Can be used with the stock inventory system."
+    },
+    "#KerbaLoc_Part_4f27a2a7120765da197adf483c40c2e5d263ef275cd9b0e868daef038c4d2c5e_description": {
+      "field": "description",
+      "part_name": "RadioMastTowerTop",
+      "source": "Some idiot thought it would be a great idea to market this module as a hamburger: \"Topper, Topper, Topper, Topper; Junior, Double, Triple Topper; Welded mast with perfect toppers, I rule this day; Lattice, radio, ripple, setup;  It's not okay if I don't want that; Invisible or mountain Topper; Any Topper my way; You rule, you're seizin' the day; At SpaceTux, have it your way (You rule!)\""
+    },
+    "#KerbaLoc_Part_5b6a2a0eaa2259580a3c10664e188be8146149e2db27ef2459b6698da89d99dd_title": {
+      "field": "title",
+      "part_name": "RadioMastComposite",
+      "source": "AMTUX-AT \"Dudley\" Complete Broadcast Antenna Tower"
+    },
+    "#KerbaLoc_Part_738b67cb63412f4e908de3b0185d9b0e730bbb99d5dc838875a1f8afd9278524_description": {
+      "field": "description",
+      "part_name": "RadioMastTowerBox",
+      "source": "The masterpiece of this collection. The Kerbal Public Radio Service, a subsidiary of AtomicTech Inc., sought a manufacturing partner for its new radio initiative. This new initiative aims to provide entertainment and information to Kerbonauts in all of the far-flung corners of the Kerbol System. SpaceTux Industries.  Notes from the field: Can be used with the stock inventory system."
+    },
+    "#KerbaLoc_Part_89c4236a8ff90994b884b62e1b84d09ac18c46bd75bf9f496c2d981afb3fd2a5_description": {
+      "field": "description",
+      "part_name": "RadioMastTowerC",
+      "source": "After being contracted out to SpaceTux Industries due to more strikes at AtomicTech Inc. over radiation exposure insurance, the AMTUX-AT \"Thompson\" Mark I Structural Antenna Tower Segment is the first level of transmitter tower.  Notes from the field: Can be used with the stock inventory system."
+    },
+    "#KerbaLoc_Part_909d9d4d760c5e6f70604052ed2b6d12266ef6e0fc36c04524ff6e4fe17228f8_title": {
+      "field": "title",
+      "part_name": "RadioMastTowerTop",
+      "source": "AMTUX-AT \"Canache\" Structural Antenna Tower Topper"
+    },
+    "#KerbaLoc_Part_9855afaf72fbff20f2efbec889f58c7b734594f4eb594aa2c2d0f638f7b255a9_title": {
+      "field": "title",
+      "part_name": "RadioMastTowerA",
+      "source": "AMTUX-AT \"Risinger\" Mark III Structural Antenna Tower Segment"
+    },
+    "#KerbaLoc_Part_aa35ab8f4b03967649cbbf31ea656b92bae4556b22e41f9953a3fa3a8237a651_title": {
+      "field": "title",
+      "part_name": "RadioMastTowerB",
+      "source": "AMTUX-AT \"Acker\" Mark II Structural Antenna Tower Segment"
+    },
+    "#KerbaLoc_Part_b5357f7b9a5c7aea6ed55f85ec9869f82cc751e51f0ca342d3af917a2ec4f704_description": {
+      "field": "description",
+      "part_name": "RadioMastTowerB",
+      "source": "After the success of the AMTUX-AT \"Thompson\" Mark I Structural Antenna Tower Segment, SpaceTux Industries subcontracted out the design, construction, and assembly of the AMTUX-AT \"Acker\" Mark II Structural Antenna Tower Segment. As an added (but required in the SpaceTux Industries contract) benefit, the Mark II is completely compatable with the Mark I and III.  Notes from the field: Can be used with the stock inventory system."
+    },
+    "#KerbaLoc_Part_dc75c57713dfa8bb1b2dbd170cbbee7d659b0267d4207fa8cae1c5478a1f9b4a_title": {
+      "field": "title",
+      "part_name": "RadioMastTowerBox",
+      "source": "IKOM IC-9505 \"Fisher\" Commerical-Grade Broadcast Transmitter"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:1ab2b943309d800241d0f736a66ea48ad779f51c7fcce1bb30c89d374731abfd",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

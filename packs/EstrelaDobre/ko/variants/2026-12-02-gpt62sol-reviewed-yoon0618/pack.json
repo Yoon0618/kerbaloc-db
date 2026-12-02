@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "EstrelaDobre",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_2051177758dd4324af428bd8e1f0c8d77f057b76acfb7eb909bf46ceeea4d90e_description": {
+      "field": "description",
+      "part_name": "h1scramEngine",
+      "source": "This H-1 Scramjet is a dangerously powerful engine all the while being relativley simple. It surprisingly took many, many decades of research until the janitor had the bright idea of \"why dont we put a really fast electric fan in front of an engine?\". Said janitor was promoted to an executive on the spot despite it taking two years for the project to work. Unless you want a thrill, do not put it on light crafts."
+    },
+    "#KerbaLoc_Part_e29b92b3d4706845643d8425401794920d7191f78ea4cd51e23dc6a4cdcbbbf8_title": {
+      "field": "title",
+      "part_name": "h1scramEngine",
+      "source": "H-1 Hybrid-Electric Scramjet"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:3cb16f5bdde2b70315a4317baef6bf51d736463a66b70ecc863e894275978434",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

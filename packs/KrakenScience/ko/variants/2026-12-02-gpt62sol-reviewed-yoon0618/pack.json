@@ -1,0 +1,235 @@
+{
+  "schema": "kerbaloc/pack@1",
+  "lang": "ko",
+  "mod_id": "KrakenScience",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
+  "src_sha256": "v1:sha256:a408742b80437e0505c765692d4197904acce2b77ec151151470d563116cf0fb",
+  "keys_translated": 42,
+  "keys_target": 44,
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_006602b6a8a168bfb50abf883212c187c8e0faa92a58614c79f975ec41b34233_title": {
+      "part_name": "KrakenDrive",
+      "field": "title",
+      "source": "K-38 \"Jade\" Kraken Engine"
+    },
+    "#KerbaLoc_Part_0f8d01db1d50382dc3e10a9996962a029582371c2b6bda319fb9a88b606d57a5_title": {
+      "part_name": "KrakenGenerator",
+      "field": "title",
+      "source": "Kraken Generator"
+    },
+    "#KerbaLoc_Part_12c8c4732ecf5d424b9b35816c6ffd5af2e41a308b7a9f5bc673bc62ab40027a_description": {
+      "part_name": "LV4SnailEngine",
+      "field": "description",
+      "source": "What is this, a snail or an engine?"
+    },
+    "#KerbaLoc_Part_1e4888d3ba9cfa0ef059fddd5395ba5b78cca8498694ff00706b12df7282052a_description": {
+      "part_name": "LittleFrog",
+      "field": "description",
+      "source": "LittleFrog is latest development in probe miniaturization. With Reaction Wheel, sas, battery and MonoPropellant capacity. It is small but has many advanced features."
+    },
+    "#KerbaLoc_Part_212c59b65b4260de4c54ea66527cf2ad6b0ab6433875b6ae48f8f5fd250297df_title": {
+      "part_name": "EyeSample",
+      "field": "title",
+      "source": "EyeSample"
+    },
+    "#KerbaLoc_Part_259345fb3f6ae4a30f5ee26f0e97db1d36df3ae1c367e862b5725a079a64ff0e_description": {
+      "part_name": "KrakenScanner",
+      "field": "description",
+      "source": "The Kraken Scanner is the new hope for Kerbin. With a little luck, if this thing works, we can find the Kraken! But nobody wishes to know how he works ... Some people speak about a creature specially modified to look for big Kraken! An advice, do not open this container...."
+    },
+    "#KerbaLoc_Part_282cd3b775f5c8052063383824837f03ee7d7218d28c2c993bf1558d1004dafe_description": {
+      "part_name": "KrakenSpecimen2",
+      "field": "description",
+      "source": "Kraken Specimen 02. Too many tentacles for me. This is so beautiful... and yet so dangerous."
+    },
+    "#KerbaLoc_Part_3adbd371857c29b98af036b6103ab1faa919b140351f31c63e360ede8b2867e5_description": {
+      "part_name": "KrakenJuice_Tank_S",
+      "field": "description",
+      "source": "Kraken Juice Tank, the Glowing effect is permanent. Please, don't touch it, or get ready to glow."
+    },
+    "#KerbaLoc_Part_40310bb42bd306c9423055fd712a7603f54cc59a9b3b586aaf99891ee7c0e480_description": {
+      "part_name": "Microwaves",
+      "field": "description",
+      "source": "A microwave oven is a kitchen appliance that heats and cooks food by exposing it to microwave radiation. Basic science, but we have enough budget."
+    },
+    "#KerbaLoc_Part_43ac367836c84f0ccfc841adbfa8fcb715fd314153c645f1ac3c649c44768482_title": {
+      "part_name": "KrakenSpecimen3",
+      "field": "title",
+      "source": "Kraken Specimen 03"
+    },
+    "#KerbaLoc_Part_44e54eec12e03af3eafd73fbcde634bc6bc51faffe76d70fb57aa8617e4bf6b5_title": {
+      "part_name": "ScaRaB",
+      "field": "title",
+      "source": "ScaRaB"
+    },
+    "#KerbaLoc_Part_56d83bbb94b2d75666562d081151195f184d37b46e1c9a15e1c481a6210096de_description": {
+      "part_name": "ScienceRackBio",
+      "field": "description",
+      "source": "A robust Biology Rack system ! They're scientific instruments..."
+    },
+    "#KerbaLoc_Part_576d15b1a692782af2d88db0c39a95d91162d981c992f57edb6e20c027661349_description": {
+      "part_name": "EyeSample",
+      "field": "description",
+      "source": "Eye of kraken, found in Bob' pocket after a mission."
+    },
+    "#KerbaLoc_Part_5ab6669aaf5fbcd22cc4d4ecdbd8ae01cb78a8eb5bc71083c44eff706e325a6f_description": {
+      "part_name": "Incubator",
+      "field": "description",
+      "source": "Incubator for Kraken eggs. Our company has one primary objective; to produce Kraken babies. Kraken calcitonin receptors have been cloned, sequenced and expressed by recombinant means."
+    },
+    "#KerbaLoc_Part_5c196374df85ebdb69af03b9907c779dfb3138553b72d03eeaca0e8de7b84458_title": {
+      "part_name": "BloodSample",
+      "field": "title",
+      "source": "BloodSample"
+    },
+    "#KerbaLoc_Part_694bdb5f30e6da538be822e74d0cd0820aac387a91140a26ff8761d04e1ba728_description": {
+      "part_name": "KrakenEngine",
+      "field": "description",
+      "source": "Kraken Engine, need Kraken Juice"
+    },
+    "#KerbaLoc_Part_7271105840be308dfc67b62647a651b7eda77534a2496b3d54e300c4d4eb3c13_title": {
+      "part_name": "Microwaves",
+      "field": "title",
+      "source": "Microwaves oven"
+    },
+    "#KerbaLoc_Part_7683732a3cb2f013ab21213e9ca6ce92e994e298c9cb67b7ad36fd8463424184_title": {
+      "part_name": "ScienceRackBio",
+      "field": "title",
+      "source": "Science Rack for Kraken Biology"
+    },
+    "#KerbaLoc_Part_7e03ec4bee54a9700f00171c22b65b17c97fd9d53ea4aa6dd3c6a3c4fb8b3169_title": {
+      "part_name": "KrakenEngine",
+      "field": "title",
+      "source": "K-29 \"Bentusi\" Kraken Engine"
+    },
+    "#KerbaLoc_Part_8556325561bd502629375d089648e1413f8b53a55291b96ef0781dd3b291b20b_title": {
+      "part_name": "KrakenScanner",
+      "field": "title",
+      "source": "Kraken Scanner"
+    },
+    "#KerbaLoc_Part_8ad29e2c193a45d9530f877235934da94932855038f6f382257d509e52ace163_title": {
+      "part_name": "ScienceRackExp",
+      "field": "title",
+      "source": "Science Rack Experiments"
+    },
+    "#KerbaLoc_Part_8edcd0af909a75dcea721f12b37923667f744c6eb0397f33f7266264a6b1ecd0_description": {
+      "part_name": "KrakenJuiceExtractor",
+      "field": "description",
+      "source": "A small Extractor, this drill is designed to help extract Kraken Juice from the crust of Bop. When operated by a skilled engineer, you will be able to operate with better efficiency. These modules operate best at their ideal operating temperatures, and features auto-shutdown in the event of excessive overheating. Radiators can be used to help manage excessive heat."
+    },
+    "#KerbaLoc_Part_9dc120ce2475073b4cf019a92e98df7d1d8aa723dddcd0fe219cfe0b374164ad_title": {
+      "part_name": "LV4SnailEngine",
+      "field": "title",
+      "source": "LV-4 \"Snail\" MonoPropellant Engine"
+    },
+    "#KerbaLoc_Part_a3136f2386769b3410c48d585b9acd131a5d9c41814de6fea39f277438e168a6_title": {
+      "part_name": "KrakenJuiceExtractor",
+      "field": "title",
+      "source": "Kraken Juice Extractor"
+    },
+    "#KerbaLoc_Part_a731e823c969325b7568fe17b0093a5399cfbec93f3a5a81e12ffc250d90ba50_title": {
+      "part_name": "LittleFrog",
+      "field": "title",
+      "source": "LittleFrog"
+    },
+    "#KerbaLoc_Part_b22e24070751c69198e89ffbd74982d62c0290bd0abad777f0c266b4db07b218_description": {
+      "part_name": "CardboardBox",
+      "field": "description",
+      "source": "Just a Cardboard Box. Well, the truth is, it wasn't invented for science."
+    },
+    "#KerbaLoc_Part_b2a6d3ececa2a5634cc9348382cb1efef1f9f193092af3f446e1780f6012f4ca_description": {
+      "part_name": "ScaRaB",
+      "field": "description",
+      "source": "An extra-large probe core based on the popular QBE design. With integrated battery banks, fuel tank, advanced flight controls, and a built in reaction wheel, the ScaRaB is a suitable probe core for larger satellites."
+    },
+    "#KerbaLoc_Part_bd784aa92b7e984b641a7d6fa09ac67153b0557e92094f558bd67f65b651b7c0_description": {
+      "part_name": "KrakenSpecimen1",
+      "field": "description",
+      "source": "Kraken Specimen 01. I wonder, how did you acquire this specimen?"
+    },
+    "#KerbaLoc_Part_bec3bacdbe20d23ec85d6648055489866c73a6965c9e418334746b2fbb5bdc1d_description": {
+      "part_name": "SampleBox",
+      "field": "description",
+      "source": "Sample Box from the Biology Research Lab. Tentacles inside."
+    },
+    "#KerbaLoc_Part_c2a1f48b1b272b053c2c4480b693344513105d07635af63974a765a6838533e1_title": {
+      "part_name": "CardboardBox",
+      "field": "title",
+      "source": "Cardboard Box"
+    },
+    "#KerbaLoc_Part_c319df6cc35020d9dba7692cc3dff9adbd14fba7376bc6805b057b25a23b1dbb_description": {
+      "part_name": "TentacleSample",
+      "field": "description",
+      "source": "Is this a bit of Kraken tentacle?"
+    },
+    "#KerbaLoc_Part_c3875d1d39c83c32a6e50e12998028e63d676155cfd14b65379939171ac2b5ae_description": {
+      "part_name": "BloodSample",
+      "field": "description",
+      "source": "We just found a fresh blood sample. This sample should tell us everything we need to know."
+    },
+    "#KerbaLoc_Part_c9591483019ec97cfd57346d5f64a565c4e90f3dcf9376dea91bfb19d68cfec3_description": {
+      "part_name": "ScienceRackExp",
+      "field": "description",
+      "source": "A robust Physiology Rack system ! I don't know anything about Kraken physiology."
+    },
+    "#KerbaLoc_Part_ca4563198e70837e8e7b32f0f326601a7db024ebc7008472d981d8e5ca155306_description": {
+      "part_name": "SkinSample",
+      "field": "description",
+      "source": "Skin samples are obtained by removing the protective liner from the sampling area and then pressing the adhesive to the skin. Difficult skill to grasp and even harder to master."
+    },
+    "#KerbaLoc_Part_cba43cee05ee8308ad8a0cfd3ceefb9fdfb25e18c18fa4ded9d2bec8447f33ce_title": {
+      "part_name": "KrakenJuice_Tank_S",
+      "field": "title",
+      "source": "Kraken Juice Tank"
+    },
+    "#KerbaLoc_Part_de7642601949a75a12911e9a72f84ef8f549048345c0d2e6415528394dff0788_title": {
+      "part_name": "SampleBox",
+      "field": "title",
+      "source": "Sample Box"
+    },
+    "#KerbaLoc_Part_e034ddae78ec0faf96d5d872947c3a36bc6ed0b1c89b1a0988beed8a7f4ae600_title": {
+      "part_name": "KrakenSpecimen2",
+      "field": "title",
+      "source": "Kraken Specimen 02"
+    },
+    "#KerbaLoc_Part_e6e351f7505c8b4937b654cf9af7b03cb2808a4e7761c0efbaa137f1d3b82fab_title": {
+      "part_name": "KrakenSpecimen1",
+      "field": "title",
+      "source": "Kraken Specimen 01"
+    },
+    "#KerbaLoc_Part_eb137ae638d0e28641a8ad55ec7f2000022e537edbf7794d1e692ca1a6d4f5ca_title": {
+      "part_name": "Incubator",
+      "field": "title",
+      "source": "Incubator"
+    },
+    "#KerbaLoc_Part_f440a503f0f3f27da6ac164ce73d4e76923c4b4caa93e2e4a0a79a474412c8c8_description": {
+      "part_name": "KrakenSpecimen3",
+      "field": "description",
+      "source": "Specimen KS03 is in our custody. He's very intelligent and very intuitive."
+    },
+    "#KerbaLoc_Part_f67855e31af4b46c5f09862c952e8c86ec6fba5fec724faa2b399abf80a89df8_title": {
+      "part_name": "SkinSample",
+      "field": "title",
+      "source": "Skin Sample"
+    },
+    "#KerbaLoc_Part_f701833994b16a8612cf114224f6097b77c32523441adbbb4dcae877c9057f35_title": {
+      "part_name": "TentacleSample",
+      "field": "title",
+      "source": "Tentacle Sample"
+    },
+    "#KerbaLoc_Part_f8b0fc6ef78c02bd0fc8a2e667d6ab4ecc37aa58105d5f1f82045bb5391150cc_description": {
+      "part_name": "KrakenDrive",
+      "field": "description",
+      "source": "A most powerful Kraken Engine for deep space exploration, need Kraken Juice."
+    },
+    "#KerbaLoc_Part_f9ed5c218a43b9ddfdbb5232895c1e876d564587ea14ae3dd70ac2414ec99917_description": {
+      "part_name": "KrakenGenerator",
+      "field": "description",
+      "source": "A Kraken Generator comprises a power source, a heat producing shield that converts Kraken radiation into thermal energy, and an electricity generator. The power of Kraken for exploration and development. This Generator is also a Kraken Juice converter. The Kraken Juice production unit was plagued, however, by reliability problems in the past."
+    }
+  },
+  "scan_scope": "collected_inputs_only",
+  "requires_full_gamedata_source_match_before_install": true,
+  "install_ready": false
+}

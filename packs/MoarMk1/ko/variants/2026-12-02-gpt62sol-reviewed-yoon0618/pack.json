@@ -1,0 +1,212 @@
+{
+  "keys_target": 40,
+  "keys_translated": 40,
+  "lang": "ko",
+  "mod_id": "MoarMk1",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_02a1b317738613dbadf24b421b2176d4bedd3a98a18940b3c2ca76c9eebf29cf_title": {
+      "field": "title",
+      "part_name": "engine800",
+      "source": "CR-5 \"Falcon\" Liquid Fuel Engine"
+    },
+    "#KerbaLoc_Part_0720efcddce57552191598203eb2976c3ec80cbeb91e006ecd1d40e42de2788e_description": {
+      "field": "description",
+      "part_name": "monoHalfMk1",
+      "source": "For the rocket scientist that needs less of a flask and more of a canteer this monoproellant filled fuselage encourages responsibility and moderation."
+    },
+    "#KerbaLoc_Part_09c6e2840336622740a0274f1f57cea8f2989a1c6f58369cea1d7bc13bdcc90d_description": {
+      "field": "description",
+      "part_name": "lfoQuadrupleMk1",
+      "source": "A fuselage for a true jittery rocket fuel addict. C7AD expects this to quickly become the best selling size of thier rocket fuel flavored product line."
+    },
+    "#KerbaLoc_Part_0bdd32d46d06b711e64f62617eea55568dafcb53c2df395dacb5257439cd3ae0_title": {
+      "field": "title",
+      "part_name": "engine800v",
+      "source": "CR-6 \"Hawk\" Liquid Fuel Engine"
+    },
+    "#KerbaLoc_Part_16110fd5013c22cb435751286676f370f7697cf1ff210efa0363d02c5e9e7f59_description": {
+      "field": "description",
+      "part_name": "monoStandardMk1",
+      "source": "The popularity of its monopropellant flavored fuselages and resulting incidents has propmted C7AD to include pamplets with every purchase encourageing users to have a designated driver."
+    },
+    "#KerbaLoc_Part_1918c47197b746fa1e8b634d7ad633aa1347c3131020cfa5ec0ab596e6cb5aa9_title": {
+      "field": "title",
+      "part_name": "lfoStandardMk1",
+      "source": "Mk1 Rocket Fuel Fuselage 200"
+    },
+    "#KerbaLoc_Part_1d46fe10d8cb2d76922be224e7219103bcc085a07db175876c3733993174a1fe_description": {
+      "field": "description",
+      "part_name": "strQuadrupleMk1",
+      "source": "Long strong and holow. We honestly have no idea why space station manufacturers keep ordering these..."
+    },
+    "#KerbaLoc_Part_26cdf3193a6db917227eb2751dbd840cf38d2c0b32972b4535d8a35ecf9716c6_title": {
+      "field": "title",
+      "part_name": "monoQuarterMk1",
+      "source": "Mk1 MonoPropellant Fuselage 80"
+    },
+    "#KerbaLoc_Part_2eea2bff749851b6e78a2edfd6c62e643c954a8831e998414a4a643431dff85a_description": {
+      "field": "description",
+      "part_name": "lfoDoubleMk1",
+      "source": "As our engineers' demand for rocket fuel grows so C7AD answers with this new, and ever larger rocket fuel flavored fuseagle perfect for the average thisty rocket scientist."
+    },
+    "#KerbaLoc_Part_313b2a7c86b7541669dd0bb17fa817cb0bec5155fc5cf3c0076580e0c5c2358c_description": {
+      "field": "description",
+      "part_name": "lfQuadrupleMk1",
+      "source": "This resized spin on the classic formula is popular with nuclear physicists for some reason..."
+    },
+    "#KerbaLoc_Part_32ba8244470ad29c631685b83f125d9c18317e834970ba50e733d7cbe8f410d5_description": {
+      "field": "description",
+      "part_name": "monoQuarterMk1",
+      "source": "Some say the chemicals used in monopropellant are dangerous and make kerbals tipsy, but hey a little flask of a fusealage could possibly hold enough to hurt anyone right?"
+    },
+    "#KerbaLoc_Part_433c4992766ea7d969cfa1ced55c2a2747e0bcdee0c07b723fdb35aa66b1b0cb_description": {
+      "field": "description",
+      "part_name": "strStandardMk1",
+      "source": "Conviently small and hollow. For when you want to tuck something away that no one will ever find..."
+    },
+    "#KerbaLoc_Part_48b07ac00f7f2dccff1c53e083602d0698f17b26736e31c6cc4b2cd56404daee_title": {
+      "field": "title",
+      "part_name": "lfoQuadrupleMk1",
+      "source": "Mk1 Rocket Fuel Fuselage 800"
+    },
+    "#KerbaLoc_Part_4e9dca20800b7d641ba11cec0a32260afe7eb51c311830a6904925d1c18f6863_description": {
+      "field": "description",
+      "part_name": "engine400",
+      "source": "The \"Afrikan Swallow\" is a joint venture between C7 Aerospace and the Rockomax Conglomerate. Designed to fill the role of a high thrust lifter engine to be paired with C7's 400 series mk1 fuel tank This engine is an excellent choice for both first stages, and liquid fueled boosters."
+    },
+    "#KerbaLoc_Part_4ead5ad5d884c087342bfa16e253241d259b08afd50d578ef70eee16e9d5ee8d_description": {
+      "field": "description",
+      "part_name": "lfoStandardMk1",
+      "source": "After complaints that thier last sample fuselage was to small which were follwed by a rebuttle of \"well duh its a sample its supposed to be too small\". C7AD has produced this cute and sensible size of its rocket fuel flavored fuselage product line."
+    },
+    "#KerbaLoc_Part_53372d6b6022bf74abed5a553a64124fd542d68577aa92f6b96b1e632449c47c_description": {
+      "field": "description",
+      "part_name": "engine100v",
+      "source": "The \"Sparrow\" is a joint venture between C7 Aerospace and the Rockomax Conglomerate. Designed to fill the role of a high efficency vacuume engine to be paired with C7's 100 series mk1 fuel tank this engine is a natural choice for probes, and puttering around in low orbit."
+    },
+    "#KerbaLoc_Part_5a665243189b4228a0ed320c5f1a1245c57fd5f93f1b934e18ce14a6440737cd_title": {
+      "field": "title",
+      "part_name": "lfoHalfMk1",
+      "source": "Mk1 Rocket Fuel Fuselage 100"
+    },
+    "#KerbaLoc_Part_5b718b6d3d6d87bb6d136fc3db6bc2ff643bbc27145619ff6af12b4912dd291e_title": {
+      "field": "title",
+      "part_name": "engine400",
+      "source": "CR-3 \"Afrikan Swallow\" Liquid Fuel Engine"
+    },
+    "#KerbaLoc_Part_5dde6cb31a2754fa78d0b7eab67fd614899267dfc54fb66e96a7f515bbd1250d_description": {
+      "field": "description",
+      "part_name": "decouplerQuarterMk1",
+      "source": "The manufacture of these parts was a conveinent accident resulting from mixing up explosive bolts with standard ones."
+    },
+    "#KerbaLoc_Part_6610c1bdf2b5672ba8fc10b332bb3ca0e197769fed5ff166105b00cd25f42f1d_title": {
+      "field": "title",
+      "part_name": "engine200v",
+      "source": "CR-2 \"Warbler\" Liquid Fuel Engine"
+    },
+    "#KerbaLoc_Part_6735ad1809af2b1e2c1f40ffa2b51b778bd9e620395f66f25dd4154d4aef276d_title": {
+      "field": "title",
+      "part_name": "monoHalfMk1",
+      "source": "Mk1 MonoPropellant Fuselage 160"
+    },
+    "#KerbaLoc_Part_6d6ba174c6fc27453dab413fe48736dfeaceee5300b85245e312815761d02527_title": {
+      "field": "title",
+      "part_name": "monoStandardMk1",
+      "source": "Mk1 MonoPropellant Fuselage 320"
+    },
+    "#KerbaLoc_Part_7707722d29954c7f0d3f36a3c6163e9be5f9f16043040a9cb7f3866012bdcc7c_title": {
+      "field": "title",
+      "part_name": "decouplerQuarterMk1",
+      "source": "Mk1 Stack Decoupler Fusealage"
+    },
+    "#KerbaLoc_Part_8312bac0a36781fb5ed242d97ec2aeeaa5342afc8b35ef7f4ee9fd4d9c35ec05_title": {
+      "field": "title",
+      "part_name": "lfoDoubleMk1",
+      "source": "Mk1 Rocket Fuel Fuselage 400"
+    },
+    "#KerbaLoc_Part_943d4525747b2f63e7224dfd39feba31d9361eb02031b1ba312b0b083de53214_description": {
+      "field": "description",
+      "part_name": "lfStandardMk1",
+      "source": "The classic formula now in a cute little package. Very popular with children."
+    },
+    "#KerbaLoc_Part_94b812d0aabedd9e92b17eeba01b3be464b8aa7284c3e6ca830d68ce9c62c456_title": {
+      "field": "title",
+      "part_name": "separaterQuarterMk1",
+      "source": "Mk1 Stack Separator Fusealage"
+    },
+    "#KerbaLoc_Part_95ccd6813e1faff235bed1278df06d05c2006a037f19e0c1d51b25b03ab035b6_title": {
+      "field": "title",
+      "part_name": "engine400v",
+      "source": "CR-4 \"Eurokerban Swallow\" Liquid Fuel Engine"
+    },
+    "#KerbaLoc_Part_9acd8f1895453212a3676519ac343c53e182aec3fa146e98e3f6688bb61ad208_description": {
+      "field": "description",
+      "part_name": "engine200v",
+      "source": "The \"Warbler\" is a joint venture between C7 Aerospace and the Rockomax Conglomerate. Designed to fill the role of a high efficency vacuume engine to be paired with C7's 200 series mk1 fuel tank this engine makes for a great minmus class lander"
+    },
+    "#KerbaLoc_Part_a374288d2d5928191f3f557206036c59d29bc0040cd23d0f272cdc03041318c3_title": {
+      "field": "title",
+      "part_name": "lfQuadrupleMk1",
+      "source": "Mk1 Jet Fuel Fuselage 800"
+    },
+    "#KerbaLoc_Part_a9ec93e611da00609d32dfe181f704e2a0f9a26c4ea974dbb092575078a894df_title": {
+      "field": "title",
+      "part_name": "engine100v",
+      "source": "CR-1 \"Sparrow\" Liquid Fuel Engine"
+    },
+    "#KerbaLoc_Part_ab5ac7220d5bf7ee9061a8560ace9381174cdbf3027938c0f21648cf993f2c5a_title": {
+      "field": "title",
+      "part_name": "strStandardMk1",
+      "source": "Mk1 Short Structural Fuselage"
+    },
+    "#KerbaLoc_Part_aff0b743c8ccc17d632f41ee9dcc5d65042bc719dcd065c6b225f0293ea8af7b_title": {
+      "field": "title",
+      "part_name": "monoDoubleMk1",
+      "source": "Mk1 MonoPropellant Fuselage 640"
+    },
+    "#KerbaLoc_Part_bb2d94d107da4b8892fb2525e72fccc9468dd1d90bd7755b6008aa3b372c2da7_description": {
+      "field": "description",
+      "part_name": "engine400v",
+      "source": "The \"Eurokerban Swallow\" is a joint venture between C7 Aerospace and the Rockomax Conglomerate. Designed to fill the role of a high efficency vacuume engine to be paired with C7's 400 series mk1 fuel tank this engine makes for a great mun class lander"
+    },
+    "#KerbaLoc_Part_bd04654096d7bd311aab906caa5672625f99c52bb07130a8aad927fe67df7c8e_description": {
+      "field": "description",
+      "part_name": "engine800",
+      "source": "The \"Falcon\" is a joint venture between C7 Aerospace and the Rockomax Conglomerate. Designed to fill the role of a high thrust lifter engine to be paired with C7's 800 series mk1 fuel tank this engine packs quite a punch."
+    },
+    "#KerbaLoc_Part_c1c112a019c089aeacd7d8c152dc0c8078a615b18fcdfc1e22be8e67d9986c19_description": {
+      "field": "description",
+      "part_name": "separaterQuarterMk1",
+      "source": "The same as the decoupler except now all the bolts used in its construction are explosive allowing it to decouple on both ends!"
+    },
+    "#KerbaLoc_Part_c20f758b9f974b5a39b1d4bfca84f955ef4ad0b78a3b21b243e0c3df8d60e6c3_description": {
+      "field": "description",
+      "part_name": "monoDoubleMk1",
+      "source": "A size favored by true monopropella-holics."
+    },
+    "#KerbaLoc_Part_c7035e2fe640aa6f81e73b658899a36fdc29eb7ef986eb5b2d883510f391fe33_description": {
+      "field": "description",
+      "part_name": "engine800v",
+      "source": "The \"Hawk\" is a joint venture between C7 Aerospace and the Rockomax Conglomerate. Designed to fill the role of a high efficency vacuume engine to be paired with C7's 800 series mk1 fuel tank this engine makes a great interplanetary transfer stage."
+    },
+    "#KerbaLoc_Part_ca0951b1f94f08d00ec36e90c3372d25fe7872defc646cf654108dfae88b9739_description": {
+      "field": "description",
+      "part_name": "lfoHalfMk1",
+      "source": "Unable to make a compelling case as to how aircraft parts can contribute to out space program, and desperate to sell us something if anything C7AD has started offering thier fuselages in a variety of new sizes and flavors! This one is a tiny sample of thier new rocket fuel flavored product line."
+    },
+    "#KerbaLoc_Part_e225e52d6dc787fd994793958f2578e76abceef82b5450abf91df121dffe7511_title": {
+      "field": "title",
+      "part_name": "strQuadrupleMk1",
+      "source": "Mk1 Long Structural Fuselage"
+    },
+    "#KerbaLoc_Part_f175d171ed8d8b36343ebed7b6ef2e5ab401e817c26e3eaf48284127e16a6685_title": {
+      "field": "title",
+      "part_name": "lfStandardMk1",
+      "source": "Mk1 Jet Fuel Fuselage 200"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:1248f49b7e90c0e6559f2791998261ef593bf77e86c7cdb19d4710cff47e558c",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

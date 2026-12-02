@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "VentralDrill",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_fcddbb2730cada14b22a1ddedb12ac54c5d6c6d7408b190002b50ca71c4b9310_title": {
+      "field": "title",
+      "part_name": "VentralISRUDrill",
+      "source": "'Drill-O-Matic' Ventral Drill"
+    },
+    "#KerbaLoc_Part_fe92a33876ac76ba14479879e0cfed50cd5aef8498495516bcc391337f8fbced_description": {
+      "field": "description",
+      "part_name": "VentralISRUDrill",
+      "source": "The in-line (Ventral) version of the Drill-O-Matic uses a similar rotary drill combined with an internal transfer auger to pull crushed regolith into holding tanks for later processing. Other than how it is mounted, it works in all ways like the radial drill."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:a2d0a5124e9bbd6feff1bd7dcfddb6acbcef79e417a95ad133f6abba3f5a917c",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,52 @@
+{
+  "keys_target": 8,
+  "keys_translated": 8,
+  "lang": "ko",
+  "mod_id": "KineticPenetratorbyVanguardAstrodynamics",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_26fd9cd22526e4ab451722a1b73bc3226a9cd51e2594d0070b8b21582284c617_title": {
+      "field": "title",
+      "part_name": "KPMain",
+      "source": "Kinetic Penetrator"
+    },
+    "#KerbaLoc_Part_316049196116e233e11501f148ae9d4f027964007eb00312ea9ba730fe9868a9_description": {
+      "field": "description",
+      "part_name": "KPTank",
+      "source": "A small reservoir of fuel for the Kinetic Penetrator device, with a built in de-coupling system."
+    },
+    "#KerbaLoc_Part_551925a2857bf149081653e11664993c2208a50fad6866ea4bc22a342889b4e6_description": {
+      "field": "description",
+      "part_name": "airbrakeKP",
+      "source": "Due to the necessity of avoiding impact at insanely high velocities, even for devices intended to do so, this special model of Airbrake was commissioned to aid in deceleration of the Kinetic Penetrator main body."
+    },
+    "#KerbaLoc_Part_5a4984c85cc3a563c4729f5017889705e693a79dd98c67d5ef8c7c62197a4a5f_description": {
+      "field": "description",
+      "part_name": "KPEngine",
+      "source": "The VX-S0 is a tiny engine designed to be used with the Kinetic Penetrator, to allow the device to decelerate to safe impact speeds."
+    },
+    "#KerbaLoc_Part_a0f8fa6710d30bb7e974a2e532568995f61e8526327927b21e1283fab648ef7a_title": {
+      "field": "title",
+      "part_name": "KPTank",
+      "source": "KP-1 Monopropellant Tank"
+    },
+    "#KerbaLoc_Part_d06dcbebffe8ad290e95589b52d41d01ef7c482a07eb2abdaab3878bb0af92a5_description": {
+      "field": "description",
+      "part_name": "KPMain",
+      "source": "This highly experimental device, constructed from the same Miraculum alloy employed in the manufacture of space helmets, is extremely resistant to both heat and impact stresses. Designed to provide a cheap and disposable method of exploring celestial bodies, once the device has safely impacted into the surface, the device is able to relay seismic and surface temperature data via a built in antenna housed safely at the rear of the main penetrator body. Impacts of 100 meters per second or less are recommended. (Striking the surface of an object any faster may result in hilarity or destruction.)"
+    },
+    "#KerbaLoc_Part_ec7d19ff9321ab8874c134bf0e2022fd8281475d931861f8e0d1b0bb23dc30b1_title": {
+      "field": "title",
+      "part_name": "KPEngine",
+      "source": "VX-S0 Monopropellant Engine"
+    },
+    "#KerbaLoc_Part_f4747b460dbe76ad43cef1dc9c723f6b32a7e7c825adb001658f60a19ac11c4b_title": {
+      "field": "title",
+      "part_name": "airbrakeKP",
+      "source": "A.I.R.B.R.A.K.E.S - Kinetic Penetrator Model"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:484b46d91aedfcb5a652691b66d87cad191d357013e1e39894e0cf035ff6cabb",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

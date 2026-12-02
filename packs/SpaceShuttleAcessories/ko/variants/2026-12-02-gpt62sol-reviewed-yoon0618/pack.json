@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "SpaceShuttleAcessories",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_1843986833dd43751815e987b3c5fc29829d20470bd558b1a73399e8202871d3_description": {
+      "field": "description",
+      "part_name": "Aerotail",
+      "source": "A Device Atatched to the Back of a spaceshuttle to provide aerodynamic benefits for transporting or testing The shuttle"
+    },
+    "#KerbaLoc_Part_bc078f598746a043aca1ef5a461f13592abbc138278a8799b94b8654fe1e4ef0_title": {
+      "field": "title",
+      "part_name": "Aerotail",
+      "source": "Space Shuttle Aerodynamic Tail"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:4fb18094f4ec7bff82159e1488642e77884d862d78dd487e5369a0e7e69fbaee",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

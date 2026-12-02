@@ -1,0 +1,535 @@
+{
+  "schema": "kerbaloc/pack@1",
+  "lang": "ko",
+  "mod_id": "MunarIndustriesFTX",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
+  "src_sha256": "v1:sha256:17d9d06ccd1f7a0a30e7b384d75d39e9cabe58d6e948a57c209c36a30f8dbdd0",
+  "keys_translated": 104,
+  "keys_target": 104,
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_01f6682584d825acc26934eec6c3714fa8d2bdd55d07f9191f1abdc375b74aea_title": {
+      "part_name": "MI_Xenon_Dome_MD",
+      "field": "title",
+      "source": "XT-LD1 - Large Xenon Dome Container"
+    },
+    "#KerbaLoc_Part_04523cd39e803fc30b99991514f07953a82ff8010f9817a23cf3b890b7b2198a_description": {
+      "part_name": "MI_Two5M_Cone",
+      "field": "description",
+      "source": "A medium sized cone shaped fuel tank."
+    },
+    "#KerbaLoc_Part_05020248075c0934de1131e09e88d7d258da1d23926da023d7b46e45f28acefa_title": {
+      "part_name": "MI_Thermos",
+      "field": "title",
+      "source": "MI-TT1 - \"Thermos\" 0.625m Fuel Tank"
+    },
+    "#KerbaLoc_Part_063128eb0054fd7e5cfd222330a3efae8b00792121d4ef86339f21a123bd4162_description": {
+      "part_name": "MI_One25M_Cone",
+      "field": "description",
+      "source": "A small, cone shaped fuel tank."
+    },
+    "#KerbaLoc_Part_0a11c133046dba7e1f198b9f1dd555242ecb55bc9ac6b878dfd7e22a7135a2d0_description": {
+      "part_name": "MI_Jumbo_32",
+      "field": "description",
+      "source": "A half sized version of the original Jumbo Tank. Now you can make your orange boosters even longer!"
+    },
+    "#KerbaLoc_Part_0a18773b09fec725a08db1efde6a7f0ac820742227ac4cb860bd35ed5e383a74_description": {
+      "part_name": "MI_Oscar_LT",
+      "field": "description",
+      "source": "A small, Lightweight fuel tank."
+    },
+    "#KerbaLoc_Part_0ca612c416a89c6bc4dddfd8f4df338f095c1996226da48f2b42383c20b6d45d_description": {
+      "part_name": "MI_Jumbo_Dome",
+      "field": "description",
+      "source": "A dome shaped fuel tank based on the original Jumbo Tank."
+    },
+    "#KerbaLoc_Part_0f792da773d8081df54714c9b3fd4d45c52a9d1e13ab759e38cd8401d71b58ca_description": {
+      "part_name": "MI_One25M_Dome_LT",
+      "field": "description",
+      "source": "A small, lightweight dome shaped fuel tank."
+    },
+    "#KerbaLoc_Part_1139f914a32e1b8bc19665cc933658a908f269c40355fa43db927b47169fab03_description": {
+      "part_name": "MI_Radial_Wedge_SM_S",
+      "field": "description",
+      "source": "A shorter version of the Munar Industries small radial wedge shaped fuel tank."
+    },
+    "#KerbaLoc_Part_124b50b336e9e1b8285f024a2ddbcc959927d015c19c12d0f0fd4895159f1a70_title": {
+      "part_name": "MI_FiveM_Tank_L",
+      "field": "title",
+      "source": "MI-FML1 - Massive 5m Tank"
+    },
+    "#KerbaLoc_Part_12ecdb074b0452d42b53ad9d3f349e1db6bea4a6587604f3ef175b1f26204a5e_title": {
+      "part_name": "MI_Jumbo_Dome",
+      "field": "title",
+      "source": "JT-OD1 - Jumbo Orange Dome Tank"
+    },
+    "#KerbaLoc_Part_136d414d127e12b6bb3b49a11f72b4cdf445654be7a1302266e80847e3c1341c_title": {
+      "part_name": "MI_Radial_Adapt_LG_Slant_P",
+      "field": "title",
+      "source": "RT-LSP1 - Slanted Port Radial Tank"
+    },
+    "#KerbaLoc_Part_1517f7ca7e88891698d104f9a398950c839bc619d562e05c37782d3396d59d51_title": {
+      "part_name": "MI_FiveM_Adapt",
+      "field": "title",
+      "source": "MI-FMA1 - Large 5m Adapter Tank"
+    },
+    "#KerbaLoc_Part_15227f0a7cf7eae3a5fdc8e2efdba0b612d33dc9e70f0890482b9e1e733b8cf6_description": {
+      "part_name": "MI_Radial_Adapt_LG",
+      "field": "description",
+      "source": "A radial fuel tank adapter designed for use in expanding the Mk3 fuselage, but in no way restricted to it."
+    },
+    "#KerbaLoc_Part_15fa71411a08ec4591a046bbcc00241d14ed49550f24be45c2beb3a9bd0c7ee1_title": {
+      "part_name": "MI_Xenon_Dome_SM",
+      "field": "title",
+      "source": "XT-SD1 - Xenon Dome Container"
+    },
+    "#KerbaLoc_Part_1637ed52a3682ee6d462ed2482791436c51696b47984c41c3a0c3428744c8750_title": {
+      "part_name": "MI_Toroid_SM",
+      "field": "title",
+      "source": "TT-ST1 - Small Toroidal Tank"
+    },
+    "#KerbaLoc_Part_180e8830a36d9df813af9947ef81ee52ec19105d285099e33499693e49f553ca_title": {
+      "part_name": "MI_Three75M_Mono",
+      "field": "title",
+      "source": "MI-LM1 - 3.75m Monopropellant Tank"
+    },
+    "#KerbaLoc_Part_1df5c60ba74bc977b8f1097ee68864d42188c3b5f2d90c52d87aceef3a177388_description": {
+      "part_name": "MI_Oscar_Dome_LT",
+      "field": "description",
+      "source": "A tiny, lightweight dome shaped fuel tank."
+    },
+    "#KerbaLoc_Part_212fad78be8e1ed76a75ab04d1ada48c41c71d38bcf8fccdecb4d35f162a0f56_description": {
+      "part_name": "MI_FiveM_Tank_S",
+      "field": "description",
+      "source": "A massive, short fuel tank."
+    },
+    "#KerbaLoc_Part_21868f61176a73f2bb0d6ef05a880c8bc8d743089772a4136292cf57403d863d_description": {
+      "part_name": "MI_Xenon_Dome_MD",
+      "field": "description",
+      "source": "A large dome shaped xenon container suitable for long deep space missions."
+    },
+    "#KerbaLoc_Part_24449b975d78c91317038b90374ca66831a3a2a435ee08bf6965f4536e0544c0_description": {
+      "part_name": "MI_Xenon_MD",
+      "field": "description",
+      "source": "A large xenon container suitable for long deep space missions."
+    },
+    "#KerbaLoc_Part_2499746504539db7af9c1d7b3a69be7e5d8b1db66394cb3848c314e6d56fdf35_title": {
+      "part_name": "MI_Xenon_LG",
+      "field": "title",
+      "source": "XT-GT1 - Giant Xenon Container"
+    },
+    "#KerbaLoc_Part_26d2b86c197065a1ea5e9103ab188a18e582984d9ec502188bb03964d180d261_description": {
+      "part_name": "MI_Toroid_SM",
+      "field": "description",
+      "source": "A toroidal fuel tank with a 0.625m mount."
+    },
+    "#KerbaLoc_Part_2749403e5b0edfe619cc3524dc5ce364b70a7a383632df2a292636358fd15695_title": {
+      "part_name": "MI_One25M_Cone",
+      "field": "title",
+      "source": "MI-SC1 - 1.25m Conical Tank"
+    },
+    "#KerbaLoc_Part_2ab1a959310982998ee0c5bcd9882335ace87a03dd7a997c2f70f4372eea1ad3_title": {
+      "part_name": "MI_Pancake",
+      "field": "title",
+      "source": "MI-PC1 - \"Pancake\" 3.75m Low Profile Tank"
+    },
+    "#KerbaLoc_Part_2bf924a3cdec2ad883df904bfed1335df8da288b581208b1c6e9cf04ab9781b8_title": {
+      "part_name": "MI_Radial_Adapt_LG",
+      "field": "title",
+      "source": "RT-LA1 - Radial Tank"
+    },
+    "#KerbaLoc_Part_2c67ed9131d73b0270f5682300a60b429311bfeeae3156ae4a6c6fcb187016a6_description": {
+      "part_name": "MI_FiveM_Cone",
+      "field": "description",
+      "source": "A massive, cone shaped tank."
+    },
+    "#KerbaLoc_Part_2c9d27241c68036a435a584bb7f411bdea5b73f71ec3573fad660c8b3d48a68a_title": {
+      "part_name": "MI_Three75M_Cone",
+      "field": "title",
+      "source": "MI-LC1 - 3.75m Conical Tank"
+    },
+    "#KerbaLoc_Part_2ed9cf87fb71024c306e3d5ca7dbd039ddd2c9e5c5378e202488251b888d8509_description": {
+      "part_name": "MI_Xenon_Dome_SM",
+      "field": "description",
+      "source": "A dome shaped xenon container suitable for deep space missions."
+    },
+    "#KerbaLoc_Part_2ef0ceb8fa411221a495f8e00aae079c37e95b33ab881036d1c2f8c6b9216662_description": {
+      "part_name": "MI_Pancake",
+      "field": "description",
+      "source": "A large, even lower profile tank."
+    },
+    "#KerbaLoc_Part_317645815c070d1c983151a8f54a003586a3a68079cdcb2fd90996be00931619_description": {
+      "part_name": "MI_FiveM_Adapt",
+      "field": "description",
+      "source": "A very large liquid fuel tank."
+    },
+    "#KerbaLoc_Part_369b2adfae8db0d4e9d51770f97b9d3050f195b1b3ca38f76d729fbc66409d8d_description": {
+      "part_name": "MI_Three75M_Dome",
+      "field": "description",
+      "source": "A large, dome shaped tank."
+    },
+    "#KerbaLoc_Part_37e4a3ad02c12f0e188ab64cce814d1a4263e1ebd80ae307ac9f86c376f6de2e_title": {
+      "part_name": "MI_Piepan",
+      "field": "title",
+      "source": "MI-PP1 - \"Piepan\" 2.5m Low Profile Tank"
+    },
+    "#KerbaLoc_Part_3d8a191816a75dfaac6634fbd49981af025c44a1935d16419028de14067e8e31_title": {
+      "part_name": "MI_Radial_Adapt_SM",
+      "field": "title",
+      "source": "RT-SA1 - Small Radial Adapter Tank"
+    },
+    "#KerbaLoc_Part_3e8f5d255922fb901a26c973d19577bf24e9e5627088311536f76c42a7d65c6d_title": {
+      "part_name": "MI_Radial_Wedge_SM_S",
+      "field": "title",
+      "source": "RW-SS1 - Small Short Radial Wedge Tank"
+    },
+    "#KerbaLoc_Part_4165591dcbebc19f74862364bfc6e2247db2918d83c6febe639ece4e7cb6007d_description": {
+      "part_name": "MI_Xenon_LG",
+      "field": "description",
+      "source": "A massive xenon container suitable for the most distant missions."
+    },
+    "#KerbaLoc_Part_41c5771d9870809e14ac92fa8f398c729dbeb6b22f963479dcf952fa7efe84a3_description": {
+      "part_name": "MI_Radial_Wedge_LG_S",
+      "field": "description",
+      "source": "A shorter version of the Munar Industries large radial wedge shaped fuel tank."
+    },
+    "#KerbaLoc_Part_462cbab27fc19b96bde688bf6f5e0e3a1aa1292fc8b9be79921497f56f92d0bb_title": {
+      "part_name": "MI_Toroid_LG",
+      "field": "title",
+      "source": "TT-LT1 - Large Toroidal Tank"
+    },
+    "#KerbaLoc_Part_483054d70e90d21ec0fea04f6f05f6f9afb7d75c9744cf6fc4fbcb8947c21371_description": {
+      "part_name": "MI_FiveM_Adapt_S",
+      "field": "description",
+      "source": "A massive, low profile adapter fuel tank."
+    },
+    "#KerbaLoc_Part_4efe6b34fb599f2f50d28c8fefbf6faf4a642dd6362f808833a0e616cc37b5a3_description": {
+      "part_name": "MI_Radial_Wedge_LG_ML",
+      "field": "description",
+      "source": "A radial fuel tank designed for use in expanding the Munar Industries large radial wedge tank, but in no way restricted to it."
+    },
+    "#KerbaLoc_Part_511987b2c1cd3bc2749eea02d7ea716594bc1c499849c4d49a4395475216b53b_title": {
+      "part_name": "MI_Xenon_Dome_LG",
+      "field": "title",
+      "source": "XT-GD1 - Giant Xenon Dome Container"
+    },
+    "#KerbaLoc_Part_51a4bce92f4d78daebf1a490faa504ae02bcc95ecc8793ae96dba5ec61afb6fd_title": {
+      "part_name": "MI_Two5M_Cone",
+      "field": "title",
+      "source": "MI-MC1 - 2.5m Conical Tank"
+    },
+    "#KerbaLoc_Part_568a7f94d79df7cd77ebb4cd3d6ee9981b4cb5ea8cc612d4944401fcd79ad1bc_title": {
+      "part_name": "MI_Radial_Wedge_LG_T",
+      "field": "title",
+      "source": "RW-LT1 - Large Radial Wedge Tank"
+    },
+    "#KerbaLoc_Part_575103f61e401d03f12a73e88f1a9c8ccc59ee3ba86163ed9e9145950374cda5_title": {
+      "part_name": "MI_One25M_LT",
+      "field": "title",
+      "source": "MI-STL1 - 1.25m Light Fuel Tank"
+    },
+    "#KerbaLoc_Part_57d63cffdb391d9802dc9edcb23c02c57ad30c254f757d2c95a64b90ef61f79d_title": {
+      "part_name": "MI_Oscar_Dome",
+      "field": "title",
+      "source": "MI-TD1 - 0.625m Dome Tank"
+    },
+    "#KerbaLoc_Part_5af41422ace57967eb69e5a27aea12c834b53a6e56260bd00dc463b28e32e203_title": {
+      "part_name": "MI_Jumbo_32",
+      "field": "title",
+      "source": "JT-OH1 - 1/2 Orange Fuel Tank"
+    },
+    "#KerbaLoc_Part_5cc7681991f28721192d5745e9065ca30677a8757725be596e6a5bac0039d8c9_title": {
+      "part_name": "MI_Three75M_Adapt",
+      "field": "title",
+      "source": "MI-LA1 - 3.75m to 2.5m Adapter Tank"
+    },
+    "#KerbaLoc_Part_5cee31ace336169076eb43f4bb5ff98fe532dd6421608fb9473ac5b2439486d0_description": {
+      "part_name": "MI_Radial_Wedge_SM_T",
+      "field": "description",
+      "source": "A small radial wedge shaped fuel tank."
+    },
+    "#KerbaLoc_Part_5d9f7a7e28943e5caa82b86661dca8ac15edbb0f3933dafa86a7aed93d8227a7_description": {
+      "part_name": "MI_One25M_Dome",
+      "field": "description",
+      "source": "A small, Dome shaped fuel tank."
+    },
+    "#KerbaLoc_Part_64507e26c684e316add18b8900f67941c0b59d0e0008b1dd693ddbd21ed9c4a9_description": {
+      "part_name": "MI_Piepan",
+      "field": "description",
+      "source": "A medium sized low profile fuel tank."
+    },
+    "#KerbaLoc_Part_6903c7bfd9ff9dcad7f474f0013997d1bf7b6dfa21968942dd9bff37dc4da3f9_description": {
+      "part_name": "MI_Three75M_Adapt",
+      "field": "description",
+      "source": "A large adapter tank."
+    },
+    "#KerbaLoc_Part_6c319e078241fbc9a4ad0ebd3806d6b7a38762a462bd8be9437f21faee189bf3_description": {
+      "part_name": "MI_Radial_Adapt_SM",
+      "field": "description",
+      "source": "A small radial fuel tank adapter."
+    },
+    "#KerbaLoc_Part_6ca5e8988bf9cb79eabf73926088da02dd8389c9ad315815cc4bd472b23348d6_description": {
+      "part_name": "MI_Xenon_SM",
+      "field": "description",
+      "source": "A xenon container suitable for deep space missions."
+    },
+    "#KerbaLoc_Part_6d2b0e1c583570dfbe18a3295ca6baa93c66af0bd2b0e5609784f34957639eca_title": {
+      "part_name": "MI_Oscar_LT",
+      "field": "title",
+      "source": "MI-TTL1 - 0.625m Light Fuel Tank"
+    },
+    "#KerbaLoc_Part_6fad3e33db3f4cffcbb9c6acecc7c77afd8b97616240d3fa7b6d7e7ff1cbe3f7_title": {
+      "part_name": "MI_WagonWheel",
+      "field": "title",
+      "source": "MI-WW1 - \"Wagon Wheel\" 5m Low Profile Tank"
+    },
+    "#KerbaLoc_Part_6fef01ed0318425c70237fb05a6e1c811145c808658eff709acaccc9db2d36f4_description": {
+      "part_name": "MI_Radial_Adapt_LG_Slant_S",
+      "field": "description",
+      "source": "A radial fuel tank adapter designed for use in expanding the Mk3 fuselage, but in no way restricted to it."
+    },
+    "#KerbaLoc_Part_71a1facfc88cb600ea65370bcf29757ac071d4ef4883e54970c49bccefddd45f_title": {
+      "part_name": "MI_Two5M_Adapt_S",
+      "field": "title",
+      "source": "MI-MAS1 - 2.5m to 1.25m Short Adapter Tank"
+    },
+    "#KerbaLoc_Part_793a1a8231c1ba268d935d6c228bb89847b64308452e60916a0c1c150192b67a_description": {
+      "part_name": "MI_Oscar_Cone",
+      "field": "description",
+      "source": "A tiny, cone shaped fuel tank."
+    },
+    "#KerbaLoc_Part_7aea691f3c9c913a2945ac06b7c41ce960513c014bb2d9d849e9d2cfbc809e8e_title": {
+      "part_name": "MI_One25M_Dome_LT",
+      "field": "title",
+      "source": "MI-SDL1 - 1.25m Light Dome Tank"
+    },
+    "#KerbaLoc_Part_7b3be8804eca3b6dcbf1fdb871db28ef9fb7f17cfeb96f520056468a060575d5_title": {
+      "part_name": "MI_Radial_Wedge_LG_M",
+      "field": "title",
+      "source": "RW-LWES1 - Large Short Radial Wedge Tank Extender"
+    },
+    "#KerbaLoc_Part_84b04d04d0697348c792da59bb32379bddc09520814f6a1f0bdd6d1e6640b907_description": {
+      "part_name": "MI_Xenon_Dome_LG",
+      "field": "description",
+      "source": "A massive dome shaped xenon container suitable for the most distant missions."
+    },
+    "#KerbaLoc_Part_853d274a51d85909fef8a685945da4b54e641c2698c33beadd2176c6cbc1629f_description": {
+      "part_name": "MI_FiveM_Tank_L",
+      "field": "description",
+      "source": "A massive liquid fuel tank."
+    },
+    "#KerbaLoc_Part_85c5e4efaf05e9a6ccd48b02addbe585cf3df239f02f4fa0523c2b456765c5cd_description": {
+      "part_name": "MI_Jumbo_Cone",
+      "field": "description",
+      "source": "A cone shaped version of the classic orange fuel tank."
+    },
+    "#KerbaLoc_Part_88b8f2272e7f4cae53e824b687a64f7aafd8f76e33f25652e1e9004777d92bf6_description": {
+      "part_name": "MI_FiveM_Tank_M",
+      "field": "description",
+      "source": "A massive, medium sized liquid fuel tank."
+    },
+    "#KerbaLoc_Part_8c196d5529e812e7712e5f59654013561bd5064526fd01cae949bd5556c6714a_description": {
+      "part_name": "MI_Radial_Wedge_LG_T",
+      "field": "description",
+      "source": "A large radial wedge shaped fuel tank."
+    },
+    "#KerbaLoc_Part_8d32cd03e7eaaebcd93162e4a42801fb7c82365413f69063a5e6bd0d1167a66e_description": {
+      "part_name": "MI_Three75M_Mono",
+      "field": "description",
+      "source": "A 3.75 meter monopropellant tank."
+    },
+    "#KerbaLoc_Part_9c33276e062e6f4e5f8182f3d49493108e3b04929908bbaf41986d95da30d3a6_title": {
+      "part_name": "MI_Jumbo_Cone",
+      "field": "title",
+      "source": "JT-OC1 - Jumbo Orange Conical Tank"
+    },
+    "#KerbaLoc_Part_9e44cb4fbe4585636df08b42a793dd537324880a97f17f9d8da6ea929c800535_title": {
+      "part_name": "MI_Three75M_Dome",
+      "field": "title",
+      "source": "MI-LD1 - 3.75m Dome Tank"
+    },
+    "#KerbaLoc_Part_9eaafb16b429c190d480898b801e7c3a3941f403d878fbe920b381254c5333cb_title": {
+      "part_name": "MI_Radial_Adapt_LG_Slant_S",
+      "field": "title",
+      "source": "RT-LSS1 - Slanted Starboard Radial Tank"
+    },
+    "#KerbaLoc_Part_9f4cc8e698290935c2eafa4491ef798724d8ac8feaffc2b2336dc28e94766d9b_description": {
+      "part_name": "MI_Thermos",
+      "field": "description",
+      "source": "A tiny, cylindrical fuel tank."
+    },
+    "#KerbaLoc_Part_a165804128187f803fdbb88164c2d2631047ebf6b04fb141966fd4cdac62b6c3_title": {
+      "part_name": "MI_Xenon_SM",
+      "field": "title",
+      "source": "XT-ST1 - Xenon Container"
+    },
+    "#KerbaLoc_Part_a7b93da21a650a9cfd0f625cbbf4c7916aed7a669235f3d57d7f47fe0792a66b_title": {
+      "part_name": "MI_Two5M_Adapt",
+      "field": "title",
+      "source": "MI-MA1 - 2.5m to 1.25m Adapter Tank"
+    },
+    "#KerbaLoc_Part_a85b6094aa9be779c7bf2de3baf9a4ae023cea014276bec2fd8156ab456c2adf_title": {
+      "part_name": "MI_FiveM_Tank_S",
+      "field": "title",
+      "source": "MI-FMS1 - Massive 5m Short Tank"
+    },
+    "#KerbaLoc_Part_a8ae4f0eef4db3431b5717cf320c1c2e1b092a2b8c5ba145a1ffb1703137dba2_description": {
+      "part_name": "MI_Two5M_Adapt",
+      "field": "description",
+      "source": "A medium sized adapter tank."
+    },
+    "#KerbaLoc_Part_a907a54456727cf7327ab72c0731511373d79d65ccebb900d8f527d24329feb1_title": {
+      "part_name": "MI_Two5M_Dome",
+      "field": "title",
+      "source": "MI-MD1 - 2.5m Dome Tank"
+    },
+    "#KerbaLoc_Part_a9c2d0849d2e4c8de877b3a871c0d4bce7e05a29af8c90932ea3cb42c74654a9_title": {
+      "part_name": "MI_Radial_Wedge_LG_S",
+      "field": "title",
+      "source": "RW-LS1 - Large Short Radial Wedge Tank"
+    },
+    "#KerbaLoc_Part_aa03c266b48317c5ea3648b495a975d77e153e70535a825293ad0b6ccbea2c8b_title": {
+      "part_name": "MI_FiveM_Tank_M",
+      "field": "title",
+      "source": "MI-FMM1 - Massive 5m Medium Tank"
+    },
+    "#KerbaLoc_Part_af3f76ad8f2c310fed2a95725cbc1f8c0e8a5acb340bfabc8b527af5e167a22f_description": {
+      "part_name": "MI_Radial_Adapt_LG_Slant_P",
+      "field": "description",
+      "source": "A radial fuel tank adapter designed for use in expanding the Mk3 fuselage, but in no way restricted to it."
+    },
+    "#KerbaLoc_Part_b54cfa5ac4aa53d9ae5824d530d757b582c1ed75005dbb3619203a00fa16621b_title": {
+      "part_name": "MI_Radial_SM_M",
+      "field": "title",
+      "source": "RT-ST1 - Small Radial Fuel Tank"
+    },
+    "#KerbaLoc_Part_bce27ad665a49b6f4c30d3238f6922dc9a03cc7be6926c32a61d22200447169d_description": {
+      "part_name": "MI_WagonWheel",
+      "field": "description",
+      "source": "A Massive, low profile fuel tank."
+    },
+    "#KerbaLoc_Part_bd6ed9c9e1baa46c8f098c20b640a4e0e6ea874ccef1078d80d4e821fc9f323a_title": {
+      "part_name": "MI_FiveM_Adapt_S",
+      "field": "title",
+      "source": "MI-FMAS1 - 5m to 3.75m Short Adapter Tank"
+    },
+    "#KerbaLoc_Part_c22bc05d31094681ac4dbc623b658e55c46a3fbf7cd69c308d790d011575d41d_title": {
+      "part_name": "MI_FiveM_Cone",
+      "field": "title",
+      "source": "MI-FMC1 - Massive 5m Conical Tank"
+    },
+    "#KerbaLoc_Part_c3835508a4045e916892ba111d4176c94335d8dc608f14ec640971fdcc725590_description": {
+      "part_name": "MI_Radial_SM_M",
+      "field": "description",
+      "source": "A small radial fuel tank."
+    },
+    "#KerbaLoc_Part_cb82b58206f8b9ce81701913ed1bb99f21ec85b7c9ed88f15d8b467349c650c5_title": {
+      "part_name": "MI_Oscar_Dome_LT",
+      "field": "title",
+      "source": "MI-TDL1 - 0.625m Light Dome Tank"
+    },
+    "#KerbaLoc_Part_cc107f08c88e29d096bf7036701897b643b04191e61c17af9c24b941840c8dd6_title": {
+      "part_name": "MI_Oscar_Cone",
+      "field": "title",
+      "source": "MI-TC1 - 0.625m Conical Tank"
+    },
+    "#KerbaLoc_Part_ccb32dd84167a191976ff32df970c79324c9c151b15ee1b4812d7d424f8a196f_description": {
+      "part_name": "MI_Oscar_Dome",
+      "field": "description",
+      "source": "A tiny, Dome shaped fuel tank."
+    },
+    "#KerbaLoc_Part_cd59e012805c5d209f90793f048eae7ab01c5a3ec0600593acbfb82c59b3be0f_description": {
+      "part_name": "MI_Two5M_Dome",
+      "field": "description",
+      "source": "A medium sized dome shaped fuel tank."
+    },
+    "#KerbaLoc_Part_cebcffeeaf15457dcc9c4eb77fd5d9ee357674535da00a59614222be243d18a1_title": {
+      "part_name": "MI_One25M_Dome",
+      "field": "title",
+      "source": "MI-SD1 - 1.25m Dome Tank"
+    },
+    "#KerbaLoc_Part_d122641ecbbb7faa976122a17a2612e1db072c3b949b379b55997a1024a095ff_description": {
+      "part_name": "MI_Hatbox",
+      "field": "description",
+      "source": "A large, low profile tank."
+    },
+    "#KerbaLoc_Part_d39b762228b3c8aa6a37424edad7fbbb7d5a6325cffe32ee5360b181efb62997_title": {
+      "part_name": "MI_FiveM_Dome",
+      "field": "title",
+      "source": "MI-FMD1 - Massive 5m Dome Tank"
+    },
+    "#KerbaLoc_Part_d69c22ffd6ba3035d10c0e325eae975b6efbfa16e59834b479b9ddea9d90b9cc_title": {
+      "part_name": "MI_Puck",
+      "field": "title",
+      "source": "MI-PT1 - \"Puck\" 1.25m Low Profile Tank"
+    },
+    "#KerbaLoc_Part_db285138e6c932e27626d7e6dccc923d6e2704e7838840e9145a4628c1904447_title": {
+      "part_name": "MI_Radial_Wedge_LG_ML",
+      "field": "title",
+      "source": "RW-LWE1 - Large Radial Wedge Tank Extender"
+    },
+    "#KerbaLoc_Part_dd1a10fa5ca65f603162683e0c7747eafbcf291b71254ef3c352ff80b050fd09_description": {
+      "part_name": "MI_Three75M_Cone",
+      "field": "description",
+      "source": "A large, cone shaped tank."
+    },
+    "#KerbaLoc_Part_dd909c7d5d3ef7d108f9f5b78f06b3cc916652df7b5c39643b6ce6ca168149fa_description": {
+      "part_name": "MI_Two5M_Adapt_S",
+      "field": "description",
+      "source": "A medium sized, low profile, adapter tank."
+    },
+    "#KerbaLoc_Part_de159b7902ccba6f6145a35624e6c70e3ad67961aeb1a2490995c8eafd6ea841_title": {
+      "part_name": "MI_Xenon_MD",
+      "field": "title",
+      "source": "XT-LT1 - Large Xenon Container"
+    },
+    "#KerbaLoc_Part_e4014453624038ab656cf8a6b670c7675227051b9e081e35e3316f524c4e4383_description": {
+      "part_name": "MI_Radial_LG",
+      "field": "description",
+      "source": "A radial fuel tank designed for use in expanding the Mk3 fuselage, but in no way restricted to it."
+    },
+    "#KerbaLoc_Part_e53af43675fd07cd50a9495c0163c466cb514cd91397b84927ceea0087029b66_description": {
+      "part_name": "MI_Puck",
+      "field": "description",
+      "source": "A small, low profile fuel tank."
+    },
+    "#KerbaLoc_Part_e66c774e2f8186ba8c2d4dfa9562ce396bf7c980ae85e3fbe155a5b2a849aa80_description": {
+      "part_name": "MI_Radial_Wedge_LG_M",
+      "field": "description",
+      "source": "A radial fuel tank designed for use in expanding the Munar Industries large radial wedge tank, but in no way restricted to it."
+    },
+    "#KerbaLoc_Part_ef887b6b1185d3a01a8ad01d9d6f91dc28e4c460dd3dd64cf7dcbe967c7f6800_description": {
+      "part_name": "MI_FiveM_Dome",
+      "field": "description",
+      "source": "A massive, dome shaped tank."
+    },
+    "#KerbaLoc_Part_f04fb8a69d4ec5d541db181968e02057d3438f53d8e85ddbc169a3cedcaf497f_description": {
+      "part_name": "MI_Toroid_LG",
+      "field": "description",
+      "source": "A toroidal fuel tank with a 1.25m mount."
+    },
+    "#KerbaLoc_Part_f4d8ed0dc9bd10490aa2f2926b8190c154b7e356fef036f9c351fe8fcdcda339_title": {
+      "part_name": "MI_Radial_LG",
+      "field": "title",
+      "source": "RT-LT1 - Large Radial Fuel Tank"
+    },
+    "#KerbaLoc_Part_f54b97d7218ba94de8f1c5d2221a8caa3333ca0acfab55eed5cc84f91f42beed_title": {
+      "part_name": "MI_Radial_Wedge_SM_T",
+      "field": "title",
+      "source": "RW-ST1 - Small Radial Wedge Tank"
+    },
+    "#KerbaLoc_Part_fce008c58bfbac8cffc7e6810339cc82e028e9e4ac03929a4217cae4be0c212c_title": {
+      "part_name": "MI_Hatbox",
+      "field": "title",
+      "source": "MI-HB1 - \"Hatbox\" 3.75m Low Profile Tank"
+    },
+    "#KerbaLoc_Part_fd51dce19c8c2c7980e74a35f20f05f49bc65e6a6be03ff788b29cd63b9ab01b_description": {
+      "part_name": "MI_One25M_LT",
+      "field": "description",
+      "source": "A small, lightweight fuel tank."
+    }
+  },
+  "scan_scope": "collected_inputs_only",
+  "requires_full_gamedata_source_match_before_install": true,
+  "install_ready": false
+}

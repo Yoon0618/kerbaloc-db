@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "SciencePancake",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0c2efae632ee0c93d1e92ce3051e96e98e34e13c910ad2f8b54c328650378613_description": {
+      "field": "description",
+      "part_name": "large_science_module",
+      "source": "In an attempt to miniaturise the Science Jr. engineers found it difficult to reduce the size of its components and as they shuffled things around to reduce the height the module got wider. It is argued that the only achievement engineers made was to hide some loose cables, however the resulting module conveniently fits the 2.5m form-factor with the same mass and scientific capabilities as the original prompting EEG to rebrand the new module as the Science Pancake."
+    },
+    "#KerbaLoc_Part_a5af9e1bab59a830ee6a32a425f5db3d25b6cafe7fa03cf26fb295cfeb5e6e50_title": {
+      "field": "title",
+      "part_name": "large_science_module",
+      "source": "SC-9001b Science Pancake"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:0a2b8731496e5ca47c9aacc503f3193df08033cfae329be3eccdf9b04774a9b1",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

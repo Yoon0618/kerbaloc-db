@@ -1,0 +1,152 @@
+{
+  "keys_target": 28,
+  "keys_translated": 28,
+  "lang": "ko",
+  "mod_id": "FarHorizons",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_080809daf6e0904555c024e14da33f3702557e32c3fe297454dec430c18fe369_title": {
+      "field": "title",
+      "part_name": "fhsTelescope",
+      "source": "FHT-4 Long-Range Imaging Telescope"
+    },
+    "#KerbaLoc_Part_195a356d70349a5b1c86a7854fae0f43400c6b503988323520716e53903f1c8c_description": {
+      "field": "description",
+      "part_name": "fhsSeismometer",
+      "source": "Set it down, leave it alone, and let it listen to the planet's heartbeat for a full Kerbin day. The vessel must stay landed and perfectly still. Reveals what lies inside every world you visit. It also records any spacecraft crashing into the same world, even while you're flying elsewhere, so smash those spent stages!"
+    },
+    "#KerbaLoc_Part_19939e8a85d085347388b4a913e05fff76cb9271c5c99538b0698ce3d826ab63_description": {
+      "field": "description",
+      "part_name": "fhsHeliosphereProbe",
+      "source": "The instrument suite for a grand tour into the dark. Measures cosmic rays outside planetary magnetospheres, detects the termination shock where the solar wind stalls (about 6x Kerbin's distance from the sun), and finally the heliopause, the edge of interstellar space (9x). Each survey needs hours of uninterrupted observation."
+    },
+    "#KerbaLoc_Part_1c4cc242d08b30fd8d4c631f7ff425116dbbb10e8cf5f3ca78fcc363fd8a367a_title": {
+      "field": "title",
+      "part_name": "fhsMassSpec",
+      "source": "AMS-1 Atmospheric Mass Spectrometer"
+    },
+    "#KerbaLoc_Part_2787fbb4dfba2e28db04b8bf908ba61076c5eaf19b1fb81ede27d67e36a8847e_description": {
+      "field": "description",
+      "part_name": "fhsDustCollector",
+      "source": "A tray of aerogel that catches interplanetary dust grains without destroying them. Fly within 50 km of a comet to capture its coma particles instead, worth far more. Retract before re-entry."
+    },
+    "#KerbaLoc_Part_2ba310b176f9f0215b0cdd396714fd0ce1af38d17f7ea589745c34e717a2957a_title": {
+      "field": "title",
+      "part_name": "fhsEntryProbe",
+      "source": "ADP-1 Atmospheric Descent Profiler"
+    },
+    "#KerbaLoc_Part_3c4d6f81b24056d86fe360d629701de7aa413e9c193815a8acf7bf13834b4121_title": {
+      "field": "title",
+      "part_name": "fhsRadioScience",
+      "source": "RSX-1 Radio Science Transponder"
+    },
+    "#KerbaLoc_Part_41fcce1deb2cda6165c9e08f724718bb6f7cfae9dfe3885bf365093f6db28bc5_description": {
+      "field": "description",
+      "part_name": "fhsWideCamera",
+      "source": "A rugged color camera with a live viewfinder. Every photo is saved to Screenshots/FarHorizons in your KSP folder. Shoot surface panoramas when landed, map the ground from low orbit, or catch asteroids and comets up close. The lens points away from the surface it's mounted on."
+    },
+    "#KerbaLoc_Part_483217e531a4acd81f4e69282da1dc882554c658d58714b4298a1ace02a09bc4_title": {
+      "field": "title",
+      "part_name": "fhsRadioArray",
+      "source": "LFR-3 Low-Frequency Radio Receiver"
+    },
+    "#KerbaLoc_Part_485bd14f1d4924b06a0028d2e3a7adc7b8baffab114530f6ebcfbf06a4a6744c_description": {
+      "field": "description",
+      "part_name": "fhsRadioArray",
+      "source": "A sensitive low-frequency radio receiver. Kerbin's broadcasts drown out the sky, so it only works outside Kerbin's SOI and at least 2 Gm away from it. Survey from orbit or from the surface of a distant, quiet world."
+    },
+    "#KerbaLoc_Part_49ecb3a8861233b884ff4dfdd5ac4b2d40c544f16aee95e69b190e2b2cb7661f_description": {
+      "field": "description",
+      "part_name": "fhsMagnetometer",
+      "source": "A sensitive three-axis magnetometer on a short boom, measuring the magnetic environment around planets and in deep space. Low orbits give per-biome readings that map fossil crustal magnetism."
+    },
+    "#KerbaLoc_Part_5413e5c69b5e33a0183aef44343c8c5b5658ade02c28d661cfb9a00de717cff1_description": {
+      "field": "description",
+      "part_name": "fhsRadioScience",
+      "source": "An ultra-stable oscillator for radio occultation. Orbit a world with an atmosphere, arm it, and wait for Kerbin to set behind the planet's limb. The fading signal reveals the atmosphere's structure. Requires an antenna."
+    },
+    "#KerbaLoc_Part_557f72eb8c576489acbaa8bcb18b3f5883d3dbf39733ff5e17cce7818ce0c55d_title": {
+      "field": "title",
+      "part_name": "fhsSampleAnalyzer",
+      "source": "SAL-1 Automated Sample Laboratory"
+    },
+    "#KerbaLoc_Part_5c7d25abb5ece26fcf18ee4f6fd6df2368872e27c6facb0b50428011dd9df5ce_description": {
+      "field": "description",
+      "part_name": "fhsSampleAnalyzer",
+      "source": "A miniature uncrewed lab. Finds unanalyzed samples anywhere on the vessel (drill cores, solar wind canisters, dust collectors) and produces a full, transmittable analysis. The original sample is kept, so you can still bring it home for more science."
+    },
+    "#KerbaLoc_Part_5fe9695ec6de11598b1a8a168fde6d9c27f6ed0df68ee72ff197265e95d597b5_description": {
+      "field": "description",
+      "part_name": "fhsMassSpec",
+      "source": "Sniffs the air molecule by molecule during atmospheric flight. Each biome you fly over tells a slightly different story."
+    },
+    "#KerbaLoc_Part_716f6fd942d210d20f13a2e4ab767501f6718356e3afc101e701a71b6ac71e66_description": {
+      "field": "description",
+      "part_name": "fhsSolarWindCollector",
+      "source": "Opens to expose ultra-pure collector wafers to the solar wind. Leave it deployed in space: the closer to the sun, the faster it fills. Planetary magnetospheres block almost everything. Seal the canister, then analyze it on board or bring it home. Retract it before re-entry or the sample is ruined."
+    },
+    "#KerbaLoc_Part_7ee7814c00715eabb878a50a7e280a06f94ec03c8ec2369d3cbe38a5515ca853_title": {
+      "field": "title",
+      "part_name": "fhsSolarWindCollector",
+      "source": "GSC-1 Solar Wind Collector"
+    },
+    "#KerbaLoc_Part_7f7e5a23477054050f2ceaf02843578cbfbc1670af18017f74ddb8ed60852164_description": {
+      "field": "description",
+      "part_name": "fhsNeutronSpec",
+      "source": "Counts neutrons kicked off the surface below by cosmic rays. Fewer fast neutrons means more hydrogen: a map of buried water ice, biome by biome. Low orbit only."
+    },
+    "#KerbaLoc_Part_80a2567792a2123d4d95af1017bc589271e0712ae598874193e8351e55ae6e12_title": {
+      "field": "title",
+      "part_name": "fhsMagnetometer",
+      "source": "FH-MAG1 Fluxgate Magnetometer"
+    },
+    "#KerbaLoc_Part_873a14680da25c388cb11b64f29a45f61e5b7a6b653f62b448b4a2022c9a9b16_title": {
+      "field": "title",
+      "part_name": "fhsNeutronSpec",
+      "source": "NS-4 Neutron Spectrometer"
+    },
+    "#KerbaLoc_Part_a5ef71485459233c8f4f8128cd76b221ebb5217e5098d941e37e69828c50c38a_title": {
+      "field": "title",
+      "part_name": "fhsPlasmaWave",
+      "source": "PWR-2 Plasma Wave Receiver"
+    },
+    "#KerbaLoc_Part_a6e1aa20dc292e1d8b80d4b95734cb7309224c306e1da1c2a3b8ec44debcb408_title": {
+      "field": "title",
+      "part_name": "fhsHeliosphereProbe",
+      "source": "HPX-7 Heliospheric Explorer Package"
+    },
+    "#KerbaLoc_Part_ca5fc4c3476b8948b6cc7ad32c2123b6e9d60a20dc618d4be014515bf6b29855_title": {
+      "field": "title",
+      "part_name": "fhsWideCamera",
+      "source": "FHC-1 Wide-Field Survey Camera"
+    },
+    "#KerbaLoc_Part_d4f3f5da635f2290ad2c9482047de2ed5f8651456b168d964b146eb2788105bd_description": {
+      "field": "description",
+      "part_name": "fhsPlasmaWave",
+      "source": "Listens to the whistles, chirps and roars of charged particles in space. Works in any orbit; the louder the magnetosphere, the better the data."
+    },
+    "#KerbaLoc_Part_da43d8243ee3ae832f8c3eea91135c18653390d61c75b61acf2e906edcfd6060_title": {
+      "field": "title",
+      "part_name": "fhsDustCollector",
+      "source": "AGL-2 Aerogel Dust Collector"
+    },
+    "#KerbaLoc_Part_e095f547d37924253034997ecfbe3b3524e20d67f90f7b103fad65e246202fec_description": {
+      "field": "description",
+      "part_name": "fhsTelescope",
+      "source": "A narrow-field telescope with a 0.15 degree zoom for photographing distant worlds. Carries false-color and solar H-alpha filters. Point it at the sun without the H-alpha filter and the sensor burns out. From beyond Jool's orbit, turn it back toward home for a very special photo."
+    },
+    "#KerbaLoc_Part_ef0ec516a965d2bb538f00af6887198912771dd1caec6ba549b75527a8d33572_description": {
+      "field": "description",
+      "part_name": "fhsEntryProbe",
+      "source": "Arm it, drop it into an atmosphere, and it profiles every layer on the way down. Science scales with how deep it gets. If the probe starts to cook, it transmits what it has before it dies, so pack an antenna and a heat shield."
+    },
+    "#KerbaLoc_Part_feefe03c85da04655376871d533e575f21a637e86e868bce03ba08a1e2fafd48_title": {
+      "field": "title",
+      "part_name": "fhsSeismometer",
+      "source": "SEIS-2 Long-Period Seismometer"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:9629246f899568a12f054b612805f1dfa60b79ee193ab724279e1ef59e8efb62",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

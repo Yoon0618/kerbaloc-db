@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "AugmentedReality",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_497afcf3d7267e3dd2d0aa4935c0d3b0fa11a6ff40d6fc3dde7dd6dfbe4a0a33_description": {
+      "field": "description",
+      "part_name": "HL_AR_Dock_Part",
+      "source": "Tired of trying doing docking alignment the old fashioned way? Project an illuminated path and relative velocity before your eyes!"
+    },
+    "#KerbaLoc_Part_6066f496cf9f854e02a202fc60b749d0a765771666964ab5329c214f86736420_title": {
+      "field": "title",
+      "part_name": "HL_AR_Dock_Part",
+      "source": "Augmented Reality Docking Assistant"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:40dba92a243a3841630b87f4fda614c636a58934cb5226f74149fc5c503a6162",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

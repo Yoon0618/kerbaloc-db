@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "FuelVent-RP",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_61d53207676f93d3da3b636763d66fdf4943e8f8cc2480727a6d4ba836358739_description": {
+      "field": "description",
+      "part_name": "FuelVentPart",
+      "source": "Puffs of smoke coming out of your rockets."
+    },
+    "#KerbaLoc_Part_b7cdd6788f1eb10f00935bdf2095007e4f63e7b7162308d695883c6144bf6f6b_title": {
+      "field": "title",
+      "part_name": "FuelVentPart",
+      "source": "Fuel Vent"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:2479fce8e16db92f0986ef5c82343dc141d6c982a435b1981a005c1ecf13b5c4",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

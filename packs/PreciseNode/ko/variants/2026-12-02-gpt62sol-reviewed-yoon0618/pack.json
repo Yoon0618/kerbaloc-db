@@ -1,0 +1,10 @@
+{
+  "schema": "kerbaloc/pack@1",
+  "lang": "ko",
+  "mod_id": "PreciseNode",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
+  "src_sha256": "v1:sha256:b484ba151698809d6e0da24b74c799c28c6513e4446e04fcb4754ab98330089c",
+  "keys_translated": 75,
+  "keys_target": 99,
+  "model": "gpt-6.2-sol"
+}

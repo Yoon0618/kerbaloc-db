@@ -1,0 +1,62 @@
+{
+  "keys_target": 10,
+  "keys_translated": 6,
+  "lang": "ko",
+  "mod_id": "GlowStripsUpdated",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_1736ba882c45e2f6b8b85707be74d839f05d64e12aedf55054fa65a93dfbcd3a_description": {
+      "field": "description",
+      "part_name": "ZDstripthin",
+      "source": "This adaptive strip of glow-magic was lovingly developed by [redacted] to fulfill your every glowing-strip related need. Bling out your ships with these customizable chroma-tastic prismatic prisms 99.9% guaranteed to bring on the good times. By AnonyCorp! “AnonyCorp: You probably use our products.”"
+    },
+    "#KerbaLoc_Part_552b6d3b81caf4056b85c5a8a689647dc9589edab6f702e1084572930b70983a_title": {
+      "field": "title",
+      "part_name": "ZDstrip6mEm",
+      "source": "GlowStrip (6m)"
+    },
+    "#KerbaLoc_Part_6fcf297d6d568e3e52ac0457d625b7c757ab1bc44a5606da52c227840153547c_title": {
+      "field": "title",
+      "part_name": "ZDstrip4mEm",
+      "source": "GlowStrip (4m)"
+    },
+    "#KerbaLoc_Part_8199c60f66a7d3560a2d921cdaf3c5109b3a334a37ceeb8cba17c5fc77bdbcd6_description": {
+      "field": "description",
+      "part_name": "ZDstrip1mEm",
+      "source": "This 1-meter long strip of glow-magic was lovingly developed by [redacted] to fulfill your every glowing-strip related need. Bling out your ships with these customizable chroma-tastic prismatic prisms 99.9% guaranteed to bring on the good times. By AnonyCorp! “AnonyCorp: You probably use our products.”"
+    },
+    "#KerbaLoc_Part_859506682b0361402bbb62118f35f502e040661333aaedb71550a61f42117e48_title": {
+      "field": "title",
+      "part_name": "ZDstrip2mEm",
+      "source": "GlowStrip (2m)"
+    },
+    "#KerbaLoc_Part_8f2a2ad7011ba4a20b93684759da116a27222ccd9e61c2f56f8b867da3fd2389_description": {
+      "field": "description",
+      "part_name": "ZDstrip6mEm",
+      "source": "Whoa, awesome glowing spaceship, man! Oh, what’s that? You don’t have one? Well, we folks at AnonyCorp, Inc. are here to help. We recognize the need for lights that aren’t points, or even lines; you, the ever-so demanding customer, deserve more. AnonyCorp, Inc. 6-meter GlowStrips are all the glow you’ll ever need. Bling out your ships with these customizable chroma-tastic prismatic prisms 99.9% guaranteed to bring on the good times. By AnonyCorp! “AnonyCorp: You probably use our products.”"
+    },
+    "#KerbaLoc_Part_b08a4d40ed9024b2d18eae4e48707813a5b87986e9f1b8826001a7cc6b5d23e2_title": {
+      "field": "title",
+      "part_name": "ZDstrip1mEm",
+      "source": "GlowStrip (1m)"
+    },
+    "#KerbaLoc_Part_ce737d4cf132e44607097f654fb525d83cbbcd94c8150c464000c29e8e22561e_description": {
+      "field": "description",
+      "part_name": "ZDstrip4mEm",
+      "source": "This 4-meter long strip of glow-magic was lovingly developed by [redacted] to fulfill your every glowing-strip related need. Bling out your ships with these customizable chroma-tastic prismatic prisms 99.9% guaranteed to bring on the good times. By AnonyCorp! “AnonyCorp: You probably use our products.”"
+    },
+    "#KerbaLoc_Part_e711454161cb5a1a03d544261ae1b8cca1fb723f630bbee0783d7c4985fd6b7b_description": {
+      "field": "description",
+      "part_name": "ZDstrip2mEm",
+      "source": "This 2-meter long strip of glow-magic was lovingly developed by [redacted] to fulfill your every glowing-strip related need. Bling out your ships with these customizable chroma-tastic prismatic prisms 99.9% guaranteed to bring on the good times. By AnonyCorp! “AnonyCorp: You probably use our products.”"
+    },
+    "#KerbaLoc_Part_fd795dfaa1be12d0199ddde672565ba31541d582b08b70798e1a31ce8b7554ef_title": {
+      "field": "title",
+      "part_name": "ZDstripthin",
+      "source": "GlowStrip Thin"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:e07e9d662c88bc76eb8bf2b75e24967fae9e083dfd5f6345d87988683f0c3bb9",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

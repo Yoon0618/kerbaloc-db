@@ -1,0 +1,10 @@
+{
+  "schema": "kerbaloc/pack@1",
+  "lang": "ko",
+  "mod_id": "CommNetAntennasExtension",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
+  "src_sha256": "v1:sha256:dbd9d6ae19c5fd0bbf12efa8d8e7b620ca2753d431c5aef8783cc6439865f0f7",
+  "keys_translated": 16,
+  "keys_target": 19,
+  "model": "gpt-6.2-sol"
+}

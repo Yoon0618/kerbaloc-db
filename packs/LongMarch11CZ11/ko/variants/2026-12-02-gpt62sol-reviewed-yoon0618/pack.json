@@ -1,0 +1,142 @@
+{
+  "keys_target": 26,
+  "keys_translated": 26,
+  "lang": "ko",
+  "mod_id": "LongMarch11CZ11",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_131330358e07f174b530b991b5b58418a38b59cca5050efd8e946407d77c56ea_title": {
+      "field": "title",
+      "part_name": "Wanhu_CZ11_FairingRight160",
+      "source": "长征11整流罩（右侧）160"
+    },
+    "#KerbaLoc_Part_24dbe03d8c34101deb61a0dc6fd0f95b8f3ec3ea0357d7baa672d63bee01bf7a_title": {
+      "field": "title",
+      "part_name": "Wanhu_CZ11_FairingRight200",
+      "source": "长征11整流罩（右侧）200"
+    },
+    "#KerbaLoc_Part_2af13f372f11fab032ade6c8a2d9fe5efb54c69a7ca32bac209d293e538a8461_description": {
+      "field": "description",
+      "part_name": "Wanhu_CZ11_FairingRight200",
+      "source": "长征11整流罩（右侧）200"
+    },
+    "#KerbaLoc_Part_37d56b2097f9a0b87403184f0a3296562f6b531879ab50e8e87b96b5d51b291c_title": {
+      "field": "title",
+      "part_name": "Wanhu_CZ11_Ejecter",
+      "source": "长征11冷发射装置"
+    },
+    "#KerbaLoc_Part_3b4a745b6d8f98c3ff49680e647d4a7b4f3ebfd470bbbb26b55b0b4d9c58860b_title": {
+      "field": "title",
+      "part_name": "Wanhu_CZ11_FairingBase160",
+      "source": "长征11整流罩底座160"
+    },
+    "#KerbaLoc_Part_3fddb539e43ba9febb784f0a1477b72e1fdb5ddc01b129e26cf0be62e6b8c7b8_description": {
+      "field": "description",
+      "part_name": "Wanhu_CZ11_FairingBase200",
+      "source": "长征11整流罩底座200"
+    },
+    "#KerbaLoc_Part_435f6e7098833cd0a372bcda8611de5b9794933d98dc21947204096306624ede_description": {
+      "field": "description",
+      "part_name": "Wanhu_CZ11_1st_Booster",
+      "source": "长征11一级引擎采用先进的固体推进剂"
+    },
+    "#KerbaLoc_Part_444c47fa1fd2651bb6d6aa303d5615071f44370c9ad921aa156df30b7722dcc8_description": {
+      "field": "description",
+      "part_name": "Wanhu_CZ11_2nd_Booster",
+      "source": "长征11二级引擎采用先进的固体推进剂"
+    },
+    "#KerbaLoc_Part_5f9b3347149ec24a366b5e213ff5cee78e2106f20d698aee09e2cc630fde7350_title": {
+      "field": "title",
+      "part_name": "Wanhu_CZ11_FairingBase200",
+      "source": "长征11整流罩底座200"
+    },
+    "#KerbaLoc_Part_62230b4b194ca6d20a7095393858f5c1deaf57c49502bf23fa4bd9c5264f8367_description": {
+      "field": "description",
+      "part_name": "Wanhu_CZ11_3rd_Booster",
+      "source": "长征11三级引擎采用先进的固体推进剂"
+    },
+    "#KerbaLoc_Part_65493aeb2d2986413c8c3afb9e34c17ed5381da469778c41cf00ff46efe8dd34_description": {
+      "field": "description",
+      "part_name": "Wanhu_CZ11_FairingBase160",
+      "source": "长征11整流罩底座160"
+    },
+    "#KerbaLoc_Part_66b178ce5ff12332bd63819ac7cbd5df87a4537cb66e8745314c347082cdba17_description": {
+      "field": "description",
+      "part_name": "Wanhu_CZ11_ColdLauncher2",
+      "source": "长征11率先采用冷发射技术，虽然不知道有什么用，但是看着高端就对了。"
+    },
+    "#KerbaLoc_Part_68d631980306b5d741d561bbcb831f0c50f59dc48d147f3e9561ec12009a6021_title": {
+      "field": "title",
+      "part_name": "Wanhu_CZ11_2nd_Booster",
+      "source": "长征11二级引擎"
+    },
+    "#KerbaLoc_Part_7635f33c91ebd2b3c3c858c9eafccae216dd7155c805f98cd6d9f8f1ae80c68a_description": {
+      "field": "description",
+      "part_name": "Wanhu_CZ11_Ejecter",
+      "source": "长征11冷发射装置"
+    },
+    "#KerbaLoc_Part_7a013677caba17fc845d046b94186ce91421521d1bc10482a7347d97c6fad42d_description": {
+      "field": "description",
+      "part_name": "Wanhu_CZ11_FairingRight160",
+      "source": "长征11整流罩（右侧）160"
+    },
+    "#KerbaLoc_Part_864e4dc09883fa2361eebf50a531e116c08e64047ea1a477e7950a1e9ff758fa_title": {
+      "field": "title",
+      "part_name": "Wanhu_CZ11_Decouper160",
+      "source": "长征11-1.6米分离器"
+    },
+    "#KerbaLoc_Part_a4268f86860659264ca1c8fe6e818f878329199386d6df191f5e9ec82aad109e_title": {
+      "field": "title",
+      "part_name": "Wanhu_CZ11_FairingLeft160",
+      "source": "长征11整流罩（左侧）160"
+    },
+    "#KerbaLoc_Part_adc582788b74d04f30bd546faf673954663781f1727dc28c30508947d4ffba73_title": {
+      "field": "title",
+      "part_name": "Wanhu_CZ11_1st_Booster",
+      "source": "长征11一级引擎"
+    },
+    "#KerbaLoc_Part_b5a2d19b89c6416816a85cd021f562986a00948a1a9ecdf8f90020166cd3998e_description": {
+      "field": "description",
+      "part_name": "Wanhu_CZ11_FairingLeft160",
+      "source": "长征11整流罩（左侧）160"
+    },
+    "#KerbaLoc_Part_c6b73ee9daf1e51649f67f83d8580d10a5f683e4171258aaa805ecb4a795bccc_description": {
+      "field": "description",
+      "part_name": "Wanhu_CZ11_Decouper200",
+      "source": "这是长征十一号的级间分离器，直径为2米。"
+    },
+    "#KerbaLoc_Part_e917287fff5f914f2a4f8d29f4dc2b5d142aea081d83f0ed2236f26526c0dbfc_title": {
+      "field": "title",
+      "part_name": "Wanhu_CZ11_3rd_Booster",
+      "source": "长征11三级引擎"
+    },
+    "#KerbaLoc_Part_e9d8f05a1a7589497655069310235754acf4cde96bbc5d8b94a21634cb2e9238_title": {
+      "field": "title",
+      "part_name": "Wanhu_CZ11_ColdLauncher2",
+      "source": "长征11冷发射装置"
+    },
+    "#KerbaLoc_Part_ea2ce2fb250ba7ae77f9faf090f8b498686cc0fe5849ce0573a341fc4f723eba_title": {
+      "field": "title",
+      "part_name": "Wanhu_CZ11_FairingLeft200",
+      "source": "长征11整流罩（左侧）200"
+    },
+    "#KerbaLoc_Part_ec27206229498ae5a8e9b8533f1b98f5910bbd74f8ee1b449e24355c969f89bb_description": {
+      "field": "description",
+      "part_name": "Wanhu_CZ11_FairingLeft200",
+      "source": "长征11整流罩（左侧）200"
+    },
+    "#KerbaLoc_Part_f2b4051717eedaa1773f6af98a901d2a8467fa035c40b4024a6156f84cd5ec19_title": {
+      "field": "title",
+      "part_name": "Wanhu_CZ11_Decouper200",
+      "source": "长征11-2米分离器"
+    },
+    "#KerbaLoc_Part_f66e8f1180e6c7b9425523713c0617b8a3b59e214a0f6551b2bc563e4537f1fd_description": {
+      "field": "description",
+      "part_name": "Wanhu_CZ11_Decouper160",
+      "source": "这是长征十一号的级间分离器，直径为1.6米。"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:b13d53a3c7475a654d7e2c4e254eeaf2898db0d7f59d37291192402a51f028e2",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

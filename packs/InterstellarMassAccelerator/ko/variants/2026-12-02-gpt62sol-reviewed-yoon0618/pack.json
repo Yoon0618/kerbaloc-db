@@ -1,0 +1,112 @@
+{
+  "keys_target": 20,
+  "keys_translated": 20,
+  "lang": "ko",
+  "mod_id": "InterstellarMassAccelerator",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0817e20641ef69de4e09ce91be0bdc58011c5f80aacd55b542b6f4b2aefda27e_title": {
+      "field": "title",
+      "part_name": "massAccelerator50Slave",
+      "source": "Netherdyne X15 Mass Accelerator Network unit"
+    },
+    "#KerbaLoc_Part_1f0ba7d05a5852542e95145b1af2342283327194193be6a916416e18bd7c64c8_title": {
+      "field": "title",
+      "part_name": "massAccelerator50",
+      "source": "Netherdyne X15 Mass Accelerator"
+    },
+    "#KerbaLoc_Part_2a9f9e9c76e6bc561fc8eee927a98b46dd764f8210675b7446b3723c8478ffa4_description": {
+      "field": "description",
+      "part_name": "massAccelerator125",
+      "source": "A more sane mass driver for a more sane rocket scientist, the X11 Mass Accelerator is a subscale version of the X12 Mass Accelerator.  As it happens, the costs associated with manufacturing, handling, and testing a mass driver decrease substantially with size up until a certain point- as do the difficulties associated with launching such a device to orbit!  Smaller mass drivers are more mass-efficient, and the X11 coils are 50% thinner than those of the X12, but this effect is somewhat mitigated by the actions of the Square-Cube Law and similar factors on coil-insulation, electronics, and structural mass."
+    },
+    "#KerbaLoc_Part_40193d7e82503ca7cc571f968b12b3d674b30bd8309a82ca84282b6e4cfcb568_description": {
+      "field": "description",
+      "part_name": "massAccelerator375Slave",
+      "source": "Chain mass accelerators together with this networked version of the X13 accelerator unit.  We are not responsible for blown fuses."
+    },
+    "#KerbaLoc_Part_527989db2e50296e964e3ffdfce81d48001aa73cc5c4c088cdf7a343c464bf60_title": {
+      "field": "title",
+      "part_name": "massAccelerator375",
+      "source": "Netherdyne X13 Mass Accelerator"
+    },
+    "#KerbaLoc_Part_5f9bd0ed02ce573a317ddb45fac6250fd8f6fa29d015977fe2dad775ffb2156d_title": {
+      "field": "title",
+      "part_name": "massAccelerator125",
+      "source": "Netherdyne X11 Mass Accelerator"
+    },
+    "#KerbaLoc_Part_62ec917ff2ca8b72353ff41caac4fbb799e4ae15c38222e2ad45247a58417be9_title": {
+      "field": "title",
+      "part_name": "massAccelerator375Slave",
+      "source": "Netherdyne X13 Mass Accelerator Network unit"
+    },
+    "#KerbaLoc_Part_673a80c59b11de51604962568607a3f4338cb28bd46345f98774db9a6239ff8f_title": {
+      "field": "title",
+      "part_name": "massAccelerator25Slave",
+      "source": "Netherdyne X12 Mass Accelerator Network unit"
+    },
+    "#KerbaLoc_Part_743aaf7af57d508c9e3b222ab3fa7e6d77a225a8f13b399b4a71797da9af7dca_title": {
+      "field": "title",
+      "part_name": "massAccelerator125Slave",
+      "source": "Netherdyne X11 Mass Accelerator Network unit"
+    },
+    "#KerbaLoc_Part_8060134fd2f4f776ae06ef3660796befe38d8f0c906177aa847565a4ecfe1a4c_description": {
+      "field": "description",
+      "part_name": "massAccelerator375",
+      "source": "A larger version of the X12 Mass Accelerator, the X13 Mass Accelerator is designed for building ground-based launch infrastructures for 3.75 meter rockets- or 2.5 meter rockets with large projecting fins.  The coils are 50% thicker to maintain the same performance as the X12, but the Square-Cube Law and other such factors yield moderate mass-savings on insulation, electronics, and structural reinforcement.  Don't expect this to be easy to launch to orbit though- larger mass drivers are still much heavier for the performance they provide..."
+    },
+    "#KerbaLoc_Part_80efc03df61455f8c975b066645b77d8b06dcc208f8afd250b7755ec353e0eb1_title": {
+      "field": "title",
+      "part_name": "massAccelerator25",
+      "source": "Netherdyne X12 Mass Accelerator"
+    },
+    "#KerbaLoc_Part_a836a12250791ae9510d0625de73d91da7404b3d95122e35f3add17e7c3126c3_description": {
+      "field": "description",
+      "part_name": "massAccelerator25",
+      "source": "The X12 Mass Accelerator was originally intended to be a super powerful electromagnet for the orbital particle accelerator experiment.  When it was powered up for the first time every tool on the shop floor was sent rushing toward it and several engineers got stuck to the center.  We noted down that it was too powerful.  Our scientists came up with the idea to pulse power through it as a way to launch a mass off world."
+    },
+    "#KerbaLoc_Part_a947977dea9ae8894cc0ce487cad335ad897ab5d860c87fe067a2f376f46d248_description": {
+      "field": "description",
+      "part_name": "massAccelerator05Slave",
+      "source": "Chain mass accelerators together with this networked version of the X10 accelerator unit.  We are not responsible for blown fuses."
+    },
+    "#KerbaLoc_Part_aab00ae31f96e5b90310af8f9bb510a6436fce161d15ca246e59f0fe053eee52_title": {
+      "field": "title",
+      "part_name": "massAccelerator05Slave",
+      "source": "Netherdyne X10 Mass Accelerator Network unit"
+    },
+    "#KerbaLoc_Part_aaf3e56199505b74855694d393955929013b00c1c7e3d88144db08bc0da0da5b_description": {
+      "field": "description",
+      "part_name": "massAccelerator25Slave",
+      "source": "Chain mass accelerators together with this networked version of the X12 accelerator unit.  We are not responsible for blown fuses."
+    },
+    "#KerbaLoc_Part_b6b453987338ef6d657be6d61cbfdcc345aa3812f241b7ee9414b638d9009a82_title": {
+      "field": "title",
+      "part_name": "massAccelerator05",
+      "source": "Netherdyne X10 Mass Accelerator"
+    },
+    "#KerbaLoc_Part_c5cd48bb5c2182c16c7aae3e9c1de5776b96ce45f90c904560ffde27d51b5302_description": {
+      "field": "description",
+      "part_name": "massAccelerator50",
+      "source": "Designed to give 3.75 meter rockets with radial fins and other projections a boost from the surface of Kerbin towards orbit, the X15 Mass Accelerator should not be laughed at- but only a truly insane engineer would try to lift this enormously-heavy device to orbit!  Fortunately, while the conducting coils themselves are 8x heavier than in the X12, mass-savings on insulation, electronics, and structural reinforcement have resulted in a nearly 10% decrease in mass compared to its volume, thanks to the Square-Cube Law and other such factors at work."
+    },
+    "#KerbaLoc_Part_c9d0613d6af27056cd4354f974dab1051a524ae260cdb80aba760bff2bf86189_description": {
+      "field": "description",
+      "part_name": "massAccelerator125Slave",
+      "source": "Chain mass accelerators together with this networked version of the X11 accelerator unit.  We are not responsible for blown fuses."
+    },
+    "#KerbaLoc_Part_ea3943a062153fdb82a449191eada1d9630de6cbbda7d274f2debff5a19bdf3e_description": {
+      "field": "description",
+      "part_name": "massAccelerator05",
+      "source": "Miniaturization of mass driver technology can only proceed to a certain point before the forces involved threaten to rip the payload apart.  The X10 Mass Accelerator is not simply a 1/4th-scale version of the X12 Mass Accelerator, it has much thinner conducting coils relative to its size- as the ability to accelerate a payload massing 1250 kg and 3.25 meters long at 240 g's would not be practical.  The X10 is limited to a \"mere\" crushing 60 g's of acceleration for the same payload instead- the same as the X11 Mass Accelerator.  This is achieved by reducing the conducting coil thinkness by 87.5% compared to the X11 instead of by only 50%, and replacing the extra volume with a lightweight structural insulating foam.  Additional mass-savings result."
+    },
+    "#KerbaLoc_Part_f214bebce63c4a6c2784d9dde572467eff9e3a8a04bff0d99a7db188867223e1_description": {
+      "field": "description",
+      "part_name": "massAccelerator50Slave",
+      "source": "Chain mass accelerators together with this networked version of the X15 accelerator unit.  We are not responsible for blown fuses."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:18e968f720fe0b50e90feb1ea59f36079869b0dad03509a3b158d5be2bd2bc37",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

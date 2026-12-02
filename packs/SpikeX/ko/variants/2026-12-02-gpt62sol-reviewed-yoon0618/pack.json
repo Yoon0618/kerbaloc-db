@@ -1,0 +1,202 @@
+{
+  "keys_target": 38,
+  "keys_translated": 38,
+  "lang": "ko",
+  "mod_id": "SpikeX",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_01c1bbdb28d92004cf4dfa3b61afdc638938f703f0c0abafe604af2f8a2c7c82_description": {
+      "field": "description",
+      "part_name": "NesdSpX_NoseLF",
+      "source": "Nose cone for Spike-X Supersonic cockpit"
+    },
+    "#KerbaLoc_Part_022338562a3dfbf4b077b9988837501fbe7b1f9ea2d90c30d04206eee550e0b3_title": {
+      "field": "title",
+      "part_name": "NesdSpX_Eng1",
+      "source": "Spike-X \"Super Wyvern\" engine"
+    },
+    "#KerbaLoc_Part_02a24f50b4218aa57115cc193a17bbf371c188fc6b95d96908659ff89a266072_description": {
+      "field": "description",
+      "part_name": "NesdSpX_RearMP",
+      "source": "Rear tank for Spike-X cockpit, have internal crew tube, so fuel volume was reduced"
+    },
+    "#KerbaLoc_Part_0715ec3c2d6ac86637dfff43b1363522c00214c14b80160c8f3d376ce86ec5de_description": {
+      "field": "description",
+      "part_name": "NesdSpX_NoseMP",
+      "source": "Nose cone for Spike-X Supersonic cockpit"
+    },
+    "#KerbaLoc_Part_08fb194d82c1b86baa20b90f992ed0de61f2fd597e5b2c29d0b367085120bb18_title": {
+      "field": "title",
+      "part_name": "NesdSpX_Wing1e",
+      "source": "Spike-X Wing 1 extended"
+    },
+    "#KerbaLoc_Part_12fe1f71773c235f6a07fac71e22c4dd977b44899bd44920906f1120c9652b79_title": {
+      "field": "title",
+      "part_name": "NesdSpX_NoseMP",
+      "source": "Spike-X Fuel tank (monopropellant fuel)"
+    },
+    "#KerbaLoc_Part_13c29396a4f23931b48c2797c4c14304848cb56d110822ed2a5a3c3da7cf6c24_title": {
+      "field": "title",
+      "part_name": "NesdSpX_RearMP",
+      "source": "Spike-X Rear Fuel tank (monopropellant)"
+    },
+    "#KerbaLoc_Part_1bd59b59d903af4fd86ee41bd673c8c63592df3666b0fe992471421c1b4ca335_title": {
+      "field": "title",
+      "part_name": "NesdSpX_Antenna",
+      "source": "Spike-X Antenna"
+    },
+    "#KerbaLoc_Part_1d5c6eb2fea4a3208653b3e2bc6d02044e556554126ab570fbdc2c1a71d62211_description": {
+      "field": "description",
+      "part_name": "NesdSpX_Nacelle2",
+      "source": "Modular nacelle for Spike-X"
+    },
+    "#KerbaLoc_Part_21ecdc5e235b808fe4dfc32d2d3b885c3014e58cd5888f00b5ce2badd96e6fc0_title": {
+      "field": "title",
+      "part_name": "NesdSpX_Nacelle1",
+      "source": "Spike-X nacelle Medium tip"
+    },
+    "#KerbaLoc_Part_2756a9cdae34527cea92f03663e0be9c81f9917b177fbb900571734561f01425_description": {
+      "field": "description",
+      "part_name": "NesdSpX_Eng1",
+      "source": "Liquid fuel + Oxidizer engine for intermediate altitude"
+    },
+    "#KerbaLoc_Part_28bf6f371c184234c3a084df9a1daae45a19bda0f9230bf6f8c23d8c0e4b309b_description": {
+      "field": "description",
+      "part_name": "NesdSpX_NoseB",
+      "source": "Nose cone for Spike-X Supersonic cockpit"
+    },
+    "#KerbaLoc_Part_2e41e420cec525a290339bf43b77376ffd755150cd379b4e3b4e3f07af9423de_description": {
+      "field": "description",
+      "part_name": "NesdSpX_Cockpit1",
+      "source": "If you asking, how many kerbals can fit into Mk1 cockpit, my ansver is - Six"
+    },
+    "#KerbaLoc_Part_3458ba1cc57264943719102a8ff9a39219628baf352808baf43bb639e6690b11_title": {
+      "field": "title",
+      "part_name": "NesdSpX_Cockpit1",
+      "source": "Spike-X Supersonic cockpit"
+    },
+    "#KerbaLoc_Part_4235839026f75faa04ba4b62b34868efc589ec21615e16900fcc143b2cfb22d9_title": {
+      "field": "title",
+      "part_name": "NesdSpX_Nacelle3",
+      "source": "Spike-X nacelle extender"
+    },
+    "#KerbaLoc_Part_46f72aa28d9c2ae1fd66b6ac0555345d5e7fea4e742c481bd3c8d82dee59983c_title": {
+      "field": "title",
+      "part_name": "NesdSpX_DockShield",
+      "source": "Spike-X Docking port decoupler"
+    },
+    "#KerbaLoc_Part_4e37fc2ea0d0e9953a1753044c742cdc7afb46695a11ff30f6ba5231338e8ea1_title": {
+      "field": "title",
+      "part_name": "NesdSpX_RearOx",
+      "source": "Spike-X Rear Fuel tank (oxidizer)"
+    },
+    "#KerbaLoc_Part_558aa94535e3f1b592ddd5e315506289d5cab21b2d254d032c9e93bca8eef410_title": {
+      "field": "title",
+      "part_name": "NesdSpX_Wing1f",
+      "source": "Spike-X Wing 1 fixed"
+    },
+    "#KerbaLoc_Part_5a207239b575f3d0f0727359f1ce3b87a14f2459e01d85ed8554467c0d525a47_description": {
+      "field": "description",
+      "part_name": "NesdSpX_NoseA",
+      "source": "Empty nose cone for Spike-X Supersonic cockpit with slightly better heat protection"
+    },
+    "#KerbaLoc_Part_606da7083641583ca2e88e73f059fd10a02837bd19c4c245b80b810a0220b151_description": {
+      "field": "description",
+      "part_name": "NesdSpX_Eng2",
+      "source": "High altitude engine that use Monopropellant fuel"
+    },
+    "#KerbaLoc_Part_752233b61713d3d1f2ebf1632153455a51de15108a7de723d445e9411984c928_title": {
+      "field": "title",
+      "part_name": "NesdSpX_NoseA",
+      "source": "Spike-X Aero cone"
+    },
+    "#KerbaLoc_Part_8b4069accd1d3352658fa56d6753503fe129d617aeb4eb3745686152e45a498a_title": {
+      "field": "title",
+      "part_name": "NesdSpX_Wing3",
+      "source": "Spike-X Wing 3"
+    },
+    "#KerbaLoc_Part_8e3e615f240757cf8745c587149060f1ababb414e15b108cd9f38e7f6c600b68_title": {
+      "field": "title",
+      "part_name": "NesdSpX_Wing2",
+      "source": "Spike-X Wing 2"
+    },
+    "#KerbaLoc_Part_93d1eb29f42584d3c665ea8ef9a5bbd8ae415cd077b35c5c33df1f23ca7d71fd_description": {
+      "field": "description",
+      "part_name": "NesdSpX_NoseLFO",
+      "source": "Nose cone for Spike-X Supersonic cockpit"
+    },
+    "#KerbaLoc_Part_952e711cbddaa29e1357a021465fe49765ee0108da291524c331faebee4d1572_description": {
+      "field": "description",
+      "part_name": "NesdSpX_RearOx",
+      "source": "Rear tank for Spike-X liquid fuel nose, have internal crew tube, so fuel volume was reduced"
+    },
+    "#KerbaLoc_Part_9f5e9337fb2f8656a07371bf65ac1035b0b840b010579488027509f099b49778_description": {
+      "field": "description",
+      "part_name": "NesdSpX_Nacelle3",
+      "source": "Modular nacelle for Spike-X"
+    },
+    "#KerbaLoc_Part_ac8c9234e985dbaf257d6c8bfce5438cc926fd89451698b0733ba58aea20f38e_title": {
+      "field": "title",
+      "part_name": "NesdSpX_Nacelle2",
+      "source": "Spike-X nacelle Long tip"
+    },
+    "#KerbaLoc_Part_c3c60204a2e907322a89da76371597b3a273994d7870debabb997403a11063bc_title": {
+      "field": "title",
+      "part_name": "NesdSpX_NoseLFO",
+      "source": "Spike-X Fuel tank (rocket fuel)"
+    },
+    "#KerbaLoc_Part_c50f9cd190feb7a4b16d28f58e7e7a8f92847246e93b2549324f98f8c092e197_description": {
+      "field": "description",
+      "part_name": "NesdSpX_DockRing",
+      "source": "Attach plate for Shielded dock"
+    },
+    "#KerbaLoc_Part_cbb848468fe3dd5f4e53672537a09b3f912b69df86f681d33e72fd233e6cd746_title": {
+      "field": "title",
+      "part_name": "NesdSpX_NoseLF",
+      "source": "Spike-X Fuel tank (liquid fuel)"
+    },
+    "#KerbaLoc_Part_d21568e3696256bc65056bedf43eb727437005cfc9624471a0cb8264a177d94b_description": {
+      "field": "description",
+      "part_name": "NesdSpX_Nacelle1",
+      "source": "Modular nacelle for Spike-X"
+    },
+    "#KerbaLoc_Part_da151871bbc48f37dd1e16fcddd0a38fe03e32dbacee43749c3a9f19c2e1a005_title": {
+      "field": "title",
+      "part_name": "NesdSpX_NoseB",
+      "source": "Spike-X Battery pack"
+    },
+    "#KerbaLoc_Part_df8ceb4e847d2084525a6fa72924d593147f2b6921b0334ec2e712da9da0f22d_title": {
+      "field": "title",
+      "part_name": "NesdSpX_Eng2",
+      "source": "Spike-X \"Wyvern\" engine"
+    },
+    "#KerbaLoc_Part_e098b13dd6eeeec622eb4bea810d27d423edc93232b282ef03982dedd0c14783_title": {
+      "field": "title",
+      "part_name": "NesdSpX_Solar",
+      "source": "Spike-X Solar panel"
+    },
+    "#KerbaLoc_Part_e20ece33b28bfc24ff417cf9ed71c6f8cf7142784509171d571dae5830710b32_title": {
+      "field": "title",
+      "part_name": "NesdSpX_Wing1",
+      "source": "Spike-X Wing 1"
+    },
+    "#KerbaLoc_Part_e279500746b444008ddd3fa3757ca53cbd44bf07a603b579dd7db666f4cc8d21_title": {
+      "field": "title",
+      "part_name": "NesdSpX_Brake1",
+      "source": "Spike-X Aerobrake"
+    },
+    "#KerbaLoc_Part_e4126d6edd3cfbd5cb064c277da571afe913c59c04fd0e34420f313393485e15_title": {
+      "field": "title",
+      "part_name": "NesdSpX_DockRing",
+      "source": "Spike-X Shielded docking port decoupler"
+    },
+    "#KerbaLoc_Part_e4845f38d990b7376ca265f321298392d6a9886758b585db320c7d41ddc5d863_description": {
+      "field": "description",
+      "part_name": "NesdSpX_DockShield",
+      "source": "Aerodynamic fairing for docking port ( note: Hold ALT to place docking port inside shield, note2: version with bottom deflector don`t have shroud )"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:49c606813bde8e26f01a01e28616c96043b1fc0ece5e752aaafe639e5d36b55c",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

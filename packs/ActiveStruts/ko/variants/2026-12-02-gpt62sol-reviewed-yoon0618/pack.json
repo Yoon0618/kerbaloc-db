@@ -1,0 +1,62 @@
+{
+  "keys_target": 10,
+  "keys_translated": 8,
+  "lang": "ko",
+  "mod_id": "ActiveStruts",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_020981c53b491d301eb56c2f7205f0773275751fb1f0afc019ece64f9427b822_title": {
+      "field": "title",
+      "part_name": "IR_StrutDecoupler_Small",
+      "source": "RoboStrut Lite"
+    },
+    "#KerbaLoc_Part_1ff5fd6c513ce6051729bd2e05b541016f1b14ed5abdc44dbcab181dd146a6db_description": {
+      "field": "description",
+      "part_name": "ASTargetCube",
+      "source": "Super targetable!"
+    },
+    "#KerbaLoc_Part_24bde597155acd05cbd0bb631b2cc06eb8dae552e250ac8ac1cbdd2e56530473_description": {
+      "field": "description",
+      "part_name": "IR_StrutDecoupler_Small",
+      "source": "Introducing the RoboStrut, a specialised strut for holding parts of a spacecraft together. Made in collaboration with Kerlington Model Rockets and Paper Products Inc, this strut includes clever computation & control circuitry (C4) that allows it to decouple its two ends on-demand, making it ideal for holding robotic parts in place during launch. This is the smaller Lite version."
+    },
+    "#KerbaLoc_Part_4d147ee30432188fb71d823b2e678453b07cddb1079aff31f5ac9ad5eab0e730_description": {
+      "field": "description",
+      "part_name": "IR_StrutTarget",
+      "source": "The RoboStrut Target is the companion part to the RoboStrut Grappler. Use this on your craft to easily gain connection strength over using free connections alone."
+    },
+    "#KerbaLoc_Part_85eec2c90580d95883684ab8d16c11981366c6e67f52d29af0da3a4534f60c8e_title": {
+      "field": "title",
+      "part_name": "IR_StrutDecoupler_Large",
+      "source": "RoboStrut Pro"
+    },
+    "#KerbaLoc_Part_ad9bfc4605c686e274b37cff7530947c2eaaef82333f3a94b5db3310ab63e3ce_title": {
+      "field": "title",
+      "part_name": "IR_StrutGrappler",
+      "source": "RoboStrut Grappler"
+    },
+    "#KerbaLoc_Part_b7000c10508b6628d5136a71da2d2bf9a89f2968ca4694f42c8322487a9324ba_description": {
+      "field": "description",
+      "part_name": "IR_StrutGrappler",
+      "source": "Introducing the revolutionary RoboStrut Grappler! Using advances in materials science, Caelum Ire Technologies has created a reuseable strut that can connect two parts of a craft together during a mission! This MSI branded strut can be used to stablise large construction by (a) connecting to any part within range, (b) connecting to specifically placed strut targets and (c) connection with another grappler. Each of these options has a different connection strength, so choose wisely."
+    },
+    "#KerbaLoc_Part_bcca52d063857848b940a2b4341bbcf0c63601c09209c16ecb2e1f634d80d517_title": {
+      "field": "title",
+      "part_name": "IR_StrutTarget",
+      "source": "RoboStrut Target"
+    },
+    "#KerbaLoc_Part_bda56184bd3548a681b6fab59a606bf300f24db2651b80fc6955812d1af75c2d_description": {
+      "field": "description",
+      "part_name": "IR_StrutDecoupler_Large",
+      "source": "Introducing the RoboStrut, a specialised strut for holding parts of a spacecraft together. Made in collaboration with Kerlington Model Rockets and Paper Products Inc, this strut includes clever computation & control circuitry (C4) that allows it to decouple its two ends on-demand, making it ideal for holding robotic parts in place during launch. This is the larger Pro version."
+    },
+    "#KerbaLoc_Part_c25bad500f895a811f7f97023e15dafb172337e1e57c511874aa762631610a76_title": {
+      "field": "title",
+      "part_name": "ASTargetCube",
+      "source": "CIT Target Cube"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:4e3f8ab611d66baf253f14dcd3eeadf28a7ffe8637f54b88cea05911f6129c93",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,17 @@
+{
+  "keys_target": 1,
+  "keys_translated": 1,
+  "lang": "ko",
+  "mod_id": "KEAMKerbalExpandableActivityModule",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_8c6f1fb986788f3cca4899e802127df8089230a7085f45f61486fa6847a341cc_title": {
+      "field": "title",
+      "part_name": "KEAM",
+      "source": "Kerbal Expandable Activity Module"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:5e3df14890dc4c37b5d5aee1acb7ccab6f31945e40231b59ea92b98b21ac526a",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

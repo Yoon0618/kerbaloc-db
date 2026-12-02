@@ -1,0 +1,42 @@
+{
+  "keys_target": 17,
+  "keys_translated": 17,
+  "lang": "ko",
+  "mod_id": "SimplexPropulsion",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0aeb48bfe3258aa249cd1333b3297fa165563e0feacc65bc42e0eb0a972af88d_description": {
+      "field": "description",
+      "part_name": "SimplexPartPALOX-2",
+      "source": "A bunch of stretched tanks, a nozel made out of beaten metal adapters?  This larger rough and ready engine will take you places.  Designed as a booster from moon surfaces, it utilises a new powder metal fuel made from the plentiful and Natural Ore, making ISRU and mining so much easier."
+    },
+    "#KerbaLoc_Part_1e875be56c8e6e8384264acd43a6462260f67194c82090d6aefbf99b78fff00b_title": {
+      "field": "title",
+      "part_name": "SimplexPart_EMERGE",
+      "source": "IX-202210 \"Emerge\""
+    },
+    "#KerbaLoc_Part_22ebf7d915d38c94c8fcd735c7b8d2a9232c10db06de55a3e504416381b1080b_description": {
+      "field": "description",
+      "part_name": "SimplexPartPALOX-1",
+      "source": "A bunch of tanks, a nozel made out of beaten metal adapters?  This rough and ready engine will take you places.  Designed as a booster from moon surfaces, it utilises a new powder metal fuel made from the plentiful and Natural Ore, making ISRU and mining so much easier."
+    },
+    "#KerbaLoc_Part_51d88dcbe847d6f39ead54688e383ce1e73354acdc3b6bb110d1bedca712eff1_title": {
+      "field": "title",
+      "part_name": "SimplexPartPALOX-2",
+      "source": "AC-2 PALOX Engine DEPRECIATED"
+    },
+    "#KerbaLoc_Part_81c239fdceb179e8b7b53af382ca6b4788d953eb35d40ae1d0bbc73ab4ebb54c_description": {
+      "field": "description",
+      "part_name": "SimplexPart_EMERGE",
+      "source": "Introduceing the Efficient Magneto Eletric Rocket General Engine!  Go places you never thought possible.  Suitable for use whenever you don't find Air."
+    },
+    "#KerbaLoc_Part_f7532a1b084cc2780553df3adde9edb71c08f4734a8cbf3219bf2698075a9912_title": {
+      "field": "title",
+      "part_name": "SimplexPartPALOX-1",
+      "source": "AC-1 PALOX Engine DEPRECIATED"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:73d9564ba20574c08589b4aad8828d07c08f4b4a4b3bbd503c4dd6dc597aa196",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

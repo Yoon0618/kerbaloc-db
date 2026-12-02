@@ -1,0 +1,172 @@
+{
+  "keys_target": 32,
+  "keys_translated": 32,
+  "lang": "ko",
+  "mod_id": "PasiphaeLaunchSystems",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0512862857092d29c491625697cf6780e00d0f40de8fd7c8cd30b89b9e9f053d_title": {
+      "field": "title",
+      "part_name": "pasiphae_sepMotor_dual",
+      "source": "Spix Booster Separation Assist Motor (2x)"
+    },
+    "#KerbaLoc_Part_0c479422ba08cec56cbdb98edceabd98dbbf0f287ddeabf3c762667dcb97b541_title": {
+      "field": "title",
+      "part_name": "pasiphae_radial_decoupler_1",
+      "source": "Spix Booster Decoupler (NODE ATTACH ONLY)"
+    },
+    "#KerbaLoc_Part_12b0ac526a6a0f08bba471f379ff4d4a2fbecb7d1eef80c196159aaf433c0920_description": {
+      "field": "description",
+      "part_name": "pasiphae_spix_interstage",
+      "source": "We designed this interstage to only fail 75% of the time!"
+    },
+    "#KerbaLoc_Part_275b4b793383d72695656c72132a6a15e3e5d46ce2f261c81ed86cdf8441c8e4_description": {
+      "field": "description",
+      "part_name": "pasiphae_sepMotor_single",
+      "source": "This is an excellent way to separate your boosters even faster, best paired with our patended decoupling technology."
+    },
+    "#KerbaLoc_Part_33002f97d31d073f4206a7e497342cdc84111f5a21fed141b912a60e41c80267_title": {
+      "field": "title",
+      "part_name": "pasiphae_fairing_base",
+      "source": "Spix Payload Fairing Base"
+    },
+    "#KerbaLoc_Part_396ebee47942327657c1f03a4e4d491725fd6e7786321dea072f54a873c3a086_description": {
+      "field": "description",
+      "part_name": "pasiphae_stage2_tank",
+      "source": "A nice fuel tank for your second stages. Please use it, we tortured a lot of engineers to make this one work."
+    },
+    "#KerbaLoc_Part_397575598549133c92fb34da522983c58fdb5a33f5a5c1ceb9d61d6835a1aea0_description": {
+      "field": "description",
+      "part_name": "pasiphae_225_nclong",
+      "source": "The perfect cap to all your 2.25 metre boosters!"
+    },
+    "#KerbaLoc_Part_500f919feb1525ab5f1090119e44db06c465254318fe6b5da739c8d25a631cd2_description": {
+      "field": "description",
+      "part_name": "pasiphae_spix_avionics",
+      "source": "This is the perfect set of avionics for all your rockets. Built on our patented R.O.Z hardware (Remote Operation, Zero-delay), this baby can operate anywhere you want! (When in comms range)"
+    },
+    "#KerbaLoc_Part_517626e6cbc44b5415a0e3c4f6f119caa7c3b7391dab4680ea443135f5c60c18_title": {
+      "field": "title",
+      "part_name": "pasiphae_stage1_tank",
+      "source": "Spix Stage 1 Fuel Tank"
+    },
+    "#KerbaLoc_Part_544ef74f0f717e1e53f25ab76dfc4fc309f5f146e4b72da42d5eebe8b9f840db_title": {
+      "field": "title",
+      "part_name": "pasiphae_225_ncshort",
+      "source": "Spix Shortened Aerodynamic Nosecone"
+    },
+    "#KerbaLoc_Part_67f983496662df3fbc39de3c8c5f651d8f94b5b091503e080aef65017b35a04b_title": {
+      "field": "title",
+      "part_name": "pasiphae_spix_fairing",
+      "source": "Spix Payload Fairing"
+    },
+    "#KerbaLoc_Part_6a209aeac22c93dce7f42ebe78366770777e3f3a758e2a414c83ed66e6df8f6d_title": {
+      "field": "title",
+      "part_name": "pasiphae_sep_node_top",
+      "source": "Spix Nosecone Separator Attachment Node"
+    },
+    "#KerbaLoc_Part_7225adfd0e9fb3ff50ffd344090d021eb040b676e4ee3000fa06ecfe3a025df7_title": {
+      "field": "title",
+      "part_name": "pasiphae_sepMotor_single",
+      "source": "Spix Booster Separation Assist Motor"
+    },
+    "#KerbaLoc_Part_7cc6e1d4623006607f2f452041d1c34637114bcf09734f110714e2f844cd34ad_description": {
+      "field": "description",
+      "part_name": "pasiphae_spix_fairing",
+      "source": "A nice fairing, to encapsulate your payloads. Works best as a pair."
+    },
+    "#KerbaLoc_Part_7e27f8d9103813051368de82d13057f8b8f104c65519e31ce56f446b4f208906_description": {
+      "field": "description",
+      "part_name": "pasiphae_radial_decoupler_1",
+      "source": "A great way to separate your boosters! Best used with 2x or 4x radial symmetry."
+    },
+    "#KerbaLoc_Part_8040bafa697c75e83fc7c05fe6f20591d87920f642381549eea785a0f32ffbd0_title": {
+      "field": "title",
+      "part_name": "pasiphae_spix_avionics",
+      "source": "Spix Avionics and Control System"
+    },
+    "#KerbaLoc_Part_8da40ec8d4ec22fe25ebbfd92879f7d09b16fbd4e4b5d2fa1f4c9c1b526ab549_title": {
+      "field": "title",
+      "part_name": "pasiphae_225_booster_long",
+      "source": "Spix P-160 \"Pelican\" Solid Rocket Booster"
+    },
+    "#KerbaLoc_Part_9724f6cd0910d58c9cc83055c148da40d9fca58dd3af7ff1b87452d151a68c5a_description": {
+      "field": "description",
+      "part_name": "pasiphae_225_ncshort",
+      "source": "The perfect cap to all your 2.25 metre boosters! This version has been slightly shortened to allow compatibility with our upgraded boosters and the pre-existing separation hardware."
+    },
+    "#KerbaLoc_Part_9a03154679591fd7c8d8424a2a5826ca681ef9eb7768d1579abd0c099cc07e09_description": {
+      "field": "description",
+      "part_name": "pasiphae_sep_node",
+      "source": "This piece is designed as a way to attach the booster separation struts to the main core. Multiple configuration options are available. If you struggle to place this please hold alt to snap to nodes only."
+    },
+    "#KerbaLoc_Part_9f87bf7b86f7dbebb66d5af03a0a7deaa3ae49d79a42ebc10963bc42306bb20d_description": {
+      "field": "description",
+      "part_name": "pasiphae_sepMotor_dual",
+      "source": "This is an excellent way to separate your boosters even faster, best paired with our patended decoupling technology. We upgraded this one with an extra motor, to push our boosters away even faster."
+    },
+    "#KerbaLoc_Part_a110ebe7e7d72c91458c6801083c3eb28d3a7b536f1249f4c9e5a4ee2c989a2d_title": {
+      "field": "title",
+      "part_name": "pasiphae_225_nclong",
+      "source": "Spix Aerodynamic Nosecone"
+    },
+    "#KerbaLoc_Part_a667adab747e4fefff4fc13a04e8c05c2c2d0dcd3e4bf7a72d53bbcc163a48c6_title": {
+      "field": "title",
+      "part_name": "pasiphae_225_booster_short",
+      "source": "Spix P-120 \"Goose\" Solid Rocket Booster"
+    },
+    "#KerbaLoc_Part_ad50715d916620cef88c9a867b2db98d422200d65d0b21dfd1f4c5aa6f01240f_description": {
+      "field": "description",
+      "part_name": "pasiphae_stage1_tank",
+      "source": "This monstrous fuel tank is designed to hold lots of fuel, to satisfy the very thirsty first stage engine. It has a multitude of attachment points for SRBs."
+    },
+    "#KerbaLoc_Part_bfa0d83279f934562deda9f34cd7da840823cb9d2d3ad81b9c7c18a4eb94a97a_title": {
+      "field": "title",
+      "part_name": "pasiphae_sep_node",
+      "source": "Spix Separator Attachment Nodes"
+    },
+    "#KerbaLoc_Part_c888bc8fc80f1abd28e8373d6120f4b9487ad980e8d53c86b0723af486016832_title": {
+      "field": "title",
+      "part_name": "pasiphae_stage2_tank",
+      "source": "Spix Stage 2 Fuel Tank"
+    },
+    "#KerbaLoc_Part_cd744b62b514019253bedf5b896a9528563325aac22edb5126d6f34478d957d5_title": {
+      "field": "title",
+      "part_name": "pasiphae_spix_interstage",
+      "source": "Spix Interstage"
+    },
+    "#KerbaLoc_Part_e78678d953f701d9df090579c66a78dc0a6c21d081da49c138dbc4164d9db4d0_description": {
+      "field": "description",
+      "part_name": "pasiphae_vinci",
+      "source": "The wizard engineers at BKI have delivered this engine to us. It runs on much fancier propellants than we're used to, so make sure you get the fuel tanks filled with the correct stuff."
+    },
+    "#KerbaLoc_Part_ee2e15360c50de5ed64dc9679f03184a50111c3f49e70dc7033d9fbcd0ccdf07_description": {
+      "field": "description",
+      "part_name": "pasiphae_225_booster_long",
+      "source": "An upscaled version of the Goose, this booster packs in even more fuel!"
+    },
+    "#KerbaLoc_Part_eeeb0fc843da3ab0f4d49ab032f1642ba0a528664f2d5865d13844891929eb2e_description": {
+      "field": "description",
+      "part_name": "pasiphae_225_booster_short",
+      "source": "A perfectly sized booster to accompany your rockets. Pairs well with a nosecone."
+    },
+    "#KerbaLoc_Part_ef6130524e5801ea156755bdc36daddab6fc41692be93be46089221483c26d63_description": {
+      "field": "description",
+      "part_name": "pasiphae_fairing_base",
+      "source": "We made this base part to hold on our fairings, guaranteed to make it off the launchpad."
+    },
+    "#KerbaLoc_Part_ef9af3ff0294b8aee97a6d5af93d1385441840b80d5ec437c8ae92bcf84a70f0_title": {
+      "field": "title",
+      "part_name": "pasiphae_vinci",
+      "source": "M-7 \"Macaw\" Cryogenic Engine"
+    },
+    "#KerbaLoc_Part_ff82d3e07e9ab87b046d0e2f0cb40bbdfbeab5c374ae22c8966f72f7d54c1cd4_description": {
+      "field": "description",
+      "part_name": "pasiphae_sep_node_top",
+      "source": "This piece is designed as a way to attach the booster nosecone separator mechanism to the core. Two configuration options are available. If you struggle to place this please hold alt to snap to nodes only."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:4c346b4e718642fccaeeee119233ff53a1dd12caed8fc2d2f83a08f5718d5a97",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,402 @@
+{
+  "keys_target": 78,
+  "keys_translated": 61,
+  "lang": "ko",
+  "mod_id": "PureElectricEngines",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_076668247964fd8dab147d9708e1f251862f6b86d2a81d987801151a238d33eb_title": {
+      "field": "title",
+      "part_name": "JDSARoverChassis",
+      "source": "RPC01 - Reinforced Personnel Chassis v1"
+    },
+    "#KerbaLoc_Part_0a83e1594fab20ed36299f6797eee817a85b835c40395171d92f77d5dda3bc5c_description": {
+      "field": "description",
+      "part_name": "JDSAEC2",
+      "source": "The second all electric engine."
+    },
+    "#KerbaLoc_Part_0fe5b5227459c24059d6a5e6697d46329b9698becbacfe9da0d6d7ebb116b06f_title": {
+      "field": "title",
+      "part_name": "JDSATY-N_E",
+      "source": "EC7 \"TY-N.E\" RCS"
+    },
+    "#KerbaLoc_Part_1095105e9eb02f6c10716e9ae01af670555d9eb4dc4376e8a8e31b6a6914cfd7_description": {
+      "field": "description",
+      "part_name": "JDSAEC12",
+      "source": "Before it was used to dry paint on new space craft, with some tweaks to the circutry, the RPMs were boosted enough to move aircraft. Dries paint even FASTER now!"
+    },
+    "#KerbaLoc_Part_11384fb9ea57b666e243cdb9b7e0ce1f587c6099b3960b368e52f58ca8bb892e_description": {
+      "field": "description",
+      "part_name": "DriftRWheel1",
+      "source": "Finding a lack of high speed and rugged wheels for racing, Kerbals approached JDSA for a new wheel. The Dr1ftR Advanced Wheel System was born soon after."
+    },
+    "#KerbaLoc_Part_12b2a732d4a81b163146878b9b3b83d409455603706423cd7f37edaef6cddfdd_title": {
+      "field": "title",
+      "part_name": "JDSARoverECGen",
+      "source": "Everove"
+    },
+    "#KerbaLoc_Part_1bfe7c68f8301d873f546562d19b6b7a075865045cdde14dcb9b8d5f29326d99_title": {
+      "field": "title",
+      "part_name": "JDSAInlineLiquidFuelCell",
+      "source": "Inline Electrical Generator"
+    },
+    "#KerbaLoc_Part_236df7c8acb08e4e41e08cc7fabe320b7761fc2b39ae87652653419ebb0701d8_description": {
+      "field": "description",
+      "part_name": "JDSAGlassShield02",
+      "source": "Not cheap, or big, but it can protect your kerbal while allowing visibility and increasing safety OVER 9000!!!"
+    },
+    "#KerbaLoc_Part_24936e57c8c1d91e09b65511813c971b068bddab3ac6310aa7c3f3977e17d699_description": {
+      "field": "description",
+      "part_name": "JDSAMotoDelToro",
+      "source": "It's a Wheel! Totally Not A Pizza Cutter for massive Kerbal pizzas."
+    },
+    "#KerbaLoc_Part_2a7d03ca64af806b21021b0c7007f60033067ebd9c436c1244fa3132c837149d_title": {
+      "field": "title",
+      "part_name": "JDSAEC12",
+      "source": "EC12 \"ETriPro\""
+    },
+    "#KerbaLoc_Part_2c8c49031479ca089b5cb6ddf734f812931cd9d8d218be16d18d951b78f6c766_description": {
+      "field": "description",
+      "part_name": "JDSAGripTire1",
+      "source": "Grip when you need it. Warning, do not climb walls."
+    },
+    "#KerbaLoc_Part_2dd792a79606ce5d3234de06cc59047fe6dbafff94d37677c1463ad80bb4653f_description": {
+      "field": "description",
+      "part_name": "JDSAEC4",
+      "source": "Star trekking has never been more entertaining!"
+    },
+    "#KerbaLoc_Part_3033c82cbcf0391bc15418e8091c5a1f7259c82ca5dade384d28f37fd487ab0d_description": {
+      "field": "description",
+      "part_name": "JDSAKERMT1",
+      "source": "When the desire arose to go \"Anywhere\" technicians over-pumped a tire while reading the specs. They found it actually feasible as a solution when test driving."
+    },
+    "#KerbaLoc_Part_3367617d9f077cfbb6dd8ac73a8064e9da8898fec2a34dd40f5a3f6ce37a5dd8_title": {
+      "field": "title",
+      "part_name": "JDSAEC1",
+      "source": "EC1 \"Pure\""
+    },
+    "#KerbaLoc_Part_3428f885ed765435acf61c2d2cec2574281a19182d42efc7dd9c44c59562af3b_title": {
+      "field": "title",
+      "part_name": "JDSAEC2",
+      "source": "EC2 \"PsyOclone\""
+    },
+    "#KerbaLoc_Part_3504db070de9f82914fc7d0e0527b2a39743922d8bf0d98e9e274d51744bda41_description": {
+      "field": "description",
+      "part_name": "JDSAEC11",
+      "source": "Loud liquid engines and fumes really take the fun out of Helicofuntpter... New description pending. Old writer removed. Delete this text. -Bill"
+    },
+    "#KerbaLoc_Part_3ac92044c84122e8261ca2752d2fd5bdfa6a6f7e49b9941e778802d126a94b65_description": {
+      "field": "description",
+      "part_name": "nx-01",
+      "source": "The NX-01 Nacelle"
+    },
+    "#KerbaLoc_Part_3f13dc709f41e96fd80de8ca61352f5eadd5995844f9e796074b161d5d6c7d1a_title": {
+      "field": "title",
+      "part_name": "JDSANuclearDiamondBattery",
+      "source": "Nuclear Diamond Battery"
+    },
+    "#KerbaLoc_Part_4475b1367cb1811e5b4e28ded051835fd74048ac72eabf799a74324615830dc7_description": {
+      "field": "description",
+      "part_name": "JDSAGlassShield01",
+      "source": "Not cheap, or big, but it can protect your kerbal while allowing visibility and increasing safety OVER 9000!!!"
+    },
+    "#KerbaLoc_Part_471e04a7297f17dca13159d7511eb9ee77968635449f131ef876aeb8864a54dc_description": {
+      "field": "description",
+      "part_name": "JDSAEC5",
+      "source": "Star trekking has never been more entertaining! Now MK3 Sized!"
+    },
+    "#KerbaLoc_Part_4a274de270e3a8f3f81b09592c5172df667f75d6b1be9bfd59793d7129acc37c_description": {
+      "field": "description",
+      "part_name": "JDSAMotoFrame",
+      "source": "For your offroad adventures...since there is a massive lack of roads."
+    },
+    "#KerbaLoc_Part_4bbd84f90af0325eead82670f77751873f324dadfd470617d9868791640e7263_title": {
+      "field": "title",
+      "part_name": "JDSAAirIonizer",
+      "source": "EMPulse Drive"
+    },
+    "#KerbaLoc_Part_55dd374d0cc7e150eb128ac468363ff0c55a7970e2e490ce248e20ad8b908596_description": {
+      "field": "description",
+      "part_name": "TeeslaKaanon",
+      "source": "In various attempts to make a high powered air fryer, it was discovered that the power unit was causing all the components to get airborne. The braintrusts in JDSA upped the voltages and added in some gimbaling."
+    },
+    "#KerbaLoc_Part_57333fccb1d8cedea7b071078f74ecfa9a17274474d4aa117be2459552739eb0_title": {
+      "field": "title",
+      "part_name": "JDSAEC3",
+      "source": "EC3 \"Manleneto\""
+    },
+    "#KerbaLoc_Part_5743940f748d12844bc797e1616423fabfe01b12d81c3ac15c15c56143242a87_description": {
+      "field": "description",
+      "part_name": "JDSATY-N_E",
+      "source": "In a test in LKO a battery powered microwave floated out of the airlock. We noticed it accelerating in the direction opposite of the door. We learned to harness such power for science and popcorn."
+    },
+    "#KerbaLoc_Part_57555e14db9ac0b4a491bf5bd12cef0cf74caf5a2e2be044ae502086c5500efe_description": {
+      "field": "description",
+      "part_name": "JDSAMotorcycleShortWheel",
+      "source": "Get on your bad motor scooter and ride"
+    },
+    "#KerbaLoc_Part_58751882381a903f6df274c092d106382c7c88abf32cbb7a9cf89213246e26f8_title": {
+      "field": "title",
+      "part_name": "JDSAEC8",
+      "source": "EC7 \"MiniJumper\""
+    },
+    "#KerbaLoc_Part_58cdcb2d9afb35fcc6680a61f8514082475ea8c3217ec47c0d24f8e9079ade47_description": {
+      "field": "description",
+      "part_name": "JDSALeadWeight02",
+      "source": "A lead weight. Don't think too much on it and be more dense than it. This version is infused with half air to lessen the mass"
+    },
+    "#KerbaLoc_Part_5b1ab0e06e0e5ce1c3d8bcdcce421cb5cbc8df0ca0c5323241e4acaafba11787_title": {
+      "field": "title",
+      "part_name": "JDSAGlassShield01",
+      "source": "JStr-03 Transparent Aluminum"
+    },
+    "#KerbaLoc_Part_5bb020f7bae73476dd5b1e18ad67f7b833890e2712ff8c0e36b6f2173ffea8b6_description": {
+      "field": "description",
+      "part_name": "JDSAEC13",
+      "source": "Please stop attaching the Mini TriProp to your helmets and flying around the hangar."
+    },
+    "#KerbaLoc_Part_606a80d6657b0c09a5d827753b229d591cb13e91aaf8839963b68c268c74d390_title": {
+      "field": "title",
+      "part_name": "JDSAEC4",
+      "source": "EC4 \"ElecTrek\""
+    },
+    "#KerbaLoc_Part_6478f93011be2cb735c810f5c451579224cd09c1c928e6a19684bfcc756c46ab_description": {
+      "field": "description",
+      "part_name": "JDSANuclearDiamondBattery",
+      "source": "Weak power output by using paneled nano-diamonds and wasted nuclear material. Bob soldered a spare battery module to give a minor bit of storage."
+    },
+    "#KerbaLoc_Part_67a07286fe273dd1df301e76a0e6dac5e896cd1f376a9d8bb071e93e768ea718_title": {
+      "field": "title",
+      "part_name": "JDSAMotoFrame",
+      "source": "JStr-02 ATV Frame"
+    },
+    "#KerbaLoc_Part_68bff785c6a47946e90f2efab282b2b576a85e4cc469211e04437e5bf5f43637_description": {
+      "field": "description",
+      "part_name": "JDSAEC3",
+      "source": "The third all electric engine."
+    },
+    "#KerbaLoc_Part_6a810ab9ad9b2c71083a6d2a50780f1b68035c01920a388a9b8f503e6241d3ce_description": {
+      "field": "description",
+      "part_name": "JDSARoverECGen",
+      "source": "Need to just go out and adventure? The Everove is the EC solution that will keep your moving. It is ECeptional!"
+    },
+    "#KerbaLoc_Part_6e7a219e1ea4181a75443b1fc6c99e3f3a8054116b021c2d356541ff97a45857_title": {
+      "field": "title",
+      "part_name": "nx-wing",
+      "source": "NX Wing"
+    },
+    "#KerbaLoc_Part_7079414367f934bd12041da03193ac3e75544ccdb9e91385e81b16b2e150568f_title": {
+      "field": "title",
+      "part_name": "JDSALeadWeight02",
+      "source": "JStr-02.A Aerated Lead Weight"
+    },
+    "#KerbaLoc_Part_712e3585cfb41cc496476d21c15e67a62d540e2c1d29428847768d274ddf8e90_description": {
+      "field": "description",
+      "part_name": "JDSARoverChassisExtended",
+      "source": "After the success of the first rover chassis, the Kerbals confisgated Bill truck and the left overs from Bob's golf cart and extended the chassis"
+    },
+    "#KerbaLoc_Part_73b948f564e8756c6f87b2c2ac0c7a13ca5bc9cb826af20096b65edca4b6395f_title": {
+      "field": "title",
+      "part_name": "JDSAMotocycleFrame2",
+      "source": "JStr-02 Motorcycle Frame"
+    },
+    "#KerbaLoc_Part_747522f548bfc2232cfef43a2388925c8567b90f2101e315ae0daf0197af16ab_title": {
+      "field": "title",
+      "part_name": "JDSARoverChassisExtended",
+      "source": "RPC01 - Reinforced Personnel Chassis EX"
+    },
+    "#KerbaLoc_Part_77580b755e4af2c58f956b8fad920a16a650b93956ed137fc5994f621ac04fe6_title": {
+      "field": "title",
+      "part_name": "JDSAInlineLiquidFuelCellsmall",
+      "source": "Inline Electrical Generator MK 0.5"
+    },
+    "#KerbaLoc_Part_7c9ebfb0d2b5388117d76b5c8955842bc730c94d4b356c42f5439dda6d6ea123_title": {
+      "field": "title",
+      "part_name": "DriftRWheel1",
+      "source": "DriftR AWS"
+    },
+    "#KerbaLoc_Part_833885fa33c95ee7c8dd90abb09040ae9c765a5c80012707d6fef4f334316033_description": {
+      "field": "description",
+      "part_name": "JDSALeadWeight01",
+      "source": "A lead weight. Don't think too much on it and be more dense than it."
+    },
+    "#KerbaLoc_Part_85f1ed6c4fc546b9b3120089bfb3e94c1acbd64bf5b07054b726134e365afe86_title": {
+      "field": "title",
+      "part_name": "JDSAMotoDelToro",
+      "source": "TNAPC-01 Micro-Wheel"
+    },
+    "#KerbaLoc_Part_96a20d3024548ed25878be68fb8d601dd0fc47e2af0628417141af4ee967029c_description": {
+      "field": "description",
+      "part_name": "JDSANaviHovr1",
+      "source": "Scientists at JDSA took a floor cleaning robot and added high-powered magnets and a lithium-explodium isotope and found it would hover when a charge was applied. Odd, but handy!"
+    },
+    "#KerbaLoc_Part_9711ce5d85395b8ee713bd1af2c1eac654c879aeecf3c13610466c201ef7e6a9_title": {
+      "field": "title",
+      "part_name": "JDSAEC13",
+      "source": "EC13 \"EMiniTriPro\""
+    },
+    "#KerbaLoc_Part_9a970f309e314c43fa5c927badb7e640efdf984fdd1a76eade50c74033c6d5e5_title": {
+      "field": "title",
+      "part_name": "nx-01",
+      "source": "NX-01"
+    },
+    "#KerbaLoc_Part_9abd9adf244379aaaa2aa738fde2d619e8e8964c4217571968fa043f32898488_description": {
+      "field": "description",
+      "part_name": "JDSAInlineLiquidFuelCell",
+      "source": "When flying, normal fuel cells proved to be too costly after many fell off when the drag they generated ripped the bolts out of the crafts they were attached to. JDSA is here to deliver a more aerodynamic and condensed version of the venerable liquid fuel cells. This version uses intake air and liquid fuel."
+    },
+    "#KerbaLoc_Part_9f20e2f203576934b304096cb1591c2b40240d0eabcfc0573dad66f4ab514455_title": {
+      "field": "title",
+      "part_name": "JDSAGlassShield02",
+      "source": "JStr-04 Transparent Aluminum"
+    },
+    "#KerbaLoc_Part_a273ec14f598307e72846f0e8822d9e886065718e318ccd25962994ab6d1077d_description": {
+      "field": "description",
+      "part_name": "JDSAEC8",
+      "source": "\"It's not the size after all\" we heard an engineer say in the background. We are still waiting for that SOMEONE to own up to it."
+    },
+    "#KerbaLoc_Part_a57034798bf9479c9a509bd551a9baf739e41adfc6b7ef029eea3abc0486b4d7_description": {
+      "field": "description",
+      "part_name": "JDSAAirIonizer",
+      "source": "HEY! This is no AIrIonizer! Correct! It is an EMPulse Drive!"
+    },
+    "#KerbaLoc_Part_a62cf1a4ae8ef4dcf37d85d1eb6e36c339c285219100191af68edab8c74df699_title": {
+      "field": "title",
+      "part_name": "JDSAKERMT1",
+      "source": "Kermt Multi-Terrain Wheel"
+    },
+    "#KerbaLoc_Part_a8e6e5023f04608e40ef1f042dfbf8475cbc28b3f368655371d32fc4c5f02b0b_title": {
+      "field": "title",
+      "part_name": "JDSALeadWeight01",
+      "source": "JStr-02 Lead Weight"
+    },
+    "#KerbaLoc_Part_abc1422daadff60994e64591f4fe8ae5130144fc0fd600f45b13cd0cb43396b0_description": {
+      "field": "description",
+      "part_name": "JDSANaviBall1",
+      "source": "Hey! Listen! This heavy duty wheel will take you anywhere you want to go. Link and go!"
+    },
+    "#KerbaLoc_Part_b095606c69fb42c3213b26b05e1dbb725515dfaf702d6ca6f67f541a072fcc6d_title": {
+      "field": "title",
+      "part_name": "nx-Big",
+      "source": "NX-01B"
+    },
+    "#KerbaLoc_Part_b8333d0d9dcd2b283dc7439463f94ebcb663cd015c995de68e2821a955c4322f_description": {
+      "field": "description",
+      "part_name": "JDSASteelBeam",
+      "source": "Just a steel beam. Grill with it, fly with it, or shave! ENDLESS POSSIBILITIES!"
+    },
+    "#KerbaLoc_Part_b8d1ecd5df3903fa5e2b231a32a82a343ff3edf6068b612ed3d131ec3d49e14d_title": {
+      "field": "title",
+      "part_name": "JDSANaviBall1",
+      "source": "Naviball Spherical Rover Wheel"
+    },
+    "#KerbaLoc_Part_ba39f1dc26a39897ab74023e72e38624862a113fde4cc33e325618cb3376adc6_title": {
+      "field": "title",
+      "part_name": "JDSAEC10",
+      "source": "EC10 \"fanSCE\""
+    },
+    "#KerbaLoc_Part_baea0da2b6b0826acb8155d10e34507c7d8dd35ba512b5c3df45d698883f68b4_title": {
+      "field": "title",
+      "part_name": "JDSAEC11",
+      "source": "EC11 \"EHelios\""
+    },
+    "#KerbaLoc_Part_bb2a6133a3f0cd4c77d83d87b532736380d2ab241bb98b2a2968899bb73bece0_title": {
+      "field": "title",
+      "part_name": "JDSASteelBeam",
+      "source": "JStr-01 Steel Beam"
+    },
+    "#KerbaLoc_Part_c118221cc08512621801b1de8120253f3f7ddc8fe02acb1bc47dba51b38ede3f_description": {
+      "field": "description",
+      "part_name": "nx-Big",
+      "source": "The Bigger Cousin to the NX-01 Nacelle"
+    },
+    "#KerbaLoc_Part_c952d89dcc27c979a50d2c5c4c313931e4984db88b1eed90d6b20619a3ba754e_title": {
+      "field": "title",
+      "part_name": "JDSARoverChassisWheelAdapter",
+      "source": "Chassis Wheel Adapter"
+    },
+    "#KerbaLoc_Part_d0b8f109242301b8f122aed446cbc1074755bf4eabe7da06b939ca0079365646_description": {
+      "field": "description",
+      "part_name": "JDSAMotocycleFrame2",
+      "source": "I'm a cowboy. On a steel horse I ride...whats a horse?"
+    },
+    "#KerbaLoc_Part_d1ce22e67fe3239bebe8fe992bfd36e9fafba0bc7e02a7e8bd4de5de36d112f2_description": {
+      "field": "description",
+      "part_name": "nx-wing",
+      "source": "Holds up nacelles or other bits."
+    },
+    "#KerbaLoc_Part_d2eb46ff7d7208e32831f2fb79370f3701860077954311d58a813dce1b3b26b9_title": {
+      "field": "title",
+      "part_name": "JDSANaviHovr1",
+      "source": "NaviHovr Hovering Rover Contraption"
+    },
+    "#KerbaLoc_Part_d3c2e7ea4da5265c522a0a5516281d5c2c35569fec343b0583908676f850a01a_description": {
+      "field": "description",
+      "part_name": "JDSAEC1",
+      "source": "The first all electric engine."
+    },
+    "#KerbaLoc_Part_decbf5f6a7a98f76a143fc9ce89f33cff02b4382f1180680eba50aaad9eea3a7_title": {
+      "field": "title",
+      "part_name": "JDSAEC5",
+      "source": "EC5 \"ElecTrek Heavy\""
+    },
+    "#KerbaLoc_Part_e1db3b8aba781acbba62e36764199f55f870e068c6d0f0dcfffd57bc67fcd016_description": {
+      "field": "description",
+      "part_name": "JDSAMartianMesher1",
+      "source": "Who took my coffee strainer and put it on this rim? Very funny... - Bill Kermal"
+    },
+    "#KerbaLoc_Part_e74946239d35347eab57c5f75426223ddd30bc3efdde076a09aba2e4e1808d64_title": {
+      "field": "title",
+      "part_name": "JDSAMartianMesher1",
+      "source": "Martian Mesher"
+    },
+    "#KerbaLoc_Part_e80d25c58baaa862cc1e246d5c362b05b0f7743e7f358e774b659d3313536216_description": {
+      "field": "description",
+      "part_name": "JDSAEC9",
+      "source": "Why is this engine flat? Someone must have made an error in processing"
+    },
+    "#KerbaLoc_Part_e8e91c13ef43c5f37ee71a714cd088e7a1515086e23af11f63025db9229439fb_description": {
+      "field": "description",
+      "part_name": "JDSARoverChassis",
+      "source": "Finding using empty fuel tanks to be a bit underwhelming, several kerbals borrowed parts of Bob's truck and built a rover chassis."
+    },
+    "#KerbaLoc_Part_e9170e1e67e128a8544a71f10f4c88f0aeac3b01e54fbdf07978ec3ddd71928d_title": {
+      "field": "title",
+      "part_name": "JDSAGripTire1",
+      "source": "MTT-01 Multi-Terrain Tire"
+    },
+    "#KerbaLoc_Part_ec9f1c6e742e7a064e1911ca4429930d7040a797e4c73789b7556db41e96d314_description": {
+      "field": "description",
+      "part_name": "JDSAInlineLiquidFuelCellsmall",
+      "source": "When flying, normal fuel cells proved to be too costly after many fell off when the drag they generated ripped the bolts out of the crafts they were attached to. JDSA is here to deliver a more aerodynamic and condensed version of the venerable liquid fuel cells. This version uses intake air and liquid fuel."
+    },
+    "#KerbaLoc_Part_ef62157b2f18852084facfa67a272f8966c6e8643e6f22508f7104efdda8c3f3_title": {
+      "field": "title",
+      "part_name": "JDSAMotorcycleShortWheel",
+      "source": "TNAPC-01 Micro-Wheel"
+    },
+    "#KerbaLoc_Part_f098c8ce55d4a27568a9e56a7fcefa5284897f1d64809cdbe8429a949d012091_title": {
+      "field": "title",
+      "part_name": "JDSAEC9",
+      "source": "EC9 \"Trekker\""
+    },
+    "#KerbaLoc_Part_f7c8cfcbb5848842441fc6a5353da8591d3ea915033786bcf91fb269d4484e08_description": {
+      "field": "description",
+      "part_name": "JDSARoverChassisWheelAdapter",
+      "source": "Why doesn't the sporty wheel fit the rover chassis? We hear you and now scrapped Werner's go-kart for adapter parts"
+    },
+    "#KerbaLoc_Part_fab8f78d4d56770d4aa8d768bf43075c9ea96fb1a951310034d5df67a3de4940_description": {
+      "field": "description",
+      "part_name": "JDSAEC10",
+      "source": "During a power surge in the wind tunnel, one of the fan and housings broke loose and took flight. It should work to get an aircraft airborne, should..."
+    },
+    "#KerbaLoc_Part_fe17b741ec84ab93536855b8873983b3cfcbd65523e4611b5b76772c2f3edb26_title": {
+      "field": "title",
+      "part_name": "TeeslaKaanon",
+      "source": "EC6 \"TeeslaKaanon\""
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:ba26c2ff0c0d2893dd339e08be0a66707ca6a8c924bcc9b557c516d3f31dbe7a",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

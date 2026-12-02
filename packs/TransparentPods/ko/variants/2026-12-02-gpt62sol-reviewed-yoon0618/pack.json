@@ -1,0 +1,92 @@
+{
+  "keys_target": 16,
+  "keys_translated": 15,
+  "lang": "ko",
+  "mod_id": "TransparentPods",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0368304baff04a26bae91bbc56c56b33466fadb7b5139d3f6bba211ffe239d21_description": {
+      "field": "description",
+      "part_name": "cycloPod",
+      "source": "Developed for the solo adventurer this pod offers all the amenities of regular pods without the claustrophobia. Dubbed \"Cyclops: by Marketing Department; the Engineering Department calls it \"Humpty Dumpty\""
+    },
+    "#KerbaLoc_Part_467a2f38044a4c09bf06099e9acdfee0c7397bc0f6ed3bb9639427916152798e_description": {
+      "field": "description",
+      "part_name": "handrail1",
+      "source": "Handy hand rail; something for your Kerbals to hold on to."
+    },
+    "#KerbaLoc_Part_47bdc9319d987f3a17b09fcd416ca05b83d993def436731c14437ac8e8f2b298_title": {
+      "field": "title",
+      "part_name": "microLegVentral",
+      "source": "Ventral Micro Leg"
+    },
+    "#KerbaLoc_Part_4b9ac5122b1af72b552c2ea80baa222ead9404bfbd384dcc6363dd9565e872e2_title": {
+      "field": "title",
+      "part_name": "microLegRadial",
+      "source": "Radial Micro Leg"
+    },
+    "#KerbaLoc_Part_666576fbc1d08159dafe9421cd0ce6eaea0e7207acec0db01da7187ef517aeb8_title": {
+      "field": "title",
+      "part_name": "microKlaw",
+      "source": "MicroKlaw"
+    },
+    "#KerbaLoc_Part_84e0c8521ce2759229677f2f8acfe617c99b31e41a9b4a7c63557b4c765d2405_title": {
+      "field": "title",
+      "part_name": "handrail1",
+      "source": "Hand Rail - Long"
+    },
+    "#KerbaLoc_Part_87ecc29bee38865bcc5805eb9fb5e96613d9b18c401684ef730410b3ef8038bb_description": {
+      "field": "description",
+      "part_name": "microKlaw",
+      "source": "A tiny Grabbing Unit specifically designed for the Mono Pod."
+    },
+    "#KerbaLoc_Part_8c21de00f614c1016f26d38cc4c201e38c8704120185a0e733c9995ae58a04c5_title": {
+      "field": "title",
+      "part_name": "monoPod",
+      "source": "Mono Pressurized Command Chair"
+    },
+    "#KerbaLoc_Part_91454be6256cd1c33e19d87dfb3e8f88cd91adabd074d13aaafd1a4b44be1e81_title": {
+      "field": "title",
+      "part_name": "panoPod",
+      "source": "Panopticon Command Pod"
+    },
+    "#KerbaLoc_Part_b104cf071c7f883b161e9cc8d92313817bdd9f9cf60b0aa650f3c737daa25295_description": {
+      "field": "description",
+      "part_name": "handrail2",
+      "source": "Half size version of handy hand rail; for one hand only."
+    },
+    "#KerbaLoc_Part_b337b509630e09ae41415072b0943791921badc47190ec343989263629b0cfcb_description": {
+      "field": "description",
+      "part_name": "microLegRadial",
+      "source": "Radial Mount micro lander leg"
+    },
+    "#KerbaLoc_Part_b998cdc27434f134ac11438587b2dba76f9dce09e06e58f7cd003206836fef76_description": {
+      "field": "description",
+      "part_name": "microLegVentral",
+      "source": "Ventral Mount micro lander leg"
+    },
+    "#KerbaLoc_Part_d25139553daa20327375f77c5e42e338453dd7005124008c69f003fb2381d196_title": {
+      "field": "title",
+      "part_name": "handrail2",
+      "source": "Hand Rail - Short"
+    },
+    "#KerbaLoc_Part_d99a1a8b1806bf9ccbac3eb4dad4f9231a8c9099decf69b986a66ec5a3ac461b_title": {
+      "field": "title",
+      "part_name": "cycloPod",
+      "source": "Cyclops Command Pod"
+    },
+    "#KerbaLoc_Part_ded04fead38d6c04b2acb90a53eb05befad0836557fb342fd0aed8f7b22d88bb_description": {
+      "field": "description",
+      "part_name": "monoPod",
+      "source": "Diminutive, but fully fitted and functional Hard-Shell EVA system with advanced displays and controls."
+    },
+    "#KerbaLoc_Part_e0f42e714a8a2ca258d88c0a567345628e38cf04bb1e116a080bb17e85d97dd0_description": {
+      "field": "description",
+      "part_name": "panoPod",
+      "source": "Originally conceived for use as a space station module; repurposed for the budding, and much more lucrative space tourism industry. Despite appearances, the whole construct is rather fragile. No one knows how it could possibly withstand the rigors of space travel. Now with updated interior and intrumentation to make the flight experience more pleasurable."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:b790132dc629d20267b0b1163bbed0811d7ba05d4f701e7d8ecc4408433d0aab",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,327 @@
+{
+  "keys_target": 63,
+  "keys_translated": 63,
+  "lang": "ko",
+  "mod_id": "SoundingRockets",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_01b80ffc9c00e63b9eb8fb4fe804253ca016f453c9ccd3516395b99a8b77a4eb_description": {
+      "field": "description",
+      "part_name": "SR_Payload_01",
+      "source": "A cardboard box stuffed with science!"
+    },
+    "#KerbaLoc_Part_09005d1e0a3311fd7532c2d84986758372dcd6ab503fc170cf2adae881c2ebe5_description": {
+      "field": "description",
+      "part_name": "SR_Stack_Battery",
+      "source": "A super small, stackable battery."
+    },
+    "#KerbaLoc_Part_15ad6c01f32fb4558864a3c06416a03b1765823773604dbbe8d46f962b3f5d97_title": {
+      "field": "title",
+      "part_name": "SR_Rocket_35_02",
+      "source": "SRM-L Sounding Rocket Motor"
+    },
+    "#KerbaLoc_Part_1762221d303d6dbe992c7a44abc3c61369d8f8de6ece293df3d5e4cea3c4c840_description": {
+      "field": "description",
+      "part_name": "SR_Tank_625_01",
+      "source": "A cardboard tube, stuffed with rocket fuel."
+    },
+    "#KerbaLoc_Part_20166616af1bc0ef10b455cedca499bb0e7fdd755b9328f963256c1375cf2332_description": {
+      "field": "description",
+      "part_name": "SR_Nosecone_35",
+      "source": "A cardboard cone stuffed with a spare parachute.  A handy, aerodynamic topper for your sounding rocket."
+    },
+    "#KerbaLoc_Part_2dc5da181d5bb788957794792a0a26ef185fb7406f243e1c3cc04051ed366c79_description": {
+      "field": "description",
+      "part_name": "SR_Wing_02",
+      "source": "Keep your sounding rocket flying straight!"
+    },
+    "#KerbaLoc_Part_2f49e9bec77402b39eff9cb19a419067a1a22951914dc8671f2ec88bf83a09ca_description": {
+      "field": "description",
+      "part_name": "SR_Payload_04",
+      "source": "A cardboard box stuffed with science!"
+    },
+    "#KerbaLoc_Part_372729330a850dc25a11835ed15e9a8142dfb16cd3872f6d538f2031495938f0_title": {
+      "field": "title",
+      "part_name": "SR_Payload_04",
+      "source": "Aeronomy Sensor Array"
+    },
+    "#KerbaLoc_Part_3a13ca37586f9cd417557b614b39a38d6d92aa1c2940ca78089ba7e98d45f95e_title": {
+      "field": "title",
+      "part_name": "SR_CargoDrogueChute",
+      "source": "Cargo Drogue Chute"
+    },
+    "#KerbaLoc_Part_3ac9d414b1be8e4f6f0b6f61b9d89c30a33d4f623b32d0d667af00cab6e8853c_title": {
+      "field": "title",
+      "part_name": "SR_LaunchStick",
+      "source": "Launch Stick"
+    },
+    "#KerbaLoc_Part_3e741800f02ff2303b1bae2d715c6950ca0c2777ddbcbb79cd85bcbb380b53f2_description": {
+      "field": "description",
+      "part_name": "SR_LaunchStick",
+      "source": "A stick.  You can prop things up with it, like sounding rockets. It'll cut loose when you launch, so it doesn't weigh down your rocket."
+    },
+    "#KerbaLoc_Part_3ff49257edad08fd9635dd7914146e4ee96b5f13bc79dd37ea4e6851c78f160a_title": {
+      "field": "title",
+      "part_name": "SR_Payload_03",
+      "source": "Meteorological Survey Package"
+    },
+    "#KerbaLoc_Part_4011719733600af5edc1f71f53cdd454e32a74a6d94a4fd78b0e5e95476021dc_description": {
+      "field": "description",
+      "part_name": "SR_Adapter",
+      "source": "Lets you attach 0.35m components to jumbo-sized 0.625m components."
+    },
+    "#KerbaLoc_Part_48069f0b05bb859290ca58185b3dbec7fecc58e3bb6af4503800b7a4b779c655_description": {
+      "field": "description",
+      "part_name": "SR_CargoDrogueChute",
+      "source": "A really big parachute!"
+    },
+    "#KerbaLoc_Part_48bb70d6707fe232b830868d214126f051d42e2dc6144cbfd4e143e9c4d47df9_title": {
+      "field": "title",
+      "part_name": "SR_Gridfin_01",
+      "source": "Small GridFin"
+    },
+    "#KerbaLoc_Part_4a7818067a9574ddce7e7169767cd630561ccc3c8bd8147426eada1b22fe6a91_description": {
+      "field": "description",
+      "part_name": "SR_PackChute_35",
+      "source": "A small parachute, suitable for very light loads."
+    },
+    "#KerbaLoc_Part_4e5d6f1871e7195a94537ff5f6e9de2d74e307f65d3985dca8d3986028065316_title": {
+      "field": "title",
+      "part_name": "SR_Nosecone_625",
+      "source": "Nosecone Parachute (0.625m)"
+    },
+    "#KerbaLoc_Part_4f708ef0812556ec2f874f389bf043c1776f67ac723ac302575360da03a872b4_title": {
+      "field": "title",
+      "part_name": "SR_Stack_Battery",
+      "source": "Mini Battery Pack"
+    },
+    "#KerbaLoc_Part_559a62e921c75ac3ef82c7ac81f102179bd6372b8f6a49422cb41695bad80d63_description": {
+      "field": "description",
+      "part_name": "SR_Rocket_35_01",
+      "source": "A cardboard tube, stuffed with explosives.  What could possibly go wrong?  This tiny motor is ideal for the second stage of a sounding rocket, with better ISP at the expense of thrust."
+    },
+    "#KerbaLoc_Part_55dfd71c7632519ff04f9d73c638586085d4f50d461a9aeae952644037381fe7_description": {
+      "field": "description",
+      "part_name": "SR_PayloadFairing_35",
+      "source": "Keeps stuff in your payload trusses from falling out during flight.  Can be jettisoned to access instruments within."
+    },
+    "#KerbaLoc_Part_576c0f3130686196fd9e7a886d13f89a6a7451df0536af254cf4d181fb856764_title": {
+      "field": "title",
+      "part_name": "SR_Battery",
+      "source": "Mini Battery Pack"
+    },
+    "#KerbaLoc_Part_57d58c3a840f23853f571a22836fde7abf13f67a1eb1658157fc05eb14122940_title": {
+      "field": "title",
+      "part_name": "SR_Payload_02",
+      "source": "Engineering Test Bay"
+    },
+    "#KerbaLoc_Part_5abf32156f01882c3ab7380ed3fc73268f3fcf2ccddc5d930ad2c75c05039c12_title": {
+      "field": "title",
+      "part_name": "SR_PayloadFairing_35",
+      "source": "Payload Fairing (0.35m)"
+    },
+    "#KerbaLoc_Part_5c681ff18466d6135455d17b6d01a6200a33367475ede2eb4479cc12340b4254_title": {
+      "field": "title",
+      "part_name": "SR_Aerospike",
+      "source": "Mini Aerospike Engine"
+    },
+    "#KerbaLoc_Part_640b5544179d773bab99ed5f0fe74f24e17c8f426fd0335bdfae4c98af54886f_title": {
+      "field": "title",
+      "part_name": "SR_Adapter",
+      "source": "Sounding Rocket Adapter"
+    },
+    "#KerbaLoc_Part_67322351d5db3d55b7305d41cb22973cd871dad614a790ed5a92ee014c010075_title": {
+      "field": "title",
+      "part_name": "SR_Gridfin_03",
+      "source": "Large GridFin"
+    },
+    "#KerbaLoc_Part_71936da7cc0bf847ecc1766337a5c720daf064df747ebbe6b37a881327167a0b_title": {
+      "field": "title",
+      "part_name": "SR_Payload_01",
+      "source": "Materials Study Mini-Lab"
+    },
+    "#KerbaLoc_Part_72025caf60f67c459dda46f9847d397cd5472ee9e906248f10cd3b528caac138_title": {
+      "field": "title",
+      "part_name": "SR_InlineProbe",
+      "source": "M-315 Probe Core"
+    },
+    "#KerbaLoc_Part_78dad66c9ea39f9166becb1519d92e3df5bb5334c0bcdd3a2ba3a915536106a7_description": {
+      "field": "description",
+      "part_name": "SR_Aerospike",
+      "source": "A tiny engine normally used by hobbyists, but serviceable as a LFO option for small sounding rockets."
+    },
+    "#KerbaLoc_Part_7b65cfc940f5bf9114110068ae52bacf4a1870ac451f8e674256f0a861b734bf_description": {
+      "field": "description",
+      "part_name": "SR_Payload_02",
+      "source": "A cardboard box stuffed with science!"
+    },
+    "#KerbaLoc_Part_7e0fcb5a5787c964719a3b85e618d380d0576d012af7f468bb2d34ef515ae3af_description": {
+      "field": "description",
+      "part_name": "SR_PayloadTruss_625",
+      "source": "A hollow structure to affix your payload to.  Matching fairings sold separately."
+    },
+    "#KerbaLoc_Part_7fe3fb2dbc0086d9f90bcc4e20256f8386911277a5c7d205f7c0688eb84822b3_title": {
+      "field": "title",
+      "part_name": "SR_PackChute_35",
+      "source": "Pack Chute (Small)"
+    },
+    "#KerbaLoc_Part_8230bd32fc0f5dbf5b29b89b2d5e97a3a0ac63e860dbed76766c4178bc6f0907_title": {
+      "field": "title",
+      "part_name": "SR_PayloadFairing_625",
+      "source": "Payload Fairing (0.625m)"
+    },
+    "#KerbaLoc_Part_85680536ee0d5152052aba410f598ecafee0b8b95b68390262620068553a4f20_description": {
+      "field": "description",
+      "part_name": "SR_Payload_03",
+      "source": "A cardboard box stuffed with science!"
+    },
+    "#KerbaLoc_Part_870a1bbdf3cf9ba1ce80ed06f4d6cd7e882766c10c53cbfe20f4a8bf33931929_title": {
+      "field": "title",
+      "part_name": "SR_Wing_01",
+      "source": "Rocket fin (large)"
+    },
+    "#KerbaLoc_Part_8a0d2812769d3cda48e3932b232f7322ef443d43e52a35a957872475d6eb819a_title": {
+      "field": "title",
+      "part_name": "SR_Wing_03",
+      "source": "Rocket fin (small)"
+    },
+    "#KerbaLoc_Part_9816b708c1340b0d9f438255737972f2cbd2a5edf82ad4291326a8e0e885dd31_description": {
+      "field": "description",
+      "part_name": "SR_CargoChute",
+      "source": "A really big parachute!"
+    },
+    "#KerbaLoc_Part_9eec75d72ab419660ddb57956adb25d86f565b1a423173d958cbc7551a7bdc32_description": {
+      "field": "description",
+      "part_name": "SR_Rocket_625_01",
+      "source": "A cardboard tube, stuffed with explosives.  What could possibly go wrong?  This larger motor can serve as a first stage when you need that extra bit of thrust."
+    },
+    "#KerbaLoc_Part_a58e47a7909992c147dacb65227011de779a0c1a7aae9b0c12c71ffcd2eb6e5f_description": {
+      "field": "description",
+      "part_name": "SR_PayloadTruss_35",
+      "source": "A hollow structure to affix your payload to.  Matching fairings sold separately."
+    },
+    "#KerbaLoc_Part_a90e8ab1c14cf210847f1c9b8c2220423df02bc550ba8e72eb776375da638467_description": {
+      "field": "description",
+      "part_name": "SR_Gyroscope",
+      "source": "A small gyroscope for use in sounding rockets.  Tries to keep the pointy end pointing in the right direction."
+    },
+    "#KerbaLoc_Part_b149201d8fcbdf6e2831e41885c05f0bd7c77eaf779fac413c1b55fef131a2f2_title": {
+      "field": "title",
+      "part_name": "SR_Gyroscope",
+      "source": "Gyroscope (Small)"
+    },
+    "#KerbaLoc_Part_b6ed82858dceb91e843b76500db86365c6c2f74d4eb1f5b47489bb210c7b9947_description": {
+      "field": "description",
+      "part_name": "SR_Wing_01",
+      "source": "Keep your sounding rocket flying straight!"
+    },
+    "#KerbaLoc_Part_b7f3650174807aa6d755bf51f1e8bff5b9e5fd91f7594ad7a460a10061c6cf5f_description": {
+      "field": "description",
+      "part_name": "SR_Nosecone_625",
+      "source": "A cardboard cone stuffed with a spare parachute.  A handy, aerodynamic topper for your sounding rocket."
+    },
+    "#KerbaLoc_Part_ba4cd6ab56df856e9b10c186c6afcf32d7600d9832e38bb00a1814ed4ca53218_title": {
+      "field": "title",
+      "part_name": "SR_PayloadTruss_625",
+      "source": "Payload Truss (0.625m)"
+    },
+    "#KerbaLoc_Part_c1ac53da5717dc2c15791ebbe206c1148573431896765ad009c0aa83559fb3cc_title": {
+      "field": "title",
+      "part_name": "SR_ProbeCore",
+      "source": "Avionics Package"
+    },
+    "#KerbaLoc_Part_c38469286cf3908cf38f38b87e798f8ce70d78cd97ae73d35af023f9a14fcae2_title": {
+      "field": "title",
+      "part_name": "SR_Rocket_35_01",
+      "source": "SRM-S Sounding Rocket Motor"
+    },
+    "#KerbaLoc_Part_c5980d0927b0b9a4db68bc6e563377594070443e5e13e3382683cf3274786199_description": {
+      "field": "description",
+      "part_name": "SR_Tank_35_01",
+      "source": "A cardboard tube, stuffed with rocket fuel."
+    },
+    "#KerbaLoc_Part_c76bafb7dcf823e549812de5ae5f43e5dc0479f87e81f7c7e186d6fac6ec6e39_description": {
+      "field": "description",
+      "part_name": "SR_Decoupler",
+      "source": "A ring with explosive bolts that can separate stacked components."
+    },
+    "#KerbaLoc_Part_ca39b79dff58b723dcb9f41382feae28c0936762a6aa5b9cd8e7fba6cd2c59f9_title": {
+      "field": "title",
+      "part_name": "SR_Wing_02",
+      "source": "Rocket fin (medium)"
+    },
+    "#KerbaLoc_Part_d2a0edd03e0a5beac92e8806e9ce06f5aabe2cec4a9964fcf5678ced0089559f_description": {
+      "field": "description",
+      "part_name": "SR_Wing_03",
+      "source": "Keep your sounding rocket flying straight!"
+    },
+    "#KerbaLoc_Part_d59a9d275a8e8ada892b2aa3267c380aff6a16dfae14b9e276833cc8e9b07402_description": {
+      "field": "description",
+      "part_name": "SR_InlineProbe",
+      "source": "Everything you like about probe cores in a tiny, adorable package."
+    },
+    "#KerbaLoc_Part_d7d5c63a9cabd9e510a620c994cbd9cb572369ee26477e392b9d99c336df4c9e_description": {
+      "field": "description",
+      "part_name": "SR_Rocket_35_02",
+      "source": "A cardboard tube, stuffed with explosives.  What could possibly go wrong?  This tiny motor is ideal for the first stage of a sounding rocket, with (relatively) strong thrust at the expense of ISP."
+    },
+    "#KerbaLoc_Part_d9afc42cad82d834cf1b0329e5d4a0cdd434d81e4cab0dfc5dc0c8d0cb920c7b_title": {
+      "field": "title",
+      "part_name": "SR_Nosecone_35",
+      "source": "Nosecone Parachute (0.35m)"
+    },
+    "#KerbaLoc_Part_dbcd649ed2a02255c98728b2a3815b3d499fa80f2cf956cd1c54f11940813525_title": {
+      "field": "title",
+      "part_name": "SR_Decoupler",
+      "source": "Mini stack separator (0.35m)"
+    },
+    "#KerbaLoc_Part_ddba53182c2d51b821d4b84e987e9ad6479deb1e2316ab0bb95919d1bf2312e3_description": {
+      "field": "description",
+      "part_name": "SR_Battery",
+      "source": "Shaken loose from Jeb's TV remote control."
+    },
+    "#KerbaLoc_Part_de15509d84f807411da24f5d9c7742466b9043cb0b6304a36f80864c9c8a6e36_description": {
+      "field": "description",
+      "part_name": "SR_PayloadFairing_625",
+      "source": "Keeps stuff in your payload trusses from falling out during flight.  Can be jettisoned to access instruments within."
+    },
+    "#KerbaLoc_Part_e17206eb00b425a93cf3f72f74d620288776591b547e1db8a6d9d4e4ae1b093b_title": {
+      "field": "title",
+      "part_name": "SR_CargoChute",
+      "source": "Heavy Cargo Chute"
+    },
+    "#KerbaLoc_Part_e4f58bc910c6ebd220d2d0468ffebdaabc02e7a2a6ebf4ffe6a89a327cd8630a_title": {
+      "field": "title",
+      "part_name": "SR_Rocket_625_01",
+      "source": "SRM-XL Sounding Rocket Motor"
+    },
+    "#KerbaLoc_Part_e5e24013eb0b21e2058a569e667bace25dc7599141732df015ef92637ac6fd19_title": {
+      "field": "title",
+      "part_name": "SR_Tank_35_01",
+      "source": "SR-35A Fuel Tank"
+    },
+    "#KerbaLoc_Part_e63c930c0f97297998ecf5e210b31ed1f211910533f2332c45cff8ff4a0f7534_title": {
+      "field": "title",
+      "part_name": "SR_Tank_625_01",
+      "source": "SR-625A Fuel Tank"
+    },
+    "#KerbaLoc_Part_efadb6cb1b5b5dfb7ab45fdf6356f7465ce31b02a85cb5c06ee57c849347e6c6_title": {
+      "field": "title",
+      "part_name": "SR_Gridfin_02",
+      "source": "Medium GridFin"
+    },
+    "#KerbaLoc_Part_fdccffff447d8c62f24a73fcdedfc09e64c25e8d398c992d623f0b7cd989e702_description": {
+      "field": "description",
+      "part_name": "SR_ProbeCore",
+      "source": "Hacked together from a variety of children's toys, this small battery powered module can be used to control your sounding rocket."
+    },
+    "#KerbaLoc_Part_feb13f26d453e4fccf8de2d44f96ca65b0386886df8cee59f157d560302d5c9e_title": {
+      "field": "title",
+      "part_name": "SR_PayloadTruss_35",
+      "source": "Payload Truss (0.35m)"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:1bd1e3b6019d59cfa0062cffca7542d42ff282070b3bf99d2c408a5e862f6d36",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

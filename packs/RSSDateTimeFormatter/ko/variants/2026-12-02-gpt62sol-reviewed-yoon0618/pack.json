@@ -1,0 +1,10 @@
+{
+  "keys_target": 3,
+  "keys_translated": 3,
+  "lang": "ko",
+  "mod_id": "RSSDateTimeFormatter",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:27b8c58229163d841d898439997d867ea24c52a983a5c374bf93d895a7549dc0",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,125 @@
+{
+  "schema": "kerbaloc/pack@1",
+  "lang": "ko",
+  "mod_id": "ESLDJumpBeacons",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
+  "src_sha256": "v1:sha256:421911f29444af9b64eda2629a190d28a1e49621b906e670b376e9b39ac2a178",
+  "keys_translated": 22,
+  "keys_target": 22,
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_07d353ecef7071ecc1412ba86705de83f5e218f0f90e1d1d0c08f9401eb294a0_description": {
+      "part_name": "ESLD_LB-15",
+      "field": "description",
+      "source": "After discovering that the LB-10 was only efficient at short ranges, researchers devised the LB-15.  A larger beacon, it can reliably send ships anywhere in the Kerbol system but struggles with masses over 50 tons."
+    },
+    "#KerbaLoc_Part_31a0d61302670e5bb0ef24167de1d7325731f6575248d16358ffd3f9dbd3566f_title": {
+      "part_name": "ESLDTankS",
+      "field": "title",
+      "source": "KSU-01OLD Karborundum Tank"
+    },
+    "#KerbaLoc_Part_4a640d59dfa727a97c0d4c537ec1f3bcfdc81809d58070dbb4f8bce7c3d4190e_description": {
+      "part_name": "ESLD_AMU",
+      "field": "description",
+      "source": "The first test transport to Jool was an unqualified success, but only because the conditions for success did not specify that the probe had to remain intact rather than rocket into Jool at 11km/s.  The alignment matrix increases the energy of the initial beacon reaction and uses it to match the relative velocity vector of the target beacon.  Fuel costs will scale accordingly."
+    },
+    "#KerbaLoc_Part_4c1fefba8d6d7aa61b303ae2a630402cedc4039a5e43fe178239eca57771b3fc_description": {
+      "part_name": "ESLDTankM",
+      "field": "description",
+      "source": "Okay, yes - despite the engineers insisting that the LB15 can't transfer a 300-ton ship, you are technically correct in saying it COULD, as long as it had enough Karborundum.  Pile it on!  We weren't using that money anyway."
+    },
+    "#KerbaLoc_Part_52292c120480aba6770195d79b8db6eed0c853ce6c3a91e3ec3f487c42571e38_description": {
+      "part_name": "ESLDTankL",
+      "field": "description",
+      "source": "Some scientist types were saying that gathering this much Karborundum in one container could lead to spontaneous formation of mini black holes.  One day they disappeared mysteriously, so we figured it would be okay to go forward with the project."
+    },
+    "#KerbaLoc_Part_5cbd1bb2b5acaecda68554a18dad725917bff0ed5863db2162654fb82a81147d_title": {
+      "part_name": "ESLD_IB-1",
+      "field": "title",
+      "source": "IB-1 \"Impetus\" Integrated Drive"
+    },
+    "#KerbaLoc_Part_5f29d474db55d18903d51e9fd92a092de5b1d01f6e6f9b61088583aecea72706_description": {
+      "part_name": "ESLDTankS",
+      "field": "description",
+      "source": "The KSU-01 is a perfect choice for holding energy-dense substances, or at least as good as we're going to get using scrap aluminum."
+    },
+    "#KerbaLoc_Part_5f87395171ef16c252bba32bdab81b6b87ddb8b8a25f6b3a6a8302034357bf02_description": {
+      "part_name": "ESLD_LB-10",
+      "field": "description",
+      "source": "Developed to simplify in-system transfers, the LB-10 detonates crystalline Karborundum to rip a small hole in space-time.  Ships can then (potentially) pass through the breach and (hopefully) emerge (mostly) intact at another beacon.  That's the theory, anyway.  The LB-10 is optimized for distances of under 1 gigameter, but is okay with a wide range of weights."
+    },
+    "#KerbaLoc_Part_6d385e647dc36feead4e0cb3178b035685779c12d6d7873ffcfd5e7743126c42_title": {
+      "part_name": "ESLD_LB-100",
+      "field": "title",
+      "source": "LB-100 \"Longbow\" Beacon"
+    },
+    "#KerbaLoc_Part_73aca4ffca0a104c912fb34e332fbfccb016b036d9f66683256a996c99039599_description": {
+      "part_name": "ESLD_LB-100",
+      "field": "description",
+      "source": "Amid growing pressure to develop a solution for high-tonnage interplanetary transport, the scientists at EKSTRA created the LB-100.  Although it's less efficient for short transfers, this new larger class of beacon has remarkable efficiency for high-weight, long-distance transfers."
+    },
+    "#KerbaLoc_Part_8845a69b7d50b17085503277bcb19620d97342f44056084ed9601a2e9cb624ca_title": {
+      "part_name": "ESLD_AMU",
+      "field": "title",
+      "source": "AM004-A Alignment Matrix"
+    },
+    "#KerbaLoc_Part_8dd8effb0ea87b788f5e8a954401f2c70c5bafcb54d2ac81b2567997b3e4047e_title": {
+      "part_name": "ESLD_LB-10",
+      "field": "title",
+      "source": "LB-10 \"Shortcut\" Beacon"
+    },
+    "#KerbaLoc_Part_8f07f7edfa80c2a447b063acb760f8623c48176118620b61bdf76058fa2b6fb2_title": {
+      "part_name": "ESLD_HCU",
+      "field": "title",
+      "source": "Heisenkerb Compensator"
+    },
+    "#KerbaLoc_Part_905a862e2ea9e92e378022559d068b89308929690a4d1d8cf2e9b662bf74c928_title": {
+      "part_name": "ESLD_GMU",
+      "field": "title",
+      "source": "GMU44 Gravitational Mitigator"
+    },
+    "#KerbaLoc_Part_a8ee06e4d8049cd0dda48d1ede296838eb1fe4e55e984faf68c0e5ee6c125e91_title": {
+      "part_name": "ESLDTankM",
+      "field": "title",
+      "source": "KSU-02OLD Karborundum Tank"
+    },
+    "#KerbaLoc_Part_a8f25a887cdcddce4e52c4ee8fd401bf466bfd2fe336f55a03eef9dea92c1fea_description": {
+      "part_name": "ESLD_SCU",
+      "field": "description",
+      "source": "In an effort to stave off rising transport costs, a box full of superconductors was haphazardly welded to the side of a beacon.  Karborundum costs dropped by 10% for no discernable reason.  Only works for close-in, motionless ships."
+    },
+    "#KerbaLoc_Part_aaae027891545282ec97bce98ee46bff39c21f647f4c3926f35a06251a084aaf_title": {
+      "part_name": "ESLD_SCU",
+      "field": "title",
+      "source": "SCA-1 Superconducting Coil Array"
+    },
+    "#KerbaLoc_Part_cb7faae1d7adb95a1aa3da65a1ad90d01ee631a983b8adf0aaabb1adda8266c2_description": {
+      "part_name": "ESLD_IB-1",
+      "field": "description",
+      "source": "Essentially just a LB-100 fused to a spaceship, this beacon has been specially modified to allow self-transport.  This makes opening the initial space-time tear very inefficient, but gives extraordinary fuel economy for high-weight, long-distance transfers.  Although the IB-1 can serve as a target for transfers, interference from the modifications means that beam spread is increased.  Free Heisenkerb Compensator with every purchase, while supplies last."
+    },
+    "#KerbaLoc_Part_d3201778755cd706f2cb4315958b6d55436452e3ba7ea5e22e7b89dd161e44d0_title": {
+      "part_name": "ESLD_LB-15",
+      "field": "title",
+      "source": "LB-15 \"Meander\" Beacon"
+    },
+    "#KerbaLoc_Part_d95df1a57160126ea7447fab68f7f97a364e8b4dd40085f00cfc97ec7e8a6432_description": {
+      "part_name": "ESLD_HCU",
+      "field": "description",
+      "source": "It turns out that being compressed into a particle stream and shoved through an explosive tear in the fabric of the universe has a few negative health effects, like immediate death.  The Heisenkerb Compensator allows for safe crew transport, and as a bonus probably makes beacon transport stable enough to allow Karborundum and other high-energy materials through."
+    },
+    "#KerbaLoc_Part_da36e536d8742755f0bb74d6f15328b87fc0dd88722855851f8be46407ea3fd9_description": {
+      "part_name": "ESLD_GMU",
+      "field": "description",
+      "source": "This device increases beacon gravitational tolerance using the mass of the ship it's mounted to as leverage, meaning you can now run a functional beacon around your mom."
+    },
+    "#KerbaLoc_Part_dc5b79144f5a48cd0f6d6a013f4ffdd1b797ec5d3d199ffbc665ad64ad88ef49_title": {
+      "part_name": "ESLDTankL",
+      "field": "title",
+      "source": "KSU-03OLD Karborundum Tank"
+    }
+  },
+  "scan_scope": "collected_inputs_only",
+  "requires_full_gamedata_source_match_before_install": true,
+  "install_ready": false
+}

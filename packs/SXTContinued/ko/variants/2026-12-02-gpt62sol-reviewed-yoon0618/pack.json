@@ -1,0 +1,57 @@
+{
+  "keys_target": 812,
+  "keys_translated": 605,
+  "lang": "ko",
+  "mod_id": "SXTContinued",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_55bcf1509092d4c72dc8495532e190895e9588158f1f3fb49493015e572ee4a1_title": {
+      "field": "title",
+      "part_name": "SXTfairingSize0",
+      "source": "AE-FF0 Airstream Protective Shell (0.625m)"
+    },
+    "#KerbaLoc_Part_5d25b0b1a250cea75759e4d41ac8f7e412ea72bc675a907cc29fea317d471168_title": {
+      "field": "title",
+      "part_name": "SXTHeatShieldSize5",
+      "source": "Heat Shield (5m)"
+    },
+    "#KerbaLoc_Part_64a1b30a9ba97f70b99356914ae5e413f41828679df4c1250e44485fa949c6a8_description": {
+      "field": "description",
+      "part_name": "SXTHeatShieldSize5",
+      "source": "A large structural heat shield with an integrated fairing"
+    },
+    "#KerbaLoc_Part_89ce984974d2512aa46ed34af6bacafcf903c9ba8fd3b745725194b98e579fcc_description": {
+      "field": "description",
+      "part_name": "SXTMk2FuselageStructural",
+      "source": "A standard Mk2 fuselage. Carries no fuel; is there merely as a structural element. As such, it's lighter and more solid due to reinforcements."
+    },
+    "#KerbaLoc_Part_89ff1d7c90aaa4b65a805ac53606d99cc330a8e9a50f1f2298e4fb77547f7c1a_description": {
+      "field": "description",
+      "part_name": "SXTfairingSize0",
+      "source": "While the Kerbals at Mission Control were still figuring out how to get their rockets back down to Kerbin safely, the research engineers at FLOOYD were quickly realising that protecting parts on ascent was just as important. Heavy research into two-dimensional-input driven procedural construction was then funded with the hopes of making protective shells for important payloads and interstage areas of the crafts. The protective shells also have the benefit of making the craft more aerodynamic, hopefully saving on precious rocket fuel! The AE-FF0 is the smallest size available from FLOOYD."
+    },
+    "#KerbaLoc_Part_9829cc5e45b70da16c26a880cf7fd6bfb5672170bf7fad0d141db39662e1171d_title": {
+      "field": "title",
+      "part_name": "SXTMk2FuselageStructural",
+      "source": "Structural Fuselage Mk2"
+    },
+    "#KerbaLoc_Part_9f6647617b31b13a7de4f2aec892aaa41a02206fe294046e59bb70ad701c6349_title": {
+      "field": "title",
+      "part_name": "SXTfairingSize5",
+      "source": "AE-FF5 Airstream Protective Shell (5m)"
+    },
+    "#KerbaLoc_Part_d7ba155677fba7a1ded26e541a931c6c08c41189b10ef7a1b7c9a92479d4e087_title": {
+      "field": "title",
+      "part_name": "SXT-TMA1new",
+      "source": "DEPRECATED - Tycho Magnetic Anomaly 1"
+    },
+    "#KerbaLoc_Part_ee99beb52b127f86020557c10064beff210a1d6b89aab450e9c21b389d04ef33_description": {
+      "field": "description",
+      "part_name": "SXTfairingSize5",
+      "source": "While the Kerbals at Mission Control were still figuring out how to get their rockets back down to Kerbin safely, the research engineers at FLOOYD were quickly realising that protecting parts on ascent was just as important. Heavy research into two-dimensional-input driven procedural construction was then funded with the hopes of making protective shells for important payloads and interstage areas of the crafts. The protective shells also have the benefit of making the craft more aerodynamic, hopefully saving on precious rocket fuel! The AE-FF5 is the largest size available from FLOOYD."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:e9c80bb4f298e793c78f8052c61d4658f936f450385ee04c6e221b75f983d0e4",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "kerbaloc/pack@1",
+  "lang": "ko",
+  "mod_id": "PEBKACIndustriesLaunchEscapeSystem",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
+  "src_sha256": "v1:sha256:93b102856c58b5c3ddb14679c03f50d273f9fd3919e0b133768d7faa354d38f3",
+  "keys_translated": 3,
+  "keys_target": 6,
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_131c724fb16a8eb7d6fb114cc5d1412a953f531ae1531e2866e61095488d7386_title": {
+      "part_name": "pkLES_EscapeMk1v2",
+      "field": "title",
+      "source": "PEBKAC LES-ESC Mk1"
+    },
+    "#KerbaLoc_Part_8c1730d3514aaf305678c7a3a111b4e65fea704a85b1a020dedb66fa6d056140_title": {
+      "part_name": "pkLES_mk2",
+      "field": "title",
+      "source": "PEBKAC LES Mk2"
+    },
+    "#KerbaLoc_Part_b6e680f769797d3550b18298fd590527bc35e077c18fb5e50d6afa41aa26d101_description": {
+      "part_name": "pkLES_mk2_noBPC",
+      "field": "description",
+      "source": "Introducing the PEBKAC Launch Escape System! Stack it above your command capsule. When things go pear-shaped, just press the abort button! This model fits on the Kerlington Mk1-3 Command Pod. It does not have a boost protective cover (BPC)."
+    },
+    "#KerbaLoc_Part_db6ab0ff1e18e214a48c800c219ff7e82d5aeb21d794582602a2a4beab304f3e_description": {
+      "part_name": "pkLES_EscapeMk1v2",
+      "field": "description",
+      "source": "Introducing the PEBKAC Launch Escape System. Stack it above your command capsule and activate it during abort procedures. This model fits on the Kerlington Mk1 Command Pod and the C7 Mk2 Command Pod."
+    },
+    "#KerbaLoc_Part_e31a39a82887514f75a6eacdfaf0864caa23bff0f7bf82b076690e47621b91d8_title": {
+      "part_name": "pkLES_mk2_noBPC",
+      "field": "title",
+      "source": "PEBKAC LES Mk2-X"
+    },
+    "#KerbaLoc_Part_f14cd5856d33ef25c2066422fcda8bcc748053b5e5b88f5975f05cce62d3a6c1_description": {
+      "part_name": "pkLES_mk2",
+      "field": "description",
+      "source": "Introducing the PEBKAC Launch Escape System! Stack it above your command capsule. When things go pear-shaped, just press the abort button! This model fits on the Kerlington Mk1-3 Command Pod."
+    }
+  },
+  "scan_scope": "collected_inputs_only",
+  "requires_full_gamedata_source_match_before_install": true,
+  "install_ready": false
+}

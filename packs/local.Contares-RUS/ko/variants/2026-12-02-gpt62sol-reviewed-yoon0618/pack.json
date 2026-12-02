@@ -1,0 +1,717 @@
+{
+  "keys_target": 489,
+  "keys_translated": 348,
+  "lang": "ko",
+  "mod_id": "local.Contares-RUS",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0003e0f7843eb50925ce8ce5e937380ea109fdd3009418dd04144faaa46783fe_description": {
+      "field": "description",
+      "part_name": "C-KURS_NP",
+      "source": "New KURS-Docking-Radar for side mount on PTK NP capsule."
+    },
+    "#KerbaLoc_Part_00153449cbeafba234361e23ad5c581a788ba5a993bbbbababb9272427b00aaa_title": {
+      "field": "title",
+      "part_name": "N2-S1",
+      "source": "N2 MainStage (Sustainer)"
+    },
+    "#KerbaLoc_Part_04fe8d7b30d79537c3b541aa9cab15d46c9183f1f94a156651fc5f861d4d077e_title": {
+      "field": "title",
+      "part_name": "N2-S2s",
+      "source": "N2s second stage tank"
+    },
+    "#KerbaLoc_Part_0874dde7426284e9a1f15a755f1a97947c98d4a0d2ac7b17bad4c026a96aacec_description": {
+      "field": "description",
+      "part_name": "RK-SLB2-XL",
+      "source": "Fairingless version of Block D-XL for use on KRAFT M, KERLOT and NEUTRON"
+    },
+    "#KerbaLoc_Part_0bc2c3087700622d5a835efbce777395e9dc1c61f767162a20e5e3672f57089b_title": {
+      "field": "title",
+      "part_name": "RLA-120-S2",
+      "source": "RLA-120 stage 2 tank"
+    },
+    "#KerbaLoc_Part_0c521834cffab4904ea9da23512e8d21e52f0d1ad3e1c1c789fddc4a0297a85c_description": {
+      "field": "description",
+      "part_name": "ORBITAL-2K-TUG",
+      "source": "greater version of the 1K tug"
+    },
+    "#KerbaLoc_Part_0e9982b722d98de5d65a321f8cbee2649572f8efe0251dea4544f56dcc7bfe05_title": {
+      "field": "title",
+      "part_name": "PTK_NP_T2",
+      "source": "PTK NP long range tank extention"
+    },
+    "#KerbaLoc_Part_0f3205f9ca4d7a83b1809ef8184c16a01a0530783d2f0e55c22a5d58b5ee1b20_title": {
+      "field": "title",
+      "part_name": "TKS_MIDDLE_1500",
+      "source": "TKS middle part 1.5m"
+    },
+    "#KerbaLoc_Part_0fb0156194b4b47e0d88f079cb3c27b8e820d1a9914aa0d4d81c610d6482544f_title": {
+      "field": "title",
+      "part_name": "PTSL_CM",
+      "source": "PTK L K4"
+    },
+    "#KerbaLoc_Part_0fb143b9dd2b199d934673896066efd7398fc6bd3a8021eee9ff1224c512c462_title": {
+      "field": "title",
+      "part_name": "ZOND-FRONT",
+      "source": "ZOND front experiment mount"
+    },
+    "#KerbaLoc_Part_1465d9d036cae6432152c64aaedc14eeb42c1a32b38dc5dfb7585731e644472e_description": {
+      "field": "description",
+      "part_name": "PTK_NP_LEG",
+      "source": "PTK NP Leg (simple animation sorry)"
+    },
+    "#KerbaLoc_Part_154a0f5323ad502f5088cdae5412ab9c00bdf4181291df1346b6fca36f4b414d_description": {
+      "field": "description",
+      "part_name": "RIVER-100_NOSECONE",
+      "source": "noch nicht"
+    },
+    "#KerbaLoc_Part_1b036a46c0e769dc8fec7275d99d4cdbc4d330fbdeefbc401465e961942575f6_description": {
+      "field": "description",
+      "part_name": "WO-Airlock",
+      "source": "Inflatable Airlock for radial mount"
+    },
+    "#KerbaLoc_Part_1d7955295f40748e2b6b128f60fc84aebbd1537712ce1acc0408cdae96ded053_description": {
+      "field": "description",
+      "part_name": "CSA-VOSTOK_E",
+      "source": "BLOCK-E stage für orbital circulation"
+    },
+    "#KerbaLoc_Part_1f29cd104776bd967faac3ed9b0b37a45a52d9742bbe7c484ba165d2051460d0_title": {
+      "field": "title",
+      "part_name": "RIVER-100_NOSECONE",
+      "source": "RIVER 100 Nosecone"
+    },
+    "#KerbaLoc_Part_20b2dfe4c8404bbb6e3d31e09cdcaf93542a43d679816e09bfe5c784d9ff5169_description": {
+      "field": "description",
+      "part_name": "PTSL_OM",
+      "source": "PTK light orbital module for midrange operations"
+    },
+    "#KerbaLoc_Part_214a8984d626e3fc625adaf53d738d1f43861c9e75d18d9e648bc8078f975970_description": {
+      "field": "description",
+      "part_name": "N2-S1s",
+      "source": "N2 maintank short version to use without boosters (fictional alternative to Nositel N1)"
+    },
+    "#KerbaLoc_Part_22e14ca1ebdc2ffb91c9758e9d5e6ef47fe9fb3617d1e1b0a3648c6f546073a6_title": {
+      "field": "title",
+      "part_name": "ALMAZ-FRONT",
+      "source": "ALMAZ Front"
+    },
+    "#KerbaLoc_Part_2727ddf72407cdea636eb6a26361bbb53c7deb4543761597505152a1a2dd0396_title": {
+      "field": "title",
+      "part_name": "R7-Booster_org",
+      "source": "UNION II Booster angeled 1.5°"
+    },
+    "#KerbaLoc_Part_288a10f9505f33665746d72c55da3c78ac5afb5c3e7d55ce6bc3f6f117753bd8_description": {
+      "field": "description",
+      "part_name": "NODE_DECKEL_6a",
+      "source": "NODE 6a protection cap for docking nodes and habitat nodes."
+    },
+    "#KerbaLoc_Part_28f6b824b5c6e26757975e9dd1202092737a6f7ebd100d539b67d83af35607e5_title": {
+      "field": "title",
+      "part_name": "RIVER-100_18to37",
+      "source": "RIVER 100 adapter"
+    },
+    "#KerbaLoc_Part_2915816c3c92f37a60f6833a90f375b06db895f99879245f7d041e9d7529ec3e_title": {
+      "field": "title",
+      "part_name": "LVL_Lander",
+      "source": "LVL-Landercan"
+    },
+    "#KerbaLoc_Part_299342bdeb4f0c0abb8bf75e132b38d2691330513a4aa7109c48b2c07cd8495a_title": {
+      "field": "title",
+      "part_name": "T-S2a",
+      "source": "T-S2a Adapter"
+    },
+    "#KerbaLoc_Part_29a5dfd2957418b74b71edd98f3792ed5ed31a85cdcda7700d09d44b1b5b1bbe_description": {
+      "field": "description",
+      "part_name": "RLA-120-S1",
+      "source": "Stage one tank for RLA-120 launchers"
+    },
+    "#KerbaLoc_Part_2ac90a01a23cad0d9bd31857c0b5f065a29cb5baf4ab975db10223bd2e129d7f_description": {
+      "field": "description",
+      "part_name": "C-IGLA-passiv",
+      "source": "passive radar component for IGLA docking-system"
+    },
+    "#KerbaLoc_Part_2ba2c946ce0d989d496c3efbe9a87fd8fd8a58528b61307b87ca45c0a011bd2d_title": {
+      "field": "title",
+      "part_name": "KARAVELLE",
+      "source": "KARAVELLE"
+    },
+    "#KerbaLoc_Part_2cf6958c27b52ae74564b28dbb6155a78b3cf5611c0c3c5f74a1e3450a1a03a4_description": {
+      "field": "description",
+      "part_name": "RLA-120_DECU",
+      "source": "3.125 Standard Stack Decoupler for RLA launchers."
+    },
+    "#KerbaLoc_Part_2ec4d7c41293bfc56d2bec7fd3a102f6cdefd856b7ea87a03e2ec120a3323309_description": {
+      "field": "description",
+      "part_name": "RUS_RCS_PTSNP",
+      "source": "Modern multinozzle RCS system with 4 main directions."
+    },
+    "#KerbaLoc_Part_2f344cb32f0a59ace69f4a723cc39cb6515079449597e9534343c016d3d7621f_description": {
+      "field": "description",
+      "part_name": "CSA-VOSTOK_CM",
+      "source": "Beginner Capsule System for Kerbals hold 1, up to 3 Kerbals."
+    },
+    "#KerbaLoc_Part_2fdbd37a59b28e4111d194063a5686edb95dbca76ca18d412dba290b898f8688_title": {
+      "field": "title",
+      "part_name": "RK-SLB2",
+      "source": "Block D (SLB)"
+    },
+    "#KerbaLoc_Part_32d2fa60e39c1dcf65f704f186588f2f6326c4892fc4e187a46513826d58a5f8_title": {
+      "field": "title",
+      "part_name": "ORBITAL-2K-TUG",
+      "source": "1K Orbital Tug Mk.2"
+    },
+    "#KerbaLoc_Part_3385bc468f962c55f970a48f82c8b107f83c97e7b70366129f7fe0e8117c42be_title": {
+      "field": "title",
+      "part_name": "T-S2",
+      "source": "T-S2 TSIKLON"
+    },
+    "#KerbaLoc_Part_33e0d159031aa54a25b3bd5aae0be5bb6838789aff38e07749dd86c1f2f97595_title": {
+      "field": "title",
+      "part_name": "N2-S2",
+      "source": "N2 second stage tank"
+    },
+    "#KerbaLoc_Part_351fda575feff118e5640be55e60b690d47f5e24e24ece13cb0ca00801c0222f_description": {
+      "field": "description",
+      "part_name": "YS2-TANK",
+      "source": "Lightweight tankage for Yenisei-5 and corresponding launch systems."
+    },
+    "#KerbaLoc_Part_3a12d4eea3a52c2257df47e570b729ece07008526375f51ae17caec9bba67a68_description": {
+      "field": "description",
+      "part_name": "CSA-VOSTOK_BA",
+      "source": "Strap module holds the capsule on the decoupler and engine."
+    },
+    "#KerbaLoc_Part_3b03063aad481c0342a04cb9a715a5849528482a7cab26992b43d730b51304e3_title": {
+      "field": "title",
+      "part_name": "RK-SLB2-XL",
+      "source": "Block D (SLB-XL)"
+    },
+    "#KerbaLoc_Part_413d54fc4ac76bb8c3d4e6b857bc2da0a01978e174faa96368e6af8c36d40f99_description": {
+      "field": "description",
+      "part_name": "E_RK-Z-300",
+      "source": "fictional RLA-300V engine planed 1974"
+    },
+    "#KerbaLoc_Part_4312ecf2df2945b6db3af437aa458e42ea0b583ea632ada623ca25f2ec633a55_description": {
+      "field": "description",
+      "part_name": "T-S2",
+      "source": "Stage two Tankage for Tsiklon 2M"
+    },
+    "#KerbaLoc_Part_44311585e1cce43a35b28cba10987edb271a0025fe3ea2e783e22d99202134e5_title": {
+      "field": "title",
+      "part_name": "N2-B1",
+      "source": "N2 booster tank"
+    },
+    "#KerbaLoc_Part_474c3dea6622a749018b86eaeab2c0fc5a07a79e261661821f954ed825f7fd6e_description": {
+      "field": "description",
+      "part_name": "ZOND_KOPLER_M",
+      "source": "KONTAKT Male Docking Port with additional tanks for monoprop."
+    },
+    "#KerbaLoc_Part_487c614550d46662677aabe6f7ff7d0f4c71237778b452e8c86c483044bd4446_title": {
+      "field": "title",
+      "part_name": "RLA-120-S3",
+      "source": "RLA-120 stage 3 LH2/LOX tank"
+    },
+    "#KerbaLoc_Part_4e9fb3c13acbff7a77fb1daadf931605230cbc1d19ae5cdeaef82dabdb2ed925_title": {
+      "field": "title",
+      "part_name": "T-S1",
+      "source": "T-S1 TSIKLON"
+    },
+    "#KerbaLoc_Part_4eef16a4f05aca037fa90c56fe255a9d6f4bf1dfc9c8c4913af2e2c6c376842a_description": {
+      "field": "description",
+      "part_name": "PTSL_DE",
+      "source": "Decoupler for PTK light build of aramid and CFK compound"
+    },
+    "#KerbaLoc_Part_4f22c9f3ba10997dda238ad941ce8533a555f9f7b091a9f857e85ebfa0187a2f_title": {
+      "field": "title",
+      "part_name": "CSA-VOSTOK_CM",
+      "source": "KOSHOD"
+    },
+    "#KerbaLoc_Part_4f59470673a60cf84f72d4d40749404f7f27970ad38895a2e2689568cfed3dc3_description": {
+      "field": "description",
+      "part_name": "RIVER-100_18to37",
+      "source": "adapter to connect 1.875 m booster to 3.75m upper stage"
+    },
+    "#KerbaLoc_Part_538e74122e327a55ca765c8930506e2fd233e044020bee0767a73835f17ea47d_description": {
+      "field": "description",
+      "part_name": "RLA-120-S3",
+      "source": "Stage three LH2/LOX tank for RLA-135/165 launchers"
+    },
+    "#KerbaLoc_Part_5402e3dace7893a665ae749300c4af4315af473e1580d4bd0329e1fc0f393d59_description": {
+      "field": "description",
+      "part_name": "CSA-RIP-TANK",
+      "source": "CSA LH2 LOX tweakable tank."
+    },
+    "#KerbaLoc_Part_549bb1b8edfb35cb88e1b1038a2f067894bc3c613ad7c54c735f8ff234e1d596_description": {
+      "field": "description",
+      "part_name": "RK-BLOCK-L",
+      "source": "RK BLOCK-L 4th stage for MOLNIJA/UNION Launcher"
+    },
+    "#KerbaLoc_Part_551978e5d50adabadcb9e1748ffdd8d5ac97565cd39257c90dd05e88175d96a0_title": {
+      "field": "title",
+      "part_name": "RUS_DISH_001",
+      "source": "RUS HG-V001 Communication Dish"
+    },
+    "#KerbaLoc_Part_57dab00451f17ed7c0125981bc106774aae7432449bfb084e9a1ed01d1cccb95_description": {
+      "field": "description",
+      "part_name": "SOJ-ES",
+      "source": "Earth Sensor for UNION spaceships (and other spaceships) [without function, only decoration]."
+    },
+    "#KerbaLoc_Part_58bc474f2ac488fe05eb266c77a937290d67da6571efacff2d39b6a96de3b590_description": {
+      "field": "description",
+      "part_name": "PTK_NP_T2",
+      "source": "Service Module extention tank for moon transfer operations"
+    },
+    "#KerbaLoc_Part_5ae337b5dc48302409b152903484b762fa69f32ca81cc160d3a4e92b2e42f168_title": {
+      "field": "title",
+      "part_name": "T-S3_DEORB",
+      "source": "8F021 OGCH"
+    },
+    "#KerbaLoc_Part_5b0cb8d0aa026bfc1df329d3b4609fd8183e60270dc0dd72e6caa230b296f2a5_description": {
+      "field": "description",
+      "part_name": "NEUTRON_S2_kurz",
+      "source": "CSA-UR-500 second stage tankage"
+    },
+    "#KerbaLoc_Part_5bf85626ffc9ad60c7a98919aa78d08a111e970571bed6446af978203f134f52_title": {
+      "field": "title",
+      "part_name": "CSA-VOSTOK_E",
+      "source": "CSA-VOSTOK_E"
+    },
+    "#KerbaLoc_Part_5c4e4df78cc194582ed00461b086dfc877cb04e4bb3760fae43c0ac6db04819d_title": {
+      "field": "title",
+      "part_name": "NODE_6a",
+      "source": "Node 6a"
+    },
+    "#KerbaLoc_Part_5c99838a7b21c357cb29dc85a54d7b7eea0e033506c74d92e0bd9359813d25de_title": {
+      "field": "title",
+      "part_name": "RLA-120_NOSE",
+      "source": "RLA Booster-Nosecone"
+    },
+    "#KerbaLoc_Part_5f89a7f907a8fdf4f6dbe0801b0b2b179f3882fa3d6f8e0f4fe9810554e5b573_title": {
+      "field": "title",
+      "part_name": "NEUTRON_S2_kurz",
+      "source": "CSA-UR-500 second stage tankage"
+    },
+    "#KerbaLoc_Part_63a7e743e09b7c3c00dfff9ae7f329f18c27c8e87e6513b477f528c3452815a9_description": {
+      "field": "description",
+      "part_name": "RLA-120-S2",
+      "source": "Stage two tank for RLA-120 launchers"
+    },
+    "#KerbaLoc_Part_63fb721698404214d5759468ba704f6dc5b7e4669752a292bba783258f0a6721_title": {
+      "field": "title",
+      "part_name": "PTK_NP_HS",
+      "source": "PTK NP Heatshiled"
+    },
+    "#KerbaLoc_Part_649d2aef3c975ed1fa33f00e24bc842f14bbe974d3259e6ec80308f6bef738df_title": {
+      "field": "title",
+      "part_name": "MIJ_Engine",
+      "source": "MIJ SatBus Engine"
+    },
+    "#KerbaLoc_Part_6557cf40d55a3ee073f5aa36e672e98b7349282205b70cb7e5e519a6a21b4cdc_title": {
+      "field": "title",
+      "part_name": "CSA-VOSTOK_DC",
+      "source": "KOSHOD-Decoupler"
+    },
+    "#KerbaLoc_Part_665b21ef36b5580981968605abb0cb55f92cd25c14a3c097c2ac200c4d9fa1c5_title": {
+      "field": "title",
+      "part_name": "C-KURS_NP",
+      "source": "KURS NP Type PTK NP"
+    },
+    "#KerbaLoc_Part_6aac89ab106f5bb0a0bd2ef7930f124245ea5fe2c01001c8bc2130609e00ff85_description": {
+      "field": "description",
+      "part_name": "RUS_KURS_2_001",
+      "source": "New KURS-Docking-Radar for side mount on PTK NP service module."
+    },
+    "#KerbaLoc_Part_6e929ccccf9f5ce8d0cc4e4b5c651859996a20c99f78a4eb722a20325b220e3b_title": {
+      "field": "title",
+      "part_name": "PTSL_OM",
+      "source": "PTK light orbital module"
+    },
+    "#KerbaLoc_Part_6f87f03faadf698fded364e88beb1827240c2edf68af16c7b551e04784933c9c_title": {
+      "field": "title",
+      "part_name": "PTK_NP_DE",
+      "source": "PTK NP Decoupler"
+    },
+    "#KerbaLoc_Part_70e8b86eff540fe1410025b5ebf59a5dfd6f92bdd896f2162d1231678abb8bca_description": {
+      "field": "description",
+      "part_name": "SLB3_XL",
+      "source": "SLB3-XL heavy mun-transfer injector with more powerfull LOX/KEROSENE Engines for heavier payload. Btw. the engines can restart up to 6 times!"
+    },
+    "#KerbaLoc_Part_763d6840810dc6f12fd678e6aee8bf844664108f35fc273cb26e53906624b1ee_description": {
+      "field": "description",
+      "part_name": "NODE_6a",
+      "source": "Node 6a is a multinode adapter for max 6 attachment points, rounded by handrails"
+    },
+    "#KerbaLoc_Part_79a1962f7c1fa4097c50db0b9cbec281ad2c14eca43f0926dbd0405ac5fe7817_title": {
+      "field": "title",
+      "part_name": "RK-Z-43x2",
+      "source": "2 x RK-Z-43"
+    },
+    "#KerbaLoc_Part_7a6c4e3a6bf6b6359555144b68507fafecdb9e2fed523e47a79830c15f5a6690_title": {
+      "field": "title",
+      "part_name": "RK-BLOCK-L-DECU",
+      "source": "CSD-BL 0937"
+    },
+    "#KerbaLoc_Part_7a7eb65aa182944e07fe53d3fb4f9c8f44d7ed18ba0d865f427128bb15f6fb25_title": {
+      "field": "title",
+      "part_name": "ALMAZ-HECK",
+      "source": "ALMAZ Back"
+    },
+    "#KerbaLoc_Part_7bbbb3d003afae965fce436f7bd36664ee9d8a93c750909257d4dc1853b9698a_description": {
+      "field": "description",
+      "part_name": "KARAVELLE",
+      "source": "KARAVELLE is a injection stage similar to FREGAT"
+    },
+    "#KerbaLoc_Part_7e9ec35df691b4a71cfb1d6798687401b909b60d46909ac9aa7607d543bf2370_description": {
+      "field": "description",
+      "part_name": "ZOND-SM",
+      "source": "Early service module for Zond operations"
+    },
+    "#KerbaLoc_Part_7f2f2ff8d759ec3ecb817acc12200427bee62d4ceef16ed8c04830436e410af4_title": {
+      "field": "title",
+      "part_name": "RK-Z-33x4",
+      "source": "4 x RK-Z-33"
+    },
+    "#KerbaLoc_Part_800511ba891f6ed117275532e6c389758530380c55feddb86c57f18ed83c02de_description": {
+      "field": "description",
+      "part_name": "RK-Z-33x4",
+      "source": "4 Engines type RK-Z-33 housed in one compartment. Basic Module to fictional N2 launcher for mainstage and boosters."
+    },
+    "#KerbaLoc_Part_824ed36896d5e7f1c648bb57274707c32bd2142af6c0f598339e4a11c97a2eeb_description": {
+      "field": "description",
+      "part_name": "ALMAZ-FRONT",
+      "source": "ALMAZ front section with potetial docking node."
+    },
+    "#KerbaLoc_Part_845c991265e8a99bf65851bcddedba93d63128ddc85fbbce55e86bdc2793936f_title": {
+      "field": "title",
+      "part_name": "NODE_DECKEL_6a",
+      "source": "Node 6a protection CAP"
+    },
+    "#KerbaLoc_Part_84b0b023eb96c4700f5b7697c9b41b5ff994baf744e23e38fad705cbdaf615a2_title": {
+      "field": "title",
+      "part_name": "YS2-TANK",
+      "source": "KVTK Yenisei-5"
+    },
+    "#KerbaLoc_Part_854ead838b34e6f7ba7c681d7e0a21cd17d4de786b579d7cc0169c00a55e0640_title": {
+      "field": "title",
+      "part_name": "SOJ-ES",
+      "source": "Union Earth Sensor"
+    },
+    "#KerbaLoc_Part_87884fa646b829ab7973e77eae8c7c7c1df5f40c27ec34a2813b81d233f0a37c_title": {
+      "field": "title",
+      "part_name": "RLA-120_DECUS3",
+      "source": "CSD-RLA 3125 light"
+    },
+    "#KerbaLoc_Part_88167a8b795d41d6837f73fc0f6bca1b104d8a4bdf1dbe1edfa17f243a320b88_description": {
+      "field": "description",
+      "part_name": "N2-S1",
+      "source": "N2 maintank (fictional alternative to Nositel N1)"
+    },
+    "#KerbaLoc_Part_8d9e92a0c669a7611819f5ed55f33de80fc4ec7f0722be7d73c50f31e1569a37_description": {
+      "field": "description",
+      "part_name": "PTK_NP_DE",
+      "source": "Decoupler for PTK NP build of aramid and CFK compound"
+    },
+    "#KerbaLoc_Part_8efcb594c9e325f58e6aa76aaf78efa31de89fa38c23e4b9b02cd293976b0962_title": {
+      "field": "title",
+      "part_name": "PTK_NP_SM",
+      "source": "PTK NP Sevice Module"
+    },
+    "#KerbaLoc_Part_8f05f6655bdfd3db2e310b4da2fffe7ddc65ceca1597ccad3bec0dac9d7770ad_description": {
+      "field": "description",
+      "part_name": "PTSL_CM",
+      "source": "2020 concept of PTK light to send 4 Kerbonauts to space."
+    },
+    "#KerbaLoc_Part_8f126d1d8134a2d75e3b39bedd3b544eaec41c009d4370a71097d14fc9388987_description": {
+      "field": "description",
+      "part_name": "TKS_MIDDLE_1500",
+      "source": "TKS / NAUKA modern middle segment of TKS based spaceships"
+    },
+    "#KerbaLoc_Part_8fb630159a914ebeaa80390df30105d1d68fa1ed698266ccb36f8f8887418daa_title": {
+      "field": "title",
+      "part_name": "C-IGLA-passiv",
+      "source": "C-IGLA passive radar (original)"
+    },
+    "#KerbaLoc_Part_93431e4b04a89fe56dbd0a1777ec78e8ea62710da24e934ceb4d2e9c3c3a0bbb_title": {
+      "field": "title",
+      "part_name": "RUS_RCS_PTSNP",
+      "source": "PTK-RCS-01"
+    },
+    "#KerbaLoc_Part_93a1c567f6789c77ef24690d2918b85e24f292d46c741fec611eedf4a9fb8de5_title": {
+      "field": "title",
+      "part_name": "CSA-VOSTOK_BA",
+      "source": "KOSHOD-Straps"
+    },
+    "#KerbaLoc_Part_971ffeabb8d3d75edd7ac6e223d6776e43ce7533cd7c41e036e5fc2c87bc4840_title": {
+      "field": "title",
+      "part_name": "RUS_KURS_2_001",
+      "source": "KURS NP Type PTK NP on retractable Arm"
+    },
+    "#KerbaLoc_Part_9cc35ac6a0d1c39d0a34257661f6de775279460155647b022fd8b8436b20a7ca_description": {
+      "field": "description",
+      "part_name": "PRICHAL_D6",
+      "source": "Prichal 6D is a big multinode adapter for max 6 attachment points, rounded by handrails."
+    },
+    "#KerbaLoc_Part_9d859081466bb85f5529037bc014485466176fb334ec3ac748bdf0f8c445eaf4_description": {
+      "field": "description",
+      "part_name": "E_RK-Z-1200",
+      "source": "fictional RLA-1200 engine planed 1974"
+    },
+    "#KerbaLoc_Part_9e1fe083fa85c9ae0e6a8ad91306273e84cbf8f1137222d150b999427e9cc619_title": {
+      "field": "title",
+      "part_name": "CSA-VOSTOK_SM",
+      "source": "RK-Z-D11"
+    },
+    "#KerbaLoc_Part_a0388ab2b05bf612f115d878d34de6642673237f179aa9854aedf10cc0246bd8_description": {
+      "field": "description",
+      "part_name": "RK-Z-43x2",
+      "source": "2 Engines type RK-Z-43 housed in one compartment. Second stage module for fictional N2 launcher."
+    },
+    "#KerbaLoc_Part_a0f7f0c4c4aa41d3a4135981e9836ad603edb3160b1f8d225c52616063ad613b_title": {
+      "field": "title",
+      "part_name": "T-S1-E",
+      "source": "RK-Z-261"
+    },
+    "#KerbaLoc_Part_a126a752a08779253dc0a439b12ac65fdc0bffec8f3f3b0f8e75e688a53758b5_description": {
+      "field": "description",
+      "part_name": "T-S3_DEORB",
+      "source": "Orbital maneuver stage"
+    },
+    "#KerbaLoc_Part_a386e2b91b8b77421540763036fd84cccf6e3cad9dbf479a4a266306a5cad238_title": {
+      "field": "title",
+      "part_name": "E_RK-Z-1200",
+      "source": "E-RK-Z-1200"
+    },
+    "#KerbaLoc_Part_a4684cbebdfd458e50778fdc8c1eca8759ae773e98a5f4e6b7be74f01486dbd5_description": {
+      "field": "description",
+      "part_name": "C-IGLA-aktiv",
+      "source": "aktive radar component for IGLA docking-system"
+    },
+    "#KerbaLoc_Part_a4cbeec3ab06210b65426b2773fe8baa1b10e693c5b91d3577110c37251ee228_title": {
+      "field": "title",
+      "part_name": "ZOND-SM",
+      "source": "Zond Service Module"
+    },
+    "#KerbaLoc_Part_a66a420c358b770286c7e894489663d1b334b5b359141f33211d3cbba518836e_title": {
+      "field": "title",
+      "part_name": "SLB3_XL",
+      "source": "SLB3-XL"
+    },
+    "#KerbaLoc_Part_a8b0d1773a460e33050ee07978e702c1a718f30a5f093ae9760e5f11aaa03c94_description": {
+      "field": "description",
+      "part_name": "T-S1",
+      "source": "Stage one Tankage for Tsiklon 2M"
+    },
+    "#KerbaLoc_Part_a8feb8338a65924a862492e5cb3e0516b069a2859c62139999dbab9016115b7f_description": {
+      "field": "description",
+      "part_name": "ZOND-FRONT",
+      "source": "ZOND part to mount experiments on the capsule front"
+    },
+    "#KerbaLoc_Part_abacab7ced1a0bcffb30806e84cac133b04514eb388809f6cf90813389d3867e_description": {
+      "field": "description",
+      "part_name": "PTSL_HS",
+      "source": "Lightweight PTK Heatshield without landingleg"
+    },
+    "#KerbaLoc_Part_ac8de0b0daedf1fd13f3b0421678306dd1856e114c02b1a0838fe548bf781696_title": {
+      "field": "title",
+      "part_name": "N2-S1s",
+      "source": "N2s MainStage short"
+    },
+    "#KerbaLoc_Part_ac959cb9da1a5b0c634b59b102392e242039b669b09c6767da35f3a291702cc7_description": {
+      "field": "description",
+      "part_name": "T-S2-E",
+      "source": "RK-Z-262 combined engine with 4 vernier engines burns UDMH and NTO. Used on second stage of Tsiklon 2M launcher."
+    },
+    "#KerbaLoc_Part_ad83fc9313a0ec698c451118585b5978cdcd0e97927d8c816cf00af1bd912617_title": {
+      "field": "title",
+      "part_name": "T-S2-E",
+      "source": "RK-Z-262"
+    },
+    "#KerbaLoc_Part_afdf38d50d0c7ad13ded0b5fcfb0588832e69e212ab388d73573dd0abf48f58e_title": {
+      "field": "title",
+      "part_name": "PTSL_DE",
+      "source": "PTK light Decoupler"
+    },
+    "#KerbaLoc_Part_b33f5252a0f1091ed919d1dcffdf98eccac73d47dcc809bc3f79ac6b91a12597_description": {
+      "field": "description",
+      "part_name": "N2-S2",
+      "source": "N2  second stage tank (fictional alternative to Nositel N1)"
+    },
+    "#KerbaLoc_Part_b3442d10b34c9d90aa5f8dfe776b27ee0b0f8251a8f2e414f303d64303c46941_title": {
+      "field": "title",
+      "part_name": "WO-Airlock",
+      "source": "WO-AL"
+    },
+    "#KerbaLoc_Part_b3a1d7f3f38f91a08ed0f7546dd8fe95474c570c94be7522a8c1929b1a1af14e_description": {
+      "field": "description",
+      "part_name": "ZOND_KOPLER_W",
+      "source": "KONTAKT Female Docking Port/Plate."
+    },
+    "#KerbaLoc_Part_b4d34dc9c3b7cb3fc165f597e39a39876b36fdc8952fde31a0fbb2cf8bbfdd9a_description": {
+      "field": "description",
+      "part_name": "T-S1-E",
+      "source": "RK-Z-261 combined engine with 4 vernier engines burns UDMH and NTO. Used on fist stage of Tsiklon 2M launcher."
+    },
+    "#KerbaLoc_Part_b55117813e7369c7c3ab8b9ebf0095957717f7424827b9657e3d2cc174613972_title": {
+      "field": "title",
+      "part_name": "E_RK-Z-300",
+      "source": "E-RK-Z-300"
+    },
+    "#KerbaLoc_Part_b84dedbb8994e5cd4547a01e1a83b23b7cec13db07d107cd7bd88024db56b36d_description": {
+      "field": "description",
+      "part_name": "T-S2a",
+      "source": "T-S2a adapter is the upper part of TSIKLON 2M second stage"
+    },
+    "#KerbaLoc_Part_ba6b857a203ddf9b43487bfc317d419ca9ed06647026b5453699ea51cb36ccda_title": {
+      "field": "title",
+      "part_name": "RLA-120-S1",
+      "source": "RLA-120 stage 1 tank"
+    },
+    "#KerbaLoc_Part_bb2da4a8388616267796ee7038b8d03ec0caa11a10565de56e4856a7f12235dd_title": {
+      "field": "title",
+      "part_name": "PTSL_HS",
+      "source": "PTK light Heatshiled"
+    },
+    "#KerbaLoc_Part_c0c7e29eff7fa70594d4317a67fbcb6d518cbd869edc3dd893ff3c560ca581dd_description": {
+      "field": "description",
+      "part_name": "LVL_Lander",
+      "source": "LVL is a small landercan holds 1 Kerbonaut."
+    },
+    "#KerbaLoc_Part_c4534cb3b547f7245c93964ab0b786cc3cbd5949381fa39ad1027bdaa0eae87c_description": {
+      "field": "description",
+      "part_name": "ALMAZ-HECK",
+      "source": "ALMAZ tank section"
+    },
+    "#KerbaLoc_Part_c497165c7f5b0100655c07d1a80514b09c9e704b1d43cdc79ebf4c1106170d17_description": {
+      "field": "description",
+      "part_name": "PTK_NP_HS",
+      "source": "First prototype Hof PTK NP Heatshield without landingleg"
+    },
+    "#KerbaLoc_Part_c74b0fbc793fe36e03a79e0e1d3dc0a41f57595905dd4cb882a0315feaf0b7ed_title": {
+      "field": "title",
+      "part_name": "ZOND_KOPLER_M",
+      "source": "KONTAKT aktive port"
+    },
+    "#KerbaLoc_Part_cc642d835582d5b73aa814146d4c76278b4436ed8b3e446ed75243939c622488_title": {
+      "field": "title",
+      "part_name": "PTK_NP_LEG",
+      "source": "PTK NP Landingleg"
+    },
+    "#KerbaLoc_Part_cc735b4d6c7f8717cb9dc3099d707b952771cc6b3e7ada87e09992a819366e0f_description": {
+      "field": "description",
+      "part_name": "RLA-120_DECUS3",
+      "source": "3.125 Standard Stack Decoupler for RLA launchers light version."
+    },
+    "#KerbaLoc_Part_cd1c86fa540cea647c53acd54a65c5e842b3369b330036392559292298b4af24_title": {
+      "field": "title",
+      "part_name": "ZOND_KOPLER_W",
+      "source": "KONTAKT passive port"
+    },
+    "#KerbaLoc_Part_ce3fdbb914ba79d12a00cd1486981e2f6a54bb3f05efca27887185a1a4b19bed_title": {
+      "field": "title",
+      "part_name": "C-IGLA-aktiv",
+      "source": "C-IGLA aktive radar (original)"
+    },
+    "#KerbaLoc_Part_d099ee1c24bcc75b7f3944fb9d8d322a1d241b35e4504804274c9d9361089cdd_description": {
+      "field": "description",
+      "part_name": "CSA-VOSTOK_DC",
+      "source": "Decoupling and serviceline module for KOSHOD capsules"
+    },
+    "#KerbaLoc_Part_d2bbbdcbf37ab4085d06772d15e846b00c6efd2d9db92d7d6e67be7fa2f82b53_title": {
+      "field": "title",
+      "part_name": "PTK_NP_CM",
+      "source": "PTK NP K4"
+    },
+    "#KerbaLoc_Part_dbbd770e0692c3321c4763d21895982ce7cd704d54e050fb743dd8bd46ccd29f_description": {
+      "field": "description",
+      "part_name": "RLA-120_NOSE",
+      "source": "Composite nosecone construction for RLA boosters"
+    },
+    "#KerbaLoc_Part_dce7b148584430168fdd63456f99f4a2ada34545d965d5045640f97c23205b74_title": {
+      "field": "title",
+      "part_name": "U_HAB-INF_1250_2500",
+      "source": "UIH Crew Cabin"
+    },
+    "#KerbaLoc_Part_dd8a4d298f3cac655847923e3e68ecf0dc3651beb7e74b8fe74d761d3a311a82_description": {
+      "field": "description",
+      "part_name": "PTK_NP_CM",
+      "source": "2019 concept of PTK NP transformed to send 4 Kerbonauts to space."
+    },
+    "#KerbaLoc_Part_df7917af777d9ed3dddf58563f1798309d6d3d543a4974e0cdd05ecbf4fd51f3_title": {
+      "field": "title",
+      "part_name": "PRICHAL_D6",
+      "source": "PRICHAL Node D6"
+    },
+    "#KerbaLoc_Part_e89c5c0dff4b5a724c45ebd9c880c3aa29fee55287da68a6f9773b568d55ded9_description": {
+      "field": "description",
+      "part_name": "U_HAB-INF_1250_2500",
+      "source": "Inflatable Crew Cabin with 1.25m nodes and a emergency airlock holds 4 Kerbals."
+    },
+    "#KerbaLoc_Part_eca80a5b6390d6f439aec839b68970e14fbaf4a5db84e8617d1c321779ca0bb8_description": {
+      "field": "description",
+      "part_name": "PTK_NP_SM",
+      "source": "Service Module for lower orbit operations equipped with 2 high performance rocket engines"
+    },
+    "#KerbaLoc_Part_ee22dbda40941ba2811b8b3f8e069abeeedf4b58977fac855b5717e00b6615b9_description": {
+      "field": "description",
+      "part_name": "CSA-VOSTOK_SM",
+      "source": "Engine part of orbital service module for VOSTOK and other capsules"
+    },
+    "#KerbaLoc_Part_ee826bc9f65181a9d00025c6630314b4453fdd78a455ce94de7e2d7ffdfd1b20_description": {
+      "field": "description",
+      "part_name": "RK-BLOCK-L-DECU",
+      "source": "0.9375 Block-L Decoupler."
+    },
+    "#KerbaLoc_Part_efb5d0e383a17a666b3b606f7be52815c609165af1efd19cc1f81ecdf3197581_title": {
+      "field": "title",
+      "part_name": "CSA-RIP-TANK",
+      "source": "CSA LH2 LOX Tank"
+    },
+    "#KerbaLoc_Part_f27e08a03f2d900853f6e7ee2691c0f15b4d10bcb7266c28b756b30789f8d806_title": {
+      "field": "title",
+      "part_name": "TKS_KONUS_1500",
+      "source": "TKS Command Cone 1.5m"
+    },
+    "#KerbaLoc_Part_f3547758dc9ff9d1926dfa1d03893067d64da80b43781b90f1b77b847bc7c1d9_title": {
+      "field": "title",
+      "part_name": "RK-BLOCK-L",
+      "source": "RK BLOCK-L"
+    },
+    "#KerbaLoc_Part_f4adc3b287ebd0ec5dff044702c5e97aafc6c4a31889aa6b5a4ba3d901b39aac_title": {
+      "field": "title",
+      "part_name": "RLA-120_DECU",
+      "source": "CSD-RLA 3125"
+    },
+    "#KerbaLoc_Part_f53e9491a32d826c3b20649816e0b0d947973aa7b44b9eaf177e99cc483582f0_description": {
+      "field": "description",
+      "part_name": "N2-S2s",
+      "source": "N2s second stage short tank to use with sustainer stage only(fictional alternative to Nositel N1)"
+    },
+    "#KerbaLoc_Part_f650093f7d690140a6ed29726a6acc783990eef993c85b5bb1a5afc4906f7478_description": {
+      "field": "description",
+      "part_name": "MIJ_Engine",
+      "source": "Orbital Engine for RUS vintage molnija satellites"
+    },
+    "#KerbaLoc_Part_f733204fc8a38fc0d0e696765b3fb27651c07b7306bc0f7054c198eda0e1d3f5_description": {
+      "field": "description",
+      "part_name": "N2-B1",
+      "source": "N2 booster tank (fictional alternative to Nositel N1)"
+    },
+    "#KerbaLoc_Part_f9c64f063b4aa9284e51c983fe2ac3a48d2c4dd5221d0acf2a9080471de07c08_description": {
+      "field": "description",
+      "part_name": "RUS_DISH_001",
+      "source": "Communikation Dish type 001 for midrange communications."
+    },
+    "#KerbaLoc_Part_fe2a0577b45f11ed03cd5319dfc0ac9b8aa1bbbf9a16765dd3871e987a3a077a_description": {
+      "field": "description",
+      "part_name": "RK-SLB2",
+      "source": "Fairingless version of Block D for use on KRAFT M, KERLOT and NEUTRON"
+    },
+    "#KerbaLoc_Part_ff583c3896eb7c162eb3f7a030e311a8af1b12e6c637d33f79943acf7faade47_description": {
+      "field": "description",
+      "part_name": "TKS_KONUS_1500",
+      "source": "TKS / NAUKA Command Cone"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:0d7f363372f682e763632b2e349c19e3805fab0153cc896ca7a6b41c6c04d2a9",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

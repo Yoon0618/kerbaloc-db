@@ -1,0 +1,32 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "KeslaVanModule",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_1aaf92f4fa8057e085493c47e7f258ac3757c23309d68922c7e86349bad9b5b2_title": {
+      "field": "title",
+      "part_name": "wheelMed",
+      "source": "TR-2L Ruggedized Vehicular Wheel (Kesla Enhanced)"
+    },
+    "#KerbaLoc_Part_3d902534256203a0a124dfcd1a7cd5f97c53a833f1c5eb1cb1658b6d66243936_title": {
+      "field": "title",
+      "part_name": "KeslaV1",
+      "source": "Kesla V1"
+    },
+    "#KerbaLoc_Part_9f9a7f864120806f4ddbecf1cb3b6e2afaad8cead3680cacaec31c575d5fba3a_description": {
+      "field": "description",
+      "part_name": "KeslaV1",
+      "source": "Kesla V1 is a van module from Kesla Auto. Some say it is based on GTA V Declasse Burrito."
+    },
+    "#KerbaLoc_Part_d96789c7a57849305a70bd5ba557ab71dae4b89765727c2f492a95f2f14f1836_description": {
+      "field": "description",
+      "part_name": "wheelMed",
+      "source": "The TR-2L is an extremely tough wheel made for mobilizing medium sized vehicles across a large variety of terrain. The extremely high traction tread ensures firm grip on any surface, providing reliability and reducing the chances of being used for high-speed tomfoolery."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:a81d30d139b357fccb70d8c9f7cef1cda04449b176ec653ec66110a57a674c78",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

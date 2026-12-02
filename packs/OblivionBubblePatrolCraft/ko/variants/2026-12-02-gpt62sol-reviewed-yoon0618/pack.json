@@ -1,0 +1,62 @@
+{
+  "keys_target": 10,
+  "keys_translated": 10,
+  "lang": "ko",
+  "mod_id": "OblivionBubblePatrolCraft",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_144d714458b2fb68e37a5171957cbc2b9cec1cb12a3a96968b262461e29b9ebb_description": {
+      "field": "description",
+      "part_name": "CJMotorbikeOblivion",
+      "source": "Fits into impossible spaces."
+    },
+    "#KerbaLoc_Part_69b1562035b33926490b0f0f6b3fc49ca655251bf5634b1db5c54567e62e0426_description": {
+      "field": "description",
+      "part_name": "RCSBubDroneCJ",
+      "source": "Giving you control of the situation. Snaps to a central node in the drone."
+    },
+    "#KerbaLoc_Part_6d240bad5a744f0b928ed7b7710da92e80fad11b675ddca5f7857da37eaeabe7_title": {
+      "field": "title",
+      "part_name": "CJBubbleDrone",
+      "source": "Bubble Drone"
+    },
+    "#KerbaLoc_Part_81ee968b47ef7ade6a736e63e98c6132100fbcdd3d267d22e8fdc9b3c665fc2b_title": {
+      "field": "title",
+      "part_name": "CJMotorbikeOblivion",
+      "source": "Oblivion Motorbike"
+    },
+    "#KerbaLoc_Part_a1069a65593334849a5bc5663a38d790aa5b7ae76292f9791c6009f46095ed06_title": {
+      "field": "title",
+      "part_name": "CJOblBikeWheel",
+      "source": "Oblivion Bike Wheel"
+    },
+    "#KerbaLoc_Part_c38573a2e14f4100e6ccf198ff97167f148c2b260d4310cf823bb4180ff678ad_title": {
+      "field": "title",
+      "part_name": "RCSBubDroneCJ",
+      "source": "Bubble Drone RCS"
+    },
+    "#KerbaLoc_Part_c4f98cad17c1d80112115a6077205b426bc3e149d169a76f42a0b62673d3fb5e_description": {
+      "field": "description",
+      "part_name": "CJOblBikeWheel",
+      "source": "A motorbike wheel. When first loaded into the SPH, the outside face is pointed towards the left of the hangar when looking out the open doors. It attaches on it's inner face. When you attach to a vehicle while looking at it's outer face you will see a mark at the 9 o'clock position that is made to look like a valve stem. You must rotate the wheel,while attached, 90 degrees clockwise, so that the valve mark is now at the top, also referred to as the 12 o'clock position, for it to work when out in the world. If your wheels spin uselessly when in world, then you have not done this."
+    },
+    "#KerbaLoc_Part_c62f8be767a1d5433e0d79b6ca475d139c2e3b33f646ee2954913ec9d97ff063_title": {
+      "field": "title",
+      "part_name": "CJBubbleFly",
+      "source": "Bubble Patrol"
+    },
+    "#KerbaLoc_Part_c9dd76ff916f7a157a2f07ffb2741186c0ea7feb46c240d5b96feab6b8d99605_description": {
+      "field": "description",
+      "part_name": "CJBubbleDrone",
+      "source": "A drone with no allegiance"
+    },
+    "#KerbaLoc_Part_d882191ceda1682461e0c9ac177d0622b0c10581df431a67c06d59a139a0af1e_description": {
+      "field": "description",
+      "part_name": "CJBubbleFly",
+      "source": "Patrol Craft"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:da446db85ab754fce8ff235f5c59ce3be08bad269ed19061166e07bd2fc2cbe0",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

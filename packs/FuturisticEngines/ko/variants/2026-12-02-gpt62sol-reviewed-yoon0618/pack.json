@@ -1,0 +1,32 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "FuturisticEngines",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_1df3a7434fc5a06ada83635ab0d90b33a55bf9b63a226111ef73850eb2cabf73_description": {
+      "field": "description",
+      "part_name": "Xen90",
+      "source": "The Xen-90 Rockomax Prototype was the first ever rocket to use Xenic Acid(H2XeO4). What happens is that the rocket kicks off the Hydrogen atoms and leaves the rest with explosive Xenon Trioxide. The explosive power manages to power the rocket to immense speeds."
+    },
+    "#KerbaLoc_Part_56213873c7a0eb572405cacfcea6edd15f2db496b05c61bdd12da613827ec601_title": {
+      "field": "title",
+      "part_name": "AcidTank",
+      "source": "Xen-Acid T150 Tank"
+    },
+    "#KerbaLoc_Part_af4ef7de305c84eb10af18de07974392327d7f12ced28ddf6c35f70cf5f2e4e5_description": {
+      "field": "description",
+      "part_name": "AcidTank",
+      "source": "This tank holds Xenic Acid in its compartments. It is more expensive than the regular convectional tanks. This tank also holds quite a lot of Electricity"
+    },
+    "#KerbaLoc_Part_cb1a1cd0f61b96f1a3b4776a70b7fea026d0590c63190265d66cf244f88c09cb_title": {
+      "field": "title",
+      "part_name": "Xen90",
+      "source": "Xen-90 Rockomax Prototype"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:31edc5bd987f0559ac5288c9648a759568ff2d16250ad00833278c953ba5952b",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

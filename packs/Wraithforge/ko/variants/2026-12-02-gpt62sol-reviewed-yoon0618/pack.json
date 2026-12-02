@@ -1,0 +1,162 @@
+{
+  "keys_target": 30,
+  "keys_translated": 24,
+  "lang": "ko",
+  "mod_id": "Wraithforge",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_051d6d521fbec352b55368396e9a6ba6918b2bb7731d6b154f31958e9697434c_description": {
+      "field": "description",
+      "part_name": "denelIngweMissile",
+      "source": "Medium distance, laser beam-riding, wireless anti-tank missile capable of defeating up to 1000mm of armour."
+    },
+    "#KerbaLoc_Part_0a5004349235681f3babd39f7aca5f01c4507152f99c70c3f44f1509b4a6c6d1_description": {
+      "field": "description",
+      "part_name": "denelGI-2HelicopterAutocannon",
+      "source": "The GI-2 is a fast firing, dual belt fed autocannon firing 20mm rounds. This varient is in a helicopter-compatible mount."
+    },
+    "#KerbaLoc_Part_0f67c037cd35731a7a4fa2028a512b780cfa7baff6cbc729f8da35d117c82664_title": {
+      "field": "title",
+      "part_name": "denelOlifantMk2",
+      "source": "Denel Olifant Mk2 Turret"
+    },
+    "#KerbaLoc_Part_1657ba16dac1b40d9e27493a74bb10b3928413383304b5675894846f5e610e4f_description": {
+      "field": "description",
+      "part_name": "denel35mmDualPurposeGun",
+      "source": "35mm dual barrel CIWS, also capable of \"Law enforcement\" according to the manufacturers. Uses 30mm rounds."
+    },
+    "#KerbaLoc_Part_26d800410de43b4d3f8506dac33a7f7c8bb4b366d104e78b0eb3d69b0bb329cc_description": {
+      "field": "description",
+      "part_name": "denelLMT-105Canister",
+      "source": "A 105mm cannon on an armored turret, fires a canister round."
+    },
+    "#KerbaLoc_Part_2864d4f09d2c05f454c6316c9bed757bda6b9aa0173ddc1f56c0b8a6bb1a1868_title": {
+      "field": "title",
+      "part_name": "denelMokopa",
+      "source": "Denel Mokopa ATGM"
+    },
+    "#KerbaLoc_Part_2947c3166b9b80f11e6fb1b21c532cfb3c600808a114ce3f2da5305869c76d17_description": {
+      "field": "description",
+      "part_name": "denelZT3-IngweFixedLauncher",
+      "source": "A simple launcher capable of holding 2 ZT-3 Ingwe missiles. Launchers can be stacked to enable greater capacity. To enable the launcher, select the mounted missile from the weapon manager."
+    },
+    "#KerbaLoc_Part_299d58f30a6f8b0001fc3dc700a4d33630c5f140aaa5ac0c89b854b01bab3b37_description": {
+      "field": "description",
+      "part_name": "denelCB-470",
+      "source": "Cluster bomb that deploys 40 alpha bomblets, designed to be dropped from low altitudes to give a long hit pattern."
+    },
+    "#KerbaLoc_Part_2dc21665fcfced2a09385b57a95357bbd6e98a461263f08127f61524450c193a_description": {
+      "field": "description",
+      "part_name": "denelA-Darter",
+      "source": "A stands for Agile. Short range heat seeking missile."
+    },
+    "#KerbaLoc_Part_300622af74559535e5cc9d2b2908dc48ca1660273b2a3646873ffd7eb4b3fbdf_title": {
+      "field": "title",
+      "part_name": "denelA-Darter",
+      "source": "Denel A-Darter"
+    },
+    "#KerbaLoc_Part_352b36d9831465160f55942b6b93667c2c3eb41e7769b6597b1855ab661d028a_title": {
+      "field": "title",
+      "part_name": "denelG6Howitzer",
+      "source": "Denel G6 Howitzer"
+    },
+    "#KerbaLoc_Part_3bd0e789f0a68231d50504a70492857a2fd3cde8950144b53368348567a32f7a_title": {
+      "field": "title",
+      "part_name": "denelR-Darter",
+      "source": "Denel R-Darter"
+    },
+    "#KerbaLoc_Part_42a016c749e9e76ef770a6e0e16766357c740b02bac13673c2b4c45ebb70af4d_title": {
+      "field": "title",
+      "part_name": "denelLMT-105",
+      "source": "Denel LMT-105"
+    },
+    "#KerbaLoc_Part_443daf3c9cfa9c143f12bd32171f36afb98c4b9f30c0782da5b1eab53586efd4_description": {
+      "field": "description",
+      "part_name": "denelLMT-105",
+      "source": "A 105mm cannon on an armored turret."
+    },
+    "#KerbaLoc_Part_45d9eefb273e75ed2687e945dae4fee14029819381b4165fcf4a9053051d4b38_title": {
+      "field": "title",
+      "part_name": "denelUmkhonto-IR",
+      "source": "Denel Umkhonto-IR"
+    },
+    "#KerbaLoc_Part_4c8b99feb5e11e380f4c94d2ef98097fd3fe77c3b4f3244e5f960f8695713073_description": {
+      "field": "description",
+      "part_name": "denelOlifantMk2",
+      "source": "A 120mm cannon on an armored turret."
+    },
+    "#KerbaLoc_Part_5c3a93dd1d72e896851d0cca3ce7da0587bd5251742b6e4a3c872a16ea618440_title": {
+      "field": "title",
+      "part_name": "denelIngweMissile",
+      "source": "Denel ZT3-Ingwe Missile"
+    },
+    "#KerbaLoc_Part_602e525b8dcd4ff08eaf7f98b4e736a9f1dbd821337c7be47542a8554f5d39c6_description": {
+      "field": "description",
+      "part_name": "denelG6Howitzer",
+      "source": "A 155mm howitzer in an armored turret."
+    },
+    "#KerbaLoc_Part_61492b2cb99b8c0cc2e6aa71014a25a18720644c6af9cfd96e4f2d827dbdfddb_title": {
+      "field": "title",
+      "part_name": "denelZT3-IngweFixedLauncher",
+      "source": "Denel ZT-3 Ingwe Fixed Launcher"
+    },
+    "#KerbaLoc_Part_70bf85317c1b0abc32f34b3e8ff02b926facc04bae63380e4eacd44b6a308d06_title": {
+      "field": "title",
+      "part_name": "denelGI-2HelicopterAutocannon",
+      "source": "Denel GI-2 Helicopter Turret"
+    },
+    "#KerbaLoc_Part_8ffdd4f397d2f4a1efb6b96781aef041715acacd91ce854ffdea9ce1c520944a_title": {
+      "field": "title",
+      "part_name": "denelUmkhonto-R",
+      "source": "Denel Umkhonto-R"
+    },
+    "#KerbaLoc_Part_b60dcbb6876960dc39f49697c2d2e7b8b3f8fa51940407a159c24595ec6bc42e_description": {
+      "field": "description",
+      "part_name": "denelUmkhonto-IR",
+      "source": "Shortest range of the Umkhonto missile family. A high speed, heat-seeking surface to air missile."
+    },
+    "#KerbaLoc_Part_b631449413a3869b565d2de89dd7019a419b66f37b17cd5978f97ecd1c47f9c5_description": {
+      "field": "description",
+      "part_name": "denelMokopa",
+      "source": "Laser guided homing missile with a tandem HEAT warhead capable of penetrating up to 1350 mm of armour."
+    },
+    "#KerbaLoc_Part_c2aa71a3fc82b18ba56efb8ef2f52a7b801df22989c14a62370266bbd2e15eaf_title": {
+      "field": "title",
+      "part_name": "denelLMT-105Canister",
+      "source": "Denel LMT-105 Canister"
+    },
+    "#KerbaLoc_Part_cd8006271e71a92000fcdb5b858839eb9d633b40b9327dce8c8e15591682d6a2_description": {
+      "field": "description",
+      "part_name": "denelUmkhonto-R",
+      "source": "Longest range of the Umkhonto missile family. A high speed, radar-guided surface to air missile."
+    },
+    "#KerbaLoc_Part_dc6400adfdb7ef1e4d1ea4450026ebebc20b00ff4ae667f6c7aee95f2e362740_title": {
+      "field": "title",
+      "part_name": "denel35mmDualPurposeGun",
+      "source": "Denel 35mm Dual Purpose Gun"
+    },
+    "#KerbaLoc_Part_e0479d4709391a54b578ee1a777a6a2e5b979e6dbb6434ab9da5cd891ec379aa_description": {
+      "field": "description",
+      "part_name": "denelAl-Tariq",
+      "source": "Al-Tariq precision guided missile armed with a Mk82 warhead. Designed to be loaded upside-down on missile rails."
+    },
+    "#KerbaLoc_Part_e9d16056cad842f34ed04c75cf26a4d1457dadd7240bca61c409add1aa664e15_title": {
+      "field": "title",
+      "part_name": "denelCB-470",
+      "source": "Denel CB-470 Cluster Bomb"
+    },
+    "#KerbaLoc_Part_f63fc4751fb163c4cde0f0a9eea1c89d7526cf72fa2b42d566df18f295bce55c_title": {
+      "field": "title",
+      "part_name": "denelAl-Tariq",
+      "source": "Denel Al-Tariq"
+    },
+    "#KerbaLoc_Part_f9194761b68ec2062b4025dab20c37b46ff957f43464faa4a6d68338e7a1a02d_description": {
+      "field": "description",
+      "part_name": "denelR-Darter",
+      "source": "Medium range radar guided air-to-air missile."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:f16fc2ec55c7278028986831727cf8c3d21079aac02569f864fcaf93d84ff4dc",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

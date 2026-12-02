@@ -1,0 +1,522 @@
+{
+  "keys_target": 102,
+  "keys_translated": 102,
+  "lang": "ko",
+  "mod_id": "UTechNuclearScienceInk",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0a216ece8120f67dde202c2819342b6abb3a63a56528bdf936a5c25d0c5dbf57_title": {
+      "field": "title",
+      "part_name": "TritiumTank23",
+      "source": "Fusion-T23 Tritium Tank"
+    },
+    "#KerbaLoc_Part_0b628f13a4ac33ae26661c214f53cb864899ed7674fbee425ba2390475ec9fa3_title": {
+      "field": "title",
+      "part_name": "Helium4Tank1",
+      "source": "He4-W1 Helium Tank"
+    },
+    "#KerbaLoc_Part_0d4691d53359a300e7a151cdcb623b670e49440be22f9420aa82d14ce955db7a_title": {
+      "field": "title",
+      "part_name": "Helium3Tank1",
+      "source": "Fusion-He Helium3 Tank"
+    },
+    "#KerbaLoc_Part_0d88595bcb510b1318cb22631ebb712108f162ece47b8ab7302bea2e3cd0e812_title": {
+      "field": "title",
+      "part_name": "DeuteriumTank23",
+      "source": "Fusion-D23 Deuterium Tank"
+    },
+    "#KerbaLoc_Part_0e22faeb523e4be04173203acf11f18e416b8af39470a9e99c234daa7fd24296_description": {
+      "field": "description",
+      "part_name": "Helium4Tank21",
+      "source": "The He4-W21 Tank is made to store helium waste produced by reactors."
+    },
+    "#KerbaLoc_Part_100c572e1eafd453c548e191e854732bc2a47e4d42347f77fb9e837cdf8460af_description": {
+      "field": "description",
+      "part_name": "TritiumTank22",
+      "source": "Allows you to safely store pretty large quantities of Triium."
+    },
+    "#KerbaLoc_Part_1244f85c723e547978b026089ac46cd61def32c2c70ffea0892875c0825f94a1_description": {
+      "field": "description",
+      "part_name": "BHTank1",
+      "source": "This tank contains the right ratio of boron and hydrogen for fusion to happen properly."
+    },
+    "#KerbaLoc_Part_145a58308c99b3c5975c8c60666b15675d674c327fc0898bf8bda6c8d1396cad_title": {
+      "field": "title",
+      "part_name": "XNA1",
+      "source": "XNA-1 Antimatter Engine"
+    },
+    "#KerbaLoc_Part_15636f033b1fae49fd8b6037c465dda142908d8a93c5a20c9a88363d04624a05_description": {
+      "field": "description",
+      "part_name": "HydrogenTank1",
+      "source": "The H-1 Tank contains liquid Hydrogen."
+    },
+    "#KerbaLoc_Part_18a3af98e44e055259e9f7cd9e8c34b4161abccc783d33f980d436cc8b388f9e_description": {
+      "field": "description",
+      "part_name": "Compressor2",
+      "source": "Compresses atmospheric air at 10 bar. Requires some kind of air intake."
+    },
+    "#KerbaLoc_Part_1c5708ae89b1e8f76df5bf7ccd1cdf0478e9604fdfc9f0e23f8a73e92ab9e9fd_title": {
+      "field": "title",
+      "part_name": "DeuteriumTank1",
+      "source": "Fusion-D Deuterium Tank"
+    },
+    "#KerbaLoc_Part_21b0ea69d75c0268e15db58da06218b5fa4576de40c40caa47a682df735c5495_description": {
+      "field": "description",
+      "part_name": "BoronTank23",
+      "source": "Allows you to contain very large amounts of boron-11."
+    },
+    "#KerbaLoc_Part_258ce90c84360b01601c8cb78fb830817d9aa5be6d7accc6c7beb475c6fd0020_description": {
+      "field": "description",
+      "part_name": "DeuteriumTank1",
+      "source": "Stores small quantites of deuterium."
+    },
+    "#KerbaLoc_Part_269fa1525959f18744371ab32fa43909caa0654e73d426999210503fcdc49fcf_description": {
+      "field": "description",
+      "part_name": "TritiumTank1",
+      "source": "The \"Fusion-T\" Tank contain liquid Tritium."
+    },
+    "#KerbaLoc_Part_2ad40108cbd03c26c13027b2f677f86a450f76eda8e5dd3e17529b2682d2a5b1_title": {
+      "field": "title",
+      "part_name": "EtrFusion4",
+      "source": "ETR-4 High Power Fusion Engine"
+    },
+    "#KerbaLoc_Part_2bcc3a903bfc9d8ab80db6b14ba26897bdd436955e3761420c69ff5d9f2a5fd5_title": {
+      "field": "title",
+      "part_name": "LPFusionReactor1",
+      "source": "FT-1 Low Power Fusion Reactor"
+    },
+    "#KerbaLoc_Part_2d115304e29b7d7511cbab754cb0f7db283385b171b14eb4390b7cb484be4bd4_description": {
+      "field": "description",
+      "part_name": "EtrFusion4",
+      "source": "This high power (hp) fusion enginge produces thrust by the fusion of hydroen and boron11."
+    },
+    "#KerbaLoc_Part_30b2b19c6adee25976b539a0f8a05d34ab0edf1210c89b62bf147801d39df6ab_title": {
+      "field": "title",
+      "part_name": "Helium4Tank23",
+      "source": "He-W23 Helium Tank"
+    },
+    "#KerbaLoc_Part_34eb239c905f84eb72afe61d0dc180c5bf0e4649586966da95ab50905638b367_description": {
+      "field": "description",
+      "part_name": "AntiReactor1",
+      "source": "Pretty dangerous but it allows you to make electricity by consuming liquid Hydrogen and Anti-Hydrogen gas to produce tremendous amounts of energy. The efficiency of this reactor is only about 0.01%."
+    },
+    "#KerbaLoc_Part_364174fdacad322c89c19ae1852dc53b020f50053315adfe7ae79681728c387f_title": {
+      "field": "title",
+      "part_name": "LithiumTank1",
+      "source": "Fusion-Li Lithium Tank"
+    },
+    "#KerbaLoc_Part_370c2520617737bbb138ed58405ef853652f58fabcbc01d8bdcb4e0b7c74be03_title": {
+      "field": "title",
+      "part_name": "Helium3Tank2",
+      "source": "Fusion-He23 Helium3 Tank"
+    },
+    "#KerbaLoc_Part_38bd79954e8504747b989d065c1c8ee82c36b9a0b64cdbf861130ec04c4d7022_title": {
+      "field": "title",
+      "part_name": "CompAirTank1",
+      "source": "AAS Compressed Air Tank"
+    },
+    "#KerbaLoc_Part_3d1a077f2020a271898cf942c194288c1ab9e0d14ddf505dffc6216116e007d4_title": {
+      "field": "title",
+      "part_name": "Compressor2",
+      "source": "Big air compressor"
+    },
+    "#KerbaLoc_Part_3e67fca98801ca782c006a734ac6dd44f4fd175e2bf59166bcc6321246149184_description": {
+      "field": "description",
+      "part_name": "BoronTank22",
+      "source": "Allows you to contain pretty large amounts of boron-11."
+    },
+    "#KerbaLoc_Part_40e20f9f537316f437c066cc28bdbbe9c66b039f3d82b251c8b28bdb61e0fc46_title": {
+      "field": "title",
+      "part_name": "DeuteriumTank22",
+      "source": "Fusion-D22 Deuterium Tank"
+    },
+    "#KerbaLoc_Part_41e8706fc7f80e8786b10da5ea7d9009a372965c1c9a19a03f7a6faa47366839_title": {
+      "field": "title",
+      "part_name": "TritiumTank21",
+      "source": "Fusion-T21 Tritium Tank"
+    },
+    "#KerbaLoc_Part_4390b0ce31c849e348a7be8982d95957c1d5c8d01972175b735cd801aa504832_description": {
+      "field": "description",
+      "part_name": "ThermoJet1",
+      "source": "A jet engine capable of producing thrust only with electricity and ambiant or compressed air. Can be used on a short range SSTO for exemple."
+    },
+    "#KerbaLoc_Part_458a14cd4d42ce1e415de383878126f4b4a8ed60f5c025b3db29d7ff8d940f43_title": {
+      "field": "title",
+      "part_name": "HydrogenTank1",
+      "source": "H-1 Hydrogen Tank"
+    },
+    "#KerbaLoc_Part_47db9db25db17114200f98cfcc75253c829547f06a9ab342a2ff234b79db2f1c_title": {
+      "field": "title",
+      "part_name": "Li7HTank1",
+      "source": "Duo-1 Lithium7 Hydrogen Tank"
+    },
+    "#KerbaLoc_Part_4d11796535249f661e848bf1882e586b70280a09dae74399760cc8ed6c23e518_title": {
+      "field": "title",
+      "part_name": "BoronTank22",
+      "source": "Fusion-B22 Boron Tank"
+    },
+    "#KerbaLoc_Part_4ee746f3b2617703e3e2876103da8273d58b5807d1fbbd3bcc28694fc62da239_description": {
+      "field": "description",
+      "part_name": "XNA1",
+      "source": "Use with caution. Hydrogen and anti-hydrogen are exected in the nozzle were they annihilate each other to produce energy."
+    },
+    "#KerbaLoc_Part_5070a015dc5efa772da5c1477710f7b5ff868444768dfcaae40d198ff068cacd_title": {
+      "field": "title",
+      "part_name": "CompAirTank23",
+      "source": "AAS23 Compressed Air Tank"
+    },
+    "#KerbaLoc_Part_50c7191328c046bb4de58545d67b6cfeebc59091c330a1a8edb76a69285e9190_title": {
+      "field": "title",
+      "part_name": "BoronTank21",
+      "source": "Fusion-B21 Boron Tank"
+    },
+    "#KerbaLoc_Part_570e825509515fd7ebf88539c9bdba9691b5e00236409911b98157dd90bc3d24_title": {
+      "field": "title",
+      "part_name": "Vasimr1",
+      "source": "VH-1 Vasimr Engine"
+    },
+    "#KerbaLoc_Part_595c9e1e4a7a0b26d15a856c38c7a911e0dfe4ae4f2541b458bcf4c86754ff29_description": {
+      "field": "description",
+      "part_name": "HydrogenTank23",
+      "source": "This tank allows you to store very large quantities og hydrogen. It can also be emptied if you plan to use for waste storage."
+    },
+    "#KerbaLoc_Part_5a9ea44f7f3df6534eed4b9d79c81c4172ad8bfcc16473ec553d2ab25c1f3f08_description": {
+      "field": "description",
+      "part_name": "LithiumTank22",
+      "source": "Allows you to store pretty large quantities of Lithium-7."
+    },
+    "#KerbaLoc_Part_5b6b8147aae7656f18df8b29e5711fca93a81ee45ab1d4992ae93aedbf462cd5_title": {
+      "field": "title",
+      "part_name": "Vasimr2",
+      "source": "VH-2 Vasimr Engine"
+    },
+    "#KerbaLoc_Part_5beaeb56483f5122946fd3d8c366cb9a56b7191c9a476ed733e3f3b44fd84a24_description": {
+      "field": "description",
+      "part_name": "BoronTank21",
+      "source": "Allows you to contain large amounts of boron-11."
+    },
+    "#KerbaLoc_Part_5dfb5a608f4b42c41f3b4989db27623d7bc7366e57176d817833df74a5a38dca_description": {
+      "field": "description",
+      "part_name": "LPFusionReactor2",
+      "source": "This reactor allows you to make energy from nuclear fusion. This low power (LP) one can consume deuterium and tritium to create about 200 EC per second at maximum power although it will require 75 EC/s to innitiate the reaction. Don't forget to bring tanks to store the byproducts. Thsi reactor was invented due to popular demand in the aeronautical field. It is designed to be used in small planes and SSTOs."
+    },
+    "#KerbaLoc_Part_6284963334f93830fc527b62f16e76e2b75b14e425cdae81a63600ab48029dd4_title": {
+      "field": "title",
+      "part_name": "DHe3Tank1",
+      "source": "Duo-1 Deuterium Helium3 Tank"
+    },
+    "#KerbaLoc_Part_637ac888af45b8214b4415c94b0aa364454f16c8121b0fb186dab4ec7d787c55_title": {
+      "field": "title",
+      "part_name": "HydrogenTank21",
+      "source": "H-121 Hydrogen Tank"
+    },
+    "#KerbaLoc_Part_67ca0226bb7c6654aeb4a18f54e6737944b161d3587f44092f60ef01fed2eccb_title": {
+      "field": "title",
+      "part_name": "AntiReactor1",
+      "source": "R(-HH) Antimatter Reactor"
+    },
+    "#KerbaLoc_Part_693f0f16730dcf6e880706078b4050dd3546baca3dca144aadd1615ffce705c3_description": {
+      "field": "description",
+      "part_name": "Helium3Tank22",
+      "source": "Allows to store pretty large quantities of Helium-3."
+    },
+    "#KerbaLoc_Part_6adba1a283b5045eccac583f4755e268ff4cc81aaf575750bffdfa73b84e8c07_description": {
+      "field": "description",
+      "part_name": "Compressor1",
+      "source": "Compresses atmospheric air at 10 bar. Requires some kind of air intake."
+    },
+    "#KerbaLoc_Part_6d19a63ddeb4251afbc894542bff3091591ce4454bf0b09047c8f47ed6fa7b96_description": {
+      "field": "description",
+      "part_name": "CompAirTank21",
+      "source": "Contains large quantites of compressed air. Pressure = 10 bar"
+    },
+    "#KerbaLoc_Part_6f43191756df647916571e61d8d03c02ac22040f32f2a79f8773235137a7ce12_title": {
+      "field": "title",
+      "part_name": "LithiumTank23",
+      "source": "Fusion-Li23 Tritium Tank"
+    },
+    "#KerbaLoc_Part_721527d3516a98c284c478d7d510890a301faa7ad6c4129f60109db8e2bfaa7e_title": {
+      "field": "title",
+      "part_name": "HydrogenTank22",
+      "source": "H-122 Hydrogen Tank"
+    },
+    "#KerbaLoc_Part_73366fd33fe19b143b547af5a4d7efff9c7d930e5eb7cecf32883fcc1d9c4137_title": {
+      "field": "title",
+      "part_name": "LPFusionReactor2",
+      "source": "FT-S Low Power Fusion Reactor"
+    },
+    "#KerbaLoc_Part_76a6ff73f430089ed860e93f5b675887eec072a6478e455e73f86e7cbf4a7362_title": {
+      "field": "title",
+      "part_name": "TritiumTank22",
+      "source": "Fusion-T22 Tritium Tank"
+    },
+    "#KerbaLoc_Part_77cf0804a51318e48fecba54b76759378e55b60779154b6b1988358afe8114de_title": {
+      "field": "title",
+      "part_name": "LHFusionReactor1",
+      "source": "FS-1 High Power Fusion Reactor"
+    },
+    "#KerbaLoc_Part_7af79b3097625957d19b6f792d71bbb962323bfc049ec7c2ca6ad790eef92e79_title": {
+      "field": "title",
+      "part_name": "LithiumTank21",
+      "source": "Fusion-Li21 Tritium Tank"
+    },
+    "#KerbaLoc_Part_7cf9af5140942e4870ce9c2ccd4f256d481a1199e9cf6963e87ce73519aa6995_description": {
+      "field": "description",
+      "part_name": "Li7HTank1",
+      "source": "This tank contains the right ratio of lithium7 and hydrogen for fusion to happen properly."
+    },
+    "#KerbaLoc_Part_7dcfafd4962034ef04462a7be9e5b595411efea5058c3fc7f86b634744d76fd0_description": {
+      "field": "description",
+      "part_name": "Helium4Tank22",
+      "source": "The He4-W22 Tank is made to store helium waste produced by reactors."
+    },
+    "#KerbaLoc_Part_8760cc2054df49f7d3b96b358994bfef99e48705726a0cac2c8cacf90dd00f0c_title": {
+      "field": "title",
+      "part_name": "BHTank1",
+      "source": "Duo-1 Boron Hydrogen Tank"
+    },
+    "#KerbaLoc_Part_8a1b06267d0e41a02bba9a3b3238988a0900c55bc34ed5d74cac092336377cf3_description": {
+      "field": "description",
+      "part_name": "HydrogenTank21",
+      "source": "This tank allows you to store large quantities og hydrogen. It can also be emptied if you plan to use for waste storage."
+    },
+    "#KerbaLoc_Part_8af305a918ae1419a44f3c340b86790f1c92fae7f98e25c4146e967d651f30ea_title": {
+      "field": "title",
+      "part_name": "CompAirTank21",
+      "source": "AAS21 Compressed Air Tank Tank"
+    },
+    "#KerbaLoc_Part_8ef1acf5bf5ca89259fad3d6b67d7704f3511ac0485d6cba9230df877ac79d19_description": {
+      "field": "description",
+      "part_name": "EtrFusion1",
+      "source": "This engine uses nuclear fusion and strong magnetic fields to create and accelerate very hot helium gas."
+    },
+    "#KerbaLoc_Part_91c5d190622f8cf63a220e4a5dbe510e9e93b786aa87aec41be29676f2952f9b_description": {
+      "field": "description",
+      "part_name": "Helium3Tank1",
+      "source": "The \"Fusion-He\" Tank contain liquid Helium3."
+    },
+    "#KerbaLoc_Part_91fa98c4471834949b2c47071aaa7a4c79cc5e8cbce537660cef741d8231b515_description": {
+      "field": "description",
+      "part_name": "LithiumTank23",
+      "source": "Allows you to store very large quantities of Lithium-7."
+    },
+    "#KerbaLoc_Part_937ba3d1e0b76b462316d36eddebb2bed0cd674201a0e85cd1b1e731800df5e5_title": {
+      "field": "title",
+      "part_name": "BoronTank1",
+      "source": "Fusion-B Boron Tank"
+    },
+    "#KerbaLoc_Part_9c982b10cd92524654764664b3adc5246c5fcb190809dfef3079ac2444219da3_description": {
+      "field": "description",
+      "part_name": "DeuteriumTank23",
+      "source": "Contains the perfect amount of deuterium for a long interplanetarry tirp."
+    },
+    "#KerbaLoc_Part_9e305ff6a78c0ddd6a535c3a0ec4ded10e7d81f0145a87207b71eb72a7869ffc_description": {
+      "field": "description",
+      "part_name": "DeuteriumTank22",
+      "source": "Allows you to contain pretty large amounts of deuterium."
+    },
+    "#KerbaLoc_Part_a036966117192f4663a5ed78f7ee53a02349a43d80bcb55ce4e32d284234a267_description": {
+      "field": "description",
+      "part_name": "Helium3Tank2",
+      "source": "Allows to store very large quantities of Helium-3."
+    },
+    "#KerbaLoc_Part_a32ae908e20f066a2ca9b89aa4e44cf1c53bb9c3a8724d8542442344604a9ef3_description": {
+      "field": "description",
+      "part_name": "LHFusionReactor1",
+      "source": "This reactor allows you to make energy from nuclear fusion. This high power (hp) one can consume hidrogen and lithium7 and/or boron11 to create about 1800 EC per second at maximum power although it will require 700 EC/s to innitiate the reaction. Don't forget to bring tanks to store the byproducts."
+    },
+    "#KerbaLoc_Part_a47326c109e76f67975f869921ddc180a536add0c92339efcd3afda2c17315c9_title": {
+      "field": "title",
+      "part_name": "Helium3Tank22",
+      "source": "Fusion-He22 Helium3 Tank"
+    },
+    "#KerbaLoc_Part_a628efe65809f7ede173538ea63d1cf5358c8c3befeda1f4d34a2eaedf0c5f91_title": {
+      "field": "title",
+      "part_name": "Compressor1",
+      "source": "Small air compressor"
+    },
+    "#KerbaLoc_Part_a63de8879c6cd9200cc6534ecfff95b8210bd6cb1d698dc64dd46009e5cd3b2b_description": {
+      "field": "description",
+      "part_name": "HydrogenTank22",
+      "source": "This tank allows you to pretty store large quantities og hydrogen. It can also be emptied if you plan to use for waste storage."
+    },
+    "#KerbaLoc_Part_ac3b0745f2a0e111becec722951d5133835953b79af7fe305cf17871cb55df8a_title": {
+      "field": "title",
+      "part_name": "BoronTank23",
+      "source": "Fusion-B23 Boron Tank"
+    },
+    "#KerbaLoc_Part_aea2aa43127cb99af57caf81248996498fe02ae862d04335c23f5822570b747f_title": {
+      "field": "title",
+      "part_name": "EtrFusion2",
+      "source": "ETR-2 Low Power Fusion Engine"
+    },
+    "#KerbaLoc_Part_afb63bd304d67d3d186097740d22bf5893cf5cbd1fac9ff76148c3df43c59471_title": {
+      "field": "title",
+      "part_name": "ThermoJet1",
+      "source": "ATJ Electric ThermoJet"
+    },
+    "#KerbaLoc_Part_b00c09b5236e1930b1972636fe7839b4cd188ae1480c8755b0d3565f2c950e90_description": {
+      "field": "description",
+      "part_name": "LithiumTank1",
+      "source": "The \"Fusion-He\" Tank contains Lithium7."
+    },
+    "#KerbaLoc_Part_b071882bd1be4413d687cb0c65b2563e38d2571391b08af2d5bd988b17aec900_title": {
+      "field": "title",
+      "part_name": "AntimatterTank1",
+      "source": "Anti-1 Antimatter Tank"
+    },
+    "#KerbaLoc_Part_b08200c91f23ceabe9e8ccdc87052a94dd7d3ad82d966dae081b2d282c6a6559_description": {
+      "field": "description",
+      "part_name": "CompAirTank23",
+      "source": "Contains very quantites of compressed air. Pressure = 10 bar"
+    },
+    "#KerbaLoc_Part_b37d28f282fd9d7e3aefb6a89f8fb3f9eecada575fd1ef5eb550cc88779e5f32_description": {
+      "field": "description",
+      "part_name": "EtrFusion3",
+      "source": "This high power (hp) fusion enginge produces thrust by the fusion of hydroen and lithium7."
+    },
+    "#KerbaLoc_Part_b44680c642f3bd81e0e0cbbe8afec3f0ea8a2023855960e95bbc501602f32a59_title": {
+      "field": "title",
+      "part_name": "LithiumTank22",
+      "source": "Fusion-Li22 Tritium Tank"
+    },
+    "#KerbaLoc_Part_b6673137fd0b57b54eedd6e5a08be2f2324112248e5dde309fd71858c26f9244_description": {
+      "field": "description",
+      "part_name": "LithiumTank21",
+      "source": "Allows you to store large quantities of Lithium-7."
+    },
+    "#KerbaLoc_Part_b6afcb9e2033787881f0b3b3c5b3fe47364f13fc43b6875d5bd97c9c79474789_description": {
+      "field": "description",
+      "part_name": "Vasimr1",
+      "source": "This VASIMR engine creates very strong magntic fields to heat up and accelerate a gas. Thsi VH-1 can work with hydrogen or helium."
+    },
+    "#KerbaLoc_Part_bf736473059789261b4b1f76f1daece79a3e0c90d356aee75d6a00997449428e_title": {
+      "field": "title",
+      "part_name": "Helium3Tank21",
+      "source": "Fusion-He21 Helium3 Tank"
+    },
+    "#KerbaLoc_Part_bf8439a698eaba110b13d6bdefdb958c656e11b6aecb01ac6a69ee4145923295_description": {
+      "field": "description",
+      "part_name": "Helium4Tank23",
+      "source": "The He4-W2 Tank is made to store helium waste produced by reactors."
+    },
+    "#KerbaLoc_Part_c02a725f8539ce2c66ca3c61ca42317b240df8a4689957a7ed85ee223fc60960_title": {
+      "field": "title",
+      "part_name": "TritiumTank1",
+      "source": "Fusion-T Tritium Tank"
+    },
+    "#KerbaLoc_Part_c0f9afc7651247012374d100f9c14606ac5ff654046941883b5d4707b7ef8c59_title": {
+      "field": "title",
+      "part_name": "DeuteriumTank21",
+      "source": "Fusion-D21 Deuterium Tank"
+    },
+    "#KerbaLoc_Part_c548a1fa1b2fff54e88db54eaa0d074efdfb7f0c07007b24cc883ff12d18d98b_description": {
+      "field": "description",
+      "part_name": "DTTank1",
+      "source": "This tank contains the right ratio of deuterium and tritium for fusion to happen properly."
+    },
+    "#KerbaLoc_Part_cb95f1cb6194d15257511749b2736259877f1622f07c2d0d4530b607ba912f3f_title": {
+      "field": "title",
+      "part_name": "Helium4Tank21",
+      "source": "He-W21 Helium Tank"
+    },
+    "#KerbaLoc_Part_cc94472f53c7d92aaf23cd84b85996438792b0d75a111e77be48c7580343eb30_description": {
+      "field": "description",
+      "part_name": "LPFusionReactor1",
+      "source": "This reactor allows you to make energy from nuclear fusion. This low power (LP) one can consume deuterium and helium3 and/or tritium to create about 500 EC per second at maximum power although it will require 200 EC/s to innitiate the reaction. Don't forget to bring tanks to store the byproducts such as helium and hydrogen."
+    },
+    "#KerbaLoc_Part_cf3076cb39892e8a1317e5457719a1c7786eeeb09fb2ebb9a2d6450343be6284_title": {
+      "field": "title",
+      "part_name": "DTTank1",
+      "source": "Duo-1 Deuterium Tritium Tank"
+    },
+    "#KerbaLoc_Part_d66b9b22769618872cba7a7a5353c38896b9c560aa228d1919de30be59a58c43_description": {
+      "field": "description",
+      "part_name": "CompAirTank22",
+      "source": "Contains pretty large quantites of compressed air. Pressure = 10 bar"
+    },
+    "#KerbaLoc_Part_def71f412fcfbeb4329f7165219a784718e89cdc50aea63909be214d0dc75725_title": {
+      "field": "title",
+      "part_name": "EtrFusion3",
+      "source": "ETR-3 High Power Fusion Engine"
+    },
+    "#KerbaLoc_Part_e0ace673677669009a58af6dcb5c1564d8984f52b1ad21e9e727d7ef4552d82d_description": {
+      "field": "description",
+      "part_name": "TritiumTank21",
+      "source": "Allows you to safely store large quantities of Triium."
+    },
+    "#KerbaLoc_Part_e2d6d7506abffe88f61bf56f22cf9ebde3d44fe0a533319624739e33cdcedd63_description": {
+      "field": "description",
+      "part_name": "TritiumTank23",
+      "source": "Allows you to safely store very large quantities of Triium."
+    },
+    "#KerbaLoc_Part_e348a7ed43ea9cb52dfdff8e5ebeb122ad7a1bd9ad45c8d00f1505e81f3166b4_description": {
+      "field": "description",
+      "part_name": "CompAirTank1",
+      "source": "Allows you to store small quantites of compressed air. Can be used for air refining."
+    },
+    "#KerbaLoc_Part_e35d807e592e9caaca695ddb9e169fc4066d862ae347d23da696d31ec6b75f65_description": {
+      "field": "description",
+      "part_name": "BoronTank1",
+      "source": "Stores small quantities of Boron-11."
+    },
+    "#KerbaLoc_Part_e5eae10755b8110b79ce715c9a81a183947a3357fd8b42ecd4dba07b871b15b6_title": {
+      "field": "title",
+      "part_name": "Helium4Tank22",
+      "source": "He-W22 Helium Tank"
+    },
+    "#KerbaLoc_Part_e75dca2b1dfdfa7b9f7db11a577d5609e2530755a8091c2b274192337484dad0_description": {
+      "field": "description",
+      "part_name": "AntimatterTank1",
+      "source": "Has the abillity to store up to 10 grams of anti-hydrogen by magnetic levitation in an absolute vacuum."
+    },
+    "#KerbaLoc_Part_e8fa13052e84ca75c0eed55ad5938556f4bfe497b1617b7f4287f382a59a071f_description": {
+      "field": "description",
+      "part_name": "Vasimr2",
+      "source": "VASIMR engines create very strong magntic fields to heat up and accelerate gas. This VH-2 can work with hydrogen or helium."
+    },
+    "#KerbaLoc_Part_ec099475c2e4976b7e6fa7a99320dde9fec1204244589ef968f23e10c0b9e7dc_description": {
+      "field": "description",
+      "part_name": "DHe3Tank1",
+      "source": "This tank contains the right ratio of deuterium and helium3 for fusion to happen properly."
+    },
+    "#KerbaLoc_Part_f15875cbde06a7c2ecf4b6eb9e5f89f71f370823fecadb07d3c36f27c01f5289_description": {
+      "field": "description",
+      "part_name": "DeuteriumTank21",
+      "source": "Allows you to contain large amounts of deuterium."
+    },
+    "#KerbaLoc_Part_f2b757dfe94814b535d1b169d7f2f5d27062847d25e125279045c83d58685d33_description": {
+      "field": "description",
+      "part_name": "EtrFusion2",
+      "source": "This low power (LP) engine is able to create thrust with the nuclear fusion of Helium-3 and Deuterium."
+    },
+    "#KerbaLoc_Part_f46d9a5a8c44c2061c7b658ac64bc80d776bdf754ffdf635fbcdd0b6abfbca8a_title": {
+      "field": "title",
+      "part_name": "HydrogenTank23",
+      "source": "H-123 Hydrogen Tank"
+    },
+    "#KerbaLoc_Part_f7d0d5b92c3dc723524005af9b43ec4425daac02e520daec8f9816d3af0c1299_title": {
+      "field": "title",
+      "part_name": "CompAirTank22",
+      "source": "AAS22 Compressed Air Tank"
+    },
+    "#KerbaLoc_Part_f9f749fd1c63d3caa8c2792e2e184b98af81017fb074cb3b1372d9ab3fd84b6e_description": {
+      "field": "description",
+      "part_name": "Helium4Tank1",
+      "source": "The \"He4-W1\" Tank is made to store your helium waste from reactors. Can be emptied."
+    },
+    "#KerbaLoc_Part_fe9d4c7de9f2cec6c92a18f9a62f6b48e56f5470b119ee393d426f68fdfa655b_title": {
+      "field": "title",
+      "part_name": "EtrFusion1",
+      "source": "ETR-1 Low Power Fusion Engine"
+    },
+    "#KerbaLoc_Part_ff7128b66018fba244cb00648239f21a94f92c2ba6de2651421d5bfd227f8d69_description": {
+      "field": "description",
+      "part_name": "Helium3Tank21",
+      "source": "Allows to store large quantities of Helium-3."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:4cdb1dba59b541ebde544bc642ae82a7762e16f8061b5a8fd0bd22ec5814601a",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

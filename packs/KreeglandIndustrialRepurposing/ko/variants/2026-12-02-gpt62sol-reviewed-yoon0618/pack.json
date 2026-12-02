@@ -1,0 +1,32 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "KreeglandIndustrialRepurposing",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_2b5a255acda6687d0a49a7ba1eb3d7e809e1abbd1746de61d077cf234145f772_title": {
+      "field": "title",
+      "part_name": "KIR_Salvaged_Kontainer",
+      "source": "Kreegland UKU(USI Kontainer Unit)"
+    },
+    "#KerbaLoc_Part_e92eb89156366e20e97f611837944ce3b6f4cfe3dd81b25be64450694c2997cc_description": {
+      "field": "description",
+      "part_name": "KIR_Salvaged_Kontainer",
+      "source": "These Kontainers have been around the system and back a few times, but that won't stop them from holding all your stuff!  They're definitely not too heavy to take to space, who told you that?"
+    },
+    "#KerbaLoc_Part_f4ba42e2005bb0c42acfb2e16174c30b4dcf02dd6f47a598c830c3905b219304_title": {
+      "field": "title",
+      "part_name": "KIR_Salvaged_INV_Kontainer",
+      "source": "Kreegland UKI(USI Kontainer Inventory)"
+    },
+    "#KerbaLoc_Part_f8b0a93d37f94adf413d58dd3a8049685f3c50b31b8b680ebfcc5fa9ecb6a159_description": {
+      "field": "description",
+      "part_name": "KIR_Salvaged_INV_Kontainer",
+      "source": "These Kontainers have been around the system and back a few times, but that won't stop them from holding all your stuff!  They're definitely not too heavy to take to space, who told you that?  These ones can hold different parts and tools and other things you probably didn't even think of."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:bdba08eb978aff79529f9a4bfd97af554543874fdaee67343abdd094314bb22f",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

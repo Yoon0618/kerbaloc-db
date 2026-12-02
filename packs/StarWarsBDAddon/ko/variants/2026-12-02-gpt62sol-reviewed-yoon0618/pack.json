@@ -1,0 +1,62 @@
+{
+  "keys_target": 10,
+  "keys_translated": 10,
+  "lang": "ko",
+  "mod_id": "StarWarsBDAddon",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_081c60fa9fdb9f5cd58701f0105020885203f311041a30d167b710823c0f658c_title": {
+      "field": "title",
+      "part_name": "swTibannaAmmo",
+      "source": "SW Tibanna Ammunition Box"
+    },
+    "#KerbaLoc_Part_1f57971b7a7fe21742654c8d77df7e558a2f75a6fc3be19e50e933e5fb2512aa_description": {
+      "field": "description",
+      "part_name": "bahalasercannongeneralgrievous",
+      "source": "The general grievous-style laser cannon. Fast fire rate but small range"
+    },
+    "#KerbaLoc_Part_554aed5c517c8b41e717eb7a4b153d42892ea3c52be73e16de7117a8ccc6742b_title": {
+      "field": "title",
+      "part_name": "bahalasercannonred",
+      "source": "SW Red Laser Cannon"
+    },
+    "#KerbaLoc_Part_5d6436f94913ec0518f84af68ab6fbb68113f628fac60b5f31124444fa5c96a7_description": {
+      "field": "description",
+      "part_name": "bahalasercannongreen",
+      "source": "A laser gun, green"
+    },
+    "#KerbaLoc_Part_8cc38249d753a86c0a597f16a52563f9d1b0a42ff89c5a86ad69939375205a58_title": {
+      "field": "title",
+      "part_name": "bahalasercannonblue",
+      "source": "SW Blue Laser Cannon"
+    },
+    "#KerbaLoc_Part_960c0bf4fa3923822c03cebeefd260fbcc209be5ed0b351bbc6b9686d0f20120_description": {
+      "field": "description",
+      "part_name": "bahalasercannonblue",
+      "source": "A laser gun, \"Clone\" style"
+    },
+    "#KerbaLoc_Part_d3275773b2ce4c109565875c50bdd5ef52bfef0b2b20c39dd1da5711598f153f_description": {
+      "field": "description",
+      "part_name": "bahalasercannonred",
+      "source": "A laser gun, red"
+    },
+    "#KerbaLoc_Part_d78f79d1bc4901fe46b559cba1e14b42fc7d0d49ef6f27b77951b9460f2e23f1_title": {
+      "field": "title",
+      "part_name": "bahalasercannongeneralgrievous",
+      "source": "SW General Grievous' Laser Cannon"
+    },
+    "#KerbaLoc_Part_f24bd4cd66ace6585c0e7085617aa52402a85d28211e7e6c860d8b35aafc76f2_title": {
+      "field": "title",
+      "part_name": "bahalasercannongreen",
+      "source": "SW Green Laser Cannon"
+    },
+    "#KerbaLoc_Part_f34dd7915d9046c5189f41555cea35ac1d86b43bf048d81f1a1979fecd31a9e6_description": {
+      "field": "description",
+      "part_name": "swTibannaAmmo",
+      "source": "A box of Tibanna gas"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:94aa0ebeeb3f73e5d070e436f6be38e93663220d2426f1b2cd527fbcf255a0d5",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

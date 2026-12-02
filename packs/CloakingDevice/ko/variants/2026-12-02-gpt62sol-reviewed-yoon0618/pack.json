@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "CloakingDevice",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_6c3e465a0f8ccb8ad08f56bda26d4250849303c333af38c169101c1f6bf001d6_title": {
+      "field": "title",
+      "part_name": "KSI-CloakSlug",
+      "source": "Cloaking device"
+    },
+    "#KerbaLoc_Part_8dee76c3e5676bdd34589b87bc6daf114f134c30366d6c8d935d84ae9f1eca6b_description": {
+      "field": "description",
+      "part_name": "KSI-CloakSlug",
+      "source": "A working cloaking device. Inspired by all those invisible birds."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:bc44fa978337b6dce91d7fece1446ccf9090a4b25a4154d8b05b4f5f45a0f648",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

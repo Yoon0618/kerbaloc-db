@@ -1,0 +1,122 @@
+{
+  "keys_target": 22,
+  "keys_translated": 18,
+  "lang": "ko",
+  "mod_id": "ZPEPropulsionSystem",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_01750cbabf091ec47fe16d651d7024af62dba320ebab61fac118a8c60c254f0b_description": {
+      "field": "description",
+      "part_name": "RSR_ZPE_Engine_s1",
+      "source": "In relativity, movement is continuous, causally determinate and well defined, while in quantum mechanics it is discontinuous, not causally determinate and not well defined.(David Bohm"
+    },
+    "#KerbaLoc_Part_0a3ae6758698af18c21999ac51446eb81a21dd42ca9d6afa2d4139c6ea447d32_title": {
+      "field": "title",
+      "part_name": "RSR_ReactoRR",
+      "source": "RSR ReactoRR"
+    },
+    "#KerbaLoc_Part_16e763374a38444dcb6d89af83f22c5c98d6752ac261c26676441bf762fee680_title": {
+      "field": "title",
+      "part_name": "RSR_ZPE_Engine_s1",
+      "source": "RSR ZPE Engine Size 1"
+    },
+    "#KerbaLoc_Part_2861c6d85bf5d111a9ae1f6546ae0207f77331c37c5b1243d774607f3de58aa1_title": {
+      "field": "title",
+      "part_name": "RSR_QFE",
+      "source": "RSR Quantum Fluctuations Extractor"
+    },
+    "#KerbaLoc_Part_3eda6b7551f86653b69a993e6183de379f6deca6be11a9b1fd1a9da25f964271_description": {
+      "field": "description",
+      "part_name": "RSR_QFE_X",
+      "source": "I am a Quantum Engineer, but on Sundays I Have Principles.(John Stewart Bell)"
+    },
+    "#KerbaLoc_Part_40f3869b6e2bbd0fc468cff79e47c0a83c07a991f62f3e596de600d62eadb67f_title": {
+      "field": "title",
+      "part_name": "VTOL2R",
+      "source": "RSR VTOL 2-R"
+    },
+    "#KerbaLoc_Part_413471befa30085fdb5f8d7457277fefff3bdf2d23de28e521e9f56329b85f4c_title": {
+      "field": "title",
+      "part_name": "RSR_UCC_s1",
+      "source": "RSR Uncertainty Containement Chamber Size 1"
+    },
+    "#KerbaLoc_Part_477a8ee9e75bf47c80a3611bf57580dd56347b0cf6059a4e429723172f7bd50d_description": {
+      "field": "description",
+      "part_name": "VTOL2L",
+      "source": "In relativity, movement is continuous, causally determinate and well defined, while in quantum mechanics it is discontinuous, not causally determinate and not well defined.(David Bohm)"
+    },
+    "#KerbaLoc_Part_4c9f1fc15527c7f7a2de4e8b6923fd7bdd6116d43098f0cceba2c50229304e0c_description": {
+      "field": "description",
+      "part_name": "RSR_ReactoRR",
+      "source": "If we knew what we were doing, it wouldn't be called research.(Einstein)"
+    },
+    "#KerbaLoc_Part_577ffd4fc883d7ed551a1dfdee965f5670c22885feba13d89dec243c13c33b07_title": {
+      "field": "title",
+      "part_name": "RSR_QFE_s1",
+      "source": "RSR Quantum Fluctuations Extractor Size 1"
+    },
+    "#KerbaLoc_Part_5861762de138cfee11e2d6b6563730ff003c4f5939c257ca0ddbd396757cb0ba_title": {
+      "field": "title",
+      "part_name": "RSR_Reactor_s1",
+      "source": "RSR ReactoRR S-1"
+    },
+    "#KerbaLoc_Part_592902925fba5b2942795350b3154ddafe94d2ebe8320602396c03fa259cd155_description": {
+      "field": "description",
+      "part_name": "RSR_QFE_s1",
+      "source": "I am a Quantum Engineer, but on Sundays I Have Principles.(John Stewart Bell)"
+    },
+    "#KerbaLoc_Part_77c54ef15f36c994c11bc2c7d9c3625c21418803daedc8484cae7e060f5f8106_title": {
+      "field": "title",
+      "part_name": "RSR_UCC",
+      "source": "RSR Uncertainty Containement Chamber"
+    },
+    "#KerbaLoc_Part_7ec4a5d5cc733700199c0afab82a0b2c1e9e5bbe70d50298c99d2d42199c86a2_description": {
+      "field": "description",
+      "part_name": "RSR_UCC_s1",
+      "source": "This isn't right. This isn't even wrong.(Wolfgang Pauli)"
+    },
+    "#KerbaLoc_Part_8157a473775f3ec3f254478ac6118947b542512d8d7886493d59149ee7783f61_title": {
+      "field": "title",
+      "part_name": "RSR_QFE_X",
+      "source": "RSR Quantum Fluctuations Extractor X-2"
+    },
+    "#KerbaLoc_Part_aea3026dbdbaaa1f1f569bb2e54c39745480b4878192d85191ed25e036071d85_description": {
+      "field": "description",
+      "part_name": "RSR_UCC",
+      "source": "This isn't right. This isn't even wrong.(Wolfgang Pauli)"
+    },
+    "#KerbaLoc_Part_b465e9f9d25a5cafc0172b4efc719f0cd49fcfe6da3c1b56b668bac6b9b16185_description": {
+      "field": "description",
+      "part_name": "RSR_ZPE_Engine",
+      "source": "In relativity, movement is continuous, causally determinate and well defined, while in quantum mechanics it is discontinuous, not causally determinate and not well defined.(David Bohm"
+    },
+    "#KerbaLoc_Part_c0de827a4149846c8297d39ed700e4238df912b11ee097a3b8dcc3e59c392d4a_title": {
+      "field": "title",
+      "part_name": "RSR_ZPE_Engine",
+      "source": "RSR ZPE Engine"
+    },
+    "#KerbaLoc_Part_cbfd9e48d83a408fe9b1a4074868db411de009905187250aa5c108209a1aae6b_description": {
+      "field": "description",
+      "part_name": "RSR_QFE",
+      "source": "It is often stated that of all the theories proposed in this century, the silliest is quantum theory. In fact, some say that the only thing that quantum theory has going for it is that it is unquestionably correct.(Michio Kaku)"
+    },
+    "#KerbaLoc_Part_d8142b3ea2cd6fa8cfeb80561ca06056c32dc7c613bc2ca60ec655f0ee564a2c_title": {
+      "field": "title",
+      "part_name": "VTOL2L",
+      "source": "RSR VTOL 2-L"
+    },
+    "#KerbaLoc_Part_da2e14f4a51ed113a9784cccee8f78499f5e937eca46c807288ac3995b52bf99_description": {
+      "field": "description",
+      "part_name": "RSR_Reactor_s1",
+      "source": "If we knew what we were doing, it wouldn't be called research.(Einstein)"
+    },
+    "#KerbaLoc_Part_e8b2087e27a3ef64a2fd4ee899e284cfcb544369a8d8f3a4e04f7a4ab75e59ec_description": {
+      "field": "description",
+      "part_name": "VTOL2R",
+      "source": "In relativity, movement is continuous, causally determinate and well defined, while in quantum mechanics it is discontinuous, not causally determinate and not well defined.(David Bohm)"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:b87c2e6e6f1a6ccf2aed6057fe50bfb712c3fc27764cccefd0fa4fe0ba77789a",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

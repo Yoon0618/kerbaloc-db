@@ -1,0 +1,32 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "RoverScienceRevisited",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_34ab754b6c3faef21d81064c7b4b9c4727a6af137264f9602d8526d16bd67a96_title": {
+      "field": "title",
+      "part_name": "roverBrain_B",
+      "source": "ST-RoverBrain-Front"
+    },
+    "#KerbaLoc_Part_36610d792b54a58fa817a758fdbe6eacf1b529337d557c499a3723d70f1a1589_title": {
+      "field": "title",
+      "part_name": "roverBrain_A",
+      "source": "ST-RoverBrain-Radial"
+    },
+    "#KerbaLoc_Part_3ff482adc413ab78e9d253a421269d4a2cc9b24b82368620e4d7debcc70e6699_description": {
+      "field": "description",
+      "part_name": "roverBrain_A",
+      "source": "Attach to rovers to use RoverScience. This part attaches radially. ** ONLY ONE PART PER ROVER **"
+    },
+    "#KerbaLoc_Part_f01431f5a40996ab808b1710778580647370805beb5c0b2d4a9c517e5208d61b_description": {
+      "field": "description",
+      "part_name": "roverBrain_B",
+      "source": "Attach to rovers to use RoverScience. This part attaches to a front face. ** ONLY ONE PART PER ROVER **"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:4d8287763c04cdf1bc8bb9e8cb5abceba25e4c48f80f01e42c05899d2fde7ec7",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

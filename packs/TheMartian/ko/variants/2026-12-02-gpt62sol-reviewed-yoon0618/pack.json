@@ -1,0 +1,342 @@
+{
+  "keys_target": 66,
+  "keys_translated": 66,
+  "lang": "ko",
+  "mod_id": "TheMartian",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0000782f770a2ec3c4ae1b9436e66e1fb46292157a16ca12deda472d9c6a82bb_title": {
+      "field": "title",
+      "part_name": "hermesElectricalModule",
+      "source": "Hermes Electrical Module"
+    },
+    "#KerbaLoc_Part_08bb1d82f58d5f5048ac6fc8de3ddaf003d59f02ae7a70302179ce198c4851d9_description": {
+      "field": "description",
+      "part_name": "hermesCrewModule4",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_0a5e804255381af38390071107f66fcd48aa926c8053f3a048487fac1d90afb2_description": {
+      "field": "description",
+      "part_name": "ringTube",
+      "source": "This pressurized tube connects the living modules to the base of the rotating ring."
+    },
+    "#KerbaLoc_Part_0b5ae45731a4fe8a1f32e514d0713226ea95d504f9be3b4f6c78c7f80cdf7252_description": {
+      "field": "description",
+      "part_name": "hermesCrewModule2",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_0c6b770fe0d7e99be525bdf87ab35bb98cee80f79d432fdb5b95ed611b3d44f5_title": {
+      "field": "title",
+      "part_name": "hermesCommsModule",
+      "source": "Hermes Comms Module"
+    },
+    "#KerbaLoc_Part_0ca9e9c1e8f87af9bba6fda3aedb382f5dcb0872d9ada1e81d448a371b0634d5_title": {
+      "field": "title",
+      "part_name": "hermesCrewModule",
+      "source": "Hermes Crew Module"
+    },
+    "#KerbaLoc_Part_14aedc4d64333861531ca8b40c87f6212c5308457371f9414c8db458bfb13e16_title": {
+      "field": "title",
+      "part_name": "rotateBase",
+      "source": "Hermes Ring Rotate Base"
+    },
+    "#KerbaLoc_Part_1dd33a01b19b956346701ac9af9f50c2b90b5b65d28b3a0983a99182116fd0be_description": {
+      "field": "description",
+      "part_name": "ringBase",
+      "source": "Use this base piece to make a spinning ring with artificial gravity."
+    },
+    "#KerbaLoc_Part_23327cf5b1528b84f939e247e56cb929d147726fb19894b94a7f669a2bb65a93_title": {
+      "field": "title",
+      "part_name": "MDVcapsule",
+      "source": "Mars Descent Vehicle"
+    },
+    "#KerbaLoc_Part_27cdaf5873e208f7bc4b62db1ab0d3694ba95afa61cfa0544c879910e4533d43_title": {
+      "field": "title",
+      "part_name": "hermesSolarPanel",
+      "source": "Hermes Solar Panel Array"
+    },
+    "#KerbaLoc_Part_288ebe48d232e6a9007b3cd9b632e4f79203cb05b5f62ac3a398b2eb69ed9a21_title": {
+      "field": "title",
+      "part_name": "hermesCockpit",
+      "source": "Hermes Cockpit"
+    },
+    "#KerbaLoc_Part_2ab8718c29f659f97f8c4ed3bf4f1aec19726305cc6e8b9f1e93531d92263c46_title": {
+      "field": "title",
+      "part_name": "ringBase",
+      "source": "Hermes Base Ring"
+    },
+    "#KerbaLoc_Part_2e410b3da388b09e486f9f36f2a6ef19e57990a942667ac43ec609e6ac24a9b6_description": {
+      "field": "description",
+      "part_name": "hermesCrewModuleAdapter",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_382b9aa664a3f4d5ab546ec4e0cd1c3d977fbb26103790600b538e88cf7b49fb_title": {
+      "field": "title",
+      "part_name": "hermesReactor",
+      "source": "Hermes Fission Reactor"
+    },
+    "#KerbaLoc_Part_397b96d2d88b1d0183d9a5fa5ef28bb4406d5f67b9ea2be7f6b20cea3dda0e59_title": {
+      "field": "title",
+      "part_name": "hermesFuelTank",
+      "source": "Hermes Fuel Tanks"
+    },
+    "#KerbaLoc_Part_3d419689fafd88ddc187f9a91d9400742e68d7f513d7925c076928f447c2d007_description": {
+      "field": "description",
+      "part_name": "hermesElectricalModule",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_3f016212ef35e832b83a03c35befdff30da1224d04c61113a047746517b44836_title": {
+      "field": "title",
+      "part_name": "hermesCrewModule3",
+      "source": "Hermes Crew Module 3"
+    },
+    "#KerbaLoc_Part_418802af3469da88beeedb61b3bed6135ca738fa7e3d265edaa06fdb6a24cc9e_title": {
+      "field": "title",
+      "part_name": "IRISAdapter",
+      "source": "Hermes IRIS Docking Adapter"
+    },
+    "#KerbaLoc_Part_419908b3af6bea7f66feda82653d770c3d4d22269cd6b639b7f5f32d3562a2d2_title": {
+      "field": "title",
+      "part_name": "ringStrutBase",
+      "source": "Hermes Ring Strut Base"
+    },
+    "#KerbaLoc_Part_42ff106395b12da4fdd2fd960b222222b3223e8480bbab63178feae8c10d3659_title": {
+      "field": "title",
+      "part_name": "ringDockingPort",
+      "source": "Hermes Ring Docking Port"
+    },
+    "#KerbaLoc_Part_47d161637d588f0526850dc1e1025dfea0b851111fecc114bee2e95200782806_title": {
+      "field": "title",
+      "part_name": "hermesUtilityModule",
+      "source": "Hermes Utility Module"
+    },
+    "#KerbaLoc_Part_509119f78096f52c5b1572ec64d5f22c7b7a6fce8628dbac78a505d8ce7a18bd_title": {
+      "field": "title",
+      "part_name": "hermesTrussSegment",
+      "source": "Hermes Truss Segment"
+    },
+    "#KerbaLoc_Part_57bdd701767c557a4a98439ecf6c7bda6382cbb2fa61f5b6df870b311ae85a65_description": {
+      "field": "description",
+      "part_name": "IRIS_RCS",
+      "source": "RCS block for the Hermes resupply craft."
+    },
+    "#KerbaLoc_Part_584f0439f260c070cb31f1b8e5834e9615576ee530c6ab3428dcd5aff06e3a41_title": {
+      "field": "title",
+      "part_name": "hermesCrewModule4",
+      "source": "Hermes Crew Module 4"
+    },
+    "#KerbaLoc_Part_58efe976227f581dbc1fe891c5812bc86a551018e927090c7138c1ac5c1848e6_title": {
+      "field": "title",
+      "part_name": "IRIS",
+      "source": "Hermes resupply craft"
+    },
+    "#KerbaLoc_Part_641397c953ff85c108ffb80a2e9c05235749f6d8430965e30ab9ff82a1c8a2f4_description": {
+      "field": "description",
+      "part_name": "hermesTrussSegment",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_65c22273792dc781667e80cb6fe1b1b35739bd798c1457fd8317c1ab1445e721_description": {
+      "field": "description",
+      "part_name": "hermesReactor",
+      "source": "Produces electricity to power the engine and ship systems."
+    },
+    "#KerbaLoc_Part_67813b72613c05e126546e1681b0a1f6dc671b87a5cfd9fc5e59dc73788c32e1_description": {
+      "field": "description",
+      "part_name": "hermesFrontSpacer",
+      "source": "Tunnel between command module and front docking module."
+    },
+    "#KerbaLoc_Part_6839e1000d8e324100008f57d0adb3e81937bd6c0d65b2d0330eca6a6885bfa1_description": {
+      "field": "description",
+      "part_name": "hermesSolarPanel",
+      "source": "Large panel to produce the large amount of electricity needed for the ion engine and reaction wheels."
+    },
+    "#KerbaLoc_Part_6a6fa1f7650a1ba22ebfaf3b637af821bc35be9eee2fb044142a03777f6ade37_description": {
+      "field": "description",
+      "part_name": "hermesAntenna",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_73790a5aedb67bfcbc615826758fee17a70f2e7e977e987118d170269bda99a0_description": {
+      "field": "description",
+      "part_name": "hermesCrewModule3",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_76f71696814791abfbd09974ba6ac054f3487bba3997a54417d95973383e0b90_title": {
+      "field": "title",
+      "part_name": "hermesRCS",
+      "source": "Hermes RCS Module"
+    },
+    "#KerbaLoc_Part_7d6f329a3049293493923f0b2dccb55e19bfce58084ece142c602adb219681ae_description": {
+      "field": "description",
+      "part_name": "hermesCockpit",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_80c4595831bacf2de6826d37f11ba0483acc6febd02ae5eb12fc42b986fed46c_title": {
+      "field": "title",
+      "part_name": "hermesFrontSpacer",
+      "source": "Hermes Front Crew  Tunnel"
+    },
+    "#KerbaLoc_Part_8372bed2f4e3fc40d9a93ac41fe39dfdbb81a54705b2832c861236eee73dc5d8_description": {
+      "field": "description",
+      "part_name": "hermesUtilityModule",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_86da2a4c8945491502c2c75d9137d4175c5b56997b5c152911395b35eed7f907_description": {
+      "field": "description",
+      "part_name": "hermesFuelTank",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_8f2143cf62a59d05fd5265cd397497cfb7997274afdad8ca6dcedd46c1738d81_title": {
+      "field": "title",
+      "part_name": "ringModule",
+      "source": "Hermes Ring Module"
+    },
+    "#KerbaLoc_Part_98026d9b3305ffe8cb47191346a8316d90ad4bcb6b877063288fc535dd43d4b4_title": {
+      "field": "title",
+      "part_name": "IRIS_RCS",
+      "source": "IRIS RCS Block"
+    },
+    "#KerbaLoc_Part_985de2cad68856c2b948079bb18d835ddd09d19568c46b0e770863c5d5aad3e0_title": {
+      "field": "title",
+      "part_name": "ringTruss",
+      "source": "Hermes Ring Truss"
+    },
+    "#KerbaLoc_Part_993feccd3b4f068606b10309c30c0a17ac32edacb40289df16cba70aed2c0b12_title": {
+      "field": "title",
+      "part_name": "hermesDockingHub",
+      "source": "Hermes Docking Hub and airlock"
+    },
+    "#KerbaLoc_Part_9c7719c71eb92ec3a74801d7e233c8e4769ab6a96d8824ecec59008ceda8710c_description": {
+      "field": "description",
+      "part_name": "ringModule",
+      "source": "Living space with artificial gravity."
+    },
+    "#KerbaLoc_Part_a276533dfb11374dd58df667bf04d68c8ce79c956ebc6add564f09cde6f5f594_description": {
+      "field": "description",
+      "part_name": "IRIS",
+      "source": "Resupply craft for the Hermes, also called IRIS."
+    },
+    "#KerbaLoc_Part_a6cc4ca58f2a0a8ee24653609e3cc67fb698b827d8f36f8a2235c7c4bf94567b_description": {
+      "field": "description",
+      "part_name": "IRISAdapter",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_ac9c14d10e6a7eff10ef20c96481b8f0fc4553300d1abca332f15f10e4c6b913_description": {
+      "field": "description",
+      "part_name": "hermesDockingHub",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_b02155a72cbf72e4a5c9cc2328dea0cf6717b3601b64d9aed6b9f07842e5e221_description": {
+      "field": "description",
+      "part_name": "hermesCommsModule",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_b4861882116c7ee0d360ba48ddf1238c4998d3dce50b87ac3ae5f5ce0d7992c1_description": {
+      "field": "description",
+      "part_name": "hermesHub",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_c19410d60eb1b15c2c6956722ad7bfc8a8e54f56cfd00b739dc35e247bafc116_title": {
+      "field": "title",
+      "part_name": "hermesDockingPort",
+      "source": "Hermes Docking Port"
+    },
+    "#KerbaLoc_Part_c882c4a5c669e58dce419c06fe8a40c943329a59350707f5fb203955b12df405_description": {
+      "field": "description",
+      "part_name": "MDVHeatShield",
+      "source": "Keeps the Kerbals feet from getting too warm."
+    },
+    "#KerbaLoc_Part_c9e2f21d8519d8acebfb5d6c820c67bfa05b7fc4fc27b5637c97689f654ce82a_title": {
+      "field": "title",
+      "part_name": "IRISEngine",
+      "source": "IRIS Engine"
+    },
+    "#KerbaLoc_Part_cbbcd9d45d0b17338c763984bc3c8eeb58775bfde06388257d2b96e55d8220e8_title": {
+      "field": "title",
+      "part_name": "ringTube",
+      "source": "Hermes Ring Tube"
+    },
+    "#KerbaLoc_Part_d7906173a1a217a8cd7a9dc2d3311ba4fc6ca5b961bbce31004dee00b8be0204_title": {
+      "field": "title",
+      "part_name": "hermesCrewModuleAdapter",
+      "source": "Hermes Crew Module Adapter"
+    },
+    "#KerbaLoc_Part_dbb087990ae015248306d479fcf8811efb0f6315f241553380fa1f88104dd082_title": {
+      "field": "title",
+      "part_name": "hermesEngine",
+      "source": "Hermes Engine"
+    },
+    "#KerbaLoc_Part_dc704489ab1fcd634d3128e5b4c00f9db897063da3e33f3a31a908520bffed76_title": {
+      "field": "title",
+      "part_name": "hermesAntenna",
+      "source": "Hermes Antenna"
+    },
+    "#KerbaLoc_Part_e0095c570eca95202f7db2650ecbe4e555a6e635c64604d334e637842fbb2347_title": {
+      "field": "title",
+      "part_name": "hermesCrewModule2",
+      "source": "Hermes Crew Module 2"
+    },
+    "#KerbaLoc_Part_e21eb86843d2e6cfbc7c2df542ed8de6e7761c8226653457e2815ea78adb3fa9_description": {
+      "field": "description",
+      "part_name": "MDVcapsule",
+      "source": "This little pod will take your men down to the red surface safe-ishly."
+    },
+    "#KerbaLoc_Part_e5c2ac279ef84cb02d430a9adcc322dc0d679cf15f0d5176bce4aefeac141b79_description": {
+      "field": "description",
+      "part_name": "ringStrutBase",
+      "source": "A base to attach struts to stablize the rotating ring."
+    },
+    "#KerbaLoc_Part_e9e2f263af7cd659ed1786630cc6416d110831ff6cabc16b88c290718495b75a_description": {
+      "field": "description",
+      "part_name": "rotateBase",
+      "source": "The base tube of the rotating ring."
+    },
+    "#KerbaLoc_Part_e9e5cb07b28c2ecdcf2a33ab19a9748cdd0a304227b6c24658078d245a30ef96_description": {
+      "field": "description",
+      "part_name": "hermesCrewModule",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_ec39c106fd78f2f23c6d97453e05f6094ca6c5cca4d709798a67f3d6204aecff_description": {
+      "field": "description",
+      "part_name": "hermesRCS",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_eebefe4f08cd8843dbd88bad0b8c5f0576caf679825e156678a9c6e31e6191b5_title": {
+      "field": "title",
+      "part_name": "hermesHub",
+      "source": "Hermes Attachment Hub"
+    },
+    "#KerbaLoc_Part_efc823b5d6122529627308719d9362a94a154223503d2d760e9f95cec94497fb_title": {
+      "field": "title",
+      "part_name": "MDVHeatShield",
+      "source": "MDV Heat Shield"
+    },
+    "#KerbaLoc_Part_f41dca3ebde3a60c31a1e331319b94c612887e4511ce7476a79423937d1e5118_description": {
+      "field": "description",
+      "part_name": "hermesEngine",
+      "source": "Ion engine powered by xenon gas and electricity."
+    },
+    "#KerbaLoc_Part_f9562da4099f9667cab6750b0e7c05848d367eb96f49575e92a6f487f4569993_description": {
+      "field": "description",
+      "part_name": "hermesDockingPort",
+      "source": "none"
+    },
+    "#KerbaLoc_Part_fa914ac5235a23f3055fd31d7e4a4e4fbbece4607556172d41485f6d2e7caf69_description": {
+      "field": "description",
+      "part_name": "ringDockingPort",
+      "source": "Allows the rotating ring to be assembled."
+    },
+    "#KerbaLoc_Part_fd890ee53835874d9432eb1de409d4f41003029636b554373ed513b94e4765a5_description": {
+      "field": "description",
+      "part_name": "ringTruss",
+      "source": "Truss segment that connects 2 modules together in the rotating ring."
+    },
+    "#KerbaLoc_Part_fe8aee2bc54303537ea83bfc3ddb8c6098d477399944667dec6d1a0298e889dc_description": {
+      "field": "description",
+      "part_name": "IRISEngine",
+      "source": "Engines for the Hermes resupply craft."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:ac5e05794a8c72e878c9caf9d71c4dd6240e67873d3e7bde2cb8b68204b09d5c",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

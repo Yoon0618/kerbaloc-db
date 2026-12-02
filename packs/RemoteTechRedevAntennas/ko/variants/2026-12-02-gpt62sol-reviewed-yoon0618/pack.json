@@ -1,0 +1,72 @@
+{
+  "keys_target": 12,
+  "keys_translated": 6,
+  "lang": "ko",
+  "mod_id": "RemoteTechRedevAntennas",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0c043171eacd4bdf0482a65c1733deea96ea99f8bf149ccbcc36848327fe7790_title": {
+      "field": "title",
+      "part_name": "RTShortDish2",
+      "source": "Reflectron KR-7"
+    },
+    "#KerbaLoc_Part_37025f46dabcbccc2b4d42123498c7712c257a11c56349e29b8f9256b119bcd2_title": {
+      "field": "title",
+      "part_name": "RTLongAntenna2",
+      "source": "Communotron 32"
+    },
+    "#KerbaLoc_Part_7c7180f7c53ffc1dd55e2b4ca6842099701d850edb12f84b0ed081b335164e59_title": {
+      "field": "title",
+      "part_name": "RTGigaDish1",
+      "source": "Reflectron GX-128"
+    },
+    "#KerbaLoc_Part_82013b12e6cdedda0c99a59ea2953d7c342c8a167981cf7573050aeeca6305f4_description": {
+      "field": "description",
+      "part_name": "RTLongAntenna2",
+      "source": "The Communotron 32 is a longer range version of the last generation, now with even more spying potential. If you don't believe us, ask the Kerbal Security Agency."
+    },
+    "#KerbaLoc_Part_846216b60536af02185dcdbf1c62f00129cf43f410c0493196e43462842a4538_description": {
+      "field": "description",
+      "part_name": "RTLongDish2",
+      "source": "Replacing the LL-5, this dish will carry your signal beyond Duna looking fancier than ever."
+    },
+    "#KerbaLoc_Part_88aa96138938f72767001241466ed43f7eb6303ae894e776224be88c09d12d7a_description": {
+      "field": "description",
+      "part_name": "RTGigaDish2",
+      "source": "A powerful high-gain fixed dish. It can reach almost anything in the solar system."
+    },
+    "#KerbaLoc_Part_8c034aa85c20c0eb05c88a137ff3851ded0891a7110fac1566a03b11850672a2_title": {
+      "field": "title",
+      "part_name": "RTLongDish2",
+      "source": "Reflectron KR-14"
+    },
+    "#KerbaLoc_Part_a954096261d37167fec4b41a547a82b3de14dd71d4e156a7923de916d2531571_title": {
+      "field": "title",
+      "part_name": "RTLongAntenna3",
+      "source": "CommTech EXP-VR-2T"
+    },
+    "#KerbaLoc_Part_bd22cf8222c157fe8d22efc7cff5d990ceac3dcbc23b0998fb8fcda51925a81a_title": {
+      "field": "title",
+      "part_name": "RTGigaDish2",
+      "source": "CommTech-1"
+    },
+    "#KerbaLoc_Part_d277944a169613a91fd62fff7036a8f0d7d718f5ac500fdee597b9787bb497f8_description": {
+      "field": "description",
+      "part_name": "RTLongAntenna3",
+      "source": "This effective and compact folding antenna is highly recommended for your research missions."
+    },
+    "#KerbaLoc_Part_dd55690943544ce115be07f805003fd6f734f7c80933b751fd0b9a370f347ab1_description": {
+      "field": "description",
+      "part_name": "RTGigaDish1",
+      "source": "A massive medium-interplanetary class dish. Wherever you are in the Kerbol system, you'll be able to stay in contact with this."
+    },
+    "#KerbaLoc_Part_e74fd0d2047e404b4d67f17278c507f7cc8778943c402c4dc940738c10ef2ced_description": {
+      "field": "description",
+      "part_name": "RTShortDish2",
+      "source": "Locals complained about their missing garbage lids, so our engineers quickly developed an alternative. Matching performance with the SS-5 for only double the cost!"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:8141e626acd282f220b3fa95016c07e5584ad45f056f001c81516dc89f23aefe",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

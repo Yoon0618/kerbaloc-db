@@ -1,0 +1,42 @@
+{
+  "keys_target": 6,
+  "keys_translated": 6,
+  "lang": "ko",
+  "mod_id": "ProcAirships",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0dea354d7124c1520e86d56e4fe1bf2761e272e5bafb082df3fad279576e6d9e_description": {
+      "field": "description",
+      "part_name": "BallastTank",
+      "source": "This ballast tank is available in various different shapes and sizes."
+    },
+    "#KerbaLoc_Part_301cb321455aa3cec6733e3fa3fd60395d0f6747bb556996a4531050463f6250_title": {
+      "field": "title",
+      "part_name": "AirshipEnvelopeCap",
+      "source": "Airship Envelope Cap"
+    },
+    "#KerbaLoc_Part_5520c584151fcb5549c235272c13b2512b7fe38b49c044c8b3a81b8770d03312_description": {
+      "field": "description",
+      "part_name": "AirshipEnvelopeCap",
+      "source": "This rigid airship envelope is available in various different shapes and sizes."
+    },
+    "#KerbaLoc_Part_c47f76f3a82e52ade982dc70648ee07504a1b4f32e8251f75fd482a9da5ecf60_title": {
+      "field": "title",
+      "part_name": "AirshipEnvelope",
+      "source": "Airship Envelope"
+    },
+    "#KerbaLoc_Part_decfe4a01fe6f622792bdd7d1156b1ddd5e20b07983464332393f8b77b70dd8f_description": {
+      "field": "description",
+      "part_name": "AirshipEnvelope",
+      "source": "This rigid airship envelope is available in various different shapes and sizes."
+    },
+    "#KerbaLoc_Part_e56eab318030c321f609d2fdb8119a072a634a4638600378da4f2e0810a46c84_title": {
+      "field": "title",
+      "part_name": "BallastTank",
+      "source": "Ballast Tank"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:d998dc5768d5ca8be3390fdfc606eb5d77f97da30bfcc03c4248bbe4f4842eed",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

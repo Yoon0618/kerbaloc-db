@@ -1,0 +1,72 @@
+{
+  "keys_target": 12,
+  "keys_translated": 12,
+  "lang": "ko",
+  "mod_id": "KaioSpaceKSPStarship2021",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_2d655292daa319c696b9172122a58d87a540d933dab8ba6fffef7b74793de1e9_title": {
+      "field": "title",
+      "part_name": "KS_SS_FwdFlap_Left",
+      "source": "KaioSpace Starship Left Forward Flap"
+    },
+    "#KerbaLoc_Part_35623daee8b47da2a3553dd8244af61dc0625062e9fd08aeb57060cca9e28a13_title": {
+      "field": "title",
+      "part_name": "KS_SS_AftFlap_Right",
+      "source": "KaioSpace Starship Right Aft Flap"
+    },
+    "#KerbaLoc_Part_3b8e8b24395f47f6c85a086ddc562687cf421b7f76f7bb879962e8597d1f8a1d_title": {
+      "field": "title",
+      "part_name": "KS_SS_TankSection",
+      "source": "KS Starship Tank Section"
+    },
+    "#KerbaLoc_Part_3e71898bfbb37638347d70b9ef1765b5e9ee62eb532eb72a4f49a282ba4e6e2e_description": {
+      "field": "description",
+      "part_name": "KS_SS_AftFlap_Right",
+      "source": "Flap that butt."
+    },
+    "#KerbaLoc_Part_5669dc3d1a2805160d89f517191319f7937de8d7c223e7b7df987b505c9b6506_description": {
+      "field": "description",
+      "part_name": "KS_SS_FwdFlap_Left",
+      "source": "This flap includes a camera facing downwards. (Requires HullCamVDS & NeptuneCamera)"
+    },
+    "#KerbaLoc_Part_6ccd0af681a86ce0eb2e44b5c764ea02ee53009333bbf52db64bbfdd8f9b9674_description": {
+      "field": "description",
+      "part_name": "KS_SS_FwdFlap_Right",
+      "source": "The flappening is happening."
+    },
+    "#KerbaLoc_Part_863eac8a2953bffa9d1eebdf7953e63aa415d161963c0fdaf46d2cd739f1c5b7_title": {
+      "field": "title",
+      "part_name": "KS_SS_NoseCone",
+      "source": "KS Starship Prototype Nose"
+    },
+    "#KerbaLoc_Part_aadb9d10b8e195fdf1b8e8fe8da0821f22d2403731efc4eaa67f473499319686_title": {
+      "field": "title",
+      "part_name": "KS_SS_AftFlap_Left",
+      "source": "KaioSpace Starship Left Aft Flap"
+    },
+    "#KerbaLoc_Part_ae7ddb946ec314acb72b7aced4b06c19e2511f3dfda3dcef631e6c08ce816f67_description": {
+      "field": "description",
+      "part_name": "KS_SS_AftFlap_Left",
+      "source": "Flap that butt."
+    },
+    "#KerbaLoc_Part_c1693f08ec4a23abdb2d3a4d5b7d9af14f2641e26ab37e1a6b2436f30b49fb47_title": {
+      "field": "title",
+      "part_name": "KS_SS_FwdFlap_Right",
+      "source": "KaioSpace Starship Right Forward Flap"
+    },
+    "#KerbaLoc_Part_c8ce69ebbbc699ab747da24005df7ff7da1ce9cab5bee9662b42172b65d5b799_description": {
+      "field": "description",
+      "part_name": "KS_SS_TankSection",
+      "source": "Made of stainless steel, this tank section is capable of holding quite a bit of propellant. You can technically SSTO with it... if you have no payload..."
+    },
+    "#KerbaLoc_Part_d4cc518003a2926bde4e6ef33a440d80a6034452a2c92eee2746862eb9b097f0_description": {
+      "field": "description",
+      "part_name": "KS_SS_NoseCone",
+      "source": "Made of stainless steel, this nose allows for flight tests."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:f5ffc24d0ba4374adbb11c29dc98c71220de8f5bd17a5e2ea6fb49840b1f36e8",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

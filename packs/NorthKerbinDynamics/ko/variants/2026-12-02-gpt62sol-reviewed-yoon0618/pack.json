@@ -1,0 +1,602 @@
+{
+  "keys_target": 118,
+  "keys_translated": 114,
+  "lang": "ko",
+  "mod_id": "NorthKerbinDynamics",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_028d6d55ca35ef5cea48ccaf1ecfe3fd5abd3fa222490f585582669f65fdb647_title": {
+      "field": "title",
+      "part_name": "k12Cloudmaker",
+      "source": "K-12 Cloudmaker"
+    },
+    "#KerbaLoc_Part_076cca88cd8495c7a0a3b84b343b8b2c70782d162498dde1cfb46394ca7f5267_title": {
+      "field": "title",
+      "part_name": "harpKV2",
+      "source": "Old KV-2 Turret"
+    },
+    "#KerbaLoc_Part_08372544869229da8a2bc6856b92486f21e1e2f9d80bca7629e09a46b6c56487_title": {
+      "field": "title",
+      "part_name": "harpScudNuclear",
+      "source": "Scud Missile (Nuclear)"
+    },
+    "#KerbaLoc_Part_0944e87d80fdeb826fc311f59d27de0466c3356f3741db680118baa26a89b1ec_description": {
+      "field": "description",
+      "part_name": "harpAK230",
+      "source": "A dual barreled 30mm Russian CIWS."
+    },
+    "#KerbaLoc_Part_09b6157468356fbc85c0644cde1b3467e1faaa79952329b42c3650cdf4428b48_description": {
+      "field": "description",
+      "part_name": "harpCastleBravo",
+      "source": "A large Hydrogen Bomb with a 15Mt yield weighing in at 10.7 tonnes, it's hard to transport but devestatingly powerful."
+    },
+    "#KerbaLoc_Part_0be19332f305d41a5f0871f394171442be73852fe6e596f3f4288d0e18b2ada6_title": {
+      "field": "title",
+      "part_name": "harpVulcanPod",
+      "source": "M61 Vulcan Cannon"
+    },
+    "#KerbaLoc_Part_0d56ab8c9073e266e37ee2d0440e50dde23c44cdb91a126157f6d6136345298d_description": {
+      "field": "description",
+      "part_name": "harpV1",
+      "source": "An old, crudely guided flying bomb found beneath the Island Runway. It has a very long range, but not the most accurate."
+    },
+    "#KerbaLoc_Part_104276025141270b822e4e56721f984ea73212c14b2eb7b5202444d783a595a9_description": {
+      "field": "description",
+      "part_name": "GBU39",
+      "source": "You can go ahead and slap a ton of these on your aircraft. I don't mind."
+    },
+    "#KerbaLoc_Part_12ad7d1f9a8900268b41e1297448ba995cb6f04a0e40a0e3ff60c95ba118c038_description": {
+      "field": "description",
+      "part_name": "harpAtomAnnie",
+      "source": "A large, 83 ton, 280mm cannon that launches a nuclear warhead up to 30 km."
+    },
+    "#KerbaLoc_Part_149f9ce613dcd2d72167d82a40b6212562064910c8c2ac20e52c8b23d8a1b8ac_description": {
+      "field": "description",
+      "part_name": "harpM198Howitzer",
+      "source": "A versatile mid-sized howitzer that can fire rather quickly"
+    },
+    "#KerbaLoc_Part_18233f501a6f121f8f7de75230e8c5ec4290255ac059fed7823d120eece72c6d_title": {
+      "field": "title",
+      "part_name": "GBU39",
+      "source": "GBU-39 Small Diameter Bomb"
+    },
+    "#KerbaLoc_Part_182b7a4a4d12b901d1480424863bb2fe24b1f36cef07785f6ef0a211200064cd_title": {
+      "field": "title",
+      "part_name": "FAB-5000Bomb",
+      "source": "FAB-5000 Bomb"
+    },
+    "#KerbaLoc_Part_18d8089145e1ad48ad03debff6b1f0a87c200401db0b94e8e901e5dbcefa711c_title": {
+      "field": "title",
+      "part_name": "harpAK230",
+      "source": "AK-230 CIWS"
+    },
+    "#KerbaLoc_Part_19b441a295a4a1cca4f8988499f8ea92974f61ecf54e189fa8f05a0e879e767b_title": {
+      "field": "title",
+      "part_name": "harpCastleBravo",
+      "source": "Castle Bravo"
+    },
+    "#KerbaLoc_Part_1b79a243140660f7a1ef83d3a945a5f2aa77da341e81db3d38bc78a8b7c9d254_title": {
+      "field": "title",
+      "part_name": "harpFlareBox",
+      "source": "Flare Refill Box"
+    },
+    "#KerbaLoc_Part_20186e0824d2761e62126bb909f89418c96471b09698fca3cf412d5c401e6f81_title": {
+      "field": "title",
+      "part_name": "harpGenie",
+      "source": "AIR - 2 Genie Nuclear Missile"
+    },
+    "#KerbaLoc_Part_20dccc530a9db3757e8f11214cfdeaabb9cdfffc05b2c84927ad6397ac6a6806_description": {
+      "field": "description",
+      "part_name": "harpExocet",
+      "source": "A long range anti-ship missile guided by active radar (anti-radiation for now)."
+    },
+    "#KerbaLoc_Part_22b352556961d2dd8bcf4bef6ab9cf9f2e08228fb29853008721820e3685a1aa_description": {
+      "field": "description",
+      "part_name": "harpKV2",
+      "source": "We found this thing on one of the islands near South Kerbin. Very very old but has a big gun so we fixed it up (forgot to paint it though)."
+    },
+    "#KerbaLoc_Part_261c88c16021342e7a01ef53b50f387bedaae3ff5848564ced13e3def8b018f2_title": {
+      "field": "title",
+      "part_name": "harpGSHTurret",
+      "source": "Gryazev-Shipunov GSh-23 Helicopter Turret"
+    },
+    "#KerbaLoc_Part_269796246477d12c038dbae94fd22492e36f5be7ee60566429a0eb947660bcc4_title": {
+      "field": "title",
+      "part_name": "foabBomb",
+      "source": "FOAB"
+    },
+    "#KerbaLoc_Part_2af4760eef487367a1a010a13d443ec55354816a1989553527f3df5aab73ba2c_description": {
+      "field": "description",
+      "part_name": "harpAtomAnnieR",
+      "source": "A large, 280mm cannon that launches a nuclear warhead up to 30 km, this is the radial attach version weighing 65 tonnes."
+    },
+    "#KerbaLoc_Part_2c6f8f2489d48902610d383008b567de06307e437d19d681bf360d9913e90b82_title": {
+      "field": "title",
+      "part_name": "harpKompensator",
+      "source": "2A3 Kompensator 2P"
+    },
+    "#KerbaLoc_Part_2e71d11343b7da1a5262cd65c6d988c9a36612ef0228f6317c66d45f398e0ba5_description": {
+      "field": "description",
+      "part_name": "harpRailgun",
+      "source": "A prototype railgun made from the parts in the back, can fire a shell at mach 7, but at the cost of plenty of electric charge."
+    },
+    "#KerbaLoc_Part_2f4fde379e36dd84f4be1da9af864ed274a23414778a8e548fa4153d3f6b2b5f_title": {
+      "field": "title",
+      "part_name": "FAB-100Bomb",
+      "source": "FAB-100 Bomb"
+    },
+    "#KerbaLoc_Part_3110495915bb7327c69c958699df8bc5b953f1bd36e6e797e389e1c7afdbd862_description": {
+      "field": "description",
+      "part_name": "harpRocketTube",
+      "source": "It's a tube that you stick rockets in, nothing more... nothing less..."
+    },
+    "#KerbaLoc_Part_352aa0bfeed3706ede59eab1a6a472d8a56639c724d9c32b8a2a803ce3e739bf_description": {
+      "field": "description",
+      "part_name": "tsarBomba",
+      "source": "The biggest Hydrogen bomb ever created, Jebediah is pretty pissed that he didn't get it named after him."
+    },
+    "#KerbaLoc_Part_37fdcede34037b868c9266e663eee3b883f47ec44d90b3d99c39e32379c88d19_description": {
+      "field": "description",
+      "part_name": "harpGenie",
+      "source": "The Genie is an oldschool nuclear missile to take out bomber formations, we had a few lying around in the back so we decided to put them to use. WARNING: Detonation possible if jiggled"
+    },
+    "#KerbaLoc_Part_38c1404a8ac600cd4d7db9701e29f878d8aecddeec793e972338b3ee4572cb7f_description": {
+      "field": "description",
+      "part_name": "moabBomb",
+      "source": "Considered the largest and most dangerous conventional bombs, with a blast radius of 180 meters, you better stay very far away."
+    },
+    "#KerbaLoc_Part_3ab527a3a5bbf3d2b8e4e8a98495e1b92787e75e631051a7f7afed7eb0b77901_description": {
+      "field": "description",
+      "part_name": "harpVulcanPod",
+      "source": "An M61 20mm Vulcan cannon firing 6k rounds per minute for your gunpod!"
+    },
+    "#KerbaLoc_Part_3c8069fd632ec446bf81364c999e4349f4e776504c5490cb54eb56c31068e085_title": {
+      "field": "title",
+      "part_name": "harpLAV25",
+      "source": "LAV-25 Turret"
+    },
+    "#KerbaLoc_Part_457acb31e0faba4c1eb8a87a70befd27569ffc53de174fbbb430a58351fa443c_description": {
+      "field": "description",
+      "part_name": "chaparralTurret",
+      "source": "A compact missile turret created to hold 4 sidewinder missiles, meant for anti-aircraft capabilities."
+    },
+    "#KerbaLoc_Part_476347ba08f344710f00ea25e5a8d5ec15fc4da77f9c24833601b9685359e1bf_description": {
+      "field": "description",
+      "part_name": "harpLAVADTurret",
+      "source": "A modified LAV Turret fitted with a GAU-12/U Equalizer Gatling Gun and 2 stinger pods for short range air defense."
+    },
+    "#KerbaLoc_Part_4932ba95467b4f56e2a056edce50a743bdbb015ab8bc7e7f563f2bfb9f391939_title": {
+      "field": "title",
+      "part_name": "b83Nuke",
+      "source": "B-83 Nuclear Bomb"
+    },
+    "#KerbaLoc_Part_4b958b7ce7e31a8ecbeab14a9b8689f8b0d122962d9c88c117767fad36dda462_description": {
+      "field": "description",
+      "part_name": "harpLAV25",
+      "source": "A LAV-25 turret equiped with a 25mm Bushmaster chaingun and 2 TOW launchers"
+    },
+    "#KerbaLoc_Part_4cbfd21beb40ea5ef3e8694ea8882c7d5c064c8f782b5452835060a4254d67a1_title": {
+      "field": "title",
+      "part_name": "harpB61Nuke340",
+      "source": "B-61 Nuclear Bomb (340kt)"
+    },
+    "#KerbaLoc_Part_51ed5a7d7ec5186efd4325550570cc764af1f6e070526f8be0f615194e81eb25_title": {
+      "field": "title",
+      "part_name": "harpMk45",
+      "source": "Mk45 Naval Gun Turret"
+    },
+    "#KerbaLoc_Part_523dcdf84f2009324a6c68e03ef8dd04965e4296a3d8dcd78d548916f16ae1ce_description": {
+      "field": "description",
+      "part_name": "harpMk45",
+      "source": "A 127mm naval gun turret, has a high elevation range and is capable of anti aircraft operation as well as anti-vehicle."
+    },
+    "#KerbaLoc_Part_563115ca6618f77a53701ecc62e0753f1f272ec5d2e63a6daf79fe6fbb512d56_description": {
+      "field": "description",
+      "part_name": "harpFlareBox",
+      "source": "A box full of spare Flare charges,"
+    },
+    "#KerbaLoc_Part_58f91f5a1e0a944d293fc684eebbc44c9f0f2af1ca7159e8f36a5bb454a2954a_description": {
+      "field": "description",
+      "part_name": "davyCrockettLauncher",
+      "source": "A recoilless 155mm rifle designed to house and launch a Davy Crockett nuclear warhead."
+    },
+    "#KerbaLoc_Part_5cf9fec696e8c07f5ba38568fc72e54d37ea85829c71827838f4c43436cc9ae1_title": {
+      "field": "title",
+      "part_name": "agm158",
+      "source": "AGM-158B Cruise missile"
+    },
+    "#KerbaLoc_Part_5e076115562c7799e6b8d542f017ae1380d7be21a1a01f54b3caeb62dcc3411d_title": {
+      "field": "title",
+      "part_name": "moabBomb",
+      "source": "Massive Ordinance Air Burst (MOAB)"
+    },
+    "#KerbaLoc_Part_6152c4d430c885084ce1da5ea9cdcd6b1c18ab753ed1648a58c230e40f148803_description": {
+      "field": "description",
+      "part_name": "scudLauncher",
+      "source": "The launch platform the Scud missile launches from!"
+    },
+    "#KerbaLoc_Part_65c1981acf5aaffb25df70608b75fc941c4263a65128f0d47a0949d77506e385_description": {
+      "field": "description",
+      "part_name": "harpGSHTurret",
+      "source": "A dual barreled 14.5mm GSh-23 gun mounted in a turret for your convenient strafing needs! Great on attack helos!"
+    },
+    "#KerbaLoc_Part_65de8e5df0e61c190bf4f364547076878398e3a4e4174213f2b0a0e2f93a5eaa_title": {
+      "field": "title",
+      "part_name": "harpTomahawkConv",
+      "source": "Tomahawk Cruise Missile (Conventional)"
+    },
+    "#KerbaLoc_Part_69fc3ec4b29defb5f19fc7c5da5bbd3def401a9df5ebbb74a3a5f4204069a15d_title": {
+      "field": "title",
+      "part_name": "harp12kBomb",
+      "source": "12,000lb Conventional Bomb"
+    },
+    "#KerbaLoc_Part_6c1a4b1c0ef3a69efc146ed3ed1c4c50604acea2c2f117c08a4c8eea1a2f3f8c_description": {
+      "field": "description",
+      "part_name": "harpKompensator",
+      "source": "A huge 406mm nuclear howitzer created soon after the Nuclear Valentina by Kalsovich Kerman, we believe he was compensating for something."
+    },
+    "#KerbaLoc_Part_6d49315f365842d7d8d51d783ffaca0aa446202256e802879b6a1225a232e94e_title": {
+      "field": "title",
+      "part_name": "harpLAVADTurret",
+      "source": "LAV AD Turret"
+    },
+    "#KerbaLoc_Part_72ce81901bac2a80f601c926a24493e030843f32803c25d30db7b8d6b46e97d0_title": {
+      "field": "title",
+      "part_name": "harpKarl",
+      "source": "Karl Gerat 041"
+    },
+    "#KerbaLoc_Part_7e255df4ace5556cd196126d043fb327a6f7ca6dfeba4ab4a8130a8efa9f681e_title": {
+      "field": "title",
+      "part_name": "harpOhka",
+      "source": "Yokosuka MXY7 Ohka"
+    },
+    "#KerbaLoc_Part_822e4832a76d254fe27188702c1faa8bc589d66e460fc06c3432743bc3a603a8_description": {
+      "field": "description",
+      "part_name": "harpPod",
+      "source": "An empty gun pod for attaching the modular guns, take a GSh-23, GSh-301, Vulcan 20mm, and M129 40mm Grenade Launcher."
+    },
+    "#KerbaLoc_Part_8864db4897d2fad1c906b06b91aa48607b417fea0e096c338b3fac7630d8c7e8_description": {
+      "field": "description",
+      "part_name": "FAB-5000Bomb",
+      "source": "5000kg unguided russian bomb. That thing is HUGE!"
+    },
+    "#KerbaLoc_Part_8a717c7d217d2cdd9a52a47f7a6c11e2077f3afda10005cf15ae9ceae130cc5c_description": {
+      "field": "description",
+      "part_name": "harpMGMTube",
+      "source": "It's a tube that you stick rockets in, nothing more... nothing less..."
+    },
+    "#KerbaLoc_Part_8d899c297c9331a2e0dea0901c1f7c5da3982028033bd47170b09bfcbd292fa9_title": {
+      "field": "title",
+      "part_name": "paveWayIV",
+      "source": "Paveway IV Guided Bomb"
+    },
+    "#KerbaLoc_Part_917e4ec15d3021dd8dbf1418eef6ae47ea62fb3b33ebe7033c8b7bf05df2ddb8_title": {
+      "field": "title",
+      "part_name": "harpGSH301Pod",
+      "source": "Gryazev-Shipunov GSh-301"
+    },
+    "#KerbaLoc_Part_91a649bfec5cac76c56e0a1046731f1ca965a60a3815ea5a923ab57f3d0a0d13_title": {
+      "field": "title",
+      "part_name": "harpV1",
+      "source": "V-1 Flying Bomb"
+    },
+    "#KerbaLoc_Part_93dea397ffbd24474a6f10766d3ba2559e43865b75eb6b96e185a43ea79483a2_description": {
+      "field": "description",
+      "part_name": "harpPaladinTurret",
+      "source": "A Turret housing a 155mm howitzer capable of firing quickly and at extreme range."
+    },
+    "#KerbaLoc_Part_97e52f0ecdaa93f20b2c27054fb35e183ae37808faf66042f2ebf2f6c95c5cd5_title": {
+      "field": "title",
+      "part_name": "harpScud",
+      "source": "Scud Missile (Conventional)"
+    },
+    "#KerbaLoc_Part_984b7ffa33204fc6e98b8bc395ab55f15089b74e6230d3c42f252f132dc13f4d_title": {
+      "field": "title",
+      "part_name": "harpM129Pod",
+      "source": "M129 Grenade Launcher"
+    },
+    "#KerbaLoc_Part_98d1d4d252667b9b4cb0f689b3d3f0e7cc66fcda1e74883148de2cd33a836fcb_title": {
+      "field": "title",
+      "part_name": "harpM198Howitzer",
+      "source": "M198 155mm Howitzer"
+    },
+    "#KerbaLoc_Part_9ae6e1e92958106558199796dce03e7d14b954d09438b53d0feb517c92849bff_description": {
+      "field": "description",
+      "part_name": "harpTomahawkConv",
+      "source": "Long distance sub-sonic air-launched cruise missile.This is the conventional version of the Tomahawk Missile."
+    },
+    "#KerbaLoc_Part_9b203f2d9b59243810bc0d85f9b1c0b0974f3008fd53010b175cf3acceaf54ba_title": {
+      "field": "title",
+      "part_name": "harpMGM",
+      "source": "MGM-140 ATACMS"
+    },
+    "#KerbaLoc_Part_9b431ea1e13a585d87444d018385670e1d08b276182dc486123b3054ef481c2c_description": {
+      "field": "description",
+      "part_name": "harpMGM",
+      "source": "A long range artillery missile, meant to be launched from an MLRS."
+    },
+    "#KerbaLoc_Part_9c3a52934b9a8d8ebe2fadbf6416119d3dc82de013f780453e1be9e41e272452_title": {
+      "field": "title",
+      "part_name": "harpMGMCap",
+      "source": "MGM Tube Cap"
+    },
+    "#KerbaLoc_Part_9e5654315e8a700006bc8af9ea3a2b793cf6f5f83b7bab1119682035b1185fdb_title": {
+      "field": "title",
+      "part_name": "harpPaladinTurret",
+      "source": "M109 Paladin Turret"
+    },
+    "#KerbaLoc_Part_a4172da5b406bfad419af2a434e6d6a4afdd195e155976e35692e702553cfd88_description": {
+      "field": "description",
+      "part_name": "harpB61Nuke340",
+      "source": "An unguided nuclear bomb that can be dropped by conventional fighters, this has a yield of 340kt"
+    },
+    "#KerbaLoc_Part_a5fa3b536592d9f8bceee643131b231f6cf398313f5b5d152a319efb13967494_description": {
+      "field": "description",
+      "part_name": "harpGSHPod",
+      "source": "A dual barreled 14.5mm GSh-23 gun mounted in a gunpod for your convenient strafing needs!"
+    },
+    "#KerbaLoc_Part_a6292a3b903a6f8d17225344a8c2ca0204b11df3b004eea9360dc950c8e922bc_title": {
+      "field": "title",
+      "part_name": "harpMGMTube",
+      "source": "MGM Tube"
+    },
+    "#KerbaLoc_Part_a78c2f52d24f7df9fb848538c1f1e3001a29548824bc37188150e60920031f3f_title": {
+      "field": "title",
+      "part_name": "harpPod",
+      "source": "Modular Gunpod"
+    },
+    "#KerbaLoc_Part_ab36f6c68fe6311dafaebd0291de3b33e331924c1a44514a461c1d540d902089_title": {
+      "field": "title",
+      "part_name": "harpBahaCmPod",
+      "source": "Slim Flare Dispenser"
+    },
+    "#KerbaLoc_Part_ac708658a1f5befa10f0c89a9647c49b283cceac4ad49f5b8019b36969afdb7f_title": {
+      "field": "title",
+      "part_name": "FAB-250Bomb",
+      "source": "FAB-250 Bomb"
+    },
+    "#KerbaLoc_Part_adb0a6d91a0a3965c3594281cc891e0ec1c8bafe8afa808d85c0ac1c68a72ff8_title": {
+      "field": "title",
+      "part_name": "launcherMLRSTurret",
+      "source": "MLRS Turret"
+    },
+    "#KerbaLoc_Part_af45cd34896fffc05b34ccb036e37273b0c9237eac3767124269f281ccd3f254_title": {
+      "field": "title",
+      "part_name": "harpAtomAnnieR",
+      "source": "M65 'Nuclear Valentina' Radial"
+    },
+    "#KerbaLoc_Part_b20383b78a22f228fb1e6bffcee8a03fd4b183c5c2e2b48cd5c218b15a6d9f79_description": {
+      "field": "description",
+      "part_name": "thermoMIRV",
+      "source": "A small, 0.625 meter, gps guided MIRV, launch them individually with different GPS targets for maximum effectiveness."
+    },
+    "#KerbaLoc_Part_b46eefc64254287e0357b15a67494503d2baa936518c8fdde4c1a98a4caf6c16_title": {
+      "field": "title",
+      "part_name": "harpRailgunR",
+      "source": "Prototype Railgun Radial"
+    },
+    "#KerbaLoc_Part_b4d11e770fcd1e413a9482898a8fabccd038611ddc10d506d97fce305859f06e_description": {
+      "field": "description",
+      "part_name": "FAB-100Bomb",
+      "source": "100kg unguided russian bomb."
+    },
+    "#KerbaLoc_Part_b6090d44cecee618d733f9857dec9a9088071e6bf1041f6b7a4a5ee798158469_title": {
+      "field": "title",
+      "part_name": "harpRocketTube",
+      "source": "Rocket Tube"
+    },
+    "#KerbaLoc_Part_b6768d0a4286b321ae70ad9411f620d8a28376809566ddc158a359c530040b54_description": {
+      "field": "description",
+      "part_name": "harpRailgunR",
+      "source": "A prototype railgun made from the parts in the back, can fire a shell at mach 7. This is the Radial attach version."
+    },
+    "#KerbaLoc_Part_b71261bca6f0e07592bd6a144d07d061e03125a4e4d557d2af7d05366aa0a6c7_title": {
+      "field": "title",
+      "part_name": "thermoMIRV",
+      "source": "W88 ThermoNuclear MIRV"
+    },
+    "#KerbaLoc_Part_b787bc4051781c59edb2c8afff8665b7c7f82b26fe31d41f2e9a34cc17f4273b_description": {
+      "field": "description",
+      "part_name": "k12Cloudmaker",
+      "source": "A very old, and very large 44,000 lb bomb."
+    },
+    "#KerbaLoc_Part_b7e41ac5ac77fd6d274a2aa6fe844667121aead76730b369434200a2afa5ffaa_description": {
+      "field": "description",
+      "part_name": "paveWayIV",
+      "source": "A very powerful tank-busting bomb that is gps guided to the target."
+    },
+    "#KerbaLoc_Part_bd7e4273f79b4a84f77c72a10792241d321b659fac35169abf145738784a963d_title": {
+      "field": "title",
+      "part_name": "harpExocet",
+      "source": "MM-40 Exocet Anti-Ship Missile"
+    },
+    "#KerbaLoc_Part_be48e86ce1fb65c59546a00c597baa10d904a88c4be225bf7b446e1736018f05_description": {
+      "field": "description",
+      "part_name": "harpScudNuclear",
+      "source": "A long range, Scud artillery missile that uses GPS coordinates to fire on a target. This one packs a nuclear payload!"
+    },
+    "#KerbaLoc_Part_beffbc2173c488901ba6a3fe9809d4835ebfe0fd96cc34a1cce3b49a074b8884_description": {
+      "field": "description",
+      "part_name": "harpChaffBox",
+      "source": "A box full of spare Chaff charges,"
+    },
+    "#KerbaLoc_Part_bfdb31232169ed1b2527dbee66eea7948ccf282a94ba720f366150a236ce20e5_description": {
+      "field": "description",
+      "part_name": "harpBahaCmPod",
+      "source": "A smaller, more slim countermeasure pod at the cost of less flares."
+    },
+    "#KerbaLoc_Part_c1a77f5a2468fc14c9f0ae8320015114e20ee9dcd55a1d3fc2952d942fb0024d_description": {
+      "field": "description",
+      "part_name": "harpGSH301Pod",
+      "source": "A single barreled 30mm cannon, for mounting in gunpods."
+    },
+    "#KerbaLoc_Part_c644803cd6391f770e8d6cdbd936041414e67fe2b5e7349846b477974eae5a9e_title": {
+      "field": "title",
+      "part_name": "harpGSHPod",
+      "source": "Gryazev-Shipunov GSh-23"
+    },
+    "#KerbaLoc_Part_c6bfa55f5121e2fcbff98553375fd59a00f530c79bc67e5db19f5222c3a34673_title": {
+      "field": "title",
+      "part_name": "davyCrockettLauncher",
+      "source": "Davy Crockett Turret"
+    },
+    "#KerbaLoc_Part_c91cc849d5ea1d9f2433a6efb7e2dc9a6ead3ead6d3252defe582a4711f5fb4e_description": {
+      "field": "description",
+      "part_name": "agm158",
+      "source": "Long distance sub-sonic air-launched cruise missile. This air launched missile has a very long range and is a pretty efficient bunker buster!"
+    },
+    "#KerbaLoc_Part_d0574f464bb5bd6c2a2d1789187f49de888fbe3a203ccd2f0a52591adcee50d5_description": {
+      "field": "description",
+      "part_name": "harpM26",
+      "source": "Medium range Artillery Missile, it is unguided, making it good for wide artillery barrages."
+    },
+    "#KerbaLoc_Part_d1c2ec55afc4af4db87dcac4e70e4a619b48f6a23d3990de90f3269cd0f49c9d_description": {
+      "field": "description",
+      "part_name": "harpOhka",
+      "source": "Short range suicide-plane. The kerbals left a guidance system in the cockpit so they don't have to sacrifice themselves!"
+    },
+    "#KerbaLoc_Part_d4e288a9ef041e4aa02261abc5b719bc528b8b17c8be28a421e6a9c9834cbf33_description": {
+      "field": "description",
+      "part_name": "foabBomb",
+      "source": "Smaller than the MOAB, but much more deadly, the FOAB is a type of thermobaric bomb that has a high explosive yeild, making it have double the blast radius than the MOAB."
+    },
+    "#KerbaLoc_Part_d572bbe30cb0b8a0e9142dd3adbd7024775c59b31684ecdd88180d6857d8e531_description": {
+      "field": "description",
+      "part_name": "harpDavyCrockett",
+      "source": "This tiny warhead only has the yield of around 10 to 20 tons of TNT, but is the tiniest launched nuclear warhead created."
+    },
+    "#KerbaLoc_Part_d7792c293b33c277e1199ecb5533e74eaa2203453bc8f88d18e174438d0a49aa_description": {
+      "field": "description",
+      "part_name": "harpM30",
+      "source": "Medium to Long range Artillery Missile. The M-30 is an enhanced GPS guided version of the M-26 with a longer range."
+    },
+    "#KerbaLoc_Part_d816314565560223f7c7be3c5938f58ad1c3fe748f7f2e153bde20d069bf8ab0_title": {
+      "field": "title",
+      "part_name": "harpM30",
+      "source": "M-30 Artillery Missile"
+    },
+    "#KerbaLoc_Part_d9cbaa177ae24f0b025e124047505217222e7b4d6a154d11b3a8f2b90aa0a5d3_title": {
+      "field": "title",
+      "part_name": "harpDavyCrockett",
+      "source": "W54 Davy Crockett Warhead"
+    },
+    "#KerbaLoc_Part_dcb6ac7d1062cf6991be4bfea07e124efacb1e868a34d28477f5d8c95e4ce9fb_description": {
+      "field": "description",
+      "part_name": "launcherMLRSTurret",
+      "source": "A Multi Launch Rocket System that fits 12 M26 GPS Missiles."
+    },
+    "#KerbaLoc_Part_dcff4f17de8bdaf2538b4a6dc056c1035c35f920cf708221de8745b35f427591_title": {
+      "field": "title",
+      "part_name": "harpM26",
+      "source": "M-26 Artillery Missile"
+    },
+    "#KerbaLoc_Part_e181924a9926b952d3a1a2a2d27f7cb693ee6c3bbd74764166d7c7ddeabcc17e_description": {
+      "field": "description",
+      "part_name": "FAB-250Bomb",
+      "source": "250kg unguided russian bomb. It's a counterpart to the Mk-82."
+    },
+    "#KerbaLoc_Part_e2bfda2875d1e90e3b9007a4491be666e517d1584d125d8ec0fe674ac24d6e68_title": {
+      "field": "title",
+      "part_name": "chaparralTurret",
+      "source": "Chaparral Missile Turret"
+    },
+    "#KerbaLoc_Part_e415c581cda768b5f5fe0964f336a25476baa024d0e07b021edef9245e55ca3b_title": {
+      "field": "title",
+      "part_name": "GBU44",
+      "source": "GBU-44 VIPER SDB"
+    },
+    "#KerbaLoc_Part_e41df27f9d508307561bf40b1f5d5d4935651ff085000c945a5d94789d709b1c_description": {
+      "field": "description",
+      "part_name": "harpStinger",
+      "source": "A fairly short range anti air missile. Can be launched from the LAV-AD turret."
+    },
+    "#KerbaLoc_Part_e667e234cd2cd29d9fc4fec0ccba6ae72ff87eb9248851dd5d8ade301ebee27b_description": {
+      "field": "description",
+      "part_name": "harpAAD",
+      "source": "An extremely quick Anti Ballistic Missile purposed for intercepting and destroying other missiles."
+    },
+    "#KerbaLoc_Part_e6f35378b36d691d28669b3346db0f02269d512ce2a2da94ede6c28f61a7f229_description": {
+      "field": "description",
+      "part_name": "harpM1Howitzer",
+      "source": "A very large, powerful, 203mm howitzer"
+    },
+    "#KerbaLoc_Part_e9ba52d9bbb312089623febe1f0b3c086beb538a34622d36f90c24be61a70000_title": {
+      "field": "title",
+      "part_name": "harpChaffBox",
+      "source": "Chaff Refill Box"
+    },
+    "#KerbaLoc_Part_ea64c683d93d4f16e58f588e798a9e7fc1d9e145edda10c23fcc2f47ed4a563a_title": {
+      "field": "title",
+      "part_name": "tsarBomba",
+      "source": "Tsar Bob-a"
+    },
+    "#KerbaLoc_Part_eae3555cc10f386c1a218872494665b30133a3dfe28234a4af6b02b704162bf5_title": {
+      "field": "title",
+      "part_name": "harpStinger",
+      "source": "Stinger Missile"
+    },
+    "#KerbaLoc_Part_f4992984c10969465d059b056662a433dd4cd1d7aaa0426f2c111dd94ea309e7_title": {
+      "field": "title",
+      "part_name": "scudLauncher",
+      "source": "Scud Launcher"
+    },
+    "#KerbaLoc_Part_f54ad20e49a0a521e2f3f5bf95e9897416aa885e755ae062f723fa279a21fe49_title": {
+      "field": "title",
+      "part_name": "harpAtomAnnie",
+      "source": "M65 'Nuclear Valentina'"
+    },
+    "#KerbaLoc_Part_f5bb06dafb534d647c2e6d75e21311915ecd1d27e317adf0f7eaef2659d8e4c3_description": {
+      "field": "description",
+      "part_name": "GBU44",
+      "source": "The VIPER SDB is the perfect tiny SBD for you!"
+    },
+    "#KerbaLoc_Part_f76ee803d857d3b519b62d1aa0cd14574ab45f62037e1465ab7f6f04d66937ab_title": {
+      "field": "title",
+      "part_name": "harpRailgun",
+      "source": "Prototype Railgun"
+    },
+    "#KerbaLoc_Part_f8266c4466e6d72dfa9ee73a336dd09231389aaa1b5a34c321094533d1dd08e5_description": {
+      "field": "description",
+      "part_name": "b83Nuke",
+      "source": "An unguided nuclear bomb that can be dropped by conventional fighters, this has a yield of  1.2Mt."
+    },
+    "#KerbaLoc_Part_f890c3cda0bbb033f3484a074fdc934d400c0e0075df86f3ba83224c28993712_description": {
+      "field": "description",
+      "part_name": "harpMGMCap",
+      "source": "The cap for the MGM Tube"
+    },
+    "#KerbaLoc_Part_f9ef77f268fc01fa5b46de0ec71a7688862f2f38ff6bb1c93507ab6a7dd01427_title": {
+      "field": "title",
+      "part_name": "harpAAD",
+      "source": "AAD Anti Ballistic Missile"
+    },
+    "#KerbaLoc_Part_fa2dba5deb1a6e815904ef04226edeb76ac8a01117fbfc59bb3ab827b5746d6d_description": {
+      "field": "description",
+      "part_name": "harp12kBomb",
+      "source": "12,000lb dumb bomb."
+    },
+    "#KerbaLoc_Part_fbb4a26325c82d73d34d77b23a0bf4d38b7518007530fdcadc8eab1821fd8109_description": {
+      "field": "description",
+      "part_name": "harpScud",
+      "source": "A long range, Scud artillery missile that uses GPS coordinates to fire on a target."
+    },
+    "#KerbaLoc_Part_fcb58f817d87db011ba4fbdef22222c8196a71ad3380ea03b99362d6bf2cca01_description": {
+      "field": "description",
+      "part_name": "harpM129Pod",
+      "source": "A M129 40mm grenade launcer for attachment on a gun pod."
+    },
+    "#KerbaLoc_Part_fd687d3e96d27bfdacee03aebf1f23664d55b1f49d15a51060d8d26d90121759_title": {
+      "field": "title",
+      "part_name": "harpM1Howitzer",
+      "source": "M1 8-inch Howitzer"
+    },
+    "#KerbaLoc_Part_ff9a0daec61e7e6d3d990ab65b45c47b794b1995c110a81557f54f6ee46383af_description": {
+      "field": "description",
+      "part_name": "harpKarl",
+      "source": "An absolutely huge 54cm (540mm) siege mortar, just devestating"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:d5cb990f4e150fad35b184d4008b9eb3fd8be822e523b71d78238c735cf574af",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

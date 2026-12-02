@@ -1,0 +1,32 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "SETI-Greenhouse",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_064a945b917ed100ad98524840cd4d1fe82474cb6aeb3b064b5e6c194e862069_title": {
+      "field": "title",
+      "part_name": "SETIgreenhouse1",
+      "source": "SETI Greenhouse"
+    },
+    "#KerbaLoc_Part_0cbdfb3b9057418bdb916d7e69059216dcd7955823fdb0f482b108d9c817e81b_description": {
+      "field": "description",
+      "part_name": "SETIgreenhouse3",
+      "source": "The large 3.75m SETI Greenhouse, made by famous designer zzz, provides for the life support needs of up to 3 kerbals. To do so, it uses the waste products up to 3 kerbals as well as electric charge."
+    },
+    "#KerbaLoc_Part_62d505a28eba2c76d05827baa07b7b463b132608b0a580bcdaba6ff92ce8267e_description": {
+      "field": "description",
+      "part_name": "SETIgreenhouse1",
+      "source": "The 2.5m SETI Greenhouse, made by famous designer zzz, provides for the life support needs of up to 1 kerbal. To do so, it uses the waste products up to 1 kerbal as well as electric charge."
+    },
+    "#KerbaLoc_Part_fa8d77ac9386927ef9c3c803e63422d31cc96f6fbaffe7fbb23011d98c261bd0_title": {
+      "field": "title",
+      "part_name": "SETIgreenhouse3",
+      "source": "SETI Greenhouse, large"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:a0a65ea29cba2426caf357b7be92f0f83181c626ed0ab1cb359e332dfb14beeb",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

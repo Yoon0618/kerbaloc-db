@@ -1,0 +1,17 @@
+{
+  "keys_target": 163,
+  "keys_translated": 162,
+  "lang": "ko",
+  "mod_id": "StreamlineEnginesRCSsandfueltanks",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_712de35d495ce2872a55ff2cf596fe051f40b8ef1c50c433f97ed13b89db4bc7_title": {
+      "field": "title",
+      "part_name": "nesd25capLFO",
+      "source": "LOC_StreamlineNESD_title_mk2CapLF"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:78329745a7531b7e80bee0739b9f15bf89d0933489ff0fd84080804c9e072334",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

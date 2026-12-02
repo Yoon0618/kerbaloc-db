@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "SpearofLonginus",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0d1a8bee1f5421f7e7090faf3ef8ff28e8817384efda77348a99e2e20b9242fe_title": {
+      "field": "title",
+      "part_name": "SpearOfLonginus",
+      "source": "Spear of Longinus"
+    },
+    "#KerbaLoc_Part_2b08919fabb580f553dfc5f6f7b59e0a118da95dce6e466e3ce03d566e753d10_description": {
+      "field": "description",
+      "part_name": "SpearOfLonginus",
+      "source": "The Spear of Longinus is an extraterrestrial artifact with the power to penetrate any A.T. Field and immobilize beings of god-like power."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:3545501548632445edd57aada68416f16776c9138fd383098ea46ff615b54cde",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

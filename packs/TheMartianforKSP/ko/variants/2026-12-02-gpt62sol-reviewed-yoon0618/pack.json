@@ -1,0 +1,152 @@
+{
+  "keys_target": 28,
+  "keys_translated": 28,
+  "lang": "ko",
+  "mod_id": "TheMartianforKSP",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_08ecd1e69367d194f6019c92f49578de9c8bc15bef5d866e447164dc21accf2f_title": {
+      "field": "title",
+      "part_name": "Ares-MAV-Lander",
+      "source": "Ares Lander Frame"
+    },
+    "#KerbaLoc_Part_0ae6d4856679b153207469ee6ca5ff84d6300bc0100061637e7721ce63c0d2ad_title": {
+      "field": "title",
+      "part_name": "Ares-MAV-Stage1-Engine-Outer",
+      "source": "Ares Stage 1 Main Engine"
+    },
+    "#KerbaLoc_Part_18500baab08da2185d1c637044e2c93c299d3843d954131cc23b71681497c42f_description": {
+      "field": "description",
+      "part_name": "Ares-MAV-LanderEngine",
+      "source": "The lander stage engine of Ares. Powerful and resilient on atmospheric interface. The small tanks that accompany it in the lander frame only grant just over 200m/s of stopping power so be sharp...or be flat."
+    },
+    "#KerbaLoc_Part_2e36ef93da3252fb7dbc8f38f9b5a097854bdb1c359d713cc1e9d8ebba7a848f_title": {
+      "field": "title",
+      "part_name": "Ares-Trailer",
+      "source": "Ares Rover Trailer"
+    },
+    "#KerbaLoc_Part_3176a2cd937ea7a906cf9409a6063cc753d5a14cc0beffd4c17ae472832fbd1f_description": {
+      "field": "description",
+      "part_name": "Ares-MAV-Stage2-Engine",
+      "source": "A weak and very compact engine meant for the vacuum. The Ares upper stage accepts four of it but it also works magnificently on miscellanous 0.625m crafts."
+    },
+    "#KerbaLoc_Part_3567b9f0e9ef605c9c780a7b7a3505358bdb7908811457ca61ffee90ce43592a_description": {
+      "field": "description",
+      "part_name": "Ares-Battery",
+      "source": "A big battery box for driving all your rover-relevant needs. Includes a big solar panel to recharge with and basic life support supplies."
+    },
+    "#KerbaLoc_Part_390dabb304e8db6bb7436ee7d2c7c891dd7ded3caeb21d340d7c8fd33e59e91c_title": {
+      "field": "title",
+      "part_name": "Ares-MAV-Stage1",
+      "source": "Ares Stage 1 Body"
+    },
+    "#KerbaLoc_Part_4c1a8ea1881a4f82887bdbdfddd675bdda450f143069be154708c8c6a077681f_description": {
+      "field": "description",
+      "part_name": "Ares-Trailer",
+      "source": "A small, optional trailer. Use with the Ares Rover and flatbed for even more hauling and storing capabilities."
+    },
+    "#KerbaLoc_Part_54322b832d14b6fae0bee9008929e1a2a52d1647aa02bef36e1b5d8997374de1_description": {
+      "field": "description",
+      "part_name": "Ares-Cockpit",
+      "source": "A cockpit for manned rovers. Big windows, storage space inside, should be comfy for roving across a planet. Not intended to be occupied for extended periods of time. Warranty void if an astronaut drills through the roof."
+    },
+    "#KerbaLoc_Part_5c999c1ad1764f0b8ef46e555384d30f55ecd135e66c2152e0d669463cf0b4d4_description": {
+      "field": "description",
+      "part_name": "Ares-MAV-Pod",
+      "source": "The famous command pod. The windows can be kicked out mid-flight but don't be so eager to do that. The decoupler is to eject anything attach to the top node, typically the Ares Cap and its chute."
+    },
+    "#KerbaLoc_Part_6930ec66d3758d82b717ad8285c92a0cb9afe3ba3d55528c66403f3126665148_description": {
+      "field": "description",
+      "part_name": "Ares-MAV-Stage1-Engine-Outer",
+      "source": "The heavier, outer engine. It has generous thrust and gimbal."
+    },
+    "#KerbaLoc_Part_8fbd0e72ff58c5d38283a38f3ac6f5b557a960003eb9acbee7e404912257251d_description": {
+      "field": "description",
+      "part_name": "Ares-MAV-Stage1-Engine-Inner",
+      "source": "The lighter, inner engine of the ascent first stage. For when less power and no gimbal are needed, or as boosters to the main engine."
+    },
+    "#KerbaLoc_Part_92e73e431250036cbf484c4b59cf5c9e48d3d5cbbb327a94655604b27e461702_description": {
+      "field": "description",
+      "part_name": "Ares-MAV-Stage2",
+      "source": "This basket like section holds the engines, their fuel, and extra batteries for the command pod. It includes its own decoupler for when it is used up."
+    },
+    "#KerbaLoc_Part_9d28266710cae4424ff28d16608c550ee08e936b2f3c32f2b0483a56af0ec99c_title": {
+      "field": "title",
+      "part_name": "Ares-MAV-Leg",
+      "source": "Ares Lander Leg"
+    },
+    "#KerbaLoc_Part_9face9a3e9e96ad7378b5aa7db3bf8f23abc24778097dd7d46f0a93b76f7dfad_title": {
+      "field": "title",
+      "part_name": "Ares-MAV-Stage2-Engine",
+      "source": "Ares Stage 2 Engine"
+    },
+    "#KerbaLoc_Part_ca845ba34a3179a146b95ff43faed78df4030086a643064f4b8d46001aa8898b_description": {
+      "field": "description",
+      "part_name": "Ares-MAV-Stage1",
+      "source": "The ascent first stage. Holds the majority of fuel and the variable engines. It includes its own decoupler."
+    },
+    "#KerbaLoc_Part_cdc848ff0b4494c16511794ebaa8dc208682646698d3425d163b83e133015624_description": {
+      "field": "description",
+      "part_name": "Ares-MAV-Lander",
+      "source": "The lander frame of Ares. It really holds little fuel. Consider enabling crossfeed while needed so that the lander engines can access more than 200m/s dV. It includes its own decoupler."
+    },
+    "#KerbaLoc_Part_d34347d4c5bacac28ff0a8c51413f348a282c6f210dcfe25c7ecb96c768c1973_title": {
+      "field": "title",
+      "part_name": "Ares-MAV-LanderEngine",
+      "source": "Ares Lander Engine"
+    },
+    "#KerbaLoc_Part_d5ddf83651d6f191f847f82bcd7991f2ddb1be07801f6fe299998af0a05c18e9_title": {
+      "field": "title",
+      "part_name": "Ares-MAV-Cap",
+      "source": "Ares Cap"
+    },
+    "#KerbaLoc_Part_dd61b81701b7fa6b8f053931077e3d590707fec872972fd07d86a7e77014b321_description": {
+      "field": "description",
+      "part_name": "Ares-MAV-Cap",
+      "source": "The cap for the Ares pod. Opens to expose the docking port as well as for parachute deployment. <color=\"orange\">Make sure to actually open the cap for the chute to function.</color>"
+    },
+    "#KerbaLoc_Part_e38490200658eb68ac2cf27457126a0c64de82a17f81aa72f6830f0a8dbb7403_title": {
+      "field": "title",
+      "part_name": "Ares-Flatbed",
+      "source": "Ares Rover Flatbed"
+    },
+    "#KerbaLoc_Part_e8681f8b16aa627b479d604b5dd2624e2862d6230daf9e391664ac6e44d2ef8a_title": {
+      "field": "title",
+      "part_name": "Ares-MAV-Stage1-Engine-Inner",
+      "source": "Ares Stage 1 Cruise Engine"
+    },
+    "#KerbaLoc_Part_ed9e7df4a846c92fd61d4bf359bb54b7632432bb12002b8ad21abd306b79a04d_description": {
+      "field": "description",
+      "part_name": "Ares-MAV-Leg",
+      "source": "Beefy leg for Ares MAV. Do not assume that actual beef is in any way involved with this leg."
+    },
+    "#KerbaLoc_Part_f22ff29e29a0096a2f5f44668ae527f04f6ef1bec1c7858bea0e5ee5e6663abc_title": {
+      "field": "title",
+      "part_name": "Ares-Battery",
+      "source": "Ares Rover Battery"
+    },
+    "#KerbaLoc_Part_f400389ddfe85a3d72eb2b9431bc36b14fcc8aadaf3cbb66505d11b6bda555ed_title": {
+      "field": "title",
+      "part_name": "Ares-MAV-Pod",
+      "source": "Ares Command Pod"
+    },
+    "#KerbaLoc_Part_f8d6911106a37045b5259372b6887475822cf2636e729f35c49c9fd0d1c7cec2_description": {
+      "field": "description",
+      "part_name": "Ares-Flatbed",
+      "source": "A big metal panel to go underneath your rover cockpit. Handy for storing all kinds of stuff, or hauling a ridiculous amount of solar panels across a planet."
+    },
+    "#KerbaLoc_Part_fcd2b8230a0e32de2397581cbcb5b22aad0ab624a4be46f6b420b880908ecd5e_title": {
+      "field": "title",
+      "part_name": "Ares-Cockpit",
+      "source": "Ares Rover Cockpit"
+    },
+    "#KerbaLoc_Part_fde69098ccf4f338fe4245138169cd69a303c40cd852f8e3589a6fe8644517fe_title": {
+      "field": "title",
+      "part_name": "Ares-MAV-Stage2",
+      "source": "Ares Stage 2 Body"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:86d09c39fb84a90d84371bc9dd58371340d791fbcfc3c7d97a641862efff1baf",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

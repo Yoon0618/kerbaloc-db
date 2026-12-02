@@ -1,0 +1,42 @@
+{
+  "keys_target": 6,
+  "keys_translated": 6,
+  "lang": "ko",
+  "mod_id": "ColdJsHeliCarrier",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_08b25399abe96d90eba478a59d8b0f4e4b2629acd57672cc63733c12fa4b4999_description": {
+      "field": "description",
+      "part_name": "CJHeliCarEngineColdJ",
+      "source": "Enough to push a small city."
+    },
+    "#KerbaLoc_Part_651645e5b0e709a17c1efdb15065b50c0f093043b62c6c879d013b834a8c7a7d_title": {
+      "field": "title",
+      "part_name": "CJHeliCarEngineColdJ",
+      "source": "Helicarrier ColdJ Engines"
+    },
+    "#KerbaLoc_Part_6ea968d6464618db5f568a6682e7ec26c5470fb48634d3f43581000732fd4878_title": {
+      "field": "title",
+      "part_name": "CJHeliCarrier",
+      "source": "HeliCarrier"
+    },
+    "#KerbaLoc_Part_7283eb984597eb180154b5e0727f9feeb00b0ac53e6e0b50fd5b7287b5a9bbbd_title": {
+      "field": "title",
+      "part_name": "CJRCSHeliCar",
+      "source": "Helicarrier RCS system"
+    },
+    "#KerbaLoc_Part_87e322bc92eb48f1e5e7aa371450081721d60b7d80b4da2d853bd3d3fe02f3ce_description": {
+      "field": "description",
+      "part_name": "CJRCSHeliCar",
+      "source": "Giving you control of the situation. Snaps to a central node in the Helicarrier"
+    },
+    "#KerbaLoc_Part_d4250bbeda7d27c51ed6984a8e271f84f682202f395808084dd1e9583effe91a_description": {
+      "field": "description",
+      "part_name": "CJHeliCarrier",
+      "source": "Shield"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:d4b844283eb18603602d1b6472d549cfec4b52e5cf7fd3c93cbea8f809439a47",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

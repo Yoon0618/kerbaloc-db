@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "Leviathanclass",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0842140ff58c9348607f94a0448b2ab2369c7f5a64a3eb47d7cdf5f1211244b4_title": {
+      "field": "title",
+      "part_name": "LeviathanHull",
+      "source": "Leviathan-class Aircraft Carrier"
+    },
+    "#KerbaLoc_Part_b4550abb00fc605928eb14bbee486f6d07f0b5dda7943ee6201729f3ab323e50_description": {
+      "field": "description",
+      "part_name": "LeviathanHull",
+      "source": "This huge ship, able to transport scores of aircraft, bears the name of the legendary beast of the ocean. Not the Kraken, the other one"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:7fcbd244f289af261c16a03f3fff9053ccaf8f2da9c0dd29462cc03614fac97f",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

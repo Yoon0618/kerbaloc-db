@@ -1,0 +1,32 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "KerbalActuators",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_1965ec0a787fbf873a78afe986cca09f67c05497d6ce9dc30ded7066748cc4bd_description": {
+      "field": "description",
+      "part_name": "wbiSampleArm",
+      "source": "This station arm is great for moving payloads around. You can create a series of snapshots of the arm's position to form a sequence. Sequences let you program the arm to animate it to perform routine tasks such as pre-positioning it to various locations."
+    },
+    "#KerbaLoc_Part_212f3a351f3c2dab929d9a9091a5799c7ae4c4d6e4268ed6edf005e52f13087c_description": {
+      "field": "description",
+      "part_name": "wbiSampleCrane",
+      "source": "This krane works well as a capsule retrieveal device or for picking up wayward kerbals."
+    },
+    "#KerbaLoc_Part_bb2c0daa303281f160b85232056792bd96e60623fa2555d981c48f9f9a4ce512_title": {
+      "field": "title",
+      "part_name": "wbiSampleCrane",
+      "source": "Konstruction Krane"
+    },
+    "#KerbaLoc_Part_ca97c7d8a04148f191ac405f7b3097004276c4f5e809a7f6c41c4f9bb6de876d_title": {
+      "field": "title",
+      "part_name": "wbiSampleArm",
+      "source": "Mk1 Station Arm"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:136b75b3486fdf4be85be69510dc610420925becb665119381f3f5f7a8e4a15e",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,72 @@
+{
+  "keys_target": 12,
+  "keys_translated": 12,
+  "lang": "ko",
+  "mod_id": "KerbalKristmasPack",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_305732c9ec1bbac691cf9ae168cc64bf72b4b07c10de5e0678636c17936de3b3_description": {
+      "field": "description",
+      "part_name": "kkp_light_green",
+      "source": "Help decorate your bases and rockets with these purty bright lights. Now in green!"
+    },
+    "#KerbaLoc_Part_372a2b1cabb224ef6bc6697bc49c38fe8102ff25e5ea3ef9af1175c8bf9fd096_description": {
+      "field": "description",
+      "part_name": "kkp_present",
+      "source": "Santa left something fun under the Kristmas tree for all the kerbals!"
+    },
+    "#KerbaLoc_Part_3bc573c13bee18c3e8b2c43a7dbba160fef5c226af68aeb44bb4a9f9ce977aa6_title": {
+      "field": "title",
+      "part_name": "kkp_light_blue",
+      "source": "Kristmas Light (Blue)"
+    },
+    "#KerbaLoc_Part_3fa31e7213ca43185a6c4f7c53db07144cdbb3afb2db6643d4ef891048f87daf_title": {
+      "field": "title",
+      "part_name": "kkp_light_green",
+      "source": "Kristmas Light (Green)"
+    },
+    "#KerbaLoc_Part_48089a10a093f60cd455da95b3340924d338610a1fa1550e449f424e02e95a96_description": {
+      "field": "description",
+      "part_name": "kkp_light",
+      "source": "Help decorate your bases and rockets with these purty bright lights. Now in white!"
+    },
+    "#KerbaLoc_Part_61670c39c13bb976351032ba819ffe5291a2ecdd356d0d6df60d2575b46b92d8_title": {
+      "field": "title",
+      "part_name": "kkp_light_red",
+      "source": "Kristmas Light (Red)"
+    },
+    "#KerbaLoc_Part_72d8918e60fc08b2a8ab54b10bfa0871e70c6f56e7d09826a220059d138f603a_title": {
+      "field": "title",
+      "part_name": "kkp_light",
+      "source": "Kristmas Light (White)"
+    },
+    "#KerbaLoc_Part_9134b3b738e526b8609f6da5bb21f343c1d00959071604ec78aa4af8180aa6ed_description": {
+      "field": "description",
+      "part_name": "kkp_light_yellow",
+      "source": "Help decorate your bases and rockets with these purty bright lights. Now in yellow!"
+    },
+    "#KerbaLoc_Part_a7d04c278cc5cb45b8946a834a4ffeb26b131450782c79e911fbf1781d0c9f0f_title": {
+      "field": "title",
+      "part_name": "kkp_present",
+      "source": "Kristmas Present"
+    },
+    "#KerbaLoc_Part_b6e6860c2bd31467bdba3314422ed7fa08cf4b6268a59a5d42398291a4025016_description": {
+      "field": "description",
+      "part_name": "kkp_light_blue",
+      "source": "Help decorate your bases and rockets with these purty bright lights. Now in blue!"
+    },
+    "#KerbaLoc_Part_f695c9b2bdfe79851126ea0e133e5499b3d58031c056a31589a708d263743a2c_title": {
+      "field": "title",
+      "part_name": "kkp_light_yellow",
+      "source": "Kristmas Light (Yellow)"
+    },
+    "#KerbaLoc_Part_fc9043d8bc860678edd85ed8ea2306ed7cf7990e93693edd0143f09970eff317_description": {
+      "field": "description",
+      "part_name": "kkp_light_red",
+      "source": "Help decorate your bases and rockets with these purty bright lights. Now in red!"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:6bb7f4bb06c4531616314e965d0bf98f3761f1ed50ab8925222928afeef32f29",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

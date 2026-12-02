@@ -1,0 +1,132 @@
+{
+  "keys_target": 24,
+  "keys_translated": 24,
+  "lang": "ko",
+  "mod_id": "KerbalMotorbikes",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_000ad1a7b2d7a3c0a6e90774bcb3eec8eb837233e9cbc024c716d3326fee42bb_description": {
+      "field": "description",
+      "part_name": "CJSideCar",
+      "source": "Attaches to the blue RD motorbike.Wheel node faces RIGHT of vehicle and is calibrated for the wheel shift that happens when loaded into the world. Turn wheel 180 degrees on horizontal plane to attach."
+    },
+    "#KerbaLoc_Part_140601163a720a1665fca756afa373eac51aa3d67488ca9de506c28035ce490d_title": {
+      "field": "title",
+      "part_name": "CJBikeWheel",
+      "source": "Offroad Motorbike Wheel"
+    },
+    "#KerbaLoc_Part_1537b2e7cc86f32f2f6db00f284f4ae54c38e0247b3bf9a06c6658e55c5078db_title": {
+      "field": "title",
+      "part_name": "CJMotorbikeSkisIntakeBN",
+      "source": "Motorbike RD Skis"
+    },
+    "#KerbaLoc_Part_3963a3e7abc9adef15eaa2f7d7c2a1e630ee672042e9da04cc7b605060bee68c_title": {
+      "field": "title",
+      "part_name": "CJSpeederbike",
+      "source": "Speederbike"
+    },
+    "#KerbaLoc_Part_39bd3bf40127fbd10cefc574097e39227ad4a70bdc750fe45758da0c25f8952c_title": {
+      "field": "title",
+      "part_name": "CJBikeDock",
+      "source": "Bike Dock"
+    },
+    "#KerbaLoc_Part_3dadf098ae5341df1f426ba4656531617c03b153d034d66b3259fe4cdf0c0670_description": {
+      "field": "description",
+      "part_name": "CJMotorbike2",
+      "source": "The blue motorbike that can redock on it's right hand side only. Wheel nodes face left of vehicle and are calibrated for the wheel shift that happens when loaded into the world."
+    },
+    "#KerbaLoc_Part_48ffb4c649d44ef525bb792d836c0b6e2db40665730e3ecc2524c155ebc25c6a_title": {
+      "field": "title",
+      "part_name": "CJMotorbike3",
+      "source": "Motorbike LD"
+    },
+    "#KerbaLoc_Part_5010401655cd1ebfea1c2d9fd1a3e2dd5f5db2b1ba4bb85e7a3ae54574b6c1a8_title": {
+      "field": "title",
+      "part_name": "CJMotorbikeSkisIntake",
+      "source": "Motorbike LD Skis"
+    },
+    "#KerbaLoc_Part_52ce4856ac86e30f1222e9b4c4ee0fef5f314bdfd251bde4616729317b8cb7de_description": {
+      "field": "description",
+      "part_name": "CJSideCar2",
+      "source": "Attaches to the Red LD motorbike.Wheel node faces left of vehicle and is calibrated for the wheel shift that happens when loaded into the world."
+    },
+    "#KerbaLoc_Part_608bb34e465f67479827c8e6e151493d0a748b70882e5c51a9f0952e776992d0_description": {
+      "field": "description",
+      "part_name": "CJMotorbike3",
+      "source": "The red motorbike that can redock on it's left hand side only.Wheel nodes face left of vehicle and are calibrated for the wheel shift that happens when loaded into the world."
+    },
+    "#KerbaLoc_Part_6094501509e9c4b1671580e0a065078e2a6dffff75f74ed0cfa636ccf41e7df2_description": {
+      "field": "description",
+      "part_name": "CJBikeWheel",
+      "source": "A motorbike wheel. When first loaded into the SPH, the outside face is pointed towards the left of the hangar when looking out the open doors. It attaches on it's inner face. When you attach to a vehicle while looking at it's outer face you will see a mark at the 9 o'clock position that is made to look like a valve stem. You must rotate the wheel,while attached, 90 degrees clockwise, so that the valve mark is now at the top, also referred to as the 12 o'clock position, for it to work when out in the world. If your wheels spin uselessly when in world, then you have not done this."
+    },
+    "#KerbaLoc_Part_6f2f2c7d195971dfb5a9cc5fbb122ccde43df6b78eaf235f3742e84135708027_title": {
+      "field": "title",
+      "part_name": "CJSpeederBFlap",
+      "source": "Speeder Flap"
+    },
+    "#KerbaLoc_Part_761237d429a19827496a0e87afcf4607b25570c48666d9c804073b36449bc033_description": {
+      "field": "description",
+      "part_name": "CJSpeederbike",
+      "source": "Return of the Kerbal. Will work on Kerbin up to 1400 metres. Don't touch down on land above 1300 metres sea level or you will find it hard to move. Will work on Laythe up to just over 2000 metres Laythe sea level. Don't touch down above 2000 metres LSL. It is fastest just above sea level and gets slower the higher you go. Make sure you attach 2 Speederbike flaps to the back nodes above the thrust ports so that the SAS can control the pitch or you will find the nose trying to aim for the sky."
+    },
+    "#KerbaLoc_Part_77788dd5b0ee61345cbb9e2d78b7b6e008915d768a7d1ac88c26b0abcaea9609_description": {
+      "field": "description",
+      "part_name": "CJMotorbikeSkisIntakeBN",
+      "source": "Turn your Blue Motorbike into a PWC. Only works at Kerbin sea level. Requires the \"Laythe Booster\" to work on Laythe."
+    },
+    "#KerbaLoc_Part_806cfc6d1c21841288edc06c50b91edfacf2234167c2af1289d4a2429ab88be9_title": {
+      "field": "title",
+      "part_name": "CJSideCar",
+      "source": "Motorbike SideCar"
+    },
+    "#KerbaLoc_Part_840a69afbfc15773d59e674299565cac51fcb1a73ecdd7e2cdeaec47b6d7e20f_title": {
+      "field": "title",
+      "part_name": "CJSideCar2",
+      "source": "Motorbike SideCar"
+    },
+    "#KerbaLoc_Part_9341974240080071b177a9d69fe61f04de420fc8a014d28433c7647ce75baf92_description": {
+      "field": "description",
+      "part_name": "CJMotorbikeSkisIntake",
+      "source": "Turn your Red Motorbike into a PWC. Only works at Kerbin sea level. Requires the \"Laythe Booster\" to work on Laythe."
+    },
+    "#KerbaLoc_Part_9a1bd1e1f6f44b680ad6347f62e6380079d5956b10675262e2fb96d9c2f4b898_title": {
+      "field": "title",
+      "part_name": "CJMotorbikeLaytheBooster",
+      "source": "Motorbike Skis Laythe Booster"
+    },
+    "#KerbaLoc_Part_afb0b28cda9f54eba2d7e1d91ee04d10bb84c2aa7c81018875fb42addd976ead_description": {
+      "field": "description",
+      "part_name": "CJSpeederBFlap",
+      "source": "Keep control of the Speeder Bike"
+    },
+    "#KerbaLoc_Part_b36d113aa7180a59b1100972bbed5e1929b676b36023a83dec9e5afb3b31e303_description": {
+      "field": "description",
+      "part_name": "CJBikeDock",
+      "source": "Designed for docking the motorbikes for transport. 2 of these are required for redocking 1 on the bike and one on the bulkhead."
+    },
+    "#KerbaLoc_Part_c3ecc90643fca4ac12ee471ee8c0f6da522c7cca487f3212d06b233fee646719_description": {
+      "field": "description",
+      "part_name": "CJBikeWheel2",
+      "source": "A motorbike wheel. When first loaded into the SPH, the outside face is pointed towards the left of the hangar when looking out the open doors. It attaches on it's inner face. When you attach to a vehicle while looking at it's outer face you will see a mark at the 9 o'clock position that is made to look like a valve stem. You must rotate the wheel,while attached, 90 degrees clockwise, so that the valve mark is now at the top, also referred to as the 12 o'clock position, for it to work when out in the world. If your wheels spin uselessly when in world, then you have not done this."
+    },
+    "#KerbaLoc_Part_c78005cb3f8e461a0e57a0fa5192126e3f559ce3dfb8a7ee0d0fd8901d3e9455_title": {
+      "field": "title",
+      "part_name": "CJBikeWheel2",
+      "source": "Motorbike Wheel Onroad"
+    },
+    "#KerbaLoc_Part_d9b768e71b4f49b1b967b1f69b14259fcd1425cea7558a1537e8822e5db888a2_title": {
+      "field": "title",
+      "part_name": "CJMotorbike2",
+      "source": "Motorbike RD"
+    },
+    "#KerbaLoc_Part_f14e1a40ea67cd85fac425a3c59ffffc39e416024cb227318476aad695da885f_description": {
+      "field": "description",
+      "part_name": "CJMotorbikeLaytheBooster",
+      "source": "Required to make the Skis work on Laythe. Only works at Laythe Sea Level."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:c9a5960f4abd6a40ad2c5c6216c8e1d40144b56b179b57bcf45cfda3a3982987",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

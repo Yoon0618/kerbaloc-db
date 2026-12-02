@@ -1,0 +1,375 @@
+{
+  "schema": "kerbaloc/pack@1",
+  "lang": "ko",
+  "mod_id": "DMagicOrbitalScience",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
+  "src_sha256": "v1:sha256:6fd9fce3183ff869582613f858b34e9db3a58cd3ad8393a5fa9e872d60f12127",
+  "keys_translated": 70,
+  "keys_target": 72,
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_06c421f41bbcae5dd65ebf0e58f8573637cfa1afc7a21dab6d73bda6a43d40f1_title": {
+      "part_name": "dmRoverMat",
+      "field": "title",
+      "source": "SC-901 Science Micro"
+    },
+    "#KerbaLoc_Part_089767fa000d410160b6c5176f8b66e970b00ca14b5e98f0cf6f81c36c1e0b95_title": {
+      "part_name": "dmUSMagBoom",
+      "field": "title",
+      "source": "Univ. Storage - Magnetometer Boom"
+    },
+    "#KerbaLoc_Part_0e4d1a43a06f0677f1279099f048247635521d236fba05d6f75fb41c411eda99_title": {
+      "part_name": "dmSoilMoisture",
+      "field": "title",
+      "source": "Soil Moisture Sensor"
+    },
+    "#KerbaLoc_Part_10a7f5a18627dac02cfbe77fe38d0da704c5574d929fd352168037a35ec4d745_description": {
+      "part_name": "dmSIGINT.Small",
+      "field": "description",
+      "source": "A mildly oversized radio signals intelligence dish that can be used for listening in to every imaginable from of communication, discovering radio anomalies on a planet's surface, or just impressing your neighbor. Warning: Dish is FRAGILE; it is NOT for use in the atmosphere; CANNOT be retracted! Can be used at up to five times the normal low orbit altitude. This instrument can also be used as a powerful communications antenna."
+    },
+    "#KerbaLoc_Part_11fcc25845803061d68c0e33920af04fd9c200013cbdc5d196fcf41790b76bd6_description": {
+      "part_name": "dmASERT",
+      "field": "description",
+      "source": "The ASERT is an asteroid-only experiment used to study the interior composition of asteroids. It must be paired with a second module placed on the opposite side of an asteroid. When two modules are properly positioned the experiment can be conducted with the science amount dependent on how much of the asteroid the signal passed through."
+    },
+    "#KerbaLoc_Part_1728da181ad819ae48e2ee19a14cd21b1cf6379198a6e992f1ccd12c9c6210b8_title": {
+      "part_name": "dmSIGINT.Small",
+      "field": "title",
+      "source": "Undersize Signals Intelligence Satellite"
+    },
+    "#KerbaLoc_Part_1d5695bb431e86b265dedb00e2e5f0349b1961908bb11ea15843dd34b5473fef_description": {
+      "part_name": "dmReconLarge",
+      "field": "description",
+      "source": "This advanced surveillance camera features two telescopes designed to capture stereographic images while sweeping 90 degree bands of the surface. It includes four non-reusable film cannisters and has extensive on-board processing capabilities. Use this when only the best spy photos of the surface will suffice. Can be used at up to five times the normal low orbit altitude."
+    },
+    "#KerbaLoc_Part_1f82ee15a38656d2c675172bedab83adbbd294acb711d0adc356d5c1f62bb7e6_description": {
+      "part_name": "dmSIGINT.End",
+      "field": "description",
+      "source": "A grossly oversized radio signals intelligence dish that can be used for listening in to every imaginable from of communication, discovering radio anomalies on a planet's surface, or just impressing your neighbor. This instrument also servers as a nose cone, and uses deployable fairing shrouds. Warning: Dish is FRAGILE; it is NOT for use in the atmosphere; CANNOT be retracted! Can be used at up to five times the normal low orbit altitude. This instrument can also be used as a powerful communications antenna."
+    },
+    "#KerbaLoc_Part_1fd355bee61e63066b51e89e34d8a0c816612ced9b9bad45ef330a7b4b70fddb_title": {
+      "part_name": "dmXRay",
+      "field": "title",
+      "source": "XRD Surface Analyzer"
+    },
+    "#KerbaLoc_Part_23026551db32f6e3f7ddabfbe57369483a6469a13c60ce2045f9792aff9f1e56_description": {
+      "part_name": "dmUSAccGrav",
+      "field": "description",
+      "source": "Combines the Double-C Seismic Accelerometer and Gravmax Negative Gravioli Detector into one convenient and aerodynamic container. Use with New Horizon's Universal Storage system."
+    },
+    "#KerbaLoc_Part_2a7446056d2b6ed5a75d740d4c77d3835b186af68f317e7bc8f40f01d3593494_title": {
+      "part_name": "dmsurfacelaser",
+      "field": "title",
+      "source": "Surface Ablation Laser Light Imager"
+    },
+    "#KerbaLoc_Part_2aacd34acffa9951491cd640088c0d113c43994da9848eb9aec527c78bcf0179_title": {
+      "part_name": "dmSolarCollector",
+      "field": "title",
+      "source": "Solar Particle Collector"
+    },
+    "#KerbaLoc_Part_3073334ee688897d81f444d8b275e882b047a4b9a0d120684d35aa2555263a92_title": {
+      "part_name": "dmbioDrill",
+      "field": "title",
+      "source": "ExoKerbol Core Drill"
+    },
+    "#KerbaLoc_Part_36068cc3a715cbb76d47667621c83de904c296dcedade016bc30ffdbdb3dc55f_title": {
+      "part_name": "dmUSScope",
+      "field": "title",
+      "source": "Univ. Storage - Orbital Telescope"
+    },
+    "#KerbaLoc_Part_3771b6dce5e89d4a4932fdd76007a5a300ecb61f7a49ce6ba16dcddc52ab68c7_description": {
+      "part_name": "dmUSImagingPlatform",
+      "field": "description",
+      "source": "This multi-spectral imaging platform is used to study the surface and composition of planets. Use only in orbit."
+    },
+    "#KerbaLoc_Part_389e562d3e70748592ad8d027397b15901857f603671404fc84d35935b2ce334_title": {
+      "part_name": "dmUSAccGrav",
+      "field": "title",
+      "source": "Univ. Storage - Accelerometer / Gravmax"
+    },
+    "#KerbaLoc_Part_42677e240a144e49cbbb73bcdae1998660b0c5e6b57ded458d36ec1f2529917b_description": {
+      "part_name": "dmUSPresTemp",
+      "field": "description",
+      "source": "Combines the PresMat Barometer and 2Hot Temperature Sensor into one convenient and aerodynamic container. Use with New Horizon's Universal Storage system."
+    },
+    "#KerbaLoc_Part_4442e9a77a6650c13ff5e38eb7cf393b7feaf556a2592b852ad8f260cb4b7146_description": {
+      "part_name": "dmAnomScanner",
+      "field": "description",
+      "source": "This small sensor is designed to scan for anomalous signals across several regions of the electromagnetic spectrum. You must be within 250m of the signal to obtain science results; use it from further out to obtain an estimate of the range and distance to the signal. For the best results, return the device to the KSC for further study."
+    },
+    "#KerbaLoc_Part_5509f264a6e47d6a952aa66385657dab7ed711e3341b11a5f9baa4a82464719e_description": {
+      "part_name": "dmUSGoo",
+      "field": "description",
+      "source": "This unit was something one of our engineers came upon while dumpster divin-- Erm, while researching alternative applications for existing technologies. It's a sealed container which appears to be filled with a strange looking substance. We couldn't reach in or break the canister open, but watching how the Goo behaves when subjected to different situations could be very educational."
+    },
+    "#KerbaLoc_Part_55aba969a720bcc5dcb2127de7f42eabbfc1f123f2ff3325190954a907baaedd_description": {
+      "part_name": "dmSolarCollector",
+      "field": "description",
+      "source": "This instrument is designed to collect and store several samples of solar particles."
+    },
+    "#KerbaLoc_Part_599d2c5a6b3dbe4d07650ea75b7410410aa383f4470a2347def101ee17d0adf2_title": {
+      "part_name": "dmUSGoo",
+      "field": "title",
+      "source": "Univ. Storage - Mystery Goo Containment"
+    },
+    "#KerbaLoc_Part_5a83c90a00ff70a02af58d1b22b72605c175a144eaea0ba1d1b6f60ad519409a_description": {
+      "part_name": "dmbioDrill",
+      "field": "description",
+      "source": "The ExoKerbol Core Drill (XKCD) is designed to collect subsurface core samples to search for signs of biological activity on atmospheric planets. Three drill core samples can be stored in the incubation chambers for return. Check drill animator orientation with the preview in the VAB/SPH."
+    },
+    "#KerbaLoc_Part_5ead4cd8b1f5fab78fb057070627e8a53bb59f578a55e0012f7fc41aaaeb0ffd_description": {
+      "part_name": "dmDAN",
+      "field": "description",
+      "source": "The Dynamic Albedo of Neutrons instrument scans the upper layers of the surface to detect any hydrogen molecules within, specifically searching for water."
+    },
+    "#KerbaLoc_Part_5fc2a81a5d6b49d94eb19cec42e89c862a3f64d095eb332cc45652fe4aef8e30_description": {
+      "part_name": "dmmagBoom",
+      "field": "description",
+      "source": "The magnetometer instruments are used to determine the magnitude and direction of planetary magnetic fields. The long boom separates these instruments from any interference caused by magnetic elements in the probe. Use in low to high orbit or on the surface. Not for use during atmospheric flight."
+    },
+    "#KerbaLoc_Part_6424bf00ad123e411364cd69106e4e7abf60062e14ced85ab99bce80d9ebddb8_title": {
+      "part_name": "dmscope",
+      "field": "title",
+      "source": "Orbital Telescope"
+    },
+    "#KerbaLoc_Part_642fe9313a37bd28a5f5bdc8df55b82b1064c96f4db6bd639d686eed4b84585e_title": {
+      "part_name": "dmSeismicPod",
+      "field": "title",
+      "source": "Seismic Sensor Pod"
+    },
+    "#KerbaLoc_Part_6be04ddcc6a80c2d393e591dfac9308e8eee7c6af0bcf1bcab515419e9f1bcab_title": {
+      "part_name": "dmUSSolarParticles",
+      "field": "title",
+      "source": "Univ. Storage - Solar Particle Collector"
+    },
+    "#KerbaLoc_Part_6efe85091614b6a06ed7bd871de0985a0d43626634f380b5713114b34f25a549_title": {
+      "part_name": "dmGoreSat",
+      "field": "title",
+      "source": "GORESat"
+    },
+    "#KerbaLoc_Part_70b27cd1b47f1512850d83223b371c1e56fc2aacadfd3c97933a180318085a86_description": {
+      "part_name": "dmImagingPlatform",
+      "field": "description",
+      "source": "This multi-spectral imaging platform is used to study the surface and composition of planets. Use only in orbit."
+    },
+    "#KerbaLoc_Part_72e012ca5161941cef0123d43d1fa9ec418f86a04deaf3ecdfcba4d23d46548e_title": {
+      "part_name": "dmReconLarge",
+      "field": "title",
+      "source": "Big Brother Stereo Surveillance Camera"
+    },
+    "#KerbaLoc_Part_7551a69780ff5807c1a55c819d5892675765a7bf57325412a30899f2a4719b3e_title": {
+      "part_name": "dmUSGoreSat",
+      "field": "title",
+      "source": "Univ. Storage - GORESat"
+    },
+    "#KerbaLoc_Part_75a876ab4a84333756bec1563df0aed0bb196610ac1e0e307f0dfca47a1db0ae_description": {
+      "part_name": "dmUSAsert",
+      "field": "description",
+      "source": "The ASERT is an asteroid-only experiment used to study the interior composition of asteroids. It must be paired with a second module placed on the opposite side of an asteroid. When two modules are properly positioned the experiment can be conducted with the science amount dependent on how much of the asteroid the signal passed through."
+    },
+    "#KerbaLoc_Part_8051c194b45d4969b507a49eaf7a050a5da25b900016466ef0ef0e6cf97142a1_title": {
+      "part_name": "USRPWS",
+      "field": "title",
+      "source": "Univ. Storage - RPWS Antenna"
+    },
+    "#KerbaLoc_Part_8183ede2ace2f4ea8d8d9afa9a4b5748db1fed60b938d9315aa99fb6ef2e1439_title": {
+      "part_name": "dmRoverGoo",
+      "field": "title",
+      "source": "Micro Goo Containment Pod"
+    },
+    "#KerbaLoc_Part_84a607efeeb6fc38618b4582c778d351f71d3116b331c499ef3ee6962c59007a_description": {
+      "part_name": "dmReconSmall",
+      "field": "description",
+      "source": "This single-camera surveillance telescope features a continuously panning aperture that covers 110 degree bands of the surface. This model features two non-reusable film cannisters and has limited on-board processing capabilities. Use for obtaining detailed photos of the surface or spotting any unusual features. Can be used at up to five times the normal low orbit altitude."
+    },
+    "#KerbaLoc_Part_856e691a53ed20d09acf61e65bcc88e0b03331293993a4b9bfe3b7a23c6b03ed_description": {
+      "part_name": "dmUSAtmosSense",
+      "field": "description",
+      "source": "The latest in R&D enabled the development of this little marvel, The Sensor Array Computing Nose Cone. It is outfitted with many \"quality\" sensors and a computer salvaged from the highest quality aircraft scrap, enabling it to collect atmospheric data while in flight."
+    },
+    "#KerbaLoc_Part_8cc2bbef159596b3fc66b7c3638f0e0c20f0b947fbebb5b3ce2b47384ec24a7d_description": {
+      "part_name": "dmBathymetry",
+      "field": "description",
+      "source": "Use this submersible science package to explore the uncharted depths of the oceans. Data can be collected above and below the depth threshold to maximize science gain."
+    },
+    "#KerbaLoc_Part_8eb699f6d188c7158c03eaeab76dbc6f3c34248a285e8c6d28b73138d6f9625f_description": {
+      "part_name": "rpwsAnt",
+      "field": "description",
+      "source": "The Radio and Plasma Wave Science instrument measures electrostatic and electromagnetic fields generated by the interaction of planetary magnetospheres and the interplanetary plasma medium. Deploy and use while in low to high orbit. Not for use during atmospheric flight or surface deployment."
+    },
+    "#KerbaLoc_Part_9b9b58019aafe4c109c34b9103ea49a512d7d9dd191fdf3a28ba35ba06c455b5_title": {
+      "part_name": "dmReconSmall",
+      "field": "title",
+      "source": "Little Brother Surveillance Camera"
+    },
+    "#KerbaLoc_Part_9e657526d38c32248182743dd9f9e671a1dfd90b87355c4b363ef35c31b6fdfa_title": {
+      "part_name": "dmASERT",
+      "field": "title",
+      "source": "Asteroid Sounding Experiment by Radiowave Transmission"
+    },
+    "#KerbaLoc_Part_9e85c7ada26ff9fc7776a00787d97f67742b0097890f8ea87ded294811f13f99_description": {
+      "part_name": "dmUSGoreSat",
+      "field": "description",
+      "source": "The Global Orbital Radiance Experiment Satellite (GORESat) monitors the total light reflected from a planet's surface across multiple wavelengths using four cavity radiometers. Can only be used from high orbit."
+    },
+    "#KerbaLoc_Part_a06210e904825a91664173b03734e40403d55961c1227e9c5456a1588d9c3f26_description": {
+      "part_name": "USRPWS",
+      "field": "description",
+      "source": "The Radio and Plasma Wave Science instrument measures electrostatic and electromagnetic fields generated by the interaction of planetary magnetospheres and the interplanetary plasma medium. Deploy and use while in low to high orbit. Not for use during atmospheric flight or surface deployment. Use with New Horizon's Universal Storage system."
+    },
+    "#KerbaLoc_Part_a08c50d7f819e7614b5ea46c1515feea0feb1ff3f6cfad375c7fbb7536ecff87_title": {
+      "part_name": "dmImagingPlatform",
+      "field": "title",
+      "source": "Multi-Spectral Imaging Platform"
+    },
+    "#KerbaLoc_Part_a206c28054f3067f3ddb097f50df89097dffe6975358edc89275ec3f160f3774_description": {
+      "part_name": "dmXRay",
+      "field": "description",
+      "source": "This instrument collects a small surface sample and determines its exact mineral composition through powder X-Ray diffraction. Because Kerbals don't trust what they can't see the chamber has been filled with a special scintillation gas to allow for easy visibility of the X-Ray beam. The drill must contact the surface to obtain a usable sample; perform adequate tests before launch!"
+    },
+    "#KerbaLoc_Part_a235675ea1109acaa4f0891385d6daa6c1a42318c1d198ccb7482a173a2416e7_title": {
+      "part_name": "dmSIGINT",
+      "field": "title",
+      "source": "Oversize Signals Intelligence Satellite"
+    },
+    "#KerbaLoc_Part_a2cbc13067509db48a641916705a05298db224cb8a3586b9a426de4c73203b3a_title": {
+      "part_name": "dmUSAtmosSense",
+      "field": "title",
+      "source": "Univ. Storage - Atmospheric Sensor"
+    },
+    "#KerbaLoc_Part_a6dc189a016ad19223fcc1e8b9cede09bdc10b7ddca20a694864e2ce4a9e41ca_description": {
+      "part_name": "dmsurfacelaser",
+      "field": "description",
+      "source": "Presenting the latest in laser based geological science. This device is capable of vaporizing surface samples to study their composition and expose hidden layers of the surface for further study. Warning: DMagic Orbital Science does not condone the use of this laser in any space combat related hijinks, please refrain from such activities."
+    },
+    "#KerbaLoc_Part_b2a798722a0582bb67d2b3c75881697f269148d7b38e546c553964abfb643a42_description": {
+      "part_name": "dmSoilMoisture",
+      "field": "description",
+      "source": "This orbital sensor deploys a large L-band microwave detector comprised of 82 individual antenna elements. It can be used to study the water content of the upper soil layers and the salinity levels of large water features. Can only be used in low orbit. This instrument can also be used as a powerful communications antenna."
+    },
+    "#KerbaLoc_Part_b8857621ceeb0c05676030a6bacaebe7ea2fc710d089661d04442a677f8fb0d8_description": {
+      "part_name": "dmRoverMat",
+      "field": "description",
+      "source": "New construction techniques have allowed the standard SC-9001 to be built in a new, compact enclosure capable of storing two samples simultaneously."
+    },
+    "#KerbaLoc_Part_c0c6feeb7064bccba621288c29adf95094f5d086ba30e6109e368a140c4e15b1_description": {
+      "part_name": "dmUSMat",
+      "field": "description",
+      "source": "The US-SC-9001 is a cutting edge, self contained laboratory. Have you ever wondered what happens to something in zero G? Or, have you ever pondered the truly meaningful questions? Such as what would happen if I exposed this to the rigors of stellar radiation and an unforgiving vacuum? Comes with complimentary notepad. Recommended for ages 4-8. Small parts inside make it not suitable for small children."
+    },
+    "#KerbaLoc_Part_c8e7a174cf39cc12092cd8d27ec2412d803015d7c7b3542d1ac1c741cb065969_description": {
+      "part_name": "dmUSSoilMoisture",
+      "field": "description",
+      "source": "This orbital sensor deploys a large L-band microwave detector comprised of 82 individual antenna elements. It can be used to study the water content of the upper soil layers and the salinity levels of large water features. Can only be used in low orbit. This instrument can also be used as a powerful communications antenna."
+    },
+    "#KerbaLoc_Part_cd37159c13d2cabd555c12054969c6cfff55af4ad6c4ae9a22a3732190d28236_title": {
+      "part_name": "dmUSSoilMoisture",
+      "field": "title",
+      "source": "Univ. Storage - Soil Moisture Sensor"
+    },
+    "#KerbaLoc_Part_d167baf7adee4d61807e5ed214ef33e9f53b4edfeac578c79b52976d8adfb6e3_description": {
+      "part_name": "dmSIGINT",
+      "field": "description",
+      "source": "A grossly oversized radio signals intelligence dish that can be used for listening in to every imaginable from of communication, discovering radio anomalies on a planet's surface, or just impressing your neighbor. Warning: Dish is FRAGILE; it is NOT for use in the atmosphere; CANNOT be retracted! Can be used at up to five times the normal low orbit altitude. This instrument can also be used as a powerful communications antenna."
+    },
+    "#KerbaLoc_Part_d269bb4382e5f46c7d64fde3e74c3d0f015e635b3400472e6b00195d741fee85_description": {
+      "part_name": "dmRoverGoo",
+      "field": "description",
+      "source": "Advances in materials science have allowed for the construction of a tiny goo pod capable of storing two independent samples simultaneously."
+    },
+    "#KerbaLoc_Part_d33aec23c3cda589c57c814c8bc8d7168edbd05dbc2979945ee38844406b67a1_description": {
+      "part_name": "dmUSScope",
+      "field": "description",
+      "source": "This telescope makes things that are far away look like they are less far away. Use in low to high orbits. Not for use during atmospheric flight or on the surface."
+    },
+    "#KerbaLoc_Part_d62aaab5b0c524c8888a85134e0beb5c4f8783ae0095079315431b3ce814e2b1_title": {
+      "part_name": "dmUSAsert",
+      "field": "title",
+      "source": "Univ. Storage - ASERT"
+    },
+    "#KerbaLoc_Part_d7f3edae78e9c932fe039bbf71fad2660e3d3918786a41806255696ca38d9132_description": {
+      "part_name": "dmGoreSat",
+      "field": "description",
+      "source": "The Global Orbital Radiance Experiment Satellite (GORESat) monitors the total light reflected from a planet's surface across multiple wavelengths using four cavity radiometers. Can only be used from high orbit."
+    },
+    "#KerbaLoc_Part_dc76a742854d888c59a05190fef8d12bf6526103fcbae1a9dc914e52ad354fe3_title": {
+      "part_name": "dmBathymetry",
+      "field": "title",
+      "source": "Submersible Oceanography and Bathymetry"
+    },
+    "#KerbaLoc_Part_dd23675c9a1b28dca92a9d9eaff759f5d1311e77b33474344372cf5f8168db68_title": {
+      "part_name": "dmSIGINT.End",
+      "field": "title",
+      "source": "Oversize Signals Intelligence Satellite"
+    },
+    "#KerbaLoc_Part_e3b9036e0286c3eb340896a87f86b80e47a2c8858c355e8b5cf9d99813fb80fb_title": {
+      "part_name": "dmDAN",
+      "field": "title",
+      "source": "Dynamic Albedo of Neutrons"
+    },
+    "#KerbaLoc_Part_e4e7c137e2652a9b3defd9b160c6da1bd342d08fbe39d851baac7356fa2b8fb7_title": {
+      "part_name": "dmUSImagingPlatform",
+      "field": "title",
+      "source": "Univ. Storage - Multi-Spectral Imaging Platform"
+    },
+    "#KerbaLoc_Part_e5212c43e753b34fa4af06a382dc3bca48d7cf539274b50261c6408e05d1b5a7_title": {
+      "part_name": "dmSeismicHammer",
+      "field": "title",
+      "source": "Seismic Impact Hammer"
+    },
+    "#KerbaLoc_Part_ea07e16c2b57c7696e5024a3b6377cfa5a500cd775c04c71fe85a958a36a4c49_description": {
+      "part_name": "dmSeismicPod",
+      "field": "description",
+      "source": "The Seismic Sensor Pod is designed to be used in conjunction with the DMagic Seismic Impact Hammer. Place at least two pods at variable distances away from the impact hammer using the built-in decoupler mechanism (the pod has a very high impact tolerance) or by placing them on a separate vessel."
+    },
+    "#KerbaLoc_Part_eb5b66757145fced2d46892a036f24138704364f665bf0c049dbd3606d3e0f48_title": {
+      "part_name": "rpwsAnt",
+      "field": "title",
+      "source": "RPWS Antenna"
+    },
+    "#KerbaLoc_Part_f045936fbfbdc1720a95bdf8027e5f6fe0bf7fd6b906dcc28474dc07382a8df6_title": {
+      "part_name": "dmAnomScanner",
+      "field": "title",
+      "source": "Anomalous Signal Sensor"
+    },
+    "#KerbaLoc_Part_f52d61cbc99a35206fef350634ac373c78450809542d2e05753a3de6aeac2dc3_title": {
+      "part_name": "dmmagBoom",
+      "field": "title",
+      "source": "Magnetometer Boom"
+    },
+    "#KerbaLoc_Part_f73579924f6951a5fb61f3ba25c70b2f3dd2d18ad55b50f36c81e02dc1b3e603_description": {
+      "part_name": "dmUSMagBoom",
+      "field": "description",
+      "source": "The magnetometer instruments are used to determine the magnitude and direction of planetary magnetic fields. The long boom separates these instruments from any interference caused by magnetic elements in the probe. Use in low to high orbit or on the surface. Not for use during atmospheric flight. Use with New Horizon's Universal Storage system."
+    },
+    "#KerbaLoc_Part_f7c567b275374ea268ca2fb87aa2290408065054daa4dde402d9f2a6111bae7b_title": {
+      "part_name": "dmUSMat",
+      "field": "title",
+      "source": "Univ. Storage - SC-9001 Science Jr."
+    },
+    "#KerbaLoc_Part_fbadf24cad57c7b95981cbb6d0cb0d9bee0f59b0d0e503d94bd7619bec1a7181_title": {
+      "part_name": "dmUSPresTemp",
+      "field": "title",
+      "source": "Univ. Storage - PresMat / 2Hot"
+    },
+    "#KerbaLoc_Part_fd5283922b39e83885a2dcad0ab52e118a0f1baa5ae9502e608b756de1c61264_description": {
+      "part_name": "dmUSSolarParticles",
+      "field": "description",
+      "source": "This instrument is designed to collect and store several samples of solar particles."
+    },
+    "#KerbaLoc_Part_feac74849b64357dc45b59b9e1ccb5c499a3bb36c3184e126aac4ef9572b2433_description": {
+      "part_name": "dmscope",
+      "field": "description",
+      "source": "This telescope makes things that are far away look like they are less far away. Use in low to high orbits. Not for use during atmospheric flight or on the surface."
+    },
+    "#KerbaLoc_Part_ff8f4b4d8f6a73d7ac220a23523824725b259c5f197580b5954276d2ff3af7d2_description": {
+      "part_name": "dmSeismicHammer",
+      "field": "description",
+      "source": "The Seismic Impact Hammer is used to generate seismic waves that provide information about a planet's interior. Use in conjunction with one or more Seismic Sensor Pods to maximize science return. The hammer must impact the surface for the experiment to succeed."
+    }
+  },
+  "scan_scope": "collected_inputs_only",
+  "requires_full_gamedata_source_match_before_install": true,
+  "install_ready": false
+}

@@ -1,0 +1,262 @@
+{
+  "keys_target": 50,
+  "keys_translated": 50,
+  "lang": "ko",
+  "mod_id": "MoS-AeronauticDepartment",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0a7eed132f827a0804a8245c05d7f2c450ec65d06e962d5bdbb7fa1350d41165_description": {
+      "field": "description",
+      "part_name": "MoS_SLadderQ1",
+      "source": "Sometimes you just need something to help you get in a cockpit."
+    },
+    "#KerbaLoc_Part_0f30eca209650ecdf1b95d43337c5122f6cfa7294419d3f3bcf8157b1e95c71e_title": {
+      "field": "title",
+      "part_name": "MoS_RBSpine05ShortEnd",
+      "source": "0.9375m Razorback Short Spine End"
+    },
+    "#KerbaLoc_Part_0f54ee32fbbdd2947e2925c51faf6138909078f0882f361212904d8c1ddfa156_description": {
+      "field": "description",
+      "part_name": "MoS_RBSpineShortEnd",
+      "source": "A Long razorback spine for all your aesthetic needs."
+    },
+    "#KerbaLoc_Part_10c63badb7e95e9e0954bb16d104a8a0fb3cfc2af6d25d7ecabaf026e7c7dc9b_title": {
+      "field": "title",
+      "part_name": "MoS_SpineIntakeSml",
+      "source": "Small Spine Intake"
+    },
+    "#KerbaLoc_Part_238e26696b7775a49500d8dde79ebe3bd3ab0fd2756f176255bdaedbdbbeb62f_title": {
+      "field": "title",
+      "part_name": "MoS_RBSpineAirbrake",
+      "source": "0.625m Razorback Spine Airbrake"
+    },
+    "#KerbaLoc_Part_25235c5932c6fa44ca357ac3cfa1c88e1c492760aa252952fcee6fc5a62dda13_description": {
+      "field": "description",
+      "part_name": "IRT40Cockpit",
+      "source": "An older design from the days of piston powered interceptors."
+    },
+    "#KerbaLoc_Part_292d1b5ff72f7fc1d8712be9bd8e015c26c27c5891a598496605e34315daab15_description": {
+      "field": "description",
+      "part_name": "Mark1BubbleCockpit",
+      "source": "A next generation inline full bubble cockpit, offering excellent already visibility for sleek highspeed craft."
+    },
+    "#KerbaLoc_Part_2bfce15a1bf7248057891bfc73d86906e7b723ca0e78a442e6d2dc1ed779e9b0_description": {
+      "field": "description",
+      "part_name": "MoS_SpineIntakeSml",
+      "source": "A spine attached airintake."
+    },
+    "#KerbaLoc_Part_2e87f4eec286cf2ed5b774b12b96a985aa560755a5ff69a70b7eb7bd5785f4f5_title": {
+      "field": "title",
+      "part_name": "MoSCone2",
+      "source": "MoS Compact Nose Cone"
+    },
+    "#KerbaLoc_Part_301ff9494e647758615d76e003c688730b1d7754bc922d86c57b25a78f2f4241_description": {
+      "field": "description",
+      "part_name": "MoS_RBSpine05Short",
+      "source": "A Long razorback spine for all your aesthetic needs."
+    },
+    "#KerbaLoc_Part_30f7aac000e0066517936609632b70cf452371bcb615fb281129e7f4d14251ba_title": {
+      "field": "title",
+      "part_name": "MoS_RBSpine05Short",
+      "source": "0.9375m Razorback Short Spine"
+    },
+    "#KerbaLoc_Part_31850d30a5d5cf42e372658efe48b6699938e51a88938de012cecb9e9aad1338_description": {
+      "field": "description",
+      "part_name": "MoS_SLadderS1",
+      "source": "Sometimes you just need something to help you get in a cockpit."
+    },
+    "#KerbaLoc_Part_3bbd36be58378e2dca4c93487060320302dfefcb3c6b6c3e14868189f60e274e_title": {
+      "field": "title",
+      "part_name": "MoS_RBSpine05LongEnd",
+      "source": "0.9375m Razorback Long Spine End"
+    },
+    "#KerbaLoc_Part_3cee08bbec9209d54f6a070d58cd05d1e4dcc3501284893b7ee92d92ca84eaf4_title": {
+      "field": "title",
+      "part_name": "MoS_RBSpine05Short0Adapter",
+      "source": "0.9375m to 0.625m Short Razorback Spine Adapter"
+    },
+    "#KerbaLoc_Part_3e1b9d8e7ce67065d982412893507bbcd9e27d36b6d312d28849adbbfba16d88_description": {
+      "field": "description",
+      "part_name": "MoS_TEST",
+      "source": "Testy Mctesty Face"
+    },
+    "#KerbaLoc_Part_43e8fca036ba8512409032dc15bdbe0ffbcbc09b4c25bb312491e3ec48961274_title": {
+      "field": "title",
+      "part_name": "MoS_RBSpineLong",
+      "source": "0.625m Razorback Long Spine"
+    },
+    "#KerbaLoc_Part_45c416be2cc4281649b7585181f44e8063faede76ac817b0aaa8426918999076_title": {
+      "field": "title",
+      "part_name": "Mark1BubbleCockpit",
+      "source": "Mk1 Inline Bubble Cockpit"
+    },
+    "#KerbaLoc_Part_56bcc9c495c1a3de846ec01234f2cc3ac17219966aca439e2d19dda359b04218_description": {
+      "field": "description",
+      "part_name": "Mark1TandemBubbleCockpit",
+      "source": "A side by side tandem bubble cockpit for trainers, or the more socialble pilot."
+    },
+    "#KerbaLoc_Part_5bfc2135f42d2afd18c55c8f02d26c1efe03c0089ac0e7b3e600d7e9d0650f4a_title": {
+      "field": "title",
+      "part_name": "MoS_RBSpineShortEnd",
+      "source": "0.625m Razorback Short Spine End"
+    },
+    "#KerbaLoc_Part_5f79e56c93622b1cc2f0ec05f8261c9bb29aa36f38272a4f8e285fff1b504590_title": {
+      "field": "title",
+      "part_name": "MoS_RBSpineShort",
+      "source": "0.625m Razorback Short Spine"
+    },
+    "#KerbaLoc_Part_6142308ab8511c94a0bb7d2a6e878838fe3002a87aa6aec4e2e601f5236a250a_description": {
+      "field": "description",
+      "part_name": "Mark1TandemRazorbackCockpit",
+      "source": "A side by side tandem bubble cockpit for trainers, or the more socialble pilot. With a razorback for stylish aerodynamics."
+    },
+    "#KerbaLoc_Part_692d21a592701397ade0c29694b6c2e1029d0fbbc5688073a74b910612a77c50_title": {
+      "field": "title",
+      "part_name": "IRT40Cockpit",
+      "source": "Mk1 Inline Razorback Type40 Cockpit"
+    },
+    "#KerbaLoc_Part_71ad073f49a74c8421104027049f96f12e8263ce71e0d9d3437583851effba83_description": {
+      "field": "description",
+      "part_name": "MoS_RBSpineShort",
+      "source": "A Long razorback spine for all your aesthetic needs."
+    },
+    "#KerbaLoc_Part_7376f82d7ce679a46cd4806a6484942c14f8a620bd9412bc22bb83acc99248e9_description": {
+      "field": "description",
+      "part_name": "MoS_RBSpine05Long",
+      "source": "A Long razorback spine for all your aesthetic needs."
+    },
+    "#KerbaLoc_Part_7724bcd703aae72f470ec3a0c586b9924f0baee6b07ee93930e0820be866abf6_description": {
+      "field": "description",
+      "part_name": "MoS_RBSpineAirbrake",
+      "source": "To make your aircraft slow down."
+    },
+    "#KerbaLoc_Part_7899d3f636df61e7cb297629f6d7f519d988615103ddcc02ecedf1890aa92dd4_description": {
+      "field": "description",
+      "part_name": "MoS_RBSpine05ShortEnd",
+      "source": "A Long razorback spine for all your aesthetic needs."
+    },
+    "#KerbaLoc_Part_7adb81918205f8263bd70033b1aed5ecb51aa28e076dd7dd188a2ce486c0e9b4_title": {
+      "field": "title",
+      "part_name": "MoS_SpineIntakeMid",
+      "source": "Medium Spine Intake"
+    },
+    "#KerbaLoc_Part_7ca6e6ccd1f27f8ef2b7d6e1482756dea09d24a4d5a41f5611038e8cd8b8d645_description": {
+      "field": "description",
+      "part_name": "MoS_RBSpine05LongEnd",
+      "source": "A Long razorback spine for all your aesthetic needs."
+    },
+    "#KerbaLoc_Part_7f5ca0355b63dfb0a5bd0da35b91f262094bb7b5e6f737c1325d52437bb2dba3_description": {
+      "field": "description",
+      "part_name": "MoSCone1",
+      "source": "Less drag due to pointy shape."
+    },
+    "#KerbaLoc_Part_84bc1dc1b9ae1a032b888ed19f5b122456fd0981d02cb88aca5ac9c091ea1ad3_description": {
+      "field": "description",
+      "part_name": "Mark1RazorCockpit",
+      "source": "A next generation inline razorback cockpit. Designed for sleek high speed aircraft that want to look extra sleek and cool."
+    },
+    "#KerbaLoc_Part_88f9fda7a2eeeefd924110d27b968e8b0bf629158c2e868c06b02e0117db26c5_title": {
+      "field": "title",
+      "part_name": "MoS_NoseIntake1",
+      "source": "Undernose air intake"
+    },
+    "#KerbaLoc_Part_8fa4249bdc5db6af598f414f3639f4f8775c08f0a1e08bf90d40e34d6e9e96e0_title": {
+      "field": "title",
+      "part_name": "MoS_RBSpine05Airbrake",
+      "source": "0.9375m Razorback Spine Airbrake"
+    },
+    "#KerbaLoc_Part_951e39006c6ab5d4db0bb12e55c384b9403d5cd23d51fc8a9d80eff8bae1772a_title": {
+      "field": "title",
+      "part_name": "Mark1TandemBubbleCockpit",
+      "source": "Mk1 Inline Tandem Bubble Cockpit"
+    },
+    "#KerbaLoc_Part_9bf1169cb265113b2df7114ace8f8da8292a771b167552a01ec10dc3cacd5cfd_description": {
+      "field": "description",
+      "part_name": "MoS_RBSpine05Short0Adapter",
+      "source": "A Short adapter between 0.9375m and 0.625m Razorback spine parts."
+    },
+    "#KerbaLoc_Part_ab6b482caeb776a60425f684d72d7fccfa200304db0ba244132d6f86ef9ebb75_title": {
+      "field": "title",
+      "part_name": "MoS_TEST",
+      "source": "Testerty Testerton"
+    },
+    "#KerbaLoc_Part_ad292031c35c6bd4b60642eaec3714f63dc2ad1710bc9a87cb7a9e81754e5a29_title": {
+      "field": "title",
+      "part_name": "MoSCone1",
+      "source": "MoS Aerodynamic Nose Cone"
+    },
+    "#KerbaLoc_Part_b14929af23d3a8fac414a8466a86d12138df3f836dc8489d022f986820768493_description": {
+      "field": "description",
+      "part_name": "MoS_RBSpine05Long0Adapter",
+      "source": "A Long adapter between 0.9375m and 0.625m Razorback spine parts."
+    },
+    "#KerbaLoc_Part_b37d5cff45c9bc00051eb1ec2151d4e76c40b1193b1a7f6a5700cfea30f62b1a_description": {
+      "field": "description",
+      "part_name": "MoS_RBSpineLong",
+      "source": "A Long razorback spine for all your aesthetic needs."
+    },
+    "#KerbaLoc_Part_b5b2f2a2db29e719714529dca173ce5a9a74edbc1ed50ec3faef2a60e6566449_title": {
+      "field": "title",
+      "part_name": "MoS_SLadderQ1",
+      "source": "Surface Mount Ladder Quarter 1.25m"
+    },
+    "#KerbaLoc_Part_baad90daf80fce6be30c5651f24719a1beb9e218c18ca0c7dc2b07e1824835f5_title": {
+      "field": "title",
+      "part_name": "MoS_SLadderS1",
+      "source": "Surface Mount Small Ladder 1.25m"
+    },
+    "#KerbaLoc_Part_c1329558d9209239ffbfe0264c3aadee74565ac3677c7d094a5efc852b20ac29_description": {
+      "field": "description",
+      "part_name": "MoS_RBSpine05Airbrake",
+      "source": "To make your aircraft slow down."
+    },
+    "#KerbaLoc_Part_c86495cc5d54e7d28e1c82acaf6a599d55feb790e2318a67158693030536c534_description": {
+      "field": "description",
+      "part_name": "MoSCone2",
+      "source": "A compact nose cone for smaller craft."
+    },
+    "#KerbaLoc_Part_d5eba601d4ecc9708d71ff965521e6fcc52193e1226be04baf308ee350ae3cf2_title": {
+      "field": "title",
+      "part_name": "MoS_RBSpine05Long0Adapter",
+      "source": "0.9375m to 0.625m Long Razorback Spine Adapter"
+    },
+    "#KerbaLoc_Part_e3560c0ce322ed939585549e62389a5a58af518c55299d14038c6343c7789f08_description": {
+      "field": "description",
+      "part_name": "MoS_SpineIntakeMid",
+      "source": "A spine attached airintake."
+    },
+    "#KerbaLoc_Part_e45e106d3aa14de37dd44fa87e55cf332c2eda0556ba5998b6d38e5b4230348d_title": {
+      "field": "title",
+      "part_name": "MoS_RBSpine05Long",
+      "source": "0.9375m Razorback Long Spine"
+    },
+    "#KerbaLoc_Part_f470053cd98250bf41339de2b19f06d627bf7b5cf0cc01fedd060edb80f2690b_description": {
+      "field": "description",
+      "part_name": "MoS_RBSpineLongEnd",
+      "source": "A Long razorback spine for all your aesthetic needs."
+    },
+    "#KerbaLoc_Part_f5b37d3eebb9a8984865b1ba21f786f65b037426fa13556289e08254eb476746_title": {
+      "field": "title",
+      "part_name": "Mark1RazorCockpit",
+      "source": "Mk1 Inline Razorback Cockpit"
+    },
+    "#KerbaLoc_Part_f7680b3138b8c67cc69fd5297401780844103e8fca69001afdcb7b4f9f0c2aea_title": {
+      "field": "title",
+      "part_name": "Mark1TandemRazorbackCockpit",
+      "source": "Mk1 Inline Tandem Razorback Cockpit"
+    },
+    "#KerbaLoc_Part_faa70da750740b34677969da18f27077926d4b727286255581e7ea02bcf75e16_title": {
+      "field": "title",
+      "part_name": "MoS_RBSpineLongEnd",
+      "source": "0.625m Razorback Long Spine End"
+    },
+    "#KerbaLoc_Part_fcfd5041c3f25957af1505cf07cea99a2e303c03f90f4adc3e0c9b73e2ae07ec_description": {
+      "field": "description",
+      "part_name": "MoS_NoseIntake1",
+      "source": "Under nose intake, for transonic aircraft"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:d759e406bd232719ae0010176318eeb78c92abf34cc7c46257be9f08c1ce5e82",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,142 @@
+{
+  "keys_target": 26,
+  "keys_translated": 24,
+  "lang": "ko",
+  "mod_id": "KerbalDriftAgency",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_00d1b7e68cfb112dfdd872db3d03671fe2e4fc2319d416c8e053142af014cb94_title": {
+      "field": "title",
+      "part_name": "kda-rabbit-rally-x-RR",
+      "source": "Rabbit Rally x RR wheel"
+    },
+    "#KerbaLoc_Part_09bc163b8214c9db85823f3926785928df0191f2142c4ac264fa7c2771019d2f_title": {
+      "field": "title",
+      "part_name": "kda-lizard-gt-FR",
+      "source": "Lizard GT FR wheel"
+    },
+    "#KerbaLoc_Part_0fbf3cea63fddf47b1a0e225428d73c6ca3ea5ff0a84adcdd5a249a62e15dd84_title": {
+      "field": "title",
+      "part_name": "kda-rabbit-rally-x-FL",
+      "source": "Rabbit Rally x FL wheel"
+    },
+    "#KerbaLoc_Part_10502c9120de3436756896a5a50ac8e924ffff8fc0bd548b472adbfa5dc03106_description": {
+      "field": "description",
+      "part_name": "kda-lizard-gt-FL",
+      "source": "Independent KDA wheel with imported tire calibration, axle-linked coilovers and shared vehicle controls."
+    },
+    "#KerbaLoc_Part_1d272ebfae83ef357dcbc65ed5010fee9222c178b0fbf5820b06ab11c23c4916_description": {
+      "field": "description",
+      "part_name": "kda-lizard-gt-body",
+      "source": "Converted Automation car. Shared KDA suspension and driving framework."
+    },
+    "#KerbaLoc_Part_215b7b820e8c50681902807eef530ebe65b7057f2b747aec101bf5b1e7471735_title": {
+      "field": "title",
+      "part_name": "kda-lizard-gt-body",
+      "source": "Lizard GT [KDA]"
+    },
+    "#KerbaLoc_Part_22eb376e5bf831dd0bf79053bb9775747a0e0afcee4bfc775811fc436d0d4dc4_title": {
+      "field": "title",
+      "part_name": "kda-rabbit-rally-x-RL",
+      "source": "Rabbit Rally x RL wheel"
+    },
+    "#KerbaLoc_Part_29ee055f7d7e336f6c1be5e4af33e492bbbc6feb0729f09359794ada27def413_description": {
+      "field": "description",
+      "part_name": "kda-lizard-gt-RR",
+      "source": "Independent KDA wheel with imported tire calibration, axle-linked coilovers and shared vehicle controls."
+    },
+    "#KerbaLoc_Part_40ab097d98aa5aa817bc7eeea89986a9d3fc8ee89035fc44620b1d04e6dde1af_description": {
+      "field": "description",
+      "part_name": "kda-rabbit-rally-x-RR",
+      "source": "Independent KDA wheel with imported tire calibration, axle-linked coilovers and shared vehicle controls."
+    },
+    "#KerbaLoc_Part_4cc75f32a05dca29aef6a650e5b75c260ce000070caf13924ed1e189f6072562_title": {
+      "field": "title",
+      "part_name": "kda-lizard-gt-FL",
+      "source": "Lizard GT FL wheel"
+    },
+    "#KerbaLoc_Part_6211d55b21f386b4758c9e20cf41282266252b436788910973790cc24b745343_description": {
+      "field": "description",
+      "part_name": "kda-rabbit-rally-x-FR",
+      "source": "Independent KDA wheel with imported tire calibration, axle-linked coilovers and shared vehicle controls."
+    },
+    "#KerbaLoc_Part_69989b2dec6e77a60bed35f61a03f3964fa007ccdcca3134e930faf1f54127c4_description": {
+      "field": "description",
+      "part_name": "kda-doorway-marker",
+      "source": "Editor-only boarding and EVA locator. Place at the doorway with the arrow pointing away from the car and the frame upright. Match the seat channel. It is invisible and non-colliding in flight."
+    },
+    "#KerbaLoc_Part_6f404d40f2635c69b73a96bfe8ab69677af2dfee03e7b96c9fed91e66213a726_description": {
+      "field": "description",
+      "part_name": "kda-rabbit-rally-x-RL",
+      "source": "Independent KDA wheel with imported tire calibration, axle-linked coilovers and shared vehicle controls."
+    },
+    "#KerbaLoc_Part_73fa4ad53a0faf77751edf79e93e89047739dc6d2a48ea39d16d6379972ab8a7_title": {
+      "field": "title",
+      "part_name": "kda-rabbit-rally-x-FR",
+      "source": "Rabbit Rally x FR wheel"
+    },
+    "#KerbaLoc_Part_7776e093eddd74f1f141123aca83088393166fc23c6913e87f6f2099c347eba0_description": {
+      "field": "description",
+      "part_name": "kda-rabbit-rally-x-body",
+      "source": "Converted Automation car. Shared KDA suspension and driving framework."
+    },
+    "#KerbaLoc_Part_7c0fe1d05a78721ad7cab637e43faca153366f6b2d400832873e0d13455b3a9d_title": {
+      "field": "title",
+      "part_name": "kda-lizard-gt-RR",
+      "source": "Lizard GT RR wheel"
+    },
+    "#KerbaLoc_Part_8a4d9aac128748d309bf5834c9920393c99ca7ec4e75710be04443487bb24a9a_title": {
+      "field": "title",
+      "part_name": "kda-doorway-marker",
+      "source": "KDA Doorway Marker"
+    },
+    "#KerbaLoc_Part_b7b5d8960fdd80d202d44bf1bd63ac7d78047355b62da089e05e420e9297fec1_description": {
+      "field": "description",
+      "part_name": "kda-rabbit-rally-x-FL",
+      "source": "Independent KDA wheel with imported tire calibration, axle-linked coilovers and shared vehicle controls."
+    },
+    "#KerbaLoc_Part_c6b3b0754117f8f7befbcb1277166c335333e1da2b614eeadea21f120ce414fb_title": {
+      "field": "title",
+      "part_name": "kda-rabbit-rally-x-body",
+      "source": "Rabbit Rally x [KDA]"
+    },
+    "#KerbaLoc_Part_c9c8c73215cc0481b552f966a4938910fa1f0e2bd1d02cf3eecb0c6cb49dc39a_description": {
+      "field": "description",
+      "part_name": "kda-lizard-gt-RL",
+      "source": "Independent KDA wheel with imported tire calibration, axle-linked coilovers and shared vehicle controls."
+    },
+    "#KerbaLoc_Part_d3e588bdceec577f7d39f70e62cb2294060344336e47c5e26adf1321d46e78d0_title": {
+      "field": "title",
+      "part_name": "kda-lizard-gt-RL",
+      "source": "Lizard GT RL wheel"
+    },
+    "#KerbaLoc_Part_d990a795a4eed2548e0887b6cc62260e5a4d55f5c7ee889c652229887937d2e9_title": {
+      "field": "title",
+      "part_name": "kda-race-seat",
+      "source": "KDA Race Seat"
+    },
+    "#KerbaLoc_Part_dfbc14e5afb3ce7fafef6aa9f0561710860914a5c58ccc15e707dea945e75393_description": {
+      "field": "description",
+      "part_name": "KDA_Rover_ECU",
+      "source": "A removable stability and drive-by-wire ECU for stock rovers. Mount flat, arrow forward and top up. Unstable provides early nose-dive brake support; Normal allows 5 degrees of oversteer and reacts to actual rear-wheel unloading. Native propulsion, tire grip and suspension are retained. Exactly two front wheels steer while enabled; OFF restores original steering settings. Open ECU setup for wheel groups."
+    },
+    "#KerbaLoc_Part_e99bcf937ecbfa6547c325399cdc0715e75533db8811d424b4a70464729f622d_title": {
+      "field": "title",
+      "part_name": "KDA_Rover_ECU",
+      "source": "KDA Rover Drive-by-Wire ECU"
+    },
+    "#KerbaLoc_Part_ea3bf0e4052a61d9d0bad90191d5db80db96f22e2df5bd39de9f16ca740316c1_description": {
+      "field": "description",
+      "part_name": "kda-lizard-gt-FR",
+      "source": "Independent KDA wheel with imported tire calibration, axle-linked coilovers and shared vehicle controls."
+    },
+    "#KerbaLoc_Part_fea66cb7f6c86fe3ccd44de8cb26c9499a84e1a30e48334419e5f69aa8a798e6_description": {
+      "field": "description",
+      "part_name": "kda-race-seat",
+      "source": "Move inside the car, facing forward with the rails down. One Kerbal is required for command control. One real IVA crew slot with portraits and driver view. Add a matching KDA Doorway Marker outside the body; its arrow points toward the exit."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:78f35c48e41e96c45161ac6f66b252c8337b8e5c2a0acb56c34c01b48444d316",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

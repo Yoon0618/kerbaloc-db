@@ -1,0 +1,392 @@
+{
+  "keys_target": 76,
+  "keys_translated": 72,
+  "lang": "ko",
+  "mod_id": "KerbodynePlus",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0212f75e46148cee975a883b390e047f582eb9ba26be6280764225377db43acc_title": {
+      "field": "title",
+      "part_name": "t404_a_3",
+      "source": "T404 A-3 XL Modular Truss"
+    },
+    "#KerbaLoc_Part_0aeee44c44a30cd93bf30d9dfb266a265c96b33e3224bfa54ae5d37536a56a5a_title": {
+      "field": "title",
+      "part_name": "t404_375_adapter",
+      "source": "T404 3.75M Adapter"
+    },
+    "#KerbaLoc_Part_0c0d77966f66faecd85246f65146ed6fb9534e1a7a40e9f1cefeda3c251d0303_description": {
+      "field": "description",
+      "part_name": "large_radial_strut",
+      "source": "A radial stack attachment point for when you want to stack things radially. Features super strong surface attachment strength and cool looking piston thingies."
+    },
+    "#KerbaLoc_Part_0c5778e90e9ac0e5854a320527ca9181a5881d0d44e3189721cd87b4914f339f_title": {
+      "field": "title",
+      "part_name": "quad_tank_s6",
+      "source": "Kerbodyne S6-7890 X4 Tank Cluster"
+    },
+    "#KerbaLoc_Part_0cae4fbc71c92c96ce1bd2444622248f67d3c8f845322a7fb94984df59423c80_title": {
+      "field": "title",
+      "part_name": "t202_xenon",
+      "source": "T202 F-2 Xe Integrated Truss"
+    },
+    "#KerbaLoc_Part_13f88b8ec9a1ba8bcb811f8669e25d84ab40165b75b6c109bd11f52606f6b28d_description": {
+      "field": "description",
+      "part_name": "t404_a_3",
+      "source": "The T404 A-3 XL Modular Truss is a much larger, hollow version of the T202 truss. Features a roomy interior (7.5m in diameter), incredible structural strength, and 300 units of electric charge. Good for unpressurized storage."
+    },
+    "#KerbaLoc_Part_1469d818ce01209940b63f1a1a3340388d116f005c4702a676cece5f81db1fbd_title": {
+      "field": "title",
+      "part_name": "omniJoint3",
+      "source": "Kerbodyne 1M Omni-Connector"
+    },
+    "#KerbaLoc_Part_1acac138b5f17cefdcc4b2e406aac08087c006378615bdfe04b82f790faf2e72_title": {
+      "field": "title",
+      "part_name": "t404_h_3",
+      "source": "T404 H-2 Modular Truss"
+    },
+    "#KerbaLoc_Part_1cab3d495760c590a730e4e7bb3be655ccd7d4aa90479d9e12bdb9c69d3bd31e_description": {
+      "field": "description",
+      "part_name": "crew_module",
+      "source": "CM1 or Crew Module One (also called “Impunity”) is an affront to nature and all of Kerbalkind. With its modular quad-capsule design it can comfortably seat 24 Kerbals. However it still has room for more. We stuffed the left over space with our  newest AI pilot (“AutoAviator III”), ample experiment storage, 500 units of monoprop, 1000 units of electric charge, and our patented large reaction system (packing 250 units of torque)! Yep, we’re insane. Just try and stop us!"
+    },
+    "#KerbaLoc_Part_2062ce83e871406b497aef48d0a1e849ac004f00fe024b5d0432ed04a08f2033_description": {
+      "field": "description",
+      "part_name": "t202_xenon",
+      "source": "The T202 F-2 Xe Integrated Truss is part of a system of integrated trusses which act as a point of attachment for T202 Utility Modules. The F variant of T202 trusses comes with an internal fuel tank (in this case, Xenon) Features super strength and ultra light materials."
+    },
+    "#KerbaLoc_Part_32a591974245a706e3862a08316d599e789bd3b9923131d0c7705b78da9076b6_title": {
+      "field": "title",
+      "part_name": "t404_b_3",
+      "source": "T404 B-2 XL Modular Truss"
+    },
+    "#KerbaLoc_Part_3542ccc79286ff66bc3ac732a24ecc9e00153f6f78074f0a6837b627d0133dd9_title": {
+      "field": "title",
+      "part_name": "ba64",
+      "source": "T202 BA-64 Battery Array"
+    },
+    "#KerbaLoc_Part_3b5426993d462b819bf222672b5c493cf4bfb64290318f5ed1d552a04e7546d0_description": {
+      "field": "description",
+      "part_name": "omniJoint2",
+      "source": "The Kerbodyne 2.5M Omni-Connector allows for 6 point connection of 1m parts."
+    },
+    "#KerbaLoc_Part_3d4600bab9b65c769125be6336a0d52bc0beaa5f35ddcf146080a581964acde8_description": {
+      "field": "description",
+      "part_name": "t202_b_2",
+      "source": "The T202 B-2 Integrated Truss is part of a system of integrated trusses which act as a point of attachment for T202 Utility Modules. Features super strength and ultra light materials."
+    },
+    "#KerbaLoc_Part_3eff8bd4fa3b4f5db8753e65f6013d686efd1b8980696ee44f1d74fdfeb6a44c_description": {
+      "field": "description",
+      "part_name": "t404_a_1",
+      "source": "The T404 A-1 XL Modular Truss is a much larger, hollow version of the T202 truss. Features a roomy interior (7.5m in diameter), incredible structural strength, and 100 units of electric charge. Good for unpressurized storage."
+    },
+    "#KerbaLoc_Part_402d14ea7aaf98f450d748449e6a3d2169a07a2e5ae9b4f6699c9fcae6f10b36_title": {
+      "field": "title",
+      "part_name": "solarWing",
+      "source": "“Leviathan” Solar Wing"
+    },
+    "#KerbaLoc_Part_494c0cb5bbfa350a2e8be63c8e8ab129f7610141a190b2db80c472c57b9b96f4_description": {
+      "field": "description",
+      "part_name": "extremeDockingPort",
+      "source": "A small 1M docking port that utilizes quantum mechanical forces for extra-strong attachment."
+    },
+    "#KerbaLoc_Part_4d8f5ab1a4e3342aca3d28c9a5e53314d0371f1ac4f5177c9adef9f5fea569c3_description": {
+      "field": "description",
+      "part_name": "large_booster",
+      "source": "Kerbodyne engineers are a tough lot to satisfy. Believing (foolishly) they could do better than the KS-25 engine, a team was assembled to develop a full flow staged engine capable of an insane amount of thrust (2500kn). After 10 years of R & D, many sleepless nights, and several mental disorders, the engineers failed. Thats when Mark Kerman (Kerbodyne intern), after being tasked with organizing the disassembled remains of the B-1 v0.9 prototype by color, accidentally, quite astoundingly, created this crazy thing. As it turns out, Mark is color blind. But, no matter, its exactly what the doctor ordered! The B-1x9 has since become the flagship engine for our Behemoth Launch System first stage. When organized in a stack of two S6-94640 fuel tanks, the B-1x9 is capable of delivering a 230 ton payload to LKO with a TWR of 1:1.8, huzzah!"
+    },
+    "#KerbaLoc_Part_519fff639e2a1866e7af25bfbff911e6e7751cb314923a0ed719bf61cb0e82a3_title": {
+      "field": "title",
+      "part_name": "omniJoint",
+      "source": "Kerbodyne 3.75M Omni-Connector"
+    },
+    "#KerbaLoc_Part_56747e26209a449055b56ed0a6df326fb60daba633ef2fd7b66066015582ea35_title": {
+      "field": "title",
+      "part_name": "elf",
+      "source": "ELF"
+    },
+    "#KerbaLoc_Part_57b9ea69ea13da6f6494e3049383754c09b4f61f98657f682711240db853344e_description": {
+      "field": "description",
+      "part_name": "size6Fairing",
+      "source": "Tired of the little cones FLOOYD puts out, the Behemoth System required better. Introducing the new S6 7.5M Fairing! Fairing shell can expand up to 15M in diameter. Beat that FLOOYD!"
+    },
+    "#KerbaLoc_Part_59dadebfa0397985d49d41a3dd2778a3de1f8cd1e128dd6a9d20e4b990293d59_title": {
+      "field": "title",
+      "part_name": "large_rcs_quad",
+      "source": "R-D HLRX4"
+    },
+    "#KerbaLoc_Part_5ac4cb70abeed9bf365a2acaf1c6ecbdfd039e0b09eb29a1a4f39752d3c96312_title": {
+      "field": "title",
+      "part_name": "behemothTank",
+      "source": "Kerbodyne S6-94640 Tank"
+    },
+    "#KerbaLoc_Part_5c9fdeef57b94a326de7b596f4ca21b71c4cc19565e80f993d5e50b6b56e6868_title": {
+      "field": "title",
+      "part_name": "size6RadialDecoupler",
+      "source": "Kerbodyne S6 Radial Decoupler"
+    },
+    "#KerbaLoc_Part_5e2ea7dcf343bb7ed6ba28fb8632b1ce3769592657d0c1726a052a82bb82a124_title": {
+      "field": "title",
+      "part_name": "size6Fairing",
+      "source": "Kerbodyne S6 7.5M Fairing"
+    },
+    "#KerbaLoc_Part_63a168ef7342b437bf20209df4fcfab399b2a7cc733f67048cf20fa91e819971_description": {
+      "field": "description",
+      "part_name": "t404_b_1",
+      "source": "The T404 B-1 XL Modular Truss is a much larger, hollow version of the T202 truss. Features a roomy interior (7.5m in diameter), incredible structural strength, and 100 units of electric charge. Good for unpressurized storage. The B series of trusses have no surface panels which makes them even lighter and a little cheaper!"
+    },
+    "#KerbaLoc_Part_65233ecaae28c283eec2d28bc69359aa4aaebddd68a7fb6b717f0ad6239d3b25_title": {
+      "field": "title",
+      "part_name": "crew_module",
+      "source": "CM1 - 24 Kerbal Crew Module"
+    },
+    "#KerbaLoc_Part_66a558c88411009072588582d5c66dac3d5481ccf4f07d84ed7d0b1e4b9c3d11_title": {
+      "field": "title",
+      "part_name": "extremeDockingPort_2m",
+      "source": "E150-M  “London” Docking Port"
+    },
+    "#KerbaLoc_Part_66dc4e3eae3358eda4821f251c6b69855ff73620c3d7a54761f77f7eec54dbf4_description": {
+      "field": "description",
+      "part_name": "quad_tank_s6",
+      "source": "Kerbodyne’s S6-7890 X4 Tank Cluster was designed from the ground up for ultra-max fuel capacity. Features super strong five point tank coupler, four S6-7890 LFO tanks, and two T404 A2 Modular Truss sections."
+    },
+    "#KerbaLoc_Part_6dcd09e4fb357a497272469f5d897e299fa442a04b14a6fceac1b4f7aaaca873_description": {
+      "field": "description",
+      "part_name": "ba64",
+      "source": "An array of 64 chemical batteries built for the T202 integrated truss system."
+    },
+    "#KerbaLoc_Part_70ec20356b8fac1bc0466e14470acecc2cfc8fbe118a9967103f61ba85b14341_title": {
+      "field": "title",
+      "part_name": "behemothNoseConeCap",
+      "source": "Kerbodyne S3 Smart Cone"
+    },
+    "#KerbaLoc_Part_71fb949f8a9ffe8cba8df276037204b6607a46ce1c92cdf03d0d13293b6a920e_title": {
+      "field": "title",
+      "part_name": "extremeDockingPort",
+      "source": "E150-S “London” Docking Port"
+    },
+    "#KerbaLoc_Part_757c8218fdc486b2e8630f01b5503633462bc55b498b469dd97528772c99a35c_description": {
+      "field": "description",
+      "part_name": "xl_landing_leg",
+      "source": "XL-6 Landing Strut is the most impressive feat of spacecraft stability engineering ever! These struts can support payloads upwards of 500 tons. When its between your cargo and the ground XL-6 always wins… …always…"
+    },
+    "#KerbaLoc_Part_767fe303285350f7f776205fa44feb5463a793808587ea599474252edbb9d4a4_title": {
+      "field": "title",
+      "part_name": "large_booster",
+      "source": "S6 B-1x9 \"Behemoth\" Liquid Fuel Engine"
+    },
+    "#KerbaLoc_Part_7b6664f0232305eb43e7af9e39a0a8df7b2f6db14d7228a0581af3bbf75be5be_description": {
+      "field": "description",
+      "part_name": "behemothTank",
+      "source": "Kerbodyne's S6-172800 fuel tank was designed from the ground up for ultra-max fuel capacity. The tank is 30% lighter than our s3 tanks due to advances in composite materials and 3d printing. A signature part of the Behemoth Launch System."
+    },
+    "#KerbaLoc_Part_7d8ebcb82b50df5ab35751d3befbfbb497fa243393183c6e7075e13d990d440e_description": {
+      "field": "description",
+      "part_name": "t404_b_2",
+      "source": "The T404 B-2 XL Modular Truss is a much larger, hollow version of the T202 truss. Features a roomy interior (7.5m in diameter), incredible structural strength, and 200 units of electric charge. Good for unpressurized storage. The B series of trusses have no surface panels which makes them even lighter and a little cheaper!"
+    },
+    "#KerbaLoc_Part_8251e0dce389f089122f0e1bb9c661a4583265257f2878968b1f7cd83484cb1c_description": {
+      "field": "description",
+      "part_name": "peta_coupler",
+      "source": "Kerbodyne’s S6-X5C-S Tank Coupler provides convenient attachment points for large fuel tank configurations. The coupler’s attachment points are arranged in a star lattice providing a large, very strong surface area for size 6 fuel tanks. This structure makes available 10 attachment points in total. Two sets of stack nodes facing up and down, 4 nodes arranged radially, 1 in the center."
+    },
+    "#KerbaLoc_Part_84080646ccff5f83e1bd5888095dd83d838c0ac63cb4083ab4b9a01fe1972719_description": {
+      "field": "description",
+      "part_name": "omniJoint3",
+      "source": "The Kerbodyne 1M Omni-Connector allows for 6 point connection of 1m parts."
+    },
+    "#KerbaLoc_Part_868dd586442ee4643a5c4cc74af47ff7498387fc2584d8058b7db3791dc108db_description": {
+      "field": "description",
+      "part_name": "t404_375_adapter",
+      "source": "When a disgruntled group of Kerbodyne flight techs tried to hang our CEO from his ceiling fan, we knew something or someone would have to give. And this is what we gave, A 3.75M to T404 truss adapter. Now you can finally attach something round to something hugely octagonal!  Features incredible structural strength and cool looking piston things."
+    },
+    "#KerbaLoc_Part_86a40be42b35bca845e733b1d31ef96caaafbae3fb98933562a31cfeb53c147d_title": {
+      "field": "title",
+      "part_name": "t404_b_1",
+      "source": "T404 B-1 XL Modular Truss"
+    },
+    "#KerbaLoc_Part_87c5fb1370c9c80624dab1c2aa7b13fb11879629f24186ffad3488c0fe50d71b_title": {
+      "field": "title",
+      "part_name": "fissionReactor",
+      "source": "A8A Fission Reactor"
+    },
+    "#KerbaLoc_Part_885237d0023663eb9dff5920055b759b1c1a8f3a83dcab45970ea9b42318bfcd_title": {
+      "field": "title",
+      "part_name": "omniJoint2",
+      "source": "Kerbodyne 2.5M Omni-Connector"
+    },
+    "#KerbaLoc_Part_887124749019e96842a2ca288b00b374656338479aad229137fc11b1c1d56f41_title": {
+      "field": "title",
+      "part_name": "penta_coupler_v2",
+      "source": "Kerbodyne S6-X5C-X Tank Coupler"
+    },
+    "#KerbaLoc_Part_8b7a0e797c33fad78ce29c28a0e926144027cf8d4ef6bad0538447dabc72496f_description": {
+      "field": "description",
+      "part_name": "penta_tank_S6",
+      "source": "Kerbodyne’s S6-7890 Tank Cluster was designed from the ground up for ultra-max fuel capacity. Features super strong five point tank coupler and five S6-7890 LFO tanks."
+    },
+    "#KerbaLoc_Part_8cad07c06179a4ee6bb182845dfad7629d234b5d81e4574cc89c7298e09cdbde_description": {
+      "field": "description",
+      "part_name": "extremeDockingPort_3m",
+      "source": "A 3M docking port that utilizes quantum mechanical forces for extra-strong attachment."
+    },
+    "#KerbaLoc_Part_904ef84309047c1d0d9be55385afc6a102bf6a55e797759d492079d1778b924f_description": {
+      "field": "description",
+      "part_name": "large_rcs_quad",
+      "source": "Kerbodyne R-D HLRX4 is a powerful hypergolic liquid rocket engine for use in spacecraft attitude control."
+    },
+    "#KerbaLoc_Part_918f57324d4c4494d3499e52d1a180070077124b64b81ca89bcf6d12d0f01df9_title": {
+      "field": "title",
+      "part_name": "t404_a_1",
+      "source": "T404 A-1 XL Modular Truss"
+    },
+    "#KerbaLoc_Part_971bbacfc698050fccb805f817665e98ace237479ccc2960e703d628b6d8e578_title": {
+      "field": "title",
+      "part_name": "extremeDockingPort_3m",
+      "source": "E150-L “London” Docking Port"
+    },
+    "#KerbaLoc_Part_97d7e0ba69fa7cadae947f80f5b904a64323925485cae911c3f9fcad4e6d45ca_title": {
+      "field": "title",
+      "part_name": "large_radial_strut",
+      "source": "RSP-A3 Radial Stack Point"
+    },
+    "#KerbaLoc_Part_99ff745f4c789f2bcafabbb9fbd2f5068b7d706cfde765315326cf26ae42ee9f_description": {
+      "field": "description",
+      "part_name": "omniJoint",
+      "source": "The Kerbodyne 3.75M Omni-Connector allows for 6 point connection of 1m parts."
+    },
+    "#KerbaLoc_Part_9e06ed9798ac25965a1ef71d0e9847df69932720e1479f688333ddad349c7d80_title": {
+      "field": "title",
+      "part_name": "3-2Adapter",
+      "source": "H30 Adapter"
+    },
+    "#KerbaLoc_Part_a3f612d61e15f676d663410f9051ed5dcaacc08eaf82be10121cf5c3d9c411d8_description": {
+      "field": "description",
+      "part_name": "behemothNoseCone",
+      "source": "This adapter is used to bridge between Kerbodyne S3 and S6 bulkheads. Includes a large fuel tank. A signature part of the Behemoth Launch System."
+    },
+    "#KerbaLoc_Part_a7f6091103eeedfc70dad1b4060faa665421e3645ab2971990d22a7f19f90c35_title": {
+      "field": "title",
+      "part_name": "penta_coupler_v3",
+      "source": "Kerbodyne S6-X5C-H Tank Coupler"
+    },
+    "#KerbaLoc_Part_ae2859cbcf6aa7a5b1ac871fda00315ec23c82dc7271a4cdd75ba9be6c4dc466_title": {
+      "field": "title",
+      "part_name": "t404_b_2",
+      "source": "T404 B-2 XL Modular Truss"
+    },
+    "#KerbaLoc_Part_b0a1305863baa573e50a560b3226bb2e09e256fc4756d7cad607c42ad23cbc7f_title": {
+      "field": "title",
+      "part_name": "behemothDecoupler",
+      "source": "Kerbodyne PFR-6"
+    },
+    "#KerbaLoc_Part_bd2989cf9d675d6f7d8a86776ce09a2308e8c15afbf5c1c35203cb92d4904dcc_description": {
+      "field": "description",
+      "part_name": "t404_hub",
+      "source": "T404 Structural Hub allows for easy attachment of up to 6 different T404 truss segments.  Super lightweight, super strong, super octagonal. Sorry no fuel cross-feed."
+    },
+    "#KerbaLoc_Part_bd2bf7b1d1d85e842b5e1ed18466b44e6ee01760059e7aaec0f86758f2220d54_description": {
+      "field": "description",
+      "part_name": "fissionReactor",
+      "source": "The A8A Fission Reactor provides the “next level” in space flight power generation. Provided with enough coolant (Liquid Fuel) the radioactive rods in the core can generate power for decades! This small modular reactor provides a whopping 2250 electric charge per second. Sorry, radiators not included."
+    },
+    "#KerbaLoc_Part_bd57d782e322e145a18a7dc8b62852d1d18f4a255ee5248bea1d62ef0ff36f82_description": {
+      "field": "description",
+      "part_name": "size6RadialDecoupler",
+      "source": "The Kerbodyne S6 Radial Decoupler is the only decoupler strong enough and tough enough to support the Behemoth Launch System."
+    },
+    "#KerbaLoc_Part_c3128d665a45e46bb9bc4e0d3dab6c01bc93499ea3648476cce6667db7b2d352_description": {
+      "field": "description",
+      "part_name": "penta_coupler_v3",
+      "source": "Kerbodyne’s S6-X5C-H Tank Coupler provides convenient attachment points for large fuel tank configurations. The coupler’s attachment points are arranged in a square, but has no supports obstructing the center. This structure makes available 10 attachment points in total. Two sets of stack nodes facing up and down, 4 nodes arranged radially, 1 in the center."
+    },
+    "#KerbaLoc_Part_c462f568fe3b3baa55eb758c0206038801364a40929071c723f88cd89eedb78c_description": {
+      "field": "description",
+      "part_name": "behemothNoseConeCap",
+      "source": "An extra large aerodynamic nose cone meant to be used with the ADTP-3-6 adapter fuel tank as part of the Behemoth Launch System. The S3 Smart Cone is capable of remote guidance and comes with a SAS-3 package."
+    },
+    "#KerbaLoc_Part_c682d58eb14d4bcb9123421f49a3be08f20bd94a7a4ca96b5c999481f9fed622_title": {
+      "field": "title",
+      "part_name": "penta_tank_S6",
+      "source": "Kerbodyne S6-7890 Tank Cluster"
+    },
+    "#KerbaLoc_Part_c8bf44d82cafa49da961fa72a889eb78e88415e6537f2f53df10b7eda9b1ff6a_title": {
+      "field": "title",
+      "part_name": "t404_a_2",
+      "source": "T404 A-2 XL Modular Truss"
+    },
+    "#KerbaLoc_Part_c8fa0e7f9167aab02cd48e92a2c6b8b5a7859345b1061ff58b521e5012ad2f21_description": {
+      "field": "description",
+      "part_name": "t404_b_3",
+      "source": "The T404 B-2 XL Modular Truss is a much larger, hollow version of the T202 truss. Features a roomy interior (7.5m in diameter), incredible structural strength, and 300 units of electric charge. Good for unpressurized storage. The B series of trusses have no surface panels which makes them even lighter and a little cheaper!"
+    },
+    "#KerbaLoc_Part_cdef32bfed1cced24e032f5df1186b66586352db2146ebb98e98760c2fa5e196_description": {
+      "field": "description",
+      "part_name": "penta_coupler_v2",
+      "source": "Kerbodyne’s S6-X5C-X Tank Coupler provides convenient attachment points for large fuel tank configurations. The coupler’s attachment points are arranged in a square configuration with supporting struts in the center. This structure makes available 10 attachment points in total. Two sets of stack nodes facing up and down, 4 nodes arranged radially, 1 in the center."
+    },
+    "#KerbaLoc_Part_d30b80cec90ea1ee4e08cdc01e248122e30e8fc0c19c1dc527bddcc6a9be6528_description": {
+      "field": "description",
+      "part_name": "t404_a_2",
+      "source": "The T404 A-2 XL Modular Truss is a much larger, hollow version of the T202 truss. Features a roomy interior (7.5m in diameter), incredible structural strength, and 200 units of electric charge. Good for unpressurized storage."
+    },
+    "#KerbaLoc_Part_d48aa6f64ff3410dc12ac612ffaa34a610bc9c727cb74b186aabb7c62bab8ead_description": {
+      "field": "description",
+      "part_name": "extremeDockingPort_2m",
+      "source": "A 2M docking port that utilizes quantum mechanical forces for extra-strong attachment."
+    },
+    "#KerbaLoc_Part_ddbefcb71f91b18383aa9a6d92f946fdd748297d0724fa65b648d358161d1cbf_description": {
+      "field": "description",
+      "part_name": "t404_h_3",
+      "source": "The T404 H-2 XL Modular Truss is a much larger, hollow version of the T202 truss. Features a roomy interior (7.5m in diameter), incredible structural strength, and 100 units of electric charge. The H series of trusses have some of the side-walls removed for ease of access. It’s lighter and less expensive too!"
+    },
+    "#KerbaLoc_Part_deb8e8b1fd08b47f676d7e203396269958f60fae6b0181cc945fdc66bfa67015_title": {
+      "field": "title",
+      "part_name": "behemothNoseCone",
+      "source": "Kerbodyne ADTP-3-6"
+    },
+    "#KerbaLoc_Part_e3d4e7d98b3631f1663820bdc124e3ced558e4cd9da4d6d091ce364efa3bcdb1_description": {
+      "field": "description",
+      "part_name": "solarWing",
+      "source": "Simply put, the “Leviathan” Solar Wing is the most insane, gigantic, monolithic solar panel you’ve ever seen. If you dare to gaze into its glossy, monstrously large surface, it might just be staring back at you."
+    },
+    "#KerbaLoc_Part_e51c66466509f905fd5ea4d89e474c10570c290d7f3b21a76e3584fda72edce7_title": {
+      "field": "title",
+      "part_name": "xl_landing_leg",
+      "source": "XL-6 Landing Strut"
+    },
+    "#KerbaLoc_Part_e6f8d9a8928b41faa5a31524713b542d259eb988b5773d3e2eb77f1a39bbfd89_title": {
+      "field": "title",
+      "part_name": "peta_coupler",
+      "source": "Kerbodyne S6-X5C-S Tank Coupler"
+    },
+    "#KerbaLoc_Part_e85e39d67f1ab0dd7d75235f4372dc0c7f8040cf739483684c33dcf123c148cd_description": {
+      "field": "description",
+      "part_name": "elf",
+      "source": "Kerbodyne’s ingenious ELF Thruster (Electrodeless Lorentz Force Thruster) was created with one singular purpose in mind. Interplanetary travel. Utilizing the Lorenz Force (the force of a magnetic field acting on a charged particle) the eggheads at the Kerbodyne-X Laboratory found a way to cook eggs twice as fast as a conventional oven and also how to shoot ionized particles really, really far! With 160 KN of thrust and 6000 ISP, you’ll go to Laythe, Vall, Tylo, Poll, and heck, why not Bop while we’re at it, with peace of mind, knowing that science and hot pink flames of awesome will be getting you there in style."
+    },
+    "#KerbaLoc_Part_ed91e4908871a25ad8e5e2243fea711778d109716792370825f139c1306f973b_description": {
+      "field": "description",
+      "part_name": "behemothDecoupler",
+      "source": "The Kerbodyne PFR-6 pyrotechnic fastener is used to separate second or third stages for our size 6 class of fuel tanks."
+    },
+    "#KerbaLoc_Part_f1ff0735c14943b78bf41064f37064e87a080cca4d4ac08e5503f450c8f60ccd_description": {
+      "field": "description",
+      "part_name": "3-2Adapter",
+      "source": "The H30 Adapter allows the connection of 3.75m to 2.5m parts."
+    },
+    "#KerbaLoc_Part_fc0f521b6bad0017b806087508a3e92f4e055073e449e6eba1864f6d17eb262f_title": {
+      "field": "title",
+      "part_name": "t404_hub",
+      "source": "T404 Structural Hub"
+    },
+    "#KerbaLoc_Part_fd7ac285dce77938d80eaf4d3a76d460ac105a678befb7b9a4a3e2fb00d9c9ee_title": {
+      "field": "title",
+      "part_name": "t202_b_2",
+      "source": "T202 B-2 Integrated Truss"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:c860c74bd7aaec416cebae1bc0c4d37b2c6a2ce7fa137cebf74e01c74e2b82aa",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,202 @@
+{
+  "keys_target": 38,
+  "keys_translated": 36,
+  "lang": "ko",
+  "mod_id": "SETI-ProbeParts",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_010c09759a1b9e0a5c3b6051ddef6719396df8925c15dc6c634f4cb9d86a307b_description": {
+      "field": "description",
+      "part_name": "setiMiniFuelTank3",
+      "source": "A small diameter tank, containing the stuff listed above. Obviously."
+    },
+    "#KerbaLoc_Part_0335dbc9aafec5e091867f1d788369d2f06916fe9f247567952ee9d16f35692d_title": {
+      "field": "title",
+      "part_name": "setiMiniRCS",
+      "source": "RV-15 RCS Thruster Block"
+    },
+    "#KerbaLoc_Part_0c1e3a14b1ae2f3149f339b57932fd732abed8431c4d21b82e6b38fcee1c42b5_title": {
+      "field": "title",
+      "part_name": "setiMiniAFC",
+      "source": "Alkaline Fuel Cell Mini"
+    },
+    "#KerbaLoc_Part_0dbf0fe077480dbb995bedb1a8aa8150fe2601b5fbbe4d07724cb60f2d9bba86_title": {
+      "field": "title",
+      "part_name": "setiLFOenginePomeranian",
+      "source": "Engine LFO 0.625m 0015kN GA \"Pomeranian\""
+    },
+    "#KerbaLoc_Part_0dc0cf79972fe2e7c3df6f993e3645f6585e112ed2df7ea61012db3736a52883_description": {
+      "field": "description",
+      "part_name": "setiMiniRCSlinear",
+      "source": "Linear RCS thruster for probe sizes."
+    },
+    "#KerbaLoc_Part_140d589936be40bb424aaf99685a687be652387680719e6de6fb88ef21083bbd_title": {
+      "field": "title",
+      "part_name": "setiMiniRCStank8",
+      "source": "FL-R8 RCS Fuel Tank"
+    },
+    "#KerbaLoc_Part_16f6aa1424bfa993111c59ba0da67f5e8b374ca08104c78bf465b77f7d53ac91_description": {
+      "field": "description",
+      "part_name": "setiInflatableHeatShield250",
+      "source": "While on vacation at the beach, one of our engineers found an ingenious solution for tranporting big heat shield without blocking the solar panels."
+    },
+    "#KerbaLoc_Part_1a5ea40e265e8238f395b59710fa0f0687bb116a2135a4880de119af04a76453_description": {
+      "field": "description",
+      "part_name": "setiDockingJrShielded",
+      "source": "The Jr. Docking Port now comes with a shield."
+    },
+    "#KerbaLoc_Part_231314face7271c1b73f2b65d04ab61f261fe5b84f72ebee7e0e58c590a27a08_title": {
+      "field": "title",
+      "part_name": "setiMiniBattery",
+      "source": "Z-800 Rechargeable Battery Bank"
+    },
+    "#KerbaLoc_Part_243f763e5f1fd059ca1ed7c9a831536d414c8e54cb2ac5a5eda0b1d08f6c534d_description": {
+      "field": "description",
+      "part_name": "setiMiniBattery",
+      "source": "A battery in probe format. Due to new KU regulations, we were not allowed to make the case much larger than the actual batteries (to inflate the expections of the customers), as we usually do with our battery casings. To stay competitive, we had to adjust our inflated prices as well."
+    },
+    "#KerbaLoc_Part_2d60bef54318494d8587b84214f1193ddfb2f48c07cc6150e86c00b72054945d_description": {
+      "field": "description",
+      "part_name": "setiProbeStack2",
+      "source": "The advanced version of the ProbeSTACK 1, with improvements regarding reaction wheels and batteries."
+    },
+    "#KerbaLoc_Part_2ecc5db538f9079990e890585ac801eb08449a6d69cb29b6e3362e040df23ff2_description": {
+      "field": "description",
+      "part_name": "setiProbeStack1",
+      "source": "One day an engineer had the revoltionary idea of designing a probe core, which actually fits into the load envelope of our other probe sized parts. Amazingly, this engineer also included enough batteries to actually do something."
+    },
+    "#KerbaLoc_Part_2f773bb6a45b7ed1e4eb4fbd97cec7620bac538192c51af401984f956558e0a7_description": {
+      "field": "description",
+      "part_name": "setiMiniSolarExt",
+      "source": "Simple extendable solar panels for the less energy hungry vessels."
+    },
+    "#KerbaLoc_Part_428187b6f1147d2c855e8c571e617967bd98d627cf79bca8a3660c61e39657b0_title": {
+      "field": "title",
+      "part_name": "setiMiniInlineRCS",
+      "source": "Inline Mini RCS"
+    },
+    "#KerbaLoc_Part_4cb68d399ecc8bc89862473d934e6dfa6fe1d763ab47cb6014a65d5ba6f3e50f_title": {
+      "field": "title",
+      "part_name": "setiMiniAGU",
+      "source": "Advanced Grabbing Unit Mini"
+    },
+    "#KerbaLoc_Part_5e443fff096a9ce18055bb89544e49336be071cd9ce729df6ca9f3b1b8d01655_title": {
+      "field": "title",
+      "part_name": "setiProbeStack1",
+      "source": "SETI ProbeSTACK 1"
+    },
+    "#KerbaLoc_Part_66151baac5de021802c738cf62d8056024436d241f6f8ca1a0d10ae41cbdb1bf_title": {
+      "field": "title",
+      "part_name": "setiMiniRCSlinear",
+      "source": "Place-Anywhere 1 Linear RCS Port"
+    },
+    "#KerbaLoc_Part_6da77a9a9fd2cf07f7931143c88731cbd48fc38e060f502c91c913d97a44eb37_description": {
+      "field": "description",
+      "part_name": "setiMiniInlineRCS",
+      "source": "We just welded some mini rcs thruster blocks on the sides of a small monoprop tank."
+    },
+    "#KerbaLoc_Part_6ef888e4dd9f0b9d38f3d7afcf3670c7c968bd480139065de422749d2820a528_title": {
+      "field": "title",
+      "part_name": "setiInflatableHeatShield250",
+      "source": "Heat Shield (0.625m, inflated 2.5m)"
+    },
+    "#KerbaLoc_Part_7322cc2b3ab7dbdfff238a59ca3cca4af56d5aa95985291500bb5f8349990227_description": {
+      "field": "description",
+      "part_name": "setiMiniSRB3",
+      "source": "Q: What is a kosmonaut's favorite key? A: The space bar! No, seriously, this is an SRB, if you press the space bar, it burns until there is no more fuel or you explode from overheating."
+    },
+    "#KerbaLoc_Part_8ce6443ff0ac6d731caf75009527b0cf54a730ac7dc168a9f0d7d1fe28fb4705_description": {
+      "field": "description",
+      "part_name": "setiMiniServiceBay",
+      "source": "Some space for your stuff, shielded by doors. WARNING: For illegal kerbal storage, please ask for a bigger version!"
+    },
+    "#KerbaLoc_Part_8e1002a4a2e84248b89a7dbe95c21755d006146c65f2d2defa9b97e0a4a575c6_title": {
+      "field": "title",
+      "part_name": "setiProbeStack2",
+      "source": "SETI ProbeSTACK 2"
+    },
+    "#KerbaLoc_Part_9919a16f623257c9d4dc41a31a1b9c8e7e633e191763a63e9c904a8a6a6600bc_description": {
+      "field": "description",
+      "part_name": "setiMiniRCS",
+      "source": "4-way RCS thruster block for probes."
+    },
+    "#KerbaLoc_Part_9ca271b42d8120d2ac817231140a9e44913fc74fe1393e352df351f9f77ae141_title": {
+      "field": "title",
+      "part_name": "setiDockingJrShielded",
+      "source": "Clamp-O-Tron Shielded Docking Port Jr."
+    },
+    "#KerbaLoc_Part_a01140a18fe0f9985430e14369cbc78a092bda897c5c7da547c135036be009a1_title": {
+      "field": "title",
+      "part_name": "setiMiniSRB3",
+      "source": "SRB RT-3 Solid Fuel Booster"
+    },
+    "#KerbaLoc_Part_abd4f256c43485bd2759c360001b90704640c177ce91a0ee35be9921af26bb42_title": {
+      "field": "title",
+      "part_name": "setiMiniServiceBay",
+      "source": "Service Bay (0.625m)"
+    },
+    "#KerbaLoc_Part_ad73ec2e68f5525878c561e6a28bfafb4f2ae6209e7a90ec1d6abb290039b732_description": {
+      "field": "description",
+      "part_name": "setiMiniSolarRetr",
+      "source": "Small extendable solar panels, which can now retract again for your planned? aerobreak maneuver."
+    },
+    "#KerbaLoc_Part_ae23f88402026bcc6d07fb7a97b4a2ff809f600bd5eec796d0eb4dc244233875_description": {
+      "field": "description",
+      "part_name": "setiMiniInlineRCSlinear",
+      "source": "Simple 4-way RCS attached to a flat monoprop tank."
+    },
+    "#KerbaLoc_Part_c0e42fe568b4451b2dca37ba43f1431efc09a3db85afa7843db0b57d4a0cdab2_description": {
+      "field": "description",
+      "part_name": "setiHeatShield065",
+      "source": "A mini heat shield for probes. Though it already has a 6.5m diameter, beware of probe cores which protrude even beyond that (eg HECS)."
+    },
+    "#KerbaLoc_Part_c87e8bd98fcc357f12d1e6a1311b0a4d5a91d810da7762e05afcbbbef4fa8670_title": {
+      "field": "title",
+      "part_name": "setiMiniSolarRetr",
+      "source": "SP-2M 1x6 Photovoltaic Panels"
+    },
+    "#KerbaLoc_Part_ca74f972d6ec913e56090ad43cb8de6f32326973ce54f5c427fadf1703bdc381_title": {
+      "field": "title",
+      "part_name": "setiMiniSolarExt",
+      "source": "OX-2M 1x6 Photovoltaic Panels"
+    },
+    "#KerbaLoc_Part_cc953db5ea3f7e0f8578dca3901783a4a09ddc327d3fc2de54886629aed08b89_description": {
+      "field": "description",
+      "part_name": "setiMiniAFC",
+      "source": "A small alkaline fuel cell with enough oxygen and hydrogen to last 6 hours under full load (3EC/s). A Kerbal in a command pod uses about 127.5 EC/hour with TAC Life Support, thus the inbuilt resources are enough for over 500 hours at that consumption rate. ATTENTION: If activated, this fuel cell only starts production if the EC level falls below 10% of your vessels total EC capacity!"
+    },
+    "#KerbaLoc_Part_d882e34e7da305bb0c5a35455287ec5989f99aac81f1be90c9f3af275e7705ed_title": {
+      "field": "title",
+      "part_name": "setiHeatShield065",
+      "source": "Heat Shield (0.65m)"
+    },
+    "#KerbaLoc_Part_d965add7a0facfa7ae7c2e9511c9af8c024f0ede02af23ed2dc26628e6d374ac_title": {
+      "field": "title",
+      "part_name": "setiMiniInlineRCSlinear",
+      "source": "Inline Mini RCS, Linear"
+    },
+    "#KerbaLoc_Part_e4e46c3370d1a6486256e032f95c3585de3cd16c54d01ccd51e1fd376d9779db_description": {
+      "field": "description",
+      "part_name": "setiMiniAGU",
+      "source": "Usefull for catching space debris and firmly attaching small probes to asteroids."
+    },
+    "#KerbaLoc_Part_eb420dfdeba8e2b2c126edae7f3e752685cc6ec4d7bb7f6f1f9f3542ceae866b_description": {
+      "field": "description",
+      "part_name": "setiLFOenginePomeranian",
+      "source": "A great little upper stage engine for small probes, between the LV-1 and the LV-909."
+    },
+    "#KerbaLoc_Part_eff7ccb24478e7195faea4af97b65ec64cc381421c6e9c0500460476966fc2b0_title": {
+      "field": "title",
+      "part_name": "setiMiniFuelTank3",
+      "source": "Oscar-B3 Fuel Tank"
+    },
+    "#KerbaLoc_Part_f4905fd9e78a349bb5ce56fdc8c482054bb5b05ec9cf09f490a3a369ebdbc009_description": {
+      "field": "description",
+      "part_name": "setiMiniRCStank8",
+      "source": "A small amount of monoprop for a small probe, stored in case with small diameter."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:761563c49fc87ae5e2b755e00cc176f53348fb84518f708da4c67cb21fb38223",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,52 @@
+{
+  "keys_target": 8,
+  "keys_translated": 8,
+  "lang": "ko",
+  "mod_id": "SpaceWeaselStockalikeSLS",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_097aa283a3bde5621b10102e21a90932323ff8b653038a2692e8a8e12fb330ee_title": {
+      "field": "title",
+      "part_name": "SLSLongFT",
+      "source": "[SLS] Long Fuel Tank"
+    },
+    "#KerbaLoc_Part_1cfd68edd7a59a80b984cc7e020fa3331ea5ea2d586993f1f0d540816addcf5a_title": {
+      "field": "title",
+      "part_name": "SLShortFT",
+      "source": "[SLS] Short Fuel Tank"
+    },
+    "#KerbaLoc_Part_1f5a11e5343a74b81510d5ef25b0d9b953cf826ae7350db9299d75a6af6815ee_description": {
+      "field": "description",
+      "part_name": "SLShortFT",
+      "source": "SLS Cryogenic tank for Liquid Hydrogen"
+    },
+    "#KerbaLoc_Part_3e73220a47ac4a41add3fda4ce5f82c83778251cf800f839d67cef639319591a_description": {
+      "field": "description",
+      "part_name": "SLSTMEAdapter",
+      "source": "SLS RS 25 Engine Adapter"
+    },
+    "#KerbaLoc_Part_5379e5ab7eab26daeb8d786e87f75e776b91e680908eb2b72d94ee8823332681_title": {
+      "field": "title",
+      "part_name": "SLSTMEAdapter",
+      "source": "[SLS] Main Engine Section"
+    },
+    "#KerbaLoc_Part_6980bb76aaa24485b58975b4622e5de233abf01366676d5ec0e6b6a59821b981_description": {
+      "field": "description",
+      "part_name": "4-3Adapter",
+      "source": "SLS RS 25 Engine Adapter"
+    },
+    "#KerbaLoc_Part_6aa920059b20f4cd8172d4ec32908997ecec7984432695211a066cfc835de81d_description": {
+      "field": "description",
+      "part_name": "SLSLongFT",
+      "source": "SLS Cryogenic tank for Liquid Hydrogen"
+    },
+    "#KerbaLoc_Part_d148259af7e70e159fc62ece8a961357bdc2f1733840eb2f4dce730580d3d708_title": {
+      "field": "title",
+      "part_name": "4-3Adapter",
+      "source": "[SLS] 4-3 Size Adapter"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:e72483a4213ae0b74ad82ff603dfa64007ccfa4ad2b30c51599f0c2f9d268111",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

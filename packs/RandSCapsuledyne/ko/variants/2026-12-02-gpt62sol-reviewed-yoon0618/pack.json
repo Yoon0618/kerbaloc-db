@@ -1,0 +1,112 @@
+{
+  "keys_target": 20,
+  "keys_translated": 19,
+  "lang": "ko",
+  "mod_id": "RandSCapsuledyne",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0ac24f26a22b0180ff3d28b72ba6f2c16a424d292b11ccb707051a5d84200058_description": {
+      "field": "description",
+      "part_name": "TaurusOrbitalEngine",
+      "source": "Someone's been buying all the used Rockomax Poodles off the market. In unrelated news, R&S Capsuldyne has unveiled their new large orbital engine with a familiar design! It's really a staggering coincidence."
+    },
+    "#KerbaLoc_Part_150754711685565b4fe85ebf72db738517f8735a68924426d6aeac689fe9d9b8_description": {
+      "field": "description",
+      "part_name": "Size3SASBatt",
+      "source": "Bigger is always better, and R&S Capsuledyne didn't want to over do it - so the battery only holds 8000 units of electricity. To make up for this, R&S's finest engineers surrounded the battery with a big reaction wheel - leading to a very capable package."
+    },
+    "#KerbaLoc_Part_19bec2c0a43e66567a26b6949e537baed1ea257c160425ea935afb1916f49b0b_title": {
+      "field": "title",
+      "part_name": "stackSeparatorHuge",
+      "source": "XLG-3 Stack Separator"
+    },
+    "#KerbaLoc_Part_207fcc71ec4c6b90ee2486349e64a342a1dc437cbb769452cf202e655905e7e6_title": {
+      "field": "title",
+      "part_name": "TaurusHCV",
+      "source": "Taurus HCV"
+    },
+    "#KerbaLoc_Part_5609d8a867c53e86a3012e97e42c517e1ed70894abc598341337605b9ad7b578_description": {
+      "field": "description",
+      "part_name": "TaurusScienceBay",
+      "source": "Streamline your launch vehicle, space station, or basement laboratory with the R&S Capsuledyne combined science processing module and cargo storage bay. LAWYER'S NOTE: Cargo bay not certified for Kerbal transport."
+    },
+    "#KerbaLoc_Part_605b1ed705fce9013298af6f6c484142e49f5088bf213801e9fdb09da62accb7_description": {
+      "field": "description",
+      "part_name": "XLOreTank",
+      "source": "First thought up after an alarming accident involving an extra large bouncy castle, R&S Capsuledyne engineers painted on their logo and called it a day."
+    },
+    "#KerbaLoc_Part_6b72c141f0029f11101c7c26c26deb92f9a5f4b3c8dcb9044196854cac3cbb7f_description": {
+      "field": "description",
+      "part_name": "TaurusHeatshield",
+      "source": "After test pilots complained that the Taurus didn't look \"spacey enough\", the R&S team whipped up this \"heatshield\" to make them shut up. It also keeps the capsule safe during reentry, or whatever."
+    },
+    "#KerbaLoc_Part_7ae3fd0d9d6ad0d5822e4c443f20dec65ca770e34232cc12816d47e457d6d2cb_title": {
+      "field": "title",
+      "part_name": "Size3TinyTank",
+      "source": "R&S Capsuledyne S3-1800 Tank"
+    },
+    "#KerbaLoc_Part_7c9e745dd0d0cdc899d0bc729171fb17fc19e9882ededee4fb088dd14fd96b60_description": {
+      "field": "description",
+      "part_name": "TaurusHitchhiker",
+      "source": "For the largest of transports and space stations, R&S has you covered with the \"comfortable\", \"spacious\", and \"pressurized\" MCT-8 crew transport module."
+    },
+    "#KerbaLoc_Part_7f023af4f3aedf0175df53960a31a2d7f630f245791cd7bf04c2c75eefdcea2f_description": {
+      "field": "description",
+      "part_name": "Size3TinyTank",
+      "source": "For such a large fuel tank, this is a pretty small fuel tank. It works best for large diameter upper stages. Trust us."
+    },
+    "#KerbaLoc_Part_9dc28dd60dcdb076923e3cfeea7954692517a2836e86ac6dd707e8e03b464f68_title": {
+      "field": "title",
+      "part_name": "TaurusOrbitalEngine",
+      "source": "RKMX-4 'Quadroodle' Liquid Fuel Engine"
+    },
+    "#KerbaLoc_Part_a36b976909e66841f285a7bc298fc048dcca1f5b8c46fe0ce7616b306440ab8f_title": {
+      "field": "title",
+      "part_name": "TaurusHeatshield",
+      "source": "Taurus HCV Heatshield"
+    },
+    "#KerbaLoc_Part_b268c83acc7469ab426b2b260f0989756d8b17b440681cdd1d2c7f6699eee7dc_title": {
+      "field": "title",
+      "part_name": "taurusNuclearEngine",
+      "source": "RS-2 \"Tiny\" X-tra Large Atomic Motor"
+    },
+    "#KerbaLoc_Part_c703ce61fcde9ae701a6da968b8ae245835008bfb362303fba1d029dd60b2fbf_description": {
+      "field": "description",
+      "part_name": "taurusNuclearEngine",
+      "source": "If you need to move something big and heavy through deep space, you need R&S Capsuledyne Propulsion Division Atomic Division's new salvaged atomic rocket engine! Leave the oxidizer at home! This baby runs on pure liquid fuel."
+    },
+    "#KerbaLoc_Part_cc63d8592845645961af717664fd9ed70eb8b530af1f9488ca725d70d403ba38_description": {
+      "field": "description",
+      "part_name": "stackSeparatorHuge",
+      "source": "After running out of non-explosive bolts, the R&S Capsuledyne engineers realized something: why not make it detach from *both* sides?"
+    },
+    "#KerbaLoc_Part_e17c30e6a5cd0885fec53132d3bffb5ba9eed1e89fa55fa4554f56e39e4545fb_title": {
+      "field": "title",
+      "part_name": "TaurusHitchhiker",
+      "source": "MCT-8 Omnibus Storage Container"
+    },
+    "#KerbaLoc_Part_e2f0c2708c214c747f3a81dbe1bb32871c062baa038d077f89b4f57856fcbb7e_title": {
+      "field": "title",
+      "part_name": "TaurusScienceBay",
+      "source": "SPB-HUGE-3 Science Processing / Cargo Bay"
+    },
+    "#KerbaLoc_Part_eabf1b9269d6546274c2a4774cbf8bc892914d12c66e41c885ef8329b96e576b_title": {
+      "field": "title",
+      "part_name": "XLOreTank",
+      "source": "Very Large Holding Tank"
+    },
+    "#KerbaLoc_Part_f16e72cc8a1c3b8c40caf0e2b6a19aa410ea9a31fb306a9b2b896af19453715e_title": {
+      "field": "title",
+      "part_name": "Size3SASBatt",
+      "source": "R&S Z-8K Battery Reaction Wheel Unit"
+    },
+    "#KerbaLoc_Part_f93b1fa7648646bb970e82ea894ea8cd8e451feb9e7399e5f7b3d823d256eb8b_description": {
+      "field": "description",
+      "part_name": "TaurusHCV",
+      "source": "Just weeks after plans for a very large capsule disappeared from Rockomax labs, R&S Capsuledyne burst into the market with this staggering and original innovation. Lawsuit pending."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:b65966003269d374c4be317de9d9b3aba6e5f4a97438edbc6c87e64e9f071705",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

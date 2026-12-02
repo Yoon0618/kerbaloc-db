@@ -1,0 +1,42 @@
+{
+  "keys_target": 6,
+  "keys_translated": 6,
+  "lang": "ko",
+  "mod_id": "BallastNukSub",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_010b3662273468c868c74341c1ebecc3f4317b25db38db4d31b127bc985a45dc_description": {
+      "field": "description",
+      "part_name": "BallastTank",
+      "source": "A tank that makes your craft heavier when filled with ballast."
+    },
+    "#KerbaLoc_Part_0d07be113e38c29c9b2be2953997bfe7d82c1ab970048fea97879bcb2897b74d_description": {
+      "field": "description",
+      "part_name": "Thruster",
+      "source": "A sea water thruster that uses electricity for extra maneuverability."
+    },
+    "#KerbaLoc_Part_7a2ceaf9c2633e2b70d3508ce71d0aa6259598d3200c6cf02ef5e475699214df_title": {
+      "field": "title",
+      "part_name": "BallastTank",
+      "source": "Ballast Tank"
+    },
+    "#KerbaLoc_Part_ac64f826982419803b17454d26b2d33d0cfb58d6c6fe66114a82856d60c84a94_title": {
+      "field": "title",
+      "part_name": "BallastTankSmall",
+      "source": "Ballast Tank (small)"
+    },
+    "#KerbaLoc_Part_b42ffb73975920a60415c73c0fc44bcc25173358d826492fc2cc9440e04cd493_title": {
+      "field": "title",
+      "part_name": "Thruster",
+      "source": "Thruster"
+    },
+    "#KerbaLoc_Part_cb1f58561142a39455824a4b9d81bd8cad135a54b5e28a9be5c286937090fe65_description": {
+      "field": "description",
+      "part_name": "BallastTankSmall",
+      "source": "A small ballast tank."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:b941dc524fd0980cedec419bf741eff7629a1689ccf1849db448a70e4d234eb2",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

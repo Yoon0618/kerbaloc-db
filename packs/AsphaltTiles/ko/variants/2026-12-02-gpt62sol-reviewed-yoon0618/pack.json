@@ -1,0 +1,42 @@
+{
+  "keys_target": 6,
+  "keys_translated": 6,
+  "lang": "ko",
+  "mod_id": "AsphaltTiles",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_082ea7091f73f7b08a649a294e9e11d91fa48f763ee30c8a96607999656f5d4f_description": {
+      "field": "description",
+      "part_name": "asphaltCorner",
+      "source": "Made from the same type of asphalt that we use on our Runway. It won't melt under the hottest rocket flames. Great for building parking lots for your landers and rovers. Made for those who want to have the neat look of our KSC parking area even away from home."
+    },
+    "#KerbaLoc_Part_09553503086f2438dac6731c44b6264cdfb8896e125f7beb098cb9a40c44fdd0_title": {
+      "field": "title",
+      "part_name": "asphaltSide",
+      "source": "\"Parking\" Asphalt Slab Side"
+    },
+    "#KerbaLoc_Part_0a25e122d510d4da22d4ec18db589b88b23fd2905f18a69c71b48a3d3c40838f_title": {
+      "field": "title",
+      "part_name": "asphaltRamp",
+      "source": "\"Parking\" Asphalt Slab Ramp"
+    },
+    "#KerbaLoc_Part_c153fdd7fdc62c8acfe6ee7ebfd50e6f34cc538f074a7e0960bdca1f598afc62_title": {
+      "field": "title",
+      "part_name": "asphaltCorner",
+      "source": "\"Parking\" Asphalt Slab Corner"
+    },
+    "#KerbaLoc_Part_d5d790261ce6f37e6e394cc50d49a68eefb6e441b782916338bf9debeb43e47e_description": {
+      "field": "description",
+      "part_name": "asphaltRamp",
+      "source": "Made from the same type of asphalt that we use on our Runway. It won't melt under the hottest rocket flames. Great for building parking lots for your landers and rovers. Made for those who want to have the neat look of our KSC parking area even away from home."
+    },
+    "#KerbaLoc_Part_ed20b53d0cc8730c0f6d8596256cc67b4137160383f5628a26dd13d7920d0e44_description": {
+      "field": "description",
+      "part_name": "asphaltSide",
+      "source": "Made from the same type of asphalt that we use on our Runway. It won't melt under the hottest rocket flames. Great for building parking lots for your landers and rovers. Made for those who want to have the neat look of our KSC parking area even away from home."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:053890c2fb944e488c661c6f31a0d79448e783310e2dd7dda93094b35051c7a9",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

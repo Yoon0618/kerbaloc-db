@@ -1,0 +1,142 @@
+{
+  "keys_target": 26,
+  "keys_translated": 26,
+  "lang": "ko",
+  "mod_id": "ORIONMonkeyBusinessIncParts",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_00ba843ae025e586772db7eef08223a217ae8f2586101f87d34f41052f4c5be8_description": {
+      "field": "description",
+      "part_name": "ringfuelint001",
+      "source": "Use it with \"Ring FuelTank - External Part\". Useful as lander.I let you choose your fuel."
+    },
+    "#KerbaLoc_Part_1cd7f16f80989c30b5d32e4dcfeb75fe6d7463ce4ab08e7442f2599eda4b45ce_title": {
+      "field": "title",
+      "part_name": "ringfueltankMk1-2ext002",
+      "source": "MBI - Ring Fuel Tank Mk1-2 - External Part."
+    },
+    "#KerbaLoc_Part_31f5c5a603cd2f7ef8fd78f940989cd8a671924f72ed52dc0a94747bbc37752c_description": {
+      "field": "description",
+      "part_name": "flatinterstage001",
+      "source": "Interstage decoupler design to cover 0.625 engine mounted on 1.25 fueltank."
+    },
+    "#KerbaLoc_Part_4a463c5ef07e76ec60b9c9cf90a49fff246b3aa48778a92668398140c15c59cc_title": {
+      "field": "title",
+      "part_name": "flatinterstage001",
+      "source": "MBI - Flat Interstage Decoupler Mk1"
+    },
+    "#KerbaLoc_Part_4b5e325252cac53da176066bf95365d109ea33d8c37bb2c31827698d9bea275b_description": {
+      "field": "description",
+      "part_name": "adaptormk1voltcargo001",
+      "source": "Decoupler module designed to match the shape of heatshield. Plus provide some ressource space. the \"volt\" version come with cargo space for photovoltaic panel but is heavier and have less ressource."
+    },
+    "#KerbaLoc_Part_564499ec15ef3fd715cdc2fbf378a37ebfefae31909f547a1fd92039f2fbcd78_title": {
+      "field": "title",
+      "part_name": "ringfuelext001",
+      "source": "MBI - Ring FuelTank - External Part"
+    },
+    "#KerbaLoc_Part_5f0567ed3fde6f65de9263d760391102fd95639cdd902af4743877fe8393c2f6_title": {
+      "field": "title",
+      "part_name": "ringlegs001",
+      "source": "Ring Landing Leg"
+    },
+    "#KerbaLoc_Part_624c9e49dab6bc2a359db3df7e3e0fc454194c7a4e0febbd734e0d6b3dde3471_description": {
+      "field": "description",
+      "part_name": "ringlegs001",
+      "source": "Use it with \"Ring Landing adaptator\"."
+    },
+    "#KerbaLoc_Part_640b94a82f2825ea38ca3e08d606690e93419f22d3ff448c3c9db66bc5a5dc88_description": {
+      "field": "description",
+      "part_name": "ringinlinepodMk1001",
+      "source": "Easy way to add one more seat to Cmd Pod Mk1."
+    },
+    "#KerbaLoc_Part_72fb26bd9e2c17bf34ce7b6e88dfcbe1a28e9e2015b7903a3b179d69fbefd532_description": {
+      "field": "description",
+      "part_name": "ringfueltankMk1-2intrerework001",
+      "source": "Use it with \"Ring Fuel Tank Mk1-2 - External Part.\"."
+    },
+    "#KerbaLoc_Part_76f136a02fc3cb8824cc8631de137dda4e7fd43c72bb16388a495b0511e275e7_description": {
+      "field": "description",
+      "part_name": "ringlegadaptator001",
+      "source": "Use it with \"Ring Landing Leg\"."
+    },
+    "#KerbaLoc_Part_8ed03c18dca1183d79fbe2971e1308533f7489eabcb2d0dcbc44beeedccf4c87_title": {
+      "field": "title",
+      "part_name": "ringinlinepodMk1001",
+      "source": "ring inline pod Mk1"
+    },
+    "#KerbaLoc_Part_99945ebef021064f37ca751e70f5f80ba116af3102b846d17516c95ada5764b2_title": {
+      "field": "title",
+      "part_name": "ringlegadaptator001",
+      "source": "Ring Landing adaptator"
+    },
+    "#KerbaLoc_Part_a23af6bd7093e35ae6f2b06c103fd568c3cf4c2b1894906220138d8370f25ac0_title": {
+      "field": "title",
+      "part_name": "ringfuelint001",
+      "source": "MBI - Ring Fuel Tank - Internal Part"
+    },
+    "#KerbaLoc_Part_ad7b5be547c2348278e1cc738b722988cf6173dc00c13d8311a0f01e4a7bd957_title": {
+      "field": "title",
+      "part_name": "radialdecouplerseparator001",
+      "source": "MBI - Radial Decoupler Separator"
+    },
+    "#KerbaLoc_Part_c0e7065d0f873b64fd77ce3208183be7150bfb72ce0853c8308b7ccf004d9c9d_title": {
+      "field": "title",
+      "part_name": "adaptormk1001",
+      "source": "MBI - Module Adaptor Mk1"
+    },
+    "#KerbaLoc_Part_c9d29559e78715a80ed2cc0f39f209f152cfb7cca0bf942b2c49bc371448e54d_description": {
+      "field": "description",
+      "part_name": "ringfuelext001",
+      "source": "Use it with \"Ring FuelTank - Internal Part\". Useful as lander.I let you choose your fuel."
+    },
+    "#KerbaLoc_Part_cef04cbe427e0072455bd4975409a9150c7f9d03b54081fcce7e4fde45319a4e_title": {
+      "field": "title",
+      "part_name": "ringcmdpodMk1001bis",
+      "source": "MBI - Ring Command Pod Mk1"
+    },
+    "#KerbaLoc_Part_d078f78ef59ea2d851256ef6727c2088c03dcffcb7377f396de65519f2ec54ec_description": {
+      "field": "description",
+      "part_name": "ringcmdpodMk1001bis",
+      "source": "A smaller version of Mk1 Cmd pod that offer the possibility to mount a docking port jr."
+    },
+    "#KerbaLoc_Part_d42e6b36eb13d41e4837e472e87ad14e598b3fd000ca8906046c330c7c03d3bc_description": {
+      "field": "description",
+      "part_name": "ringfueltankMk1-2ext002",
+      "source": "Use it with \"Ring Fuel Tank Mk1-2 - Internal Part.\"."
+    },
+    "#KerbaLoc_Part_d65f4dc65cabbd53e8fd9f8ff5b87456dbab6cb59d48174583d8aa4da98ccd6b_title": {
+      "field": "title",
+      "part_name": "adaptormk1voltcargo001",
+      "source": "MBI - Module Adaptor Mk1 \"volt\""
+    },
+    "#KerbaLoc_Part_da0cda7b2c88ee74e85826260dd127fcdb47247a15854668cce93e438f1cd3ca_description": {
+      "field": "description",
+      "part_name": "adaptormk1001",
+      "source": "Decoupler module designed to match the shape of heatshield. Plus provide some ressource space."
+    },
+    "#KerbaLoc_Part_edd565cbd5955df25afef4e1e272b8a7254c60ee7ee3151a9a837f60824b95a9_title": {
+      "field": "title",
+      "part_name": "ringfuelextwhiteleg001",
+      "source": "MBI - Ring FuelTank - External Part \"leg\""
+    },
+    "#KerbaLoc_Part_f2749aca0f88c8634b13b3ad527956178fe3e0e5ceefe1c87882e90fd5d26f3c_title": {
+      "field": "title",
+      "part_name": "ringfueltankMk1-2intrerework001",
+      "source": "MBI - Ring Fuel Tank Mk1-2 - Internal"
+    },
+    "#KerbaLoc_Part_ff3e57bd0147bd0d86998b68fa11871c377693fca3d9716f01eef5511856df03_description": {
+      "field": "description",
+      "part_name": "radialdecouplerseparator001",
+      "source": "Radial decoupler with build-in separator."
+    },
+    "#KerbaLoc_Part_ff844601398dc997c5c6087f9c5eef424fefc9f643c8cb707f59acacd850ff4a_description": {
+      "field": "description",
+      "part_name": "ringfuelextwhiteleg001",
+      "source": "Use it with \"Ring FuelTank - Internal Part\". Useful as lander. I added space to hide landing legs.I let you choose your fuel."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:015ad8342fa2d3f9e696cac02290833a38b6142d935a437fb043b5006db4c5d8",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

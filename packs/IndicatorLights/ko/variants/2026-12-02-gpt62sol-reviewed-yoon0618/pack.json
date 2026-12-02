@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "IndicatorLights",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_805ff8fa83577f8757d40e83f55cbb66a41bec57e3b6a2155ff1dcd594dc793b_title": {
+      "field": "title",
+      "part_name": "indicatorLightSmall",
+      "source": "BL-01 Indicator Light"
+    },
+    "#KerbaLoc_Part_876f0363cce5500f29d9021669f85e73e574dc06b290b23c9710936c0ae441c3_description": {
+      "field": "description",
+      "part_name": "indicatorLightSmall",
+      "source": "Doesn't seem to achieve much, but we'll probably find out what it's for later on."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:92a03ce987fc5ec1b1e5d2044c12d1ba082fe0cdc4686d95d4050efd44da0fd6",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

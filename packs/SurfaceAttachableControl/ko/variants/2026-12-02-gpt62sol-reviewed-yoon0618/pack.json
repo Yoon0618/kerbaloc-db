@@ -1,0 +1,62 @@
+{
+  "keys_target": 10,
+  "keys_translated": 10,
+  "lang": "ko",
+  "mod_id": "SurfaceAttachableControl",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_1a7fdd68730785a3c697a0af159b20c9745a3942deeb1d81cac319873ed0f6a2_title": {
+      "field": "title",
+      "part_name": "nesdCFHr",
+      "source": "BeepBox - Reaction Wheel"
+    },
+    "#KerbaLoc_Part_1e025ebdd2fbf3ab95c27b242897211755701d5283cde3dcde017c845d0f33aa_description": {
+      "field": "description",
+      "part_name": "nesdCFHd",
+      "source": "Small surface attachable data storage. Have enough disk space for all your cat videos."
+    },
+    "#KerbaLoc_Part_5507412e650c3fb228f9b73fe9d4774b4b2e09d374eff132a15e4d643d5ac688_title": {
+      "field": "title",
+      "part_name": "nesdCFHs",
+      "source": "BeepBox - FMC module"
+    },
+    "#KerbaLoc_Part_8f94bf36074aae5e46a4d4f2aeb676aea7066afb9260039bd924d20fe93fa0c4_title": {
+      "field": "title",
+      "part_name": "nesdCFHd",
+      "source": "BeepBox - Protected Data Recorder"
+    },
+    "#KerbaLoc_Part_9d52dd7101e3b7cf73abce4e6be24c097d4330a9bd8c4963b6e3b5f4821225e4_description": {
+      "field": "description",
+      "part_name": "nesdCFHs",
+      "source": "Flight Management Computer with all SAS features."
+    },
+    "#KerbaLoc_Part_b63ef9dd6d87532983e430a68c9ae490738131e3f8982ff0027332503667283f_title": {
+      "field": "title",
+      "part_name": "nesdCFHb",
+      "source": "BeepBox - Battery"
+    },
+    "#KerbaLoc_Part_c939ea9ac112fac57ecc576115bf22b8044f14074cfccf5c610f965f33422188_description": {
+      "field": "description",
+      "part_name": "nesdCFHc",
+      "source": "No transmitter, no batteries, only simple gyroscopes and control chip from toy quadrocopter. Use it to change direction of main control axis (or just as very cheap autopilot)         Note!  Place it on UPPER surface of your vessel and then move to any desired position (upper in SPH, not a VAB).     Note 2! Always check rotation of this part with Snap in Absolute mode."
+    },
+    "#KerbaLoc_Part_d34d1283177980370f5d55880bab92e46b4e464563e428acf6616f6763a182cb_title": {
+      "field": "title",
+      "part_name": "nesdCFHc",
+      "source": "BeepBox - Control Node"
+    },
+    "#KerbaLoc_Part_df0635511fcc5830ee736234cfc0a5b350afc2492aaa357a8d8e389e7766a6dd_description": {
+      "field": "description",
+      "part_name": "nesdCFHr",
+      "source": "Simple surface attachable reaction wheel. Use it on satellites or as backup steering module."
+    },
+    "#KerbaLoc_Part_f7510160fe28afd0006fd74faa21c9c2c14a679c76cdae981e4f24b171307580_description": {
+      "field": "description",
+      "part_name": "nesdCFHb",
+      "source": "Battery in rigid, heat resistant case with smaller drag than Z-100."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:da968f77732fc7059aa8e4cf043c022560e1f29ae2549fb3b740d479ba59f79a",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

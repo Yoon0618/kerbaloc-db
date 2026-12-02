@@ -1,0 +1,242 @@
+{
+  "keys_target": 46,
+  "keys_translated": 46,
+  "lang": "ko",
+  "mod_id": "KerbinRoverRedux",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_02eeda776c520a1015a956e8bf6a4e7f57c3a201c9aa379cb100ceaffd7e7034_title": {
+      "field": "title",
+      "part_name": "roverWheelfull",
+      "source": "KerbinRover Offroad Defender Wheel"
+    },
+    "#KerbaLoc_Part_060c732e235b1964074e4dd002989e13b91ce52b0214c070c1a3eeb19ba240b1_title": {
+      "field": "title",
+      "part_name": "roverWheelMil",
+      "source": "KerbinRover Defender Military Wheel"
+    },
+    "#KerbaLoc_Part_133a469fda7aa5bdfdd5e8e1e1fa4da10886d8fd2ad179e4540262005a3750df_description": {
+      "field": "description",
+      "part_name": "SilverSpareDefender",
+      "source": "A working spare for you car. As all wheels come in on their sides, attach the first and rotate clockwise 90 degrees then copy it to all other spots. Remember if you attach this in the spare position to turn of motor and steering unless you like to see it moving."
+    },
+    "#KerbaLoc_Part_16ba349b04ce654e1523beba273bf6e1fdb1ce9a3426e580abed5e1aca8b4764_title": {
+      "field": "title",
+      "part_name": "MilSpareDefender",
+      "source": "Kerbin Rover working spare Military"
+    },
+    "#KerbaLoc_Part_1758c1ea6b055ec0666d7ef38cef7993df54d619ddec5844a5502adb8c272d83_description": {
+      "field": "description",
+      "part_name": "DefenderBullBarCon3",
+      "source": "Adds a winch. Needs KAS to work."
+    },
+    "#KerbaLoc_Part_17a578e6327f13ea555137c5937f976afe9f4e98c94647af20665f83a3802331_description": {
+      "field": "description",
+      "part_name": "SilverSpareWorks",
+      "source": "A working spare for you car. As all wheels come in on their sides, attach the first and rotate clockwise 90 degrees then copy it to all other spots. Remember if you attach this in the spare position to turn of motor and steering unless you like to see it moving."
+    },
+    "#KerbaLoc_Part_1c7c811ca73a4a26e317e1c951b4890985fbb8128dd8b2331953c07e11aa4d63_description": {
+      "field": "description",
+      "part_name": "RoverLand",
+      "source": "The latest research long wheelbase Defender from KR"
+    },
+    "#KerbaLoc_Part_236679e0bcd7b359021f389f53117c4c79b97e60d6c4e70063db0d52bd98f5b4_description": {
+      "field": "description",
+      "part_name": "DefenderJerryCan",
+      "source": "Adds lovely extra spare fuel can."
+    },
+    "#KerbaLoc_Part_2eabd77384c1c9be85540344d76809fd3c8316883dc15de3d58f3f1b818d8d0c_title": {
+      "field": "title",
+      "part_name": "roverWheelhalf",
+      "source": "KerbinRover Offroad Defender Wheel"
+    },
+    "#KerbaLoc_Part_2ff5ba7bf35160ed702bf663bec5c804044e05e738f806331f70bd5862ef32f4_description": {
+      "field": "description",
+      "part_name": "RoverSuspension",
+      "source": "Kerbin Rover's suspension tower for use with working spare."
+    },
+    "#KerbaLoc_Part_3362aa07344253dd9f44ffcb4bd16d28e8306f010b0fd392212b907a4258f756_title": {
+      "field": "title",
+      "part_name": "spotLight025",
+      "source": "Illuminator Mk0.25"
+    },
+    "#KerbaLoc_Part_38e669ba3a0166e1f59ab4664e6b1936e5dff187928da7a23cc1669963953dc4_description": {
+      "field": "description",
+      "part_name": "MudSpareDefenderBig",
+      "source": "A working spare for you car. As all wheels come in on their sides, attach the first and rotate clockwise 90 degrees then copy it to all other spots. Remember if you attach this in the spare position to turn of motor and steering unless you like to see it moving."
+    },
+    "#KerbaLoc_Part_4b02d197b33b5aadfe0e3eb4ca7f9fee35ffbc82343577990bf4264d4e37c60d_title": {
+      "field": "title",
+      "part_name": "SilverSpareWorks",
+      "source": "Jeep size spare silver"
+    },
+    "#KerbaLoc_Part_4b631af26c0c2af41fec965869d250b65d910257b788f868a2383d95c9473799_title": {
+      "field": "title",
+      "part_name": "DefenderSpare",
+      "source": "Land Rover Defender Offset"
+    },
+    "#KerbaLoc_Part_51cc3b3fd2b64ae95207ca10e3818e9fa101ea84938cb797c1fa9393c8cc7356_title": {
+      "field": "title",
+      "part_name": "DefUteRoofRack",
+      "source": "Land Rover Ute Roof Rack"
+    },
+    "#KerbaLoc_Part_56790a6d9607b9389549075c70cf6bb9980e4655c14835bb178e5436c49c09ba_title": {
+      "field": "title",
+      "part_name": "MudSpareDefenderBig",
+      "source": "Kerbin Rover working spare Mud Big"
+    },
+    "#KerbaLoc_Part_57c2774ce97f0b0d01aa25ba6a55e963da7ec1f6f2605475326c60e32127aea4_description": {
+      "field": "description",
+      "part_name": "RoverUte",
+      "source": "The latest research long wheelbase Defender from KR"
+    },
+    "#KerbaLoc_Part_5d674635f9a34aa49457b2904e412c7fd2012637666c73dd1c09f2306bfd36db_description": {
+      "field": "description",
+      "part_name": "DefenderSpare3",
+      "source": "A wheel on your hood can balance your load."
+    },
+    "#KerbaLoc_Part_5fedfc092df63d10a7b85c02b4db575c6625e5e87bb6935e77b83e3aaf18f34c_description": {
+      "field": "description",
+      "part_name": "DefUteRoofRack",
+      "source": "Adds more space to roof."
+    },
+    "#KerbaLoc_Part_6797789cf549b54d9c2256f1b24eb25e1d5d7e1d96218ea504df339379cc0c86_title": {
+      "field": "title",
+      "part_name": "DefenderSpare2",
+      "source": "Land Rover Defender Decorative Spare Wheel"
+    },
+    "#KerbaLoc_Part_67c76ee22916b31cce10b0d8f8d465472af3b31dad34782eb3af40f36a89a3db_description": {
+      "field": "description",
+      "part_name": "roverWheelMil",
+      "source": "Kerbin Rover's Defence wheel."
+    },
+    "#KerbaLoc_Part_68c3ff610b2d05e858d2975abe569051f42598fd8a734c596c0464126a3cbc52_description": {
+      "field": "description",
+      "part_name": "spotLight025",
+      "source": "When it became apparent that light could be emitted from electrical systems without using an electric motor to generate friction in carefully constructed emitters, spotlight sizes could be reduced dramatically.  The new high intensity discharge bulbs are a spin off of Xenon based ION drives, projecting visible light photons instead of trickles of xenon.  You can even point them forwards without slowing youself down.  Although the same could be said of many ION drives."
+    },
+    "#KerbaLoc_Part_6a50413906d1660fcf8d6cf9b946ff12b5ff65df6b605f9d737b35b9214b8779_description": {
+      "field": "description",
+      "part_name": "roverWheelfull",
+      "source": "Kerbin Rover's dedicated off road wheel."
+    },
+    "#KerbaLoc_Part_6fddb9b9043703ca3026e175ed0b7b411706a9e24790eee01b797166444121c0_title": {
+      "field": "title",
+      "part_name": "DefenderRooBar",
+      "source": "Land Rover Defender Roo Bar Wizard of Oz edition"
+    },
+    "#KerbaLoc_Part_73256e65a0a30b8ea7a98c5a3ba8f5f0659ee978fe87ec4f413d1f78eb4df6da_title": {
+      "field": "title",
+      "part_name": "MudSpareDefender",
+      "source": "Kerbin Rover working spare Mud"
+    },
+    "#KerbaLoc_Part_79d3c91d9e93fe2265e4058ab01d82b0af0f862841c4245a357995a4b380f93f_description": {
+      "field": "description",
+      "part_name": "DefSnorkel",
+      "source": "For wet situations."
+    },
+    "#KerbaLoc_Part_96312d3324868bc56d8a155a8ea6eefd038c2def50907a40158a019febd25476_title": {
+      "field": "title",
+      "part_name": "MilSpareDefenderTruck",
+      "source": "Kerbin Rover working spare Military Truck"
+    },
+    "#KerbaLoc_Part_985edbec0016dddd703c921dc4af60c33ab79bb47761a003ade1ddbe2f7365d8_description": {
+      "field": "description",
+      "part_name": "MilSpareDefenderTruck",
+      "source": "A working spare for you car. As all wheels come in on their sides, attach the first and rotate clockwise 90 degrees then copy it to all other spots. Remember if you attach this in the spare position to turn of motor and steering unless you like to see it moving."
+    },
+    "#KerbaLoc_Part_9fd33b994b37207ccf11df9650caa68f429394184c032cc31d64f52a1d1b1071_title": {
+      "field": "title",
+      "part_name": "RoverLand",
+      "source": "Defender Mk2"
+    },
+    "#KerbaLoc_Part_a55481dbe0a87b26e22d56de60875aac610b8bb59fdfba75c0e3e11de6a9208f_title": {
+      "field": "title",
+      "part_name": "DefSnorkel",
+      "source": "Defender Snorkel"
+    },
+    "#KerbaLoc_Part_bbee4dbf7d81dd5964e3e4d27e4a97b41048ffb85b9e4b160a1a8fe617c33bba_description": {
+      "field": "description",
+      "part_name": "DefenderSpare2",
+      "source": "A wheel on the hood can balance your load."
+    },
+    "#KerbaLoc_Part_c3304e54ee5c79d46c3bdc7544faa753dd6b844880ac7cf026a6d951220b750b_title": {
+      "field": "title",
+      "part_name": "SilverSpareDefenderTruck",
+      "source": "Kerbin Rover working spare silver Truck size"
+    },
+    "#KerbaLoc_Part_c47c16dfa4bd74e2f8b75f708dc79e1768c431327247c26991bfdeebce24ec21_title": {
+      "field": "title",
+      "part_name": "RoverUte",
+      "source": "Defender Ute"
+    },
+    "#KerbaLoc_Part_c67eb101bae18f6015749425c75c00d7dd1dbb7a09a74e67c8702def6ca78d0b_description": {
+      "field": "description",
+      "part_name": "MilSpareDefender",
+      "source": "A working spare for you car. As all wheels come in on their sides, attach the first and rotate clockwise 90 degrees then copy it to all other spots. Remember if you attach this in the spare position to turn of motor and steering unless you like to see it moving."
+    },
+    "#KerbaLoc_Part_c8e22ade0136b4ab4758ea2cb082873b11baa9aa30d89d8815926959967ca4b5_description": {
+      "field": "description",
+      "part_name": "MudSpareDefender",
+      "source": "A working spare for you car. As all wheels come in on their sides, attach the first and rotate clockwise 90 degrees then copy it to all other spots. Remember if you attach this in the spare position to turn of motor and steering unless you like to see it moving."
+    },
+    "#KerbaLoc_Part_d06c5c69c44c670fd9d5039cbfafde69f42ddcae760d01b8145105a706408efc_description": {
+      "field": "description",
+      "part_name": "DefenderSpare",
+      "source": "A wheel on your hood can balance your load."
+    },
+    "#KerbaLoc_Part_d55c8a4ccd0dbf972e960a31cba89bb6fd8b3ffe3264ad564dbe7a50a06cfa71_description": {
+      "field": "description",
+      "part_name": "DefenderRoofRack",
+      "source": "Adds lovely attachment points for all sorts of goodies.  Goodies not included."
+    },
+    "#KerbaLoc_Part_d994d5a4028859c6156452fd545381a34a007781494302e36f60f472ab609b3e_title": {
+      "field": "title",
+      "part_name": "DefenderJerryCan",
+      "source": "Land Rover Defender Extra Fuel Can"
+    },
+    "#KerbaLoc_Part_de1b725a37c8a41b886532dff84c6f8e96d1fffb4a859d1523bdc7724d868e71_title": {
+      "field": "title",
+      "part_name": "RoverSuspension",
+      "source": "KerbinRover Suspension Tower"
+    },
+    "#KerbaLoc_Part_df4b7add3f897b16ab321096e627711f08a1b936b4b2f40a8c89838ee241e6ef_title": {
+      "field": "title",
+      "part_name": "DefenderRoofRack",
+      "source": "Land Rover Defender Roof Rack"
+    },
+    "#KerbaLoc_Part_df9af024321a1a434c8bfffcc8d702208e43f0d0456c6a0e5d01e261ba8b4142_title": {
+      "field": "title",
+      "part_name": "DefenderSpare3",
+      "source": "Land Rover Defender COM Offset Spare Wheel"
+    },
+    "#KerbaLoc_Part_e121dd3ed0611c83653760bbfc9783b47d51da06e0fcd740350e582fc9d60e21_description": {
+      "field": "description",
+      "part_name": "roverWheelhalf",
+      "source": "Kerbin Rover's standard multi-purpose wheel defender"
+    },
+    "#KerbaLoc_Part_e244c8896644e1ac3a51334c0f3790dcc99a4a00514a6bdc0f476ee51bf37660_title": {
+      "field": "title",
+      "part_name": "SilverSpareDefender",
+      "source": "Kerbin Rover working spare silver Defender Size"
+    },
+    "#KerbaLoc_Part_e508d20bdea76f4b25134254366345e00b3be575855ca369f5e62b855978ce0d_title": {
+      "field": "title",
+      "part_name": "DefenderBullBarCon3",
+      "source": "Land Rover Defender Bull Bar with Winch"
+    },
+    "#KerbaLoc_Part_ea477eae1667341dfdcc523cc89ecb0b52342be125d22e7e88f2bbb81146bd29_description": {
+      "field": "description",
+      "part_name": "SilverSpareDefenderTruck",
+      "source": "A working spare for you car. As all wheels come in on their sides, attach the first and rotate clockwise 90 degrees then copy it to all other spots. Remember if you attach this in the spare position to turn of motor and steering unless you like to see it moving."
+    },
+    "#KerbaLoc_Part_fdae957cefea7a4fa68f312da2d5d3592229f0bf1a132f83f926f596269139c5_description": {
+      "field": "description",
+      "part_name": "DefenderRooBar",
+      "source": "Adds lovely attachment points for all sorts of goodies.  Goodies not included."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:30810c64a0ef3edc8a392e64d903a54029a38eba283d33ac2b239910b3d8243b",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,32 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "KerbinSideRemasteredGAP",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_54675d942be5e1ed0ac3a5bd0fbf9290aecf30c43a9ce36ea739b35dc6609099_description": {
+      "field": "description",
+      "part_name": "UKReliefSupplies",
+      "source": "A container of relief supplies to deliver to disaster locations. Ignore its sciencey exterior - all of the Science inside has been replaced by Snacks. Required for certain flight missions available in Kerbin Side Remastered Gap."
+    },
+    "#KerbaLoc_Part_5fb354a9130831b6b44923a774e294296834004b531b716195528e4f10fab79d_description": {
+      "field": "description",
+      "part_name": "UKTransponder",
+      "source": "Required for conducting United Knations flight missions available in Kerbin Side Remastered Gap."
+    },
+    "#KerbaLoc_Part_bfcdcabe9d6b3e8e5582b2b88b26810c7a1f3754d77e3d70b09d3bee2ebce4c7_title": {
+      "field": "title",
+      "part_name": "UKReliefSupplies",
+      "source": "UK Relief Supplies"
+    },
+    "#KerbaLoc_Part_fc11a678d6fc96f59d4f3782932f31589e0e467d7bf172a112a92a6739201110_title": {
+      "field": "title",
+      "part_name": "UKTransponder",
+      "source": "United Knations Transponder"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:432fdb710932a115f7095bf7210a374771aa5f5570f52c7dfe00599760aedac4",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

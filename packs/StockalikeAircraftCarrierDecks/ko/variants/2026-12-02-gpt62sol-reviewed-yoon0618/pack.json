@@ -1,0 +1,92 @@
+{
+  "keys_target": 16,
+  "keys_translated": 16,
+  "lang": "ko",
+  "mod_id": "StockalikeAircraftCarrierDecks",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_1b28c80e21a56a4adf76e36fc5c0e4ba6fe6611f362a7a90563e007bbc368764_description": {
+      "field": "description",
+      "part_name": "CJSDeckH",
+      "source": "Stockalike Aircraft Carrier Deck"
+    },
+    "#KerbaLoc_Part_32210fcbb39cc368cef45f4a89fe8fc0dcb0cbe1e31dd707e9902f73a26a64ec_description": {
+      "field": "description",
+      "part_name": "CJSDeckB",
+      "source": "Stockalike Aircraft Carrier Deck"
+    },
+    "#KerbaLoc_Part_7b3743019ff861c0c05b9064bef256ea2756c1eca87e0763036be7f8ca8a8b40_title": {
+      "field": "title",
+      "part_name": "CJGenericHull",
+      "source": "Generic Hull"
+    },
+    "#KerbaLoc_Part_7cc49c330fd0ed3233c1da51eddeac1f61facb4b7b623f1631f497d4b8b138e4_title": {
+      "field": "title",
+      "part_name": "CJSDeckA",
+      "source": "Deck A"
+    },
+    "#KerbaLoc_Part_7d04021238e715fac91d695daca7ef1f6ec4b91fcb53b55f9d17b7497aa62f0d_title": {
+      "field": "title",
+      "part_name": "CJSDeckH",
+      "source": "Deck Heisenberg"
+    },
+    "#KerbaLoc_Part_8ab0df840b05480d26f70fe84b52e5454bf2cbb92fd7bb21c122e56ad468919f_description": {
+      "field": "description",
+      "part_name": "CJSDeckF",
+      "source": "Stockalike Aircraft Carrier Deck"
+    },
+    "#KerbaLoc_Part_9b0330d1c5506036728cbfe641c869c635a0b8cda8427576cd5ce7f8792c246a_description": {
+      "field": "description",
+      "part_name": "CJSDeckC",
+      "source": "Stockalike Aircraft Carrier Deck"
+    },
+    "#KerbaLoc_Part_9d589079148a838cc5c5497394dacdf3718933ea5ada46136fbad4bf56cff8c0_description": {
+      "field": "description",
+      "part_name": "CJSDeckD",
+      "source": "Stockalike Aircraft Carrier Deck"
+    },
+    "#KerbaLoc_Part_b86af945be2b1b1d1842eb3028a262004215b66a9d8b2f9f14c942e7aada3190_title": {
+      "field": "title",
+      "part_name": "CJSDeckF",
+      "source": "Deck F"
+    },
+    "#KerbaLoc_Part_ba575de7f291d4ac0ea0f6331e1a4ae9192bd74ed4ee8c5cafaa18655f8b8b7d_title": {
+      "field": "title",
+      "part_name": "CJSDeckC",
+      "source": "Deck C"
+    },
+    "#KerbaLoc_Part_c13b002a273648c5a4848ff8e83005c4edc4c8efe87441c3559b0d76224c4766_title": {
+      "field": "title",
+      "part_name": "CJSDeckE",
+      "source": "Deck E"
+    },
+    "#KerbaLoc_Part_c199357f4466b4b848226f06992272f276bbfd389895bfafd4e4cda9bbb03141_description": {
+      "field": "description",
+      "part_name": "CJSDeckE",
+      "source": "Stockalike Aircraft Carrier Deck"
+    },
+    "#KerbaLoc_Part_c21c145a36ddbb633027bb2c33ac0318ab05cd894aff4ba2678d0b54ba58f3ee_title": {
+      "field": "title",
+      "part_name": "CJSDeckD",
+      "source": "Deck D"
+    },
+    "#KerbaLoc_Part_caea81f31d967c27b22448b73396a9444bde393be6ef34aa3694398a4d8a37f5_description": {
+      "field": "description",
+      "part_name": "CJGenericHull",
+      "source": "A generic hull to attach the decks to if don't feel patient."
+    },
+    "#KerbaLoc_Part_e3f6cba8836faf02a72db2e6a82fa6fc1eee509d192e00fdd8b792b53c60c2a4_title": {
+      "field": "title",
+      "part_name": "CJSDeckB",
+      "source": "Deck B"
+    },
+    "#KerbaLoc_Part_f9847a956b59e55abc6e42f66a569413613729718ac48860d21ecabf0ece8c8d_description": {
+      "field": "description",
+      "part_name": "CJSDeckA",
+      "source": "Stockalike Aircraft Carrier Deck"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:6ba569f32696cd8aceda1ade7b544120e9e7579d9c788202dd25262ea9cf6cd2",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

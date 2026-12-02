@@ -1,0 +1,152 @@
+{
+  "keys_target": 28,
+  "keys_translated": 28,
+  "lang": "ko",
+  "mod_id": "RN-Skylab",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_02c63151b3b41912bf44a473c550aba96d9b7e636d99f986d577724ef98aff79_title": {
+      "field": "title",
+      "part_name": "fairing1",
+      "source": "Skylab Fairing 1"
+    },
+    "#KerbaLoc_Part_06adb15ca71611328691fe1e10d3359bc59ec31b7c44ccc0b93de18d4b5ad524_title": {
+      "field": "title",
+      "part_name": "FASALM_DockingConern",
+      "source": "Skylab/UDA Docking Cone"
+    },
+    "#KerbaLoc_Part_086b24cf15600b844f963e5209ada0c0931b70d1c1e86f3989b29a015c16423a_description": {
+      "field": "description",
+      "part_name": "skylab_trs_docking",
+      "source": "Skylab TRS docking port. Attach one of these to the top of the TRS module."
+    },
+    "#KerbaLoc_Part_145bfc33b45d73f6aeffdddb814f6e4ceb24e2765503edc8a6c7038fdd44e978_description": {
+      "field": "description",
+      "part_name": "skylab_asas",
+      "source": "Tiny ASAS for Skylab. Attach radially on the BOTTOM of the station main body. Allows the station to be controlled remotely for launch. DO NOT ATTACH TO THE MICROMETEORITE SHIELDS OR IT WILL FALL OFF DURING LAUNCH."
+    },
+    "#KerbaLoc_Part_1a1a93bd4feca35110cc07d90bd8174038eba01e6542ca812a0ea3d37d5c7d3d_title": {
+      "field": "title",
+      "part_name": "rn_skylab_telescope",
+      "source": "Skylab Apollo Telescope Mount"
+    },
+    "#KerbaLoc_Part_1f6a52aa3f748539752696690aad771b63d5728ef8f84b0002a60edd88b586d8_description": {
+      "field": "description",
+      "part_name": "rn_skylab_rcs",
+      "source": "Skylab rcs thrusters. Place on node inside the bottom white area of the station."
+    },
+    "#KerbaLoc_Part_276ebd18be2858897b328bf658518fdc80a757f2d82485db7aa92dad1432279f_description": {
+      "field": "description",
+      "part_name": "skylab-trs-rcs",
+      "source": "Skylab TRS RCS thrusters. Place on node inside the center of the TRS module."
+    },
+    "#KerbaLoc_Part_45b59d805c53f155560a7a56c8d02c90f41e15c7f260170ec3b44da576c3ecaa_description": {
+      "field": "description",
+      "part_name": "sl_right_panel",
+      "source": "Right solar panel for Skylab"
+    },
+    "#KerbaLoc_Part_4c122bf7d11792bb74666dc72e287e612b50d8e6aeebde4ddf49c4556f766acf_description": {
+      "field": "description",
+      "part_name": "rn_skylab_telescope",
+      "source": "Telescope for Skylab, attach to top of station"
+    },
+    "#KerbaLoc_Part_5947834bae149db06ae8914e764cf970b3d1408fa031f677cca8a5a5d9b01acc_title": {
+      "field": "title",
+      "part_name": "sl_right_panel",
+      "source": "Skylab Right Solar Panel"
+    },
+    "#KerbaLoc_Part_6fd101ae996304732385a494f6553f635503888c02a2c66f928ef715c4cc99a5_description": {
+      "field": "description",
+      "part_name": "mm_shield1",
+      "source": "Install this panel and decouple it while in flight to simulate real life event."
+    },
+    "#KerbaLoc_Part_7f3acbf3cab12dd757336621aa66b08903e7fb22c44e08f4e4855d82b0cd8c96_description": {
+      "field": "description",
+      "part_name": "fairing1",
+      "source": "This is the first of four fairings for Skylab."
+    },
+    "#KerbaLoc_Part_86fa93ff616391551db34e6f353cb2699073ddb6a191c50a9d6be6f822e43f9d_description": {
+      "field": "description",
+      "part_name": "skylab",
+      "source": "Skylab orbital laboratory"
+    },
+    "#KerbaLoc_Part_87308410514b724394caabf5eb93e48eed3030854243710bc6e182e41554e389_title": {
+      "field": "title",
+      "part_name": "sl_left_panel",
+      "source": "Skylab Left Solar Panel"
+    },
+    "#KerbaLoc_Part_8df8a3129a6500eab7270dfa8b89aedf1a9ee8a797c5e8a192192c2c0ab56ce8_title": {
+      "field": "title",
+      "part_name": "skylab_asas",
+      "source": "Skylab ASAS"
+    },
+    "#KerbaLoc_Part_92c96b2dc2c5a40505ef82c1c7eb05b2af88f340bc45e2290de8c7fa2db73f99_description": {
+      "field": "description",
+      "part_name": "mm_shield2",
+      "source": "Install this panel and decouple it while in flight to simulate real life event."
+    },
+    "#KerbaLoc_Part_a1b4d45b3943d10566a39a913e9adb0e56737d63512272a04fdad8873c3f8ef2_title": {
+      "field": "title",
+      "part_name": "skylab-trs-rcs",
+      "source": "Skylab TRS RCS Thrusters"
+    },
+    "#KerbaLoc_Part_a77a8e59c3427c8d37e0ed7bc78624795b055ab388af467eea7202f2cbc8cb8e_title": {
+      "field": "title",
+      "part_name": "skylab",
+      "source": "Skylab"
+    },
+    "#KerbaLoc_Part_a7e27ffd5e1ea00d71f05fff7c3c862548c71902117c52eae835d10e210fba32_description": {
+      "field": "description",
+      "part_name": "fairing3",
+      "source": "This is the second,third and fourth of four fairings for Skylab."
+    },
+    "#KerbaLoc_Part_abf9bcbcedea58c0c1d07f60b44f542fc0d9723e930766302780bf00d1fe424e_title": {
+      "field": "title",
+      "part_name": "skylab-trs",
+      "source": "Skylab TRS"
+    },
+    "#KerbaLoc_Part_b0f3405b0fe489e149dbe35a4694473d8a556ce8eca61121648c5734027d6edf_description": {
+      "field": "description",
+      "part_name": "FASALM_DockingConern",
+      "source": "Skylab/UDA Docking Cone. This dock only works with the CM Docking Device. Place two on Skylab."
+    },
+    "#KerbaLoc_Part_ba92e206bcac532e291ef47222b878ceac5f370e6c87b1fa49b4cfc713143981_description": {
+      "field": "description",
+      "part_name": "sl_left_panel",
+      "source": "Left solar panel for Skylab. Can be detached for realistic Skylab or kept on for the unbroken version of the station."
+    },
+    "#KerbaLoc_Part_cb1a8e83d827e39ead5c693f44bd5fe9df03e5f7c9361a5d50900c761a4b6567_title": {
+      "field": "title",
+      "part_name": "skylab_trs_docking",
+      "source": "Skylab TRS Docking Probe"
+    },
+    "#KerbaLoc_Part_db74077a23f132be278607bd0ff34f959a02ace6d3f9edf5acf390a1094a4252_title": {
+      "field": "title",
+      "part_name": "rn_skylab_rcs",
+      "source": "Skylab RCS Thrusters"
+    },
+    "#KerbaLoc_Part_e26c790122f5c9012162b7fa0bc7263c316cdb81a023510c78300dc8f7414b0d_title": {
+      "field": "title",
+      "part_name": "mm_shield1",
+      "source": "Skylab MicroMeteorite Shield 1"
+    },
+    "#KerbaLoc_Part_ec523db439afc9723781084e6111cc9e5f084a281b1a0191658bc9f4c2a68f9e_title": {
+      "field": "title",
+      "part_name": "mm_shield2",
+      "source": "Skylab MicroMeteorite Shield 2"
+    },
+    "#KerbaLoc_Part_f6ae0c558b05cb0f5c24518e046f492837f215f070df4473e97c6a69a90e1308_description": {
+      "field": "description",
+      "part_name": "skylab-trs",
+      "source": "Skylab Teleoperator Retrieval System"
+    },
+    "#KerbaLoc_Part_fcdfc8bd961c9dfd5123e63944bea957fd77b63533974ef4997733395ed0731a_title": {
+      "field": "title",
+      "part_name": "fairing3",
+      "source": "Skylab Fairing 2-4"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:519ab8993923110b3a184a567f831cd668556c258126fd83a4e58f5c2686bcdc",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

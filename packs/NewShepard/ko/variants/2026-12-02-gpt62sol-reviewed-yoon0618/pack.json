@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "NewShepard",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_2dd92c62a7c35eff9c99aecc5e0352881fc3ff837def844627c7ed84e61c6638_description": {
+      "field": "description",
+      "part_name": "NewShepard",
+      "source": "test."
+    },
+    "#KerbaLoc_Part_dd38b4309dfe0430340d3de9ca35c3944417bf491dfca772ad1723707b5b9cb2_title": {
+      "field": "title",
+      "part_name": "NewShepard",
+      "source": "New Shepard"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:259d83e1331b04819ec89f8a732ffabfe8986442d7645772b798d6a276f3c362",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

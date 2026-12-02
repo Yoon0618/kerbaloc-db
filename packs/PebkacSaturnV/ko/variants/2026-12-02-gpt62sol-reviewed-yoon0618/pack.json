@@ -1,0 +1,102 @@
+{
+  "keys_target": 18,
+  "keys_translated": 17,
+  "lang": "ko",
+  "mod_id": "PebkacSaturnV",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_02479f8b005cbcf34640909764a7ff1555e04802a4df49ac238a0fc2f64707b1_description": {
+      "field": "description",
+      "part_name": "pebkac_F1_mini",
+      "source": "We found this model of an F-1 rocket engine in a Cracker Jack box. Turns out, all it needed was a little elbow grease and some liquid oxygen to get things going!"
+    },
+    "#KerbaLoc_Part_038bc0d6c136b0183b7687314152013233e0abf8768f56440f46532053c38960_description": {
+      "field": "description",
+      "part_name": "pkSaturn1C_Thrust",
+      "source": "This is the thrust structure and engine fairings for the Apollo Saturn S1C, part of the Saturn V lift vehicle."
+    },
+    "#KerbaLoc_Part_0e09ff6d76681d4266def04b78b019dd93ce687db03915ca306b5493b1690340_title": {
+      "field": "title",
+      "part_name": "pebkac_F1",
+      "source": "PEBKAC F-1"
+    },
+    "#KerbaLoc_Part_1a028249379e47c3dfe5e3b7c5ef2f1f3ed99ce2912a5c01a04003e1879a2eb2_description": {
+      "field": "description",
+      "part_name": "pebkac_F1",
+      "source": "Think you've seen it all?  Well guess again! After lighting fuse, get away fast!"
+    },
+    "#KerbaLoc_Part_204b07a0af44e5b8224788e85356cda6b35632379e37d23654a8e560a53214c8_description": {
+      "field": "description",
+      "part_name": "pebkac_S1C_Fin",
+      "source": "Can't get your rocket to straighten up and fly right? Slap some of these babies on its tail and I'll bet it solves all your problems! Be careful, some of those edges are pretty sharp."
+    },
+    "#KerbaLoc_Part_28f942de70ab1b0bc6a4b257bba41e5fcabed49e56c375eb2db0bed70609bef2_title": {
+      "field": "title",
+      "part_name": "pebkac_F1_mini_C",
+      "source": "PEBKAC F-1 Mini (Center)"
+    },
+    "#KerbaLoc_Part_48fb0d6ed87b4db135b59518832c33645f4081c8644b11db14625401fa6c2cbf_description": {
+      "field": "description",
+      "part_name": "pebkac_mini_Fin",
+      "source": "This is a simple fin made to work with the PEBKAC E5 Thrust Structure. Be careful, some of those edges are pretty sharp. Maybe you can use one to open food containers once you get to orbit."
+    },
+    "#KerbaLoc_Part_500081529d50ca308bdd8fb995a1372465739cc475053a8edbcd660c86e61d36_description": {
+      "field": "description",
+      "part_name": "pebkac_F1_Center",
+      "source": "Think you've seen it all?  Well guess again! You could use this to get to space, or to set fire to pretty much anything. This model doesn't gimbal."
+    },
+    "#KerbaLoc_Part_615410036175d99892b6b3d9627657b05124b2ed141133151762f10af476f8d7_description": {
+      "field": "description",
+      "part_name": "pkE5_Thrust",
+      "source": "The boss demanded more power. So Engineering asked: Why accept only four engines when you can have five? Now, if you can't get into space with one of these bad-boys under your stack, maybe you should go back to playing WoW."
+    },
+    "#KerbaLoc_Part_771d2977371534474e575579eb0a4d364b4b7bbd499b81803c7f08273558fb66_title": {
+      "field": "title",
+      "part_name": "pebkac_F1_Center",
+      "source": "PEBKAC F-1 (Center)"
+    },
+    "#KerbaLoc_Part_87bee5e0d2891f615c86af41ee6a1bc2e2f4767b70fe4c56efc46a4e6fbc72aa_title": {
+      "field": "title",
+      "part_name": "pkE5_Thrust",
+      "source": "PK-E5 Engine Thrust Structure"
+    },
+    "#KerbaLoc_Part_9b2fa0898d2423dbbb9bc4ad1cd2ce68c18953404febd25bb929df6eeb6b808c_description": {
+      "field": "description",
+      "part_name": "pebkac_F1_mini_C",
+      "source": "We found this model of an F-1 rocket engine in a Cracker Jack box. Turns out, all it needed was a little elbow grease and some liquid oxygen to get things going! This model does not gimbal."
+    },
+    "#KerbaLoc_Part_a6717bbeee522d26468700b73fd88f4ac080d1bc04e0c8fa0e83657efff1ccf0_title": {
+      "field": "title",
+      "part_name": "pebkac_F1_mini",
+      "source": "PEBKAC F-1 Mini"
+    },
+    "#KerbaLoc_Part_a858a0b59ae6f9a5795dd727aeb34c9ac6d71b5bf6cda14c8e63ae0e042eb44d_title": {
+      "field": "title",
+      "part_name": "pebkac_mini_Fin",
+      "source": "PK Mini Aerodynamic Stabilizer"
+    },
+    "#KerbaLoc_Part_b6a4caf0526ca892cb63c02e6ae27a09c7e018eb8c28b2ffae35f01029b1ea6c_title": {
+      "field": "title",
+      "part_name": "pebkac_S1C",
+      "source": "Saturn S-IC Booster"
+    },
+    "#KerbaLoc_Part_d9e7a89247743acc438bdd01ce8d79efabc80bbfd9c989bebc23ed95b54ede16_title": {
+      "field": "title",
+      "part_name": "pebkac_S1C_Fin",
+      "source": "PK Aerodynamic Stabilizer"
+    },
+    "#KerbaLoc_Part_f6ac4269e97788517bfe96d94a971a9f09f8e9a16065351db5fc4b3abc98f153_description": {
+      "field": "description",
+      "part_name": "pebkac_S1C",
+      "source": "The first stage of the NASA Saturn V rocket was manufactured by Boeing at Michoud Assembly Facility, New Orleans, LA."
+    },
+    "#KerbaLoc_Part_fca420275e5fd550b9b53fb98d4f247c519969059ea86e4e6aa4956b44bbdc4f_title": {
+      "field": "title",
+      "part_name": "pkSaturn1C_Thrust",
+      "source": "PK-S1C Engine Thrust Structure"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:b96faede2514350f59647f39a83289b41bc525e830703d28a0af4b86ef96a702",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

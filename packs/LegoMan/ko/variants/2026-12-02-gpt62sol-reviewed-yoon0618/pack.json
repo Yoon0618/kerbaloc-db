@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "LegoMan",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_2de41b1422b4b1857098d704e875f125ae559724bd35607e562fb761a389406f_description": {
+      "field": "description",
+      "part_name": "LegoManKS",
+      "source": "a lego man, will he fall into the river? it is up to you!"
+    },
+    "#KerbaLoc_Part_82393c6a97d353953d4e569f3588e97cc8a122f2ebfa8bf26769643f73e28105_title": {
+      "field": "title",
+      "part_name": "LegoManKS",
+      "source": "lego man"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:9f48be8803d7168184ed5783dafc41d651e05f0118630b2893d0883145947d16",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

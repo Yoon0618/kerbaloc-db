@@ -1,0 +1,92 @@
+{
+  "keys_target": 16,
+  "keys_translated": 15,
+  "lang": "ko",
+  "mod_id": "ForgottenRealEngines",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_04fa899810934d687950a02a3dc59a8b05467c638d1b8b3e6085e134d5a34a9f_title": {
+      "field": "title",
+      "part_name": "FRELE5",
+      "source": "LE-5 Series"
+    },
+    "#KerbaLoc_Part_09fbbafae13ca58a46a19483d7da0def4ac045e28b11034632f6843bc2d6085e_title": {
+      "field": "title",
+      "part_name": "FRERD843",
+      "source": "RD-843"
+    },
+    "#KerbaLoc_Part_17eb028398514aec05421c25f1c246d9aa16cce83cef79dd6da841c9732e79cb_title": {
+      "field": "title",
+      "part_name": "FREVIKINGEARLY",
+      "source": "Viking (2/2B)"
+    },
+    "#KerbaLoc_Part_27c265ace7061ad611e9c9e282415ffa8ab9f91a2030913bbc97a23753d05591_description": {
+      "field": "description",
+      "part_name": "FRELE5",
+      "source": "Advanced upper stage hydrolox japanese engines developped by Mitsubishi. The LE-5 powers the H-II launch vehicle second stage. [1.5m]"
+    },
+    "#KerbaLoc_Part_34cb15ef09e5f160576bcd0498e5aaf2702a3b3b838d26c67c7a54e28981fc8f_description": {
+      "field": "description",
+      "part_name": "FRERUTHERFORD",
+      "source": "Rocket Lab’s flagship engine, the 4,900lbf Rutherford, is an electrical turbo-pumped LOX/RP-1 engine specifically designed for the Electron Launch Vehicle. [0.3m]"
+    },
+    "#KerbaLoc_Part_4773385ab21fd81dd972dc2393c3397b1a0e33d6cabf2db9557bd8863106d3eb_description": {
+      "field": "description",
+      "part_name": "FRERUTHERFORDVAC",
+      "source": "The Rutherford engine with an extended nozzle for better vacuum performance. [0.6m]"
+    },
+    "#KerbaLoc_Part_49ccd09ce02d1c41c8bd4b70a5b25a82cd4b51381c279220b1aaa134d2d79e43_title": {
+      "field": "title",
+      "part_name": "FRERUTHERFORD",
+      "source": "Rutherford"
+    },
+    "#KerbaLoc_Part_8771af086d123b7689238480baf51399a5997a3c3f6ae4df013445a33d40b8b4_description": {
+      "field": "description",
+      "part_name": "FRERD843",
+      "source": "The RD-843 is a Ukrainian single nozzle liquid propellant rocket engine powering Vega fourth stage (AVUM)."
+    },
+    "#KerbaLoc_Part_c2ab30a268d5eb3c2611c22ee3d93d81fadc3e30dcd2c9d59a1f6fdd1a231e2b_description": {
+      "field": "description",
+      "part_name": "FREVIKINGEARLY",
+      "source": "Early Viking engines used on Ariane 1, 2 and 3. Thanks to the magic of hypergolic propellant, Vikings engines were able to achieve a substainable amount of thrust at all altitude. Includes configs for Viking 2 and 2B. [1.5m]"
+    },
+    "#KerbaLoc_Part_cc0dca5ab267e692c84dc0231a3cd54dc40dca97548b9beb0f942e29a0fc13a8_description": {
+      "field": "description",
+      "part_name": "FRELE7",
+      "source": "1990s medium TWR, atmospheric and vacuum use. Fuel-rich staged combustion engines used on the core stage of H-II series launchers. The original LE-7 was replaced by the LE-7A, which sacrificed some performance in favor of reduced cost and better reliability. Diameter: [3.0 m]."
+    },
+    "#KerbaLoc_Part_d09a3dbac24937d45413bb41bc4f29a2e6f993f7472cc6c2e017a880c863680b_description": {
+      "field": "description",
+      "part_name": "FREVIKINGUPPER",
+      "source": "Upper stage Viking engine used on Ariane 1 and 4 as well as on Indian Lauch Vehicles GSLV and PSLV. Includes configs for Viking 4, 4B, Vikas 2, 2B and X. [1.8m]"
+    },
+    "#KerbaLoc_Part_d57c1dba7196b90afb9fd0a139d086cf8ac44b51dfa8b79c6306df2a545f2752_title": {
+      "field": "title",
+      "part_name": "FRELE7",
+      "source": "LE-7 Series"
+    },
+    "#KerbaLoc_Part_d73813d1fc3fcdc82b0970ba68662e0b619ef608e59a88a5266715efd8a9c494_title": {
+      "field": "title",
+      "part_name": "FRERUTHERFORDVAC",
+      "source": "Rutherford Vacuum"
+    },
+    "#KerbaLoc_Part_d96dbd78fc8b666b90c3b359528447e85760014b3339aa4cc13d1e68fc52fb3c_title": {
+      "field": "title",
+      "part_name": "FREVIKINGUPPER",
+      "source": "Viking (4/4B)"
+    },
+    "#KerbaLoc_Part_e1528d5354f5bd70e54e64cdc1d38900b8fcbf11b13c84301b45427197a9c116_title": {
+      "field": "title",
+      "part_name": "FREVIKINGLOWER",
+      "source": "Viking (5B/5C/6)"
+    },
+    "#KerbaLoc_Part_e70a9792c244b68d9980d45c8d88fbb15bf4f4d6830cd16859bc7adef73551da_description": {
+      "field": "description",
+      "part_name": "FREVIKINGLOWER",
+      "source": "Later Viking engines used on Ariane 4. Includes configs for Viking 5B, 5C and 6 (liquid fuel booster). [1.5m]"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:26360f3cd56a95acd16c7a127385755678dc06c20e9118f8f1342662ffb3b6a5",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,47 @@
+{
+  "keys_target": 7,
+  "keys_translated": 7,
+  "lang": "ko",
+  "mod_id": "ASET-PRC",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_2631c11fd3db6b4f5fae18ca01270bedbe93c1f639ec64d7961ae800789ff090_title": {
+      "field": "title",
+      "part_name": "ASET_PRC_Platform",
+      "source": "ASET PRC Platform"
+    },
+    "#KerbaLoc_Part_32621407ad95a611fb6b2a683fa9d7fd1db395cff8f4407e54824c9a1250e64e_description": {
+      "field": "description",
+      "part_name": "ASET_PRC_Platform",
+      "source": "The Portable Rover Components (PRC) Platform by ASET is the base of the Rover. It has a lightweight frame, is quick to assemble and easily transportable. Once constructed, it will quickly transport Kerbals lightly."
+    },
+    "#KerbaLoc_Part_7a8740d9c2f9e963b0f66fc3c56d7ec77b5543f2b52e1ca97e979575000c10d7_title": {
+      "field": "title",
+      "part_name": "ASET_PRC_Seat",
+      "source": "ASET PRC Command Seat"
+    },
+    "#KerbaLoc_Part_7b1fa59d81bc0613b4f52c05eb6531ee9c3ac24f139da7bede9b8f8936783a25_title": {
+      "field": "title",
+      "part_name": "ASET_PRC_Wheel",
+      "source": "ASET PRC Wheel - Stock variant"
+    },
+    "#KerbaLoc_Part_bbc8cda05047a98d808a8f3fec77428e88584a01b3ed5b6e01dcf4c8a5f30c1d_description": {
+      "field": "description",
+      "part_name": "ASET_PRC_Seat",
+      "source": "The Portable Rover Components (PRC) Command Seat by ASET is a collapible version of the stock Command Seat that has a small built in battery. Warrenty voided if seat is collapsed while occupied."
+    },
+    "#KerbaLoc_Part_cc133224b737d43e8c0d67b2b228957be088da9825d489cc62b4482ac3c7952d_title": {
+      "field": "title",
+      "part_name": "ASET_PRC_Bumper",
+      "source": "ASET PRC Bumper"
+    },
+    "#KerbaLoc_Part_e866859a3a5013e7739dad22044708515cbce2a6e400c237f9ceb4aa19d75712_description": {
+      "field": "description",
+      "part_name": "ASET_PRC_Bumper",
+      "source": "The power house of the Portable Rover Components (PRC) Rover. The Bumper has a foldable solar panel that's as fragile as tissue paper. Be careful of rollovers or have multiple backup bumpers in storage."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:c1cecef4ac0fef6d63127c6e05baa72f488c1278d5698606b0180644989a6971",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

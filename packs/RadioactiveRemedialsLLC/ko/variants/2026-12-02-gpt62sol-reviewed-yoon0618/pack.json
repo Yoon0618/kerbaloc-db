@@ -1,0 +1,42 @@
+{
+  "keys_target": 6,
+  "keys_translated": 6,
+  "lang": "ko",
+  "mod_id": "RadioactiveRemedialsLLC",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_34867900573be328b963c846b4d2f31235a4fade9cb3bbdc571d0ee2204f2c5a_title": {
+      "field": "title",
+      "part_name": "LKO-Medical-125",
+      "source": "AT-SEQ \"Capaldi\" Medical Manufacturing Module"
+    },
+    "#KerbaLoc_Part_5d1602eabbe474088d6344f763aa1718d8660f80adf2853536413584a8b52de7_description": {
+      "field": "description",
+      "part_name": "LKO-Vitamin-125",
+      "source": "Cased in a downsized SEQ-24 Cargo Storage Unit, the AT-SEQ \"Smith\" Vitamin Manufacturing Module allows a you to manufacture valuable vitamins on your missions for a handsome profit when you return home to Kerbin or for your crews to use to suppliment their meals!"
+    },
+    "#KerbaLoc_Part_a191d305ed7b270fc679f2997cd8edf11ea686c88155274d94d287d8b39ac7fe_title": {
+      "field": "title",
+      "part_name": "LKO-Sphere-125",
+      "source": "AT-SEQ \"Tennant\" Spherical Manufacturing Module"
+    },
+    "#KerbaLoc_Part_bd2520b939b5388fcda1f557e892c86908ecc10e7eb9f5048a02e45ff0bd4069_description": {
+      "field": "description",
+      "part_name": "LKO-Sphere-125",
+      "source": "Cased in a downsized SEQ-24 Cargo Storage Unit, the AT-SEQ \"Capaldi\" Medical Manufacturing Module allows a you to manufacture these oddly valuable perfect spheres on your missions for a handsome profit when you return home to Kerbin. Who knew there was a market for these things?"
+    },
+    "#KerbaLoc_Part_bf85d0e9cb4119ddff4fb7c8e1ef436ce03937cdd9797ecc34b383b96c01c448_title": {
+      "field": "title",
+      "part_name": "LKO-Vitamin-125",
+      "source": "AT-SEQ \"Smith\" Vitamin Manufacturing Module"
+    },
+    "#KerbaLoc_Part_e4336c5a3be5f5d40deadb269f333c41674d48b025ae9906f3bc1dee5a10500c_description": {
+      "field": "description",
+      "part_name": "LKO-Medical-125",
+      "source": "Cased in a downsized SEQ-24 Cargo Storage Unit, the AT-SEQ \"Capaldi\" Medical Manufacturing Module allows a you to manufacture valuable medical supplies on your missions for a handsome profit when you return home to Kerbin!"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:e83e34e5b93504a97a20f98e1e5933ffca3c8213038c312fab7c33a0887cad51",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

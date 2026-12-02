@@ -1,0 +1,52 @@
+{
+  "keys_target": 8,
+  "keys_translated": 8,
+  "lang": "ko",
+  "mod_id": "PanelParty",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0d4400821a8d147070f5ae0227e97f03b2e8cfc2dff2fa81c89c39757976b609_title": {
+      "field": "title",
+      "part_name": "pp_p2sq",
+      "source": "Party Panel 2x2"
+    },
+    "#KerbaLoc_Part_3c7ddcfa25ff51dc4420c75fc3c375faab6202bbff6edb1988ddcdabaf84ffd5_title": {
+      "field": "title",
+      "part_name": "pp_p1sq",
+      "source": "Party Panel 1x1"
+    },
+    "#KerbaLoc_Part_58f5338bb82e227d5d7b59299250a5e3b73de63df85567033e2fbaa05501859a_description": {
+      "field": "description",
+      "part_name": "pp_p1sq",
+      "source": "At the end of the day a panel is a panel. But while staring at one that had been separated and gained miscolored connecting faces, an engineer somehow found a resemblance to food, and later presented a great idea for fun, food colored panels to the administration. It's safe to say, they ate it all up."
+    },
+    "#KerbaLoc_Part_7d9e1481d84e6a4e464b7e158da68ac7097e04b29d0fe973793dc6959ffebd6d_description": {
+      "field": "description",
+      "part_name": "pp_p3sq",
+      "source": "At the end of the day a panel is a panel. But while staring at one that had been separated and gained miscolored connecting faces, an engineer somehow found a resemblance to food, and later presented a great idea for fun, food colored panels to the administration. It's safe to say, they ate it all up."
+    },
+    "#KerbaLoc_Part_9a58154a617217648fab9a905086fac9dd5c4166a099fe07fb4918a2a0e908c4_title": {
+      "field": "title",
+      "part_name": "pp_p3sq",
+      "source": "Party Panel 3x3"
+    },
+    "#KerbaLoc_Part_c0ea33636dea3190a57f61c207c1fb9181b2b25622eb53dd98e2809cc70a01af_description": {
+      "field": "description",
+      "part_name": "pp_p2sq",
+      "source": "At the end of the day a panel is a panel. But while staring at one that had been separated and gained miscolored connecting faces, an engineer somehow found a resemblance to food, and later presented a great idea for fun, food colored panels to the administration. It's safe to say, they ate it all up."
+    },
+    "#KerbaLoc_Part_cf7af6ade902e3625aae90de3b00964981d1b49f3e2d10201ff08712a0bc26bd_title": {
+      "field": "title",
+      "part_name": "pp_p4sq",
+      "source": "Party Panel 4x4"
+    },
+    "#KerbaLoc_Part_daf04ea65a3b1c9a4ef2385af127abae5e3acfe71a5e55b07b00e684a6fe4f9b_description": {
+      "field": "description",
+      "part_name": "pp_p4sq",
+      "source": "At the end of the day a panel is a panel. But while staring at one that had been separated and gained miscolored connecting faces, an engineer somehow found a resemblance to food, and later presented a great idea for fun, food colored panels to the administration. It's safe to say, they ate it all up."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:f5bdb8ea8f46154a4eec057f8951ae6d95ab0b7e8f6fe06d7e05236d11748669",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

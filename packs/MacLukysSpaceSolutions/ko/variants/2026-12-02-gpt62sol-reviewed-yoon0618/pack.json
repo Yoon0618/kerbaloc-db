@@ -1,0 +1,62 @@
+{
+  "keys_target": 10,
+  "keys_translated": 10,
+  "lang": "ko",
+  "mod_id": "MacLukysSpaceSolutions",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0efaf2c740a133e95e1ab730df3a1965b14f049018c61b468cc45eac240a2a8a_title": {
+      "field": "title",
+      "part_name": "sciencelab2mi",
+      "source": "Mk1 Space Lab 2Mi"
+    },
+    "#KerbaLoc_Part_2084f76456a57627ca7a8bcc7af5409d8fb8d8165e84c88cf3fdc7eebfbd4533_description": {
+      "field": "description",
+      "part_name": "MacLuky.IRAS.Telescope",
+      "source": "The Infrared Astronomical Satellite (IRAS) was the first-ever space telescope to perform a survey of the entire night sky at infrared wavelengths. The telescope was a joint project"
+    },
+    "#KerbaLoc_Part_3d84d880546e56b60aa8c68a5913c2437733d9692c94941444433d792d88ed08_description": {
+      "field": "description",
+      "part_name": "sciencelab2m",
+      "source": "Half the size at twice the price!"
+    },
+    "#KerbaLoc_Part_5046f73129af0786d3c4d37ab92ddb9af808a464030be7bde7b34cad687c3cdf_title": {
+      "field": "title",
+      "part_name": "sciencelab2m",
+      "source": "Mk1 Space Lab 2M"
+    },
+    "#KerbaLoc_Part_622542f9f1413eddaa62feba4db71fa362413f6252398f15d869bbf8508cbfe9_title": {
+      "field": "title",
+      "part_name": "MacLuky.IRAS.Solar",
+      "source": "Infrared Astronomical Satellite (IRAS) Solar Panels"
+    },
+    "#KerbaLoc_Part_649cffb8e9ff2b1765a978143651858af1298dfb369ff98070910dce82cfa7d3_description": {
+      "field": "description",
+      "part_name": "sciencelab2mi",
+      "source": "Whilst inflating balloons at his sons birthday party, our lead engineer got a great idea to enhance lab space without increasing lift requirements. Bicycle pump included."
+    },
+    "#KerbaLoc_Part_8ef238fa657365d946a5560ebc6b4ffab1332c78d63f7ac423994f4ea742f0f7_description": {
+      "field": "description",
+      "part_name": "sciencelab1m",
+      "source": "Derived carton boxes and an old rug a miniature spacelab was born. A calculator and microscope were added to inventory and the rate was doubled."
+    },
+    "#KerbaLoc_Part_da3bd54d837b11b97be0f25b0963c8a6399151a6c77aee5be1f6a1f384bb8a28_title": {
+      "field": "title",
+      "part_name": "MacLuky.IRAS.Telescope",
+      "source": "Infrared Astronomical Satellite (IRAS)"
+    },
+    "#KerbaLoc_Part_ec0400b2547dd9540fccd28bf63246c9728ce94e56843b18c4654181533ae0a3_description": {
+      "field": "description",
+      "part_name": "MacLuky.IRAS.Solar",
+      "source": "At the last moment engineers discovered that an extention cord was not a proper way to power a satelite"
+    },
+    "#KerbaLoc_Part_f16752dcc7d8047d127d59849ac47b9e91780f934ff1e50ef74c152ec6a37bf8_title": {
+      "field": "title",
+      "part_name": "sciencelab1m",
+      "source": "Mk1 Space Lab 1M"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:b539ce72aae1bc1704e25695b99f91a3e1b32f239e1e9efe8b94c22a719dfebd",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

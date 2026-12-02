@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 1,
+  "lang": "ko",
+  "mod_id": "AJEExtendedConfigs",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_255cb9558773ee68825f7ea28bff492eb76be9a3a7e6d177925481436ff5b1a5_title": {
+      "field": "title",
+      "part_name": "AJE_EVEE_TEMPLATE_PART",
+      "source": "AJEE EVEE"
+    },
+    "#KerbaLoc_Part_ce7b585739afeb553e4f2749d50d648dfaeda9b5f91fed61ef04f3ef9e1ebf22_description": {
+      "field": "description",
+      "part_name": "AJE_EVEE_TEMPLATE_PART",
+      "source": "Part template for the AJE Extended early Vee default model. If you can see this something is very, very wrong."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:8435a156cac9bc77d43fd6117a9c555936ba230c133640fa9943712b9c56f21d",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

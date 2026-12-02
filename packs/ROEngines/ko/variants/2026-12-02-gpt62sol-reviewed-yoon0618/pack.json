@@ -1,0 +1,2235 @@
+{
+  "schema": "kerbaloc/pack@1",
+  "lang": "ko",
+  "mod_id": "ROEngines",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
+  "src_sha256": "v1:sha256:d5268d827411d3f315c074bda63760dbe7d448f77c4c5fd72629873873e70ba9",
+  "keys_translated": 259,
+  "keys_target": 444,
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0277cb74d140a869ffbef512fe57d4062af00ed050d0eeb9cb879e4e6f3a26b7_title": {
+      "part_name": "ROE-RD0214",
+      "field": "title",
+      "source": "RD-0214"
+    },
+    "#KerbaLoc_Part_0366b14409bd2964d6b0b69f13d3a083f590ff539731b0f6c2903124cd6319a9_description": {
+      "part_name": "ROE-Castor30",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_040c5914b6b276a160b842731d55be8c48f90b90d0d55852ec2d8519cc56db98_title": {
+      "part_name": "ROE-RD111",
+      "field": "title",
+      "source": "RD-111"
+    },
+    "#KerbaLoc_Part_042be890b7a460a3072586e4c1871653bb58c044118808838d8ba90ac912a3a7_description": {
+      "part_name": "ROE-Algol3_Inline",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_042e1db44a624dfba0005795384d8531ebb9d34344b9c24856fcd09c1b1851b9_description": {
+      "part_name": "ROE-AJ10Mid",
+      "field": "description",
+      "source": "Small pressure-fed hypergolic upper stage engine. Derivative of the first US liquid rocket engine, the AJ10 series is perhaps the longest-lived of any engine series, a part of the US's first satellite launch vehicle, Vanguard, the Apollo CSM, and even one projected Orion service module. This represents mid-period AJ10s with a nozzle extension and restart capability. Used on Thor-Ablestar and Delta E through Delta N."
+    },
+    "#KerbaLoc_Part_04525ee549ab1518119eb5e939dd21cf736a2a1c4b87c9378b581bedbc5ac661_title": {
+      "part_name": "ROE-BabySergeant",
+      "field": "title",
+      "source": "Baby Sergeant (5.4KS1975)"
+    },
+    "#KerbaLoc_Part_0454513c385fa36aa098b5c82bc93b551651b490e38202acbcef3a5afb77b3f8_description": {
+      "part_name": "ROE-RL10B2",
+      "field": "description",
+      "source": "FIXME"
+    },
+    "#KerbaLoc_Part_05578a8b3e985496491a2a454d8706d912e52e940e958e556206b9eeb5d3fc15_description": {
+      "part_name": "ROE-generic-half",
+      "field": "description",
+      "source": "This model is based on the Phoenix Mars Lander. Featuring a pair of MR-107 Monopropellant Engines, six of these pairs were used as retro-propulsion for the final decent phase of the Phoenix Mars Lander. [Uses RCS Configuration]"
+    },
+    "#KerbaLoc_Part_0619702a9c15ee04c58557c0c80d4e2c7545dd5e8a341cccd18f2b7d477b928c_description": {
+      "part_name": "ROE-HiPAT",
+      "field": "description",
+      "source": "The R-4D HiPAT or High Performance Liquid Apogee Thruster performs orbit-raising manoeuvres for many of the world's communication satellite platforms, including the Astrium Eurostar 3000, Boeing Space Systems 702HP, MELCO DS-2000 & the Loral LS-1300. The R-4D has also played a critical role in NASA missions such as Cassini's orbit insertion of Saturn."
+    },
+    "#KerbaLoc_Part_0629a8b6d628dcb1f45550575ba5db3e15c34757184cbb1b727f56f945d8d3a6_description": {
+      "part_name": "ROE-BabySergeantX3Dec",
+      "field": "description",
+      "source": "A small decoupler for your 3x Baby Sargeant engine cluster."
+    },
+    "#KerbaLoc_Part_063725094d9ba6f97bb61ca9c68502e60d115c100a97a5d33b7428663863d5c1_description": {
+      "part_name": "ROE-BabySergeantX11Dec",
+      "field": "description",
+      "source": "A small decoupler for your 11x Baby Sargeant engine cluster. Place this on the node on top of the 3x Cluster (after placing the 3x Cluster) and attach your 11x Cluster to this."
+    },
+    "#KerbaLoc_Part_063f9e7ab9f75f729dbe55910b64b37894e0b41594983979739423f273bd7940_description": {
+      "part_name": "ROE-RD0110Vernier",
+      "field": "description",
+      "source": "The vernier engine for the RD-0110 power plant. Four of them are used on the Block I upper stage of the Soyuz U and FG launch vehicle variants for attitude control."
+    },
+    "#KerbaLoc_Part_06abeb15722caf9b640e3158592ce40eddf0c2b90efa80d8420838d42451f76b_title": {
+      "part_name": "ROE-UA1208",
+      "field": "title",
+      "source": "UA1208 Solid Rocket Booster"
+    },
+    "#KerbaLoc_Part_070067200e6dca927865f7bf4d022b62b0960e2cebd15b3e598b49d8ffc1856e_description": {
+      "part_name": "ROE-RangerRetro",
+      "field": "description",
+      "source": "Please check your version of Realism Overhaul"
+    },
+    "#KerbaLoc_Part_0720474777cc2dc587aa6ac65b630035ece86c19227a87b254d1e2eda94cc9c6_description": {
+      "part_name": "ROE-RD0110",
+      "field": "description",
+      "source": "An upper stage Kerosene/LOX engine designed for the Molniya launch vehicle. Also was used with the Voskhod and Soyuz launchers. Diameter: [1.7 m]."
+    },
+    "#KerbaLoc_Part_073c7ca239904bcb6e03cfee4d41896eb54a845d74ddbd953d66e4acc4cc4143_description": {
+      "part_name": "ROE-Castor4",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_0778460625cd58fe740fb7bf420f7d2e62b7a09a35b03d5596a0a94ceea9867a_title": {
+      "part_name": "ROE-Algol2",
+      "field": "title",
+      "source": "Algol"
+    },
+    "#KerbaLoc_Part_078fe38888a2a5249a7e1561df971a3c4e60b3b90b5238dc85d691df551323b6_title": {
+      "part_name": "ROE-AJ10AdvLong",
+      "field": "title",
+      "source": "AJ10 Series (Advanced Long Nozzle)"
+    },
+    "#KerbaLoc_Part_07c0b22a59fb6d45d1789ab9d9297fe5bc9fc6f9a3cef7595667e399caaf6cfc_description": {
+      "part_name": "ROE-F1",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_07dda8a1d7ef71b728bc6568addb5e94167b0d3b8b261545775ba015ddf0c2f6_description": {
+      "part_name": "ROE-Antares1",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_081d8b4c262932e57b1a6832c7a87d7f35604ce96ae07f6c2e45eee7b04f1c25_description": {
+      "part_name": "ROE-RD254",
+      "field": "description",
+      "source": "Please update your Realism Overhaul."
+    },
+    "#KerbaLoc_Part_085bb2a0af5e7884870a9d37ce3443730530179c755574ee1f69e63f4d21a0db_title": {
+      "part_name": "ROE-RD211",
+      "field": "title",
+      "source": "RD-211 Series"
+    },
+    "#KerbaLoc_Part_089a0a83b6d59805040fcd71025bac5b07f5cff74114d661a7fad4b59b51c5e8_description": {
+      "part_name": "ROE-RL10A4N",
+      "field": "description",
+      "source": "FIXME"
+    },
+    "#KerbaLoc_Part_094f9a030e395e6545042dca3e38ee4105dc820ec167b2628881050273819d14_description": {
+      "part_name": "ROE-XLR41",
+      "field": "description",
+      "source": "Americanized version of the V-2 Model 39 (A-4). It was very similar to its predecessor, but was built using American SAE components rather than Metric components, and featured several minor upgrades."
+    },
+    "#KerbaLoc_Part_0a17c684800afdd966b4ceb190fb29b5fecad4036c0e431366378e087e86c211_title": {
+      "part_name": "ROE-GEM60",
+      "field": "title",
+      "source": "GEM 60"
+    },
+    "#KerbaLoc_Part_0bc61449d8fe80e9a52e1e737ab798ef37ed7f9f1f0084b81d1b7f4896e24c91_description": {
+      "part_name": "ROE-1206sepMotor",
+      "field": "description",
+      "source": "3 m nose cone with built in separation motors for the UA1206."
+    },
+    "#KerbaLoc_Part_0c4826ea64e37acb56b6776dbd46adf9bd1832e6aa57496b28e8e22efd38e687_description": {
+      "part_name": "ROE-Merlin1DV",
+      "field": "description",
+      "source": "This is the vacuum variant of the Merlin 1D engine used on the second stage of the Falcon 9 launch vehicle."
+    },
+    "#KerbaLoc_Part_0cb79a358fc62e985fd081caf842ac794bae40303f6b4bf4c40fa11b2ff5c6d0_description": {
+      "part_name": "ROE-LR101Inline",
+      "field": "description",
+      "source": "Pump or pressure-fed kerolox vernier engine. Used for attitude control and final velocity adjustment in the MA-x system (2x LR89 + LR105 + 2x LR101) on Atlas, and MB-x system (LR79 or RS-27 + 2xLR101) on Thor-Able / Thor-Agena / Thor-Delta / Delta."
+    },
+    "#KerbaLoc_Part_0d682695546830e61b02c51ec7070cc8f277154197ccb414843ab96785be2e4f_description": {
+      "part_name": "ROE-Antares2_Inline",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_0e35f29fd9732063c356ebf24d4ad58eb088a6907938f7342616ac323b30f401_title": {
+      "part_name": "ROE-Merlin1DV",
+      "field": "title",
+      "source": "Merlin 1D Vacuum"
+    },
+    "#KerbaLoc_Part_0f12180104e9f6c2584efc83745dee2000c60d4152e86276b403ac972c3e6112_description": {
+      "part_name": "ROE-1204sepMotor",
+      "field": "description",
+      "source": "3 m nose cone with built in separation motors for the UA1204."
+    },
+    "#KerbaLoc_Part_11220f57560f82d43f534324d692facb769026772f5d850c3ae2073cffcacbd8_title": {
+      "part_name": "ROE-RD215_Single",
+      "field": "title",
+      "source": "RD-215"
+    },
+    "#KerbaLoc_Part_127308b151700b53385cd82a70c4b34ebf83c0a84ea6c803c0337aebf5640df9_description": {
+      "part_name": "ROE-NERVAII",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_1275a5c48b61c11d4305220e7ef8148983a349eb0c42dcee89afec283542ab77_title": {
+      "part_name": "ROE-XLR99",
+      "field": "title",
+      "source": "XLR-99"
+    },
+    "#KerbaLoc_Part_12afd876454d814a07eaedf6abb625d8044621dc53b21a1da22318b2ca66210a_title": {
+      "part_name": "ROE-Castor1",
+      "field": "title",
+      "source": "Castor 1"
+    },
+    "#KerbaLoc_Part_13a9d80e555c2f5b579b3cca6332273e38a6fdf16ba31ae08371b51705eb5b0d_title": {
+      "part_name": "ROE-LR101_2",
+      "field": "title",
+      "source": "LR101 Series"
+    },
+    "#KerbaLoc_Part_13d16155a40de708450dd15b8b1003b3292a24ce4175abf06f827a1e7fcd6e7c_description": {
+      "part_name": "ROE-Algol1_Inline",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_14b56581d7cd2e9a65522bbfaed608fd3b7246eb266b897f1ceb68f9b212621a_description": {
+      "part_name": "ROE-MR80TDE",
+      "field": "description",
+      "source": "The Viking lander Terminal Descent Engine (TDE). The lander had three such engines, which were used during the final 45 seconds or so of the descent to the surface of Mars. Multiple small exhaust nozzles are used to diffuse the exhaust plume and eliminate a recirculation zone that could contaminate spacecraft instrumentation and avoid potential extensive erosion of the landing site."
+    },
+    "#KerbaLoc_Part_14ceed4890b0b5e8f7fde9bf214f66b1350321ba8671e59a0ef271d082ea8471_title": {
+      "part_name": "ROE-XLR25",
+      "field": "title",
+      "source": "XLR-25"
+    },
+    "#KerbaLoc_Part_161790c6d6398f579f42ef3f8f3f5166abaaaa671a09edc0a039490b426726b3_title": {
+      "part_name": "ROE-LR89_2",
+      "field": "title",
+      "source": "LR89"
+    },
+    "#KerbaLoc_Part_16e82badfd50b86d93fcf1f8dc38c382abe3714a7e76da75995c348db9dc4e7f_description": {
+      "part_name": "ROE-RD0210",
+      "field": "description",
+      "source": "RD0210    engine for 2nd stage rocket Proton"
+    },
+    "#KerbaLoc_Part_1792400b03800c29fad66ac380997176c7d1a19847351362832819f5c2308f1f_title": {
+      "part_name": "ROE-Castor120",
+      "field": "title",
+      "source": "Castor 120"
+    },
+    "#KerbaLoc_Part_18cfc9fca79c3ba100a53f56ddefc848461f045eae9dec5073be2e21c6b05d6c_title": {
+      "part_name": "ROE-XLR11",
+      "field": "title",
+      "source": "XLR11"
+    },
+    "#KerbaLoc_Part_18ea31b4563c0bb6e8e40ca7049365c73a0188320551cd090fdf90edbb2598da_title": {
+      "part_name": "ROE-ORM65",
+      "field": "title",
+      "source": "ORM-65"
+    },
+    "#KerbaLoc_Part_1913759fd71e5788908edb3c59d72b62fb189f8bd0fefe661f72ff56d8b8734d_description": {
+      "part_name": "ROE-LR87_Single",
+      "field": "description",
+      "source": "Used in the first stage of the Titan rocket family, the LR87 is composed of two engines with separate turbomachinery integrated into one unit. The version used on Titan I burned kerosene and liquid oxygen, while Titan II through Titan IV burned storable propellants. A modified version burning liquid hydrogen was developed for the upper stages of Saturn V and Saturn IB, but the J-2 was selected instead. Diameter: [3.0 m]."
+    },
+    "#KerbaLoc_Part_19297ebef59350b6ca9227f665bf26d2ef67f9ca429f00cc6aa3e8dcaf42b0f4_description": {
+      "part_name": "ROE-Algol2_Inline",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_199f340d9851ca5f71b3ec7c2293117181c0cc3d3894ef2d5ce30397f11092a2_title": {
+      "part_name": "ROE-RD0110Vernier",
+      "field": "title",
+      "source": "RD-0110 Vernier"
+    },
+    "#KerbaLoc_Part_1a3916beb155498bca038209be67f1354b381e8c0fa91408cc75f6d789fdbc45_title": {
+      "part_name": "ROE-Antares1",
+      "field": "title",
+      "source": "Antares-I"
+    },
+    "#KerbaLoc_Part_1abab9d22728d48dfc25286bef95a59b3e3abc947d188028c1fde742949bb0e8_title": {
+      "part_name": "ROE-NK33",
+      "field": "title",
+      "source": "NK-15/33"
+    },
+    "#KerbaLoc_Part_1b7709d3a5bf723146c6797523bd6e58eaf214bf56488fb91ad79f0876fdf274_title": {
+      "part_name": "ROE-Algol1",
+      "field": "title",
+      "source": "Algol"
+    },
+    "#KerbaLoc_Part_1c76b5010a157ac602a2dd35006936c8c9cd2c700b8e3d270d54d1bd6bbf6d8c_description": {
+      "part_name": "ROE-Castor1",
+      "field": "description",
+      "source": "The Castor 1 was first used for a successful suborbital launch of a Scout X-1 rocket on September 2, 1960. Castor 1 stages were also used as strap-on boosters for launch vehicles using Thor first stages, including the Delta-D. Diameter: [0.79 m]."
+    },
+    "#KerbaLoc_Part_1c9a8c59216403561d87f1e9e98aa75b56d472ffd214eca4c12a7ba8f63cd6ab_description": {
+      "part_name": "ROE-RZ20",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_1cbf212f9195ef22e58b09849e6cdb3253965b98a3056ea7900594ae2c0977ac_title": {
+      "part_name": "ROE-HiPAT",
+      "field": "title",
+      "source": "R-4D HiPAT"
+    },
+    "#KerbaLoc_Part_1d026190d26b94c19e4eb572d246dd15052d9ddd7e382d33e661c42423d19253_title": {
+      "part_name": "ROE-RS27",
+      "field": "title",
+      "source": "LR79 Series"
+    },
+    "#KerbaLoc_Part_1d2730a9455515fa4bde8807d511f7561a12c0920e88d728dc84356e1de7372e_title": {
+      "part_name": "ROE-AltairIII",
+      "field": "title",
+      "source": "Altair III FW-4S"
+    },
+    "#KerbaLoc_Part_1d7431f3da996dcd6b483022c9ff0b6182baf72fda6d6ddc4eb771f09e5629c9_description": {
+      "part_name": "ROE-generic-full",
+      "field": "description",
+      "source": "The S400 400N bipropellant Engine is designed for apogee orbit injection of geostationary satellites and for trajectory and planetary orbit maneuvers of deep space probes. Notable missions include Galileo, Mars Express, Venus Express & the ExoMars Trace Gas Orbiter. [Uses RCS Configuration]"
+    },
+    "#KerbaLoc_Part_1e3aee8fe40ffd75c6ec72fc10ede35f8f418163bd51c7ccdc328daee0258aec_description": {
+      "part_name": "ROE-R103",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_1fc0ee82d53577b9c24f1d12c5c3065836aa1cf5a968ed7c3e1951c2b6a28a2c_description": {
+      "part_name": "ROE-RD170",
+      "field": "description",
+      "source": "1980s to present, High TWR, atmospheric booster engine. The RD-170 is the most powerful liquid rocket engine ever flown. Originally developed for the Energia launcher's boosters, the engine consists of four combustion chambers fed by a single turbopump. A modified version, the RD-171, is used on the first stage of the Zenit launch vehicle. Diameter: [3.8 m]."
+    },
+    "#KerbaLoc_Part_1ff2aa58c80b88515d772bbe919adf1444354ec2764e34bc2f235141b128522b_title": {
+      "part_name": "ROE-AJ260SLF",
+      "field": "title",
+      "source": "AJ-260 SL Solid Rocket Engine"
+    },
+    "#KerbaLoc_Part_202801acecfc860e5f3cc9c2f25e4a059e27f79ccadc68095e243bd4627de1d5_description": {
+      "part_name": "ROE-LR91",
+      "field": "description",
+      "source": "The LR91 powered the second stage of Titan launchers. Exhaust from the gas generator provided roll control."
+    },
+    "#KerbaLoc_Part_21546e019d40230b7862eab224babfa02a964c795b5d2f1f91cd876a7328d361_description": {
+      "part_name": "ROE-NERVA",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_217390f76bdc39dd64b90769267d36c9b6df09ec3f4ba1ab2e55ab6cf6bb7fa9_description": {
+      "part_name": "ROE-Castor1_Inline",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_221464bc9f4a684ecf33815a407eee9f9d89efb2c73776479d5b39b5fa8f17f3_title": {
+      "part_name": "ROE-25KS18000",
+      "field": "title",
+      "source": "Aerojet 2.5KS18000"
+    },
+    "#KerbaLoc_Part_23afe89b33788ec3e487ffe60c1cc95ad825292a99a5dd0aec7bc395a22e1dec_description": {
+      "part_name": "ROE-UA1205",
+      "field": "description",
+      "source": "3m 5-segment strap-on solid rocket booster for Titan rockets. Traditionally, these are fired on the launchpad, and the main stack's liquid first stage is fired 10 seconds before SRB burnout. Used on the Titan III-C, III-D, 23C and III-E."
+    },
+    "#KerbaLoc_Part_250480ee94956c5f3e91901c2130e9634e22e80da1cd311798432bffd43bfb57_title": {
+      "part_name": "ROE-RD200",
+      "field": "title",
+      "source": "RD-200"
+    },
+    "#KerbaLoc_Part_2628046fb0408042a1007a55dfa5fbf344a8de5ba36ee2f8c5c522fe80580124_description": {
+      "part_name": "ROE-Merlin1D",
+      "field": "description",
+      "source": "The Merlin 1D was the first major production version of the first stage SpaceX Engine. Diameter: [0.94 m]."
+    },
+    "#KerbaLoc_Part_266381a48eb06972bf9a5e76b2994c2bd95dd509f1bb185ef3e7422d4705ffc8_description": {
+      "part_name": "ROE-X405",
+      "field": "description",
+      "source": "A very early kerolox gas generator booster engine used on the Vanguard launch vehicle. Diameter: 1.0 m."
+    },
+    "#KerbaLoc_Part_267176114c4cdd0bd07f209ec6ba807fc5b3e32e7368d76f2852cc91c3d5dfa2_title": {
+      "part_name": "ROE-MB60",
+      "field": "title",
+      "source": "MB60"
+    },
+    "#KerbaLoc_Part_27192b0d497a607adb525f156757bf10d650444d8d5d57af02314c32e7ade0ad_title": {
+      "part_name": "ROE-MediumApolloLC",
+      "field": "title",
+      "source": "Medium Apollo Style Launch Clamp"
+    },
+    "#KerbaLoc_Part_27501ce18df699bd52715d5b4dcec630b5d3d5f54cc867f7580963b7b5022099_description": {
+      "part_name": "ROE-Agena",
+      "field": "description",
+      "source": "FIXME"
+    },
+    "#KerbaLoc_Part_2853f8e300ccbb7757fe5b21b9d56fd882ad7b07da0922343d25bc1df350ba92_description": {
+      "part_name": "ROE-LR101Inline_2",
+      "field": "description",
+      "source": "Pump or pressure-fed kerolox vernier engine. Used for attitude control and final velocity adjustment in the MA-x system (2x LR89 + LR105 + 2x LR101) on Atlas, and MB-x system (LR79 or RS-27 + 2xLR101) on Thor-Able / Thor-Agena / Thor-Delta / Delta."
+    },
+    "#KerbaLoc_Part_295dc1b1749427a92096944c3015ff8cfa03b31c17a19c70a7f92f6f15546d09_title": {
+      "part_name": "ROE-LR101Inline",
+      "field": "title",
+      "source": "LR101 Series"
+    },
+    "#KerbaLoc_Part_29d27af3ea9920e563e2550734228233391d88c77569722500eb20399a122abc_description": {
+      "part_name": "ROE-BNTR",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_29fbef59a05d19f7b9ecbc381f325b954dfd1f9c3e621ef107fcedba42b234bd_description": {
+      "part_name": "ROE-Algol2",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_2afa10dc49ce9b086c0ea470944c7ec04449002a6aaec6f6d37c491981dae072_description": {
+      "part_name": "ROE-KTDU35",
+      "field": "description",
+      "source": "S5_92 engine upper stage Fregat"
+    },
+    "#KerbaLoc_Part_2c9cc5da41587daf1d167953967e1f877fe557978c343ec4d99d8dabb232a762_description": {
+      "part_name": "ROE-ModularRCS",
+      "field": "description",
+      "source": "Modular RCS that can be configured with different RCS blocks as well as Base Structures to mount them to."
+    },
+    "#KerbaLoc_Part_2c9ee248e1a3b5576ef11f8b5500e50913145028296c217fbaf67960cecdb729_description": {
+      "part_name": "ROE-VeroniqueAK",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_2d9d27f6e8081e505d628509bf9d0203a92053c20aeab4db2ecd10450ea6da66_description": {
+      "part_name": "ROE-RS25",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_2dbc9b60bc73ea12620d2a0fce5ad49716c888ad9e79be318781930691a665e8_title": {
+      "part_name": "ROE-R40B",
+      "field": "title",
+      "source": "R-40B Bipropellant Engine"
+    },
+    "#KerbaLoc_Part_2dd355e651b0025cb68baec69cbb0139e5f59644d5483b771609d4517792716e_description": {
+      "part_name": "ROE-RD111",
+      "field": "description",
+      "source": "Soviet four chamber gas generator engine. Designed in early 60s R-9 ICMB."
+    },
+    "#KerbaLoc_Part_2de1a626cb16105cd40a085622a35d4eef24cc35954793a7ad0a8822137f9654_description": {
+      "part_name": "ROE-UA1207",
+      "field": "description",
+      "source": "The UA1207 was used on the Titan IVA, which was developed to launch payloads that had been designed to fly on the Shuttle from Vandenberg. It was a 7-segment modification of the 5-segment UA1205 used on the Titan 3. Burn time 130 seconds. Diameter: [3.05 m]."
+    },
+    "#KerbaLoc_Part_3070d402703b96d01372ac40954b7f7f70ffbbab029bf6be19095f516eddc4cf_title": {
+      "part_name": "ROE-AJ10Mid",
+      "field": "title",
+      "source": "AJ10 Series (Mid)"
+    },
+    "#KerbaLoc_Part_30ca627912798505f9a66074b9aeea27a0585b6d128a08fa638615a8d759f885_description": {
+      "part_name": "ROE-RD270",
+      "field": "description",
+      "source": "1970s Full Flow Staged Combustion N2O4/UDMH Rocket Engine. Designed for the UR-700 Super Heavy Lift Launch Vehicle. More than 40 hot fire tests were done before the cancelation of all UR series rockets except the Proton. Diameter: [3.30m]"
+    },
+    "#KerbaLoc_Part_30f2aa9c799ce866e3901d19d0f73aebc6321307438d402db3065d003dcb9da8_description": {
+      "part_name": "ROE-LR105",
+      "field": "description",
+      "source": "Kerolox gas-generator sustainer engine used in the Atlas launch vehicle. It, like the Atlas's booster engines (LR89s) are lit on the ground, but after a bit over 2 minutes' flight the boosters are dropped and the Atlas core continues to orbit under the power of the sustainer engine (and the verniers for roll control and final adjustment). The final configuration of the LR105 (like the LR89) uses RS-27 components for increased performance. As a sustainer engine, the LR105 has relatively poor sea level specific impulse compared to most boosters, but somewhat better vacuum specific impulse--though the difference in both is nowhere near as pronounced as when comparing a booster to an upper stage engine. Diameter: [1.5 m]."
+    },
+    "#KerbaLoc_Part_311915f2c5cacf50d825f7abf94fb32f75816bb788c615f83b1e4bda52d49d7d_description": {
+      "part_name": "ROE-X405H",
+      "field": "description",
+      "source": "Engine for proposed Vega stage for NASA Atlas-Vega LV. Superceded by Atlas-Agena once NASA became aware of the USAF's Agena stage."
+    },
+    "#KerbaLoc_Part_32afa586366578f84bffbcf923b0a452d2f549b1598ebbd2d52e09bf88320537_description": {
+      "part_name": "ROE-NK33",
+      "field": "description",
+      "source": "The NK-15 and NK-33 were originally built in the 1960s/early 1970s for the Soviet N1 and then N1F rocket, respectively. Though the N1F was scrapped, the engines survived. Aerojet acquired several NK-33 engines in the 1990s and refurbished them as AJ26-62 engines for Orbital Science's Antares launch vehicle. Modifications made by Aerojet included increasing rated thrust and equipping the engines to support gimballing. Diameter: [1.83 m]."
+    },
+    "#KerbaLoc_Part_32e0bf58d9ea3f3a5427dc1f50642e0b2afb4bfc377bebd17e01925ad5f1bcf7_title": {
+      "part_name": "ROE-Star17",
+      "field": "title",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_34734b284289d9c03ccf8c880c5b6d9fc1ff2736b09928016959ce2188dc7de3_title": {
+      "part_name": "ROE-RZ",
+      "field": "title",
+      "source": "RZ Series"
+    },
+    "#KerbaLoc_Part_3507f51beea3ee833a275b61b5719790d042476b7439529fec62eb87a8f098ad_description": {
+      "part_name": "ROE-Star13",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_3672f4b0a0f0c909e0eed5b98909e980a43ffbbb6c9112c3446b51d1f848d0bf_description": {
+      "part_name": "ROE-Antares2",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_369ba15ab0450cb96a0a0fca6d26054b84d0ff8399695e7feecfd7698a4db7ca_title": {
+      "part_name": "ROE-Castor2_Inline",
+      "field": "title",
+      "source": "Algol"
+    },
+    "#KerbaLoc_Part_38088337ca42982e07712e56deaf360904bbf0b852edb9c3821bba814ecaad06_description": {
+      "part_name": "ROE-H1C",
+      "field": "description",
+      "source": "The H-1 is an upgrade to the original LR79 engine that propelled the Saturn-I and IB vehicles, as well as late-model Delta rockets (as the RS-27). The H-1/RS-27 are optimized for the first-stage main engine role. The RS-27A has a higher expansion ratio for increased performance at altitude since liftoff thrust on the Delta II is augmented by solid boosters and the core burns rather longer. Diameter: [1.0 m]."
+    },
+    "#KerbaLoc_Part_3813c02d5794ad7786946dbb7647508cec10ff0e6bb3ccc1b2cdb363d16ff6f6_description": {
+      "part_name": "ROE-18KS7800",
+      "field": "description",
+      "source": "An early solid kick motor. It was used as the third stage on the Aerobee 300 and Aerobee 300A sounding rockets."
+    },
+    "#KerbaLoc_Part_386e5d889822aac3ad6c99671d1ea44aec23553d5e548f7840a7c1626d2cc17e_description": {
+      "part_name": "ROE-Algol3",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_38ade7f54be8bfac076c7509119ceb348eae499cc3f4f13459d6656c76ff0a80_title": {
+      "part_name": "ROE-120XDecoupler",
+      "field": "title",
+      "source": "UA120X Radial Decoupler"
+    },
+    "#KerbaLoc_Part_38b99ad18d0577a695627c5f34fe12c8b80b08d6cba3dfa9522c847662e1a0da_title": {
+      "part_name": "ROE-Castor4",
+      "field": "title",
+      "source": "Castor 4"
+    },
+    "#KerbaLoc_Part_39f0800dfe9f720644752286f7475623a7d60a1db1f45c25f1e81d7e073c6de2_description": {
+      "part_name": "ROE-Gamma2",
+      "field": "description",
+      "source": "If you can see this message, please update your copy of Realism Overhaul"
+    },
+    "#KerbaLoc_Part_3a391383db56a50d0c055e16f1c415b13334076dc88c315f555ce35a20dd569d_description": {
+      "part_name": "ROE-GEM40",
+      "field": "description",
+      "source": "The Graphite-Epoxy Motor (GEM) replaced the steel case used on earlier Castor-series boosters with a lighter composite case. The 40-inch (1-meter) diameter GEM 40 was used on the Delta II 7000-series in sets of three, four, or nine. When nine boosters were used, six were ignited at liftoff and the remaining three were ignited after burnout and jettison of the first six. Burn time: 58 seconds."
+    },
+    "#KerbaLoc_Part_3a49a88ff5e7e9e51bf53efdc89af90063965bc269817b32ab283da53570c8ef_title": {
+      "part_name": "ROE-AJ260FLA",
+      "field": "title",
+      "source": "AJ-260 FL Radial Solid Rocket Booster"
+    },
+    "#KerbaLoc_Part_3a6162d86483b2fbb1f941654b408f31b4f4f34eab781f9d28134f615a5308bf_title": {
+      "part_name": "ROE-LR87",
+      "field": "title",
+      "source": "LR87 Booster"
+    },
+    "#KerbaLoc_Part_3b27db67681b7bcf25bf90f9ea5b4b6f257b89bf152749262c6b5c356260dcbc_title": {
+      "part_name": "ROE-Star48B",
+      "field": "title",
+      "source": "STAR 48B"
+    },
+    "#KerbaLoc_Part_3c4915df00e5259766f5dc0089b5f609736d07bad4345afcf322872d23f7c013_description": {
+      "part_name": "ROE-LR79",
+      "field": "description",
+      "source": "Long-lasting US Kerolox gas-generator booster engine. The same components and broadly the same performance as the LR89, the LR79 (also known as S-3D in Jupiter / Juno II) powered Jupiter, Thor, and Thor-Delta (Delta) rockets. Diameter: [1.53 m]."
+    },
+    "#KerbaLoc_Part_3dc2db03d80b3b37a8c7067d0e366b1dc5681357a3d3802e6308a857d54a2240_title": {
+      "part_name": "ROE-Merlin1A",
+      "field": "title",
+      "source": "Merlin 1A"
+    },
+    "#KerbaLoc_Part_3e8b03191cce1ce6c4117b03c95b02ac86e81126c9af550cb835daa60e32807b_description": {
+      "part_name": "ROE-Castor120",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_3ed139dc7f9e85d9597be41fcacb13d7e17828fb431886b871124c2b602bfa98_description": {
+      "part_name": "ROE-LR91-4V",
+      "field": "description",
+      "source": "The LR91 powered the second stage of Titan launchers. Exhaust from the gas generator provided roll control."
+    },
+    "#KerbaLoc_Part_3f50c2225c7597fab56866b22077def61b9e22f5aad197f2df0cd872e1a0ea26_description": {
+      "part_name": "ROE-TD339",
+      "field": "description",
+      "source": "The Vernier System as used on the Surveyor Probes. Uses storable hypergolic propellants, has infinite restarts and is not subject to ullage. Throttleable down to 30%. Historically 3 of them were used on the Surveyor probes which landed on the Moon. Diameter: [0.13 m]."
+    },
+    "#KerbaLoc_Part_411f7dc8e66779450a97468afef7a74194c1a4bbe6e26bc316f1f1b4220c70d9_title": {
+      "part_name": "ROE-RD0110R",
+      "field": "title",
+      "source": "RD-0110R"
+    },
+    "#KerbaLoc_Part_42d24768c38b74e32c9dbdfe0de0550dc466dcf6b3ebbf0a1ee3e0b603ea3a9b_description": {
+      "part_name": "ROE-BabySergeant",
+      "field": "description",
+      "source": "A small solid kick motor used on the Jupiter-C sounding rocket (and later the Juno I and II launch vehicles) as upper stages in clusters of 11, 3 and, finally, one attached to the payload. The standard version uses the T17-E2 grain mixture while the higher performance one uses the JPL-532A. Very low overall performance and reliability."
+    },
+    "#KerbaLoc_Part_42eafe1eb9e4d34bc1d43f3ba2b732c91aedb077f8a22246ccb9589cf3ac407d_description": {
+      "part_name": "ROE-AJ260FLA",
+      "field": "description",
+      "source": "The AJ-260 was the largest rocket motor to ever be tested. This is the Full Length version of the engine that has a gross mass of more than 1600 tons and provides a thrust of 35,391 kN for more than 2 minutes. This version was te be used as an alternative to the Saturn IB and as booster motors for Apollo Applications launch vehicles. This is the radially attached version to be used as a Solid Rocket Booster. [Diameter: 6.6 m]"
+    },
+    "#KerbaLoc_Part_43010cf0d64046ccce23e1b058fc9f192da88ba474fe65fb7b214f396ed2cf68_description": {
+      "part_name": "ROE-Juno6K",
+      "field": "description",
+      "source": "A small early hypergolic upper stage engine. Developed as the third stage of the Juno IVB, and later as the third stage of Atlas-Vega. It was tested extensively, but cancelled when NASA learned of the Air Force's Agena."
+    },
+    "#KerbaLoc_Part_4459e74a2a51e1a2317c725efd5c4928b70202c8dfba2cf9a7ee5960e017a2c4_title": {
+      "part_name": "ROE-A7",
+      "field": "title",
+      "source": "NAA-75-110 A-Series"
+    },
+    "#KerbaLoc_Part_44c830a29725daffada58d07ffa8c8c6a4c7cc19cd2ce5f85634cc73d5308489_title": {
+      "part_name": "ROE-LR105_2",
+      "field": "title",
+      "source": "LR105 Series"
+    },
+    "#KerbaLoc_Part_45480676f1301fc7764432cf34becf37685d34c6f3d1ec2621fc5dc22e5c3b64_title": {
+      "part_name": "ROE-LR101",
+      "field": "title",
+      "source": "LR101 Series"
+    },
+    "#KerbaLoc_Part_46206967408bacb263b1489f2423152d49bc11aa77b86e512b6653c6d0a22ed7_description": {
+      "part_name": "ROE-AltairII",
+      "field": "description",
+      "source": "A small solid kick motor. Developed from the Altair, this successor was used on Scout and Delta. Used to circularize at apogee or perform final payload kick. Average thrust 28.48 kN, burn time 22 seconds. Diameter: [0.45 m]."
+    },
+    "#KerbaLoc_Part_4622e1721f8f2568858e019410dd6bebc46a90873aa48fc67d35ce7a7f818f22_description": {
+      "part_name": "ROE-Merlin1A",
+      "field": "description",
+      "source": "The first variant of the Sea Level Merlin engine from SpaceX. Diameter: [0.94 m]."
+    },
+    "#KerbaLoc_Part_466b07a3f9717b00f47ea393315207cb651db86217ebf66e87e2fa5d80e59e77_title": {
+      "part_name": "ROE-R103",
+      "field": "title",
+      "source": "R-103 Booster"
+    },
+    "#KerbaLoc_Part_46bbe31e11dab605b10752b87c35c03d3fb8bd3450f15ebe9f8ae60bff82cc89_description": {
+      "part_name": "ROE-UpgradeIcon-Coatl",
+      "field": "description",
+      "source": "Upgrades"
+    },
+    "#KerbaLoc_Part_4757d5d43a6b7060a43ec4567994489d21e3a3ae3d7dad58a22e3f5c7c7b99b1_title": {
+      "part_name": "ROE-RS25",
+      "field": "title",
+      "source": "RS-25 (SSME)"
+    },
+    "#KerbaLoc_Part_481b527685bf6211df8ad164f0e540de6d5e963bb45fe4ca11093992079532d8_title": {
+      "part_name": "ROE-S592",
+      "field": "title",
+      "source": "S5.92"
+    },
+    "#KerbaLoc_Part_493d2ce4762f244043c6ae568bd60d620163c380411cccac58d43a226416bafe_description": {
+      "part_name": "ROE-AgenaSPS",
+      "field": "description",
+      "source": "Secondary liquid engines for the Agena upper stage system. Attach to the gap in the truss on the Agena-D for intended use. Unintended use is not covered under warranty, but is encouraged. Includes a supply of fuel."
+    },
+    "#KerbaLoc_Part_4a947d793eb713570a02a6e929c9b13c12b434d393528b8b2e2a6c01b5227a7b_description": {
+      "part_name": "ROE-F1B",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_4ad5f37fa22531c5c2db3c6eed127307ab415fcd9b55e3a5f74da10ff4609f25_title": {
+      "part_name": "ROE-LMAE",
+      "field": "title",
+      "source": "LMDE"
+    },
+    "#KerbaLoc_Part_4aeab3c61f15ea2a72310f33cf0b1243967b64e6d9f391b8cf01d64b4b45cfee_title": {
+      "part_name": "ROE-LMDE",
+      "field": "title",
+      "source": "LMDE"
+    },
+    "#KerbaLoc_Part_4af1ab603037c76f197d1c642ae90fb6b25ae8eb01048f876f2c1be1034c65dd_title": {
+      "part_name": "ROE-RD219",
+      "field": "title",
+      "source": "RD-219"
+    },
+    "#KerbaLoc_Part_4bf06f8b14960cb3cbb0fca15303712cc2b989d6f1c7a2b39a1768d7ab19284c_title": {
+      "part_name": "ROE-NK43",
+      "field": "title",
+      "source": "NK-15V/43"
+    },
+    "#KerbaLoc_Part_4cc96c03a2839c866004f67e187ed3598e59b6e682c8623dd90899ba5702afd9_title": {
+      "part_name": "ROE-Agena_Spinrocket",
+      "field": "title",
+      "source": "Agena 1KS30HA Spin Rocket"
+    },
+    "#KerbaLoc_Part_4d644df1dcdd56a8faa94161b501d09d06f9b34923f32788300ae9a1c415fee9_title": {
+      "part_name": "ROE-Gamma2",
+      "field": "title",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_4e481180133a01eed731e5d908dd8f6e510be48517e5c447a05b0a362dac3f7d_description": {
+      "part_name": "ROE-HG3",
+      "field": "description",
+      "source": "An RS-25's powerhead strapped to a J-2 nozzle."
+    },
+    "#KerbaLoc_Part_4eb9798642f7ff5807e69d589cec4212cb7e0c646a719b3cbb0cae25e6a18139_description": {
+      "part_name": "ROE-RD855",
+      "field": "description",
+      "source": "Please check your version of Realism Overhaul."
+    },
+    "#KerbaLoc_Part_4f85e9f1e75581bbccef8319bde3cb7f25cbb9d560c12f6451e3ddd3d3b3dc47_title": {
+      "part_name": "ROE-RZ20",
+      "field": "title",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_4ffc1f43356a2e76eef89628368e378cc48fbd12afc3b6b702570d1b2915507a_description": {
+      "part_name": "ROE-RS27",
+      "field": "description",
+      "source": "Long-lasting US Kerolox gas-generator booster engine. The same components and broadly the same performance as the LR89, the LR79 (also known as S-3D in Jupiter / Juno II) powered Jupiter, Thor, and Thor-Delta (Delta) rockets. Diameter: [1.53 m]."
+    },
+    "#KerbaLoc_Part_5026efb39a449cf0e160b75f90060c1d45077a801f461692fab4c4919bd3c8f7_title": {
+      "part_name": "ROE-Algol3_Inline",
+      "field": "title",
+      "source": "Algol"
+    },
+    "#KerbaLoc_Part_50a750459fb890bdfc7d8148b09d45afd15f22f1d7f1976d690d6f9d9fc52c8c_description": {
+      "part_name": "ROE-RD180",
+      "field": "description",
+      "source": "The RD-180 is a two-chamber derivative of the four-chamber RD-170/171 and powers the first stage of the Atlas V. Diameter: [3.5 m]."
+    },
+    "#KerbaLoc_Part_512a3e2eddbe1e582db46899f73092eb7c293d307e36c19894be9eae7a4397aa_title": {
+      "part_name": "ROE-RD191",
+      "field": "title",
+      "source": "RD-191 Series"
+    },
+    "#KerbaLoc_Part_52be8c512c05955e795841c9df84d2df58aa102886c6adb358618209ba24d8bd_title": {
+      "part_name": "ROE-Antares3_Inline",
+      "field": "title",
+      "source": "Antares-III"
+    },
+    "#KerbaLoc_Part_52c203495b884142e0666412ae4df2729d24a40aef197bd4a6d67331ad0048ee_title": {
+      "part_name": "ROE-LR87_Single",
+      "field": "title",
+      "source": "LR87 Booster"
+    },
+    "#KerbaLoc_Part_52c2868c4aca31c95395f0b23c2c0ba531ef529cdca2f9dc8c23e606a93afb3c_title": {
+      "part_name": "ROE-NERVAXE",
+      "field": "title",
+      "source": "NERVA XE Prime"
+    },
+    "#KerbaLoc_Part_52f10e1d26e3ec9e8fb7a79e6b1f5cc22507ea5511a44887000e49feaba416d5_description": {
+      "part_name": "ROE-RD109",
+      "field": "description",
+      "source": "A Soviet high performance semi-cryogenic upper stage engine. Originally developed as an upper stage for the R-7, it was later adapted to to Kosmos-2 Launch Vehicle, which needed a high performance upper stage due to the low performance of its R-12 first stage."
+    },
+    "#KerbaLoc_Part_534f8b8f7706adb4d8a2155e985599ba489d826782fc8bb46d91717a317a7ad0_title": {
+      "part_name": "ROE-TX280",
+      "field": "title",
+      "source": "TX-280 Ullage Motor"
+    },
+    "#KerbaLoc_Part_537a6934a05cfaaacb1a3f6693a85334f586afbce166177b421398d840f377bc_description": {
+      "part_name": "ROE-Viking4",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_53b20ce95a7bb1775328d645aa74270f45edd45a7ad33bfa52d67889ef1f5a7b_title": {
+      "part_name": "ROE-Alcyone1",
+      "field": "title",
+      "source": "Alcyone 1 BE-3"
+    },
+    "#KerbaLoc_Part_54b6f59d2e8256bc254855f0343e991e587dda90b199b8a4a3f5b2eafa6776c7_description": {
+      "part_name": "ROE-RD0203",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_54f910d490d9aa6761d425ad8552b07f17208e510dd30a06225f895d6f4d316b_description": {
+      "part_name": "ROE-AJ10-transtar",
+      "field": "description",
+      "source": "Proposed pump-fed upgrade for the AJ10. Developed in the 1980s as a high performance upper stage and tug. Based heavily on shuttle OMS, using the same nozzle and combustion chamber, with turbomachinery installed in place of pressure-fed system. Tested, but never flew, as program was cancelled following the Challenger disaster. Diameter: [1.17 m]."
+    },
+    "#KerbaLoc_Part_5525ba92e2d5f5bd36be82e6017cc1ef3bd1d358a093a3e5db7c3c340846035f_description": {
+      "part_name": "ROE-S598M",
+      "field": "description",
+      "source": "The S5.98M also known as the 14D30 is a Russian rocket engine, currently powering the Briz upper stages. The engines design was based on the S5.92 engine, but differs slightly in mass, performance and physical layout."
+    },
+    "#KerbaLoc_Part_55ee05a5f47236fa8277a261fdaca54d3243b77b6acc1a6a2ecca731092cfa07_title": {
+      "part_name": "ROE-Viking2",
+      "field": "title",
+      "source": "Viking (2/2B)"
+    },
+    "#KerbaLoc_Part_566de278ba154485c29543c49cbcfcf9482199d47ea55e1c57ecb3ff38f76aa7_title": {
+      "part_name": "ROE-RL10A4N",
+      "field": "title",
+      "source": "RL10A-4N"
+    },
+    "#KerbaLoc_Part_5694bb1379eac160928a976d96224e9b6fd42bf810be4ac3f989e93c7855c550_description": {
+      "part_name": "ROE-Stentor",
+      "field": "description",
+      "source": "If you can see this message, please update your copy of Realism Overhaul"
+    },
+    "#KerbaLoc_Part_56ef76619326f5b04a1a8fc5c1a824145dfa4efcca8dea66775e31441b080e0e_description": {
+      "part_name": "ROE-AJ10AdvLong",
+      "field": "description",
+      "source": "Small pressure-fed hypergolic upper stage engine. Derivative of the first US liquid rocket engine, the AJ10 series is perhaps the longest-lived of any engine series, a part of the US's first satellite launch vehicle, Vanguard, the Apollo CSM, and even one projected Orion service module. This represents advanced era AJ10s with a nozzle extension and restart capability. Used on Transtage as AJ10-138; similar models but back with the -118 designation were used on the Delta F and Delta K upper stages."
+    },
+    "#KerbaLoc_Part_5774fab619dd42a21285841ae7cbe77daad9d9ec2d7a97531c3b4fb82a177e7b_description": {
+      "part_name": "ROE-Viking5",
+      "field": "description",
+      "source": "Later Viking engines used on Ariane 4. Includes configs for Viking 5B, 5C and 6 (liquid fuel booster). [1.5m]"
+    },
+    "#KerbaLoc_Part_58b705f399972313dfb1386deca6eb2b2a5129d4d4adaf39a447ed5f4369492a_title": {
+      "part_name": "ROE-LR79",
+      "field": "title",
+      "source": "LR79 Series"
+    },
+    "#KerbaLoc_Part_59162a4f9a662fbba67beaf69b909c3a881c4504f572a6103fe00471574b5752_title": {
+      "part_name": "ROE-RD0110",
+      "field": "title",
+      "source": "RD-0110 Series"
+    },
+    "#KerbaLoc_Part_5a419af3391608bc9e3125e4f933cb4c669197d6aff659023fff11c3a9645cde_description": {
+      "part_name": "ROE-Agena_Spinrocket",
+      "field": "description",
+      "source": "A small solid rocket motor to provide thrust for Agena spin-up. We're sure you can find other uses for it too."
+    },
+    "#KerbaLoc_Part_5af994308674ae9051a212ee29ddda7dcabead285913e348c409211cfa656fa8_description": {
+      "part_name": "ROE-J2X",
+      "field": "description",
+      "source": "2000s medium TWR, vacuum engine. The J-2X was intended to be used on the upper stages of Ares I and Ares V. Development continued after the cancellation of Ares, and early designs of SLS incorporated the engine, but selection of the RL10-powered Exploration Upper Stage resulted in the project being mothballed. Diameter: [3.0 m]"
+    },
+    "#KerbaLoc_Part_5b002d5d592216d4207be2729691c20fc26acaf192c525b4e46202ad283bcb74_title": {
+      "part_name": "ROE-RL10Fixed",
+      "field": "title",
+      "source": "RL-10"
+    },
+    "#KerbaLoc_Part_5bfc5ca2ee50097e7dc9d7e4540d58952a6b207f012ff058de376889a1848b60_title": {
+      "part_name": "ROE-RD254",
+      "field": "title",
+      "source": "RD-254"
+    },
+    "#KerbaLoc_Part_5c08c8cb6d3d412ccbc3950e8d1bda32a6543937f10d8e057cd092e6e23b1d2a_description": {
+      "part_name": "ROE-Star37",
+      "field": "description",
+      "source": "fixme"
+    },
+    "#KerbaLoc_Part_5c09edc8fdedb30e373cc2ddf87969aaa22528e71a035d557fbb5a57d55d8735_description": {
+      "part_name": "ROE-M1",
+      "field": "description",
+      "source": "Please Install Realism Overhaul"
+    },
+    "#KerbaLoc_Part_5c35d40ba3c6a2d6ef868e7feae419318e1d017b7cc97325199af5e3a441a3a4_title": {
+      "part_name": "ROE-BabySergeantX11",
+      "field": "title",
+      "source": "Baby Sergeant 11x Cluster"
+    },
+    "#KerbaLoc_Part_5c520390ae1e8b9d5571348482e57fee15e74f291d67287ef52a0d61dfbb7909_title": {
+      "part_name": "ROE-Merlin1D",
+      "field": "title",
+      "source": "Merlin 1D"
+    },
+    "#KerbaLoc_Part_5c5d9970b6b409e83341aebf71cb86530f90df28e74a0b625560c9dc915363b3_title": {
+      "part_name": "ROE-LR87_LH2",
+      "field": "title",
+      "source": "LR87 Booster"
+    },
+    "#KerbaLoc_Part_5d61cc86aca37ffa1dc0278cbabe6e726526675f8b43ba34b605a1a8ca29a73d_title": {
+      "part_name": "ROE-Algol2_Inline",
+      "field": "title",
+      "source": "Algol"
+    },
+    "#KerbaLoc_Part_5d756652971c9cc993d2f748d1f617dd955e9391ed252dd131ef3f56fdea744d_description": {
+      "part_name": "ROE-RD211",
+      "field": "description",
+      "source": "An early Soviet four chamber rocket. Developed from the RD-100 for the R-12 IRBM in the mid 1950s, it provided a significant increase in power over earlier Soviet engines. It was later used for the Kosmos-2 launch vehicle."
+    },
+    "#KerbaLoc_Part_5d913d393513e3477fae6d9fae113e894b9837e79d381349ffb09a4708249d0d_description": {
+      "part_name": "ROE-SR19",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_5da220688f4b1714c504c1d1c2f1b6bccc457de1377fb55fd103b1fe3ba33498_title": {
+      "part_name": "ROE-Altair",
+      "field": "title",
+      "source": "Altair I X-248"
+    },
+    "#KerbaLoc_Part_5f89310c91d3b928930c2367d37b41718989cc7cbd52cf23be0a0a06f266158d_description": {
+      "part_name": "PioneerVernier",
+      "field": "description",
+      "source": "TBD"
+    },
+    "#KerbaLoc_Part_60fbd33bb55e45af609b5a5aa71ef6b1d82898565bbcaa29a3db0ab151eb091b_title": {
+      "part_name": "ROE-MB35",
+      "field": "title",
+      "source": "MB35"
+    },
+    "#KerbaLoc_Part_6192d90b83f2b8b509507710d20282ae7d376cfa0387e50bbc70197fb03fd91f_description": {
+      "part_name": "ROE-Merlin1CV",
+      "field": "description",
+      "source": "This is the vacuum variant of the Merlin 1C engine used on the second stage of the Falcon 9 launch vehicle."
+    },
+    "#KerbaLoc_Part_619a15e63576b5b3a09a7f6394ba95e53928d016c07b6e13292892230ac956dc_description": {
+      "part_name": "ROE-RD0120",
+      "field": "description",
+      "source": "1980s medium TWR, atmospheric and vacuum use. The RD-0120 is a fuel-rich staged combustion engine developed to power the core stage of the Energia launcher. Diameter: [2.6 m]."
+    },
+    "#KerbaLoc_Part_61aef824cac04af2db6453309cfc16c23792643bb03ba2db4ced94ee041b8a53_description": {
+      "part_name": "ROE-LR105_2",
+      "field": "description",
+      "source": "Kerolox gas-generator sustainer engine used in the Atlas launch vehicle. It, like the Atlas's booster engines (LR89s) are lit on the ground, but after a bit over 2 minutes' flight the boosters are dropped and the Atlas core continues to orbit under the power of the sustainer engine (and the verniers for roll control and final adjustment). The final configuration of the LR105 (like the LR89) uses RS-27 components for increased performance. As a sustainer engine, the LR105 has relatively poor sea level specific impulse compared to most boosters, but somewhat better vacuum specific impulse--though the difference in both is nowhere near as pronounced as when comparing a booster to an upper stage engine. Diameter: [1.5 m]."
+    },
+    "#KerbaLoc_Part_62ba15b2b4404b02ea63c248e7165ba775cb9d18430543924b74eb17ae9db89d_description": {
+      "part_name": "ROE-MB60",
+      "field": "description",
+      "source": "FIXME"
+    },
+    "#KerbaLoc_Part_62d51fee2b932274d3d8cf81142fbd6e345c3143379e987f4802efa034f86526_title": {
+      "part_name": "ROE-RD108",
+      "field": "title",
+      "source": "RD-108 Series"
+    },
+    "#KerbaLoc_Part_62fa3c1997b3e481b5a4d2b0a1bc448c7e1cfc8b16ac527954caf28295ec2a5e_title": {
+      "part_name": "ROE-CastorDecoupler",
+      "field": "title",
+      "source": "Castor I & II Radial Decoupler"
+    },
+    "#KerbaLoc_Part_633a70a5f91ef0e8a6dddf8fe0a12f17c573e937f9dea902611113172eb574a6_title": {
+      "part_name": "ROE-AJ10-transtar",
+      "field": "title",
+      "source": "AJ10 Transtar Engine"
+    },
+    "#KerbaLoc_Part_63d18caf9078c45778c2c8755a909304ea2d01ddab453245000a8ac39b5a0e59_title": {
+      "part_name": "ROE-NikeM5E1",
+      "field": "title",
+      "source": "Nike Solid Rocket Motor"
+    },
+    "#KerbaLoc_Part_64adb937656bbe722c72563ef3e248a99e90d4436ccf7378911778a55583ae4b_title": {
+      "part_name": "ROE-AgenaSPS",
+      "field": "title",
+      "source": "Agena Secondary Propulsion System"
+    },
+    "#KerbaLoc_Part_65d8913c3959462f84a43510f580241f360f109ce18b3cd58002058b46fc6c27_description": {
+      "part_name": "ROE-AltairIII",
+      "field": "description",
+      "source": "A small solid kick motor. Developed from the Altair, this final version was used on later Scout B launch vehicles. Used to circularize at apogee or perform final payload kick. Maximum thrust 25.6kN, burn time 31 seconds. Diameter: [0.50 m]."
+    },
+    "#KerbaLoc_Part_665a1bcc2e219126a0c360e7af7ec16abc0d492a13161c8d7d92fb9514a76cc4_title": {
+      "part_name": "ROE-AJ60",
+      "field": "title",
+      "source": "AJ-60A"
+    },
+    "#KerbaLoc_Part_6672bfdc2dce2f81dcea462b2abe7dd92285fb3f01c6bf80e8537176a2a90bbd_title": {
+      "part_name": "ROE-Agena_EquipmentRack",
+      "field": "title",
+      "source": "Agena Equipment Rack"
+    },
+    "#KerbaLoc_Part_66bbf0cded6f17f011abc65e3a428a66a71d1466f1e304cacc9ee76375f25579_description": {
+      "part_name": "ROE-NERVAXE",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_66e0dfa4f02ff0c1fb5cff01a4b029a4da0983266eaf4f3580689ac506ee3476_title": {
+      "part_name": "ROE-1208sepMotor",
+      "field": "title",
+      "source": "UA1208 Nosecone & Separation Motor"
+    },
+    "#KerbaLoc_Part_671c8aa87b6e30b8ba9306fe02cc1f35b1385e81f63a5791b41127ed748edc52_title": {
+      "part_name": "ROE-KTDU35",
+      "field": "title",
+      "source": "S5_92"
+    },
+    "#KerbaLoc_Part_675b127b07a192a08006d269d3f6b1625e87aff03c573cd4acdba3888ded57bc_description": {
+      "part_name": "ROE-E1",
+      "field": "description",
+      "source": "Pump-fed kerolox open cycle (gas generator) booster engine developed from LR79/89. Backup proposal for the first stage engine on the Titan 1 ICBM, and proposed first stage engine on the Saturn 1 but ultimately never flown (4 E-1s replaced with 8 H-1s). Diameter: [2.14 m]."
+    },
+    "#KerbaLoc_Part_676836ddc70ee0b3fda10a56c75421ac2c777a6289a7be044453cbbf7aaa2052_title": {
+      "part_name": "ROE-Juno6K",
+      "field": "title",
+      "source": "Juno IVB JPL 6K Engine"
+    },
+    "#KerbaLoc_Part_68c1a886775252134fc07553837804a51f06296798840ba50ad6fcc6cd162cdf_description": {
+      "part_name": "ROE-ORM65",
+      "field": "description",
+      "source": "Very early Soviet rocket engine, designed by Glushko in 1936 for use on the KR-212 cruise missile, and modified for the rocket aircraft RP-318. It was the first reliable, regenerativley cooled rocket"
+    },
+    "#KerbaLoc_Part_6999d5a0f46282a91bd53c7de3a689c8f1a6264b9c432e80217ee90e064a5189_description": {
+      "part_name": "ROE-Alcyone1",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_6b60952cf430d0b1c039a2ee4540bbdf9b55744cab4cff857636af9cf80988c3_title": {
+      "part_name": "ROE-1207sepMotor",
+      "field": "title",
+      "source": "UA1207 Nosecone & Separation Motor"
+    },
+    "#KerbaLoc_Part_6cbba8c06a5d0f6ae12bdaafd6fd03903464e93de267fac052364b6ec440a455_title": {
+      "part_name": "ROE-UA1205",
+      "field": "title",
+      "source": "UA1205 Solid Rocket Booster"
+    },
+    "#KerbaLoc_Part_6d663bac392eb41dd8184b10cac3fcd0f11e91f6a52fca9e98ab64cf8c0f5a05_title": {
+      "part_name": "ROE-S155",
+      "field": "title",
+      "source": "S-155"
+    },
+    "#KerbaLoc_Part_6d90ba0ae034ccad3676f5a67a43955d03b24ac6c21bb73ac264c0dab8ef6487_description": {
+      "part_name": "ROE-R42",
+      "field": "description",
+      "source": "The R-42 Engine is designed for apogee orbit injection of geostationary satellites and for trajectory and planetary orbit manoeuvres of deep space probes. The engine is an evolution of the R-4D series of engines used on the highly successful HTV vehicle and the legendary Cassini probe."
+    },
+    "#KerbaLoc_Part_6e5af4f663d8d9f1927b19f418334ad0f5d4771ba3c288cadfeee628b4f020b5_title": {
+      "part_name": "ROE-RaptorVac",
+      "field": "title",
+      "source": "Raptor"
+    },
+    "#KerbaLoc_Part_6e80aa62eccb9b7d51b04d1876cf24a67bb3c907481212d4e62041bbc9ee51c2_description": {
+      "part_name": "ROE-SuperDraco",
+      "field": "description",
+      "source": "SuperDraco is a hypergolic propellant liquid rocket engine designed and built by SpaceX. It is part of SpaceX's Draco family of rocket engines. A redundant array of eight SuperDraco engines provides fault-tolerant propulsion for use as a launch escape system and propulsive-landing thrust for the Dragon V2 passenger-carrying space capsule."
+    },
+    "#KerbaLoc_Part_6ee9b4ed5640bbe2368432db440bf880e5e3dedc752236c49669e6a48dcf5460_description": {
+      "part_name": "ROE-RZ",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_6f02be370ff2b54225b6afc2dc6e442b8985159f312f1fe6fe8b499a841bb989_description": {
+      "part_name": "ROE-H1D",
+      "field": "description",
+      "source": "The H-1 is an upgrade to the original LR79 engine that propelled the Saturn-I and IB vehicles, as well as late-model Delta rockets (as the RS-27). The H-1/RS-27 are optimized for the first-stage main engine role. The RS-27A has a higher expansion ratio for increased performance at altitude since liftoff thrust on the Delta II is augmented by solid boosters and the core burns rather longer. Diameter: [1.0 m]."
+    },
+    "#KerbaLoc_Part_6f96bd79b221480beeb2254a97fa72cbd3ad915d2c4d41a73bcd5b6da3375613_description": {
+      "part_name": "ROE-AJ10Early",
+      "field": "description",
+      "source": "Small pressure-fed hypergolic upper stage engine. Derivative of the first US liquid rocket engine, the AJ10 series is perhaps the longest-lived of any engine series, a part of the US's first satellite launch vehicle, Vanguard, the Apollo CSM, and even one projected Orion service module. This is the original Vanguard second stage / Able / Delta configuration, without restart capability."
+    },
+    "#KerbaLoc_Part_6fb7c4340466cedd5839fab758ed3080710e35358f5ee9fe6e1396222af5a885_description": {
+      "part_name": "ROE-Castor30XL",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_700b186cf35b256df030bb8d7f983ac1e7db39eb3822631b89711ddc86fa56de_title": {
+      "part_name": "ROE-R42",
+      "field": "title",
+      "source": "R-42 Bipropellant Engine (890N)"
+    },
+    "#KerbaLoc_Part_702d987eb67783bafbf799be47550866b597369f059da5ea38fd1a740dcae100_description": {
+      "part_name": "ROE-120XDecoupler",
+      "field": "description",
+      "source": "Large radial decoupler for separating Titan solid rocket boosters from the core stack. Use the attach node to attach the booster at the right height consistently. Has mesh options for each height of UA120 solid rocket."
+    },
+    "#KerbaLoc_Part_7062018996ef47c864ace272d14df06fa0c7963d5e1a8fa9f8fe1cdbd19b2adf_title": {
+      "part_name": "ROE-Stentor",
+      "field": "title",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_7146b24d749d280c6ef7466915e62a991c8988b0edad459792196941ebc4e14a_title": {
+      "part_name": "ROE-Star13",
+      "field": "title",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_7149f31d18336d590b146fb1430a53d2c21580ba82e6726845917f283f919b38_description": {
+      "part_name": "ROE-A7",
+      "field": "description",
+      "source": "The power plant of the PGM-11 Redstone Short Range Ballistic Missile (SRBM). Originally designed for Ethanol/LOX (A-6) it was later adapted to use Hydyne/LOx (A-7) with approximately 6% higher performance (yet more toxic) for use in Jupiter-C / Juno I. When the Redstone was adapted from Jupiter-C for manned use under the Project Mercury (Mercury-Redstone Launch Vehicle - MRLV), the A-7 was switched back to Ethalox, accepting a slightly lower performance for the lack of toxicity. Thrust Vector Control (TVC) was provided by carbon thrust vanes and additional attitude control was provided by actuating fins placed in the guidance section. Diameter: 1.77 m."
+    },
+    "#KerbaLoc_Part_7175eabc667fe5786cc4d80e32a33ba21c2d9a3a491a54ebef0198f6cdadfe9e_description": {
+      "part_name": "ROE-LR101_2",
+      "field": "description",
+      "source": "Pump or pressure-fed kerolox vernier engine. Used for attitude control and final velocity adjustment in the MA-x system (2x LR89 + LR105 + 2x LR101) on Atlas, and MB-x system (LR79 or RS-27 + 2xLR101) on Thor-Able / Thor-Agena / Thor-Delta / Delta."
+    },
+    "#KerbaLoc_Part_7298ad396dd20a93b64d14870ded28811bd1f7110042d3cea156785b04177ad1_title": {
+      "part_name": "ROE-RL10B2",
+      "field": "title",
+      "source": "RL10B-2"
+    },
+    "#KerbaLoc_Part_72f755a85031618bb5b212665870f6155a7094c7d08c8804f6b2804ef56b1fb6_title": {
+      "part_name": "ROE-RS68",
+      "field": "title",
+      "source": "RS-68 Series"
+    },
+    "#KerbaLoc_Part_74b3ae413ae9f6be28e98bc78b33e983ddb357e21c4e0ae0966a9b717d2de75d_title": {
+      "part_name": "ROE-AJ10-137",
+      "field": "title",
+      "source": "AJ10-137 Engine"
+    },
+    "#KerbaLoc_Part_75a5580800960a58689a8ead975f5f60c3278456de9d162844e4e328ebedcc13_title": {
+      "part_name": "ROE-RD8",
+      "field": "title",
+      "source": "RD-8"
+    },
+    "#KerbaLoc_Part_76419f1cffa4006f40b3be4af42926bf45a254237dced9b0a7ad3b7dc58ba194_description": {
+      "part_name": "ROE-AJ10-137",
+      "field": "description",
+      "source": "The Aerojet AJ10-137 was used as the Service Propulsion System (SPS) on the Apollo Service Module. It was designed to operate for up to 750 seconds and could restart 50 times."
+    },
+    "#KerbaLoc_Part_76a4dbc61a7bb8e1c82a44fabbcbea51936359c5af08de09eef86107731fb780_description": {
+      "part_name": "ROE-1205sepMotor",
+      "field": "description",
+      "source": "3 m nose cone with built in separation motors for the UA1205."
+    },
+    "#KerbaLoc_Part_76b2fa21f7d8b01435db6e72dbace211e58cf022baec91293684b770d5c7d4a2_description": {
+      "part_name": "ROE-TX280",
+      "field": "description",
+      "source": "Ullage motor for the S-IV and S-IVB. Can be jettisoned after use to save weight."
+    },
+    "#KerbaLoc_Part_77d2210ab19d1d377a8686685e5bd1326720e5521c369a8d6614c84c5790e0d0_title": {
+      "part_name": "ROE-Castor30",
+      "field": "title",
+      "source": "Castor 30"
+    },
+    "#KerbaLoc_Part_77eea29f668a54ca9f1925e8289e418cf97b038b030a2614ea991bd2c7096c63_description": {
+      "part_name": "ROE-AJ260SLA",
+      "field": "description",
+      "source": "The AJ-260 was the largest rocket motor to ever be tested. This is the Short Length version that was a 21.6 x 6.6 meter behemoth that, when fully loaded, weighed more than 842 tons. It was capable of providing over 15,000 kN of thrust for 120 seconds. Ultimately the program was cancelled but not before three test firings where the engines performed exactly to specifications. This is the radially attached version to be used as a Solid Rocket Booster. [Diameter: 6.6 m]"
+    },
+    "#KerbaLoc_Part_785f7caf28733ee69c9132dec160e145b36dc3a42c96103ab6a598257a984810_title": {
+      "part_name": "ROE-Castor4AXL",
+      "field": "title",
+      "source": "Castor 4AXL"
+    },
+    "#KerbaLoc_Part_78ae3229799d974b97373883059949f46ffa25007439f21f24d097484635338f_title": {
+      "part_name": "ROE-LE5",
+      "field": "title",
+      "source": "LE-5"
+    },
+    "#KerbaLoc_Part_79d652e371e298020b97c7e62e258567110255e547ededbd2bd7864c54ce6314_description": {
+      "part_name": "ROE-Antares3_Inline",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_79f9d8d06b6a44e260bf8a996de660935b699f0b634f1569b0f265adeb906fbe_description": {
+      "part_name": "ROE-Rutherford",
+      "field": "description",
+      "source": "The Rutherford Engine is the worlds first electric turbo-pumped LOX/RP-1 engine. Rutherford adopts an entirely new propulsion cycle, making use of brushless DC motors and high performance Lithium Polymer batteries to drive its turbo-pumps. The engine is named after the famous New Zealand born physicist Ernest Rutherford."
+    },
+    "#KerbaLoc_Part_7aaaab4c8c1b9b62f444dade564c3a9b9793cd976134334af7b4f9946cc95161_title": {
+      "part_name": "ROE-KTDU425A",
+      "field": "title",
+      "source": "S1.5400/RD-58 Series"
+    },
+    "#KerbaLoc_Part_7b14b02efdef20ac41bcdd9fcc7f49c6ff68ef1d314515e90444cf770f88cdb0_title": {
+      "part_name": "ROE-Agena_Retro_TypeIII",
+      "field": "title",
+      "source": "Agena Retrorocket Type III"
+    },
+    "#KerbaLoc_Part_7b6eee2de7f9ff036ab431ac8ff2c3e78a8e5bb9fe23da302f8f7c0dfbc7219e_title": {
+      "part_name": "ROE-Castor1_Inline",
+      "field": "title",
+      "source": "Algol"
+    },
+    "#KerbaLoc_Part_7b8b307e78b1ce792a8b899422f1e0ff5db14a87cbc8798496f750f04e7793a4_description": {
+      "part_name": "ROE-RaptorVac",
+      "field": "description",
+      "source": "Please check your version of Realism Overhaul"
+    },
+    "#KerbaLoc_Part_7c0c8d008128e4f9c101c3b03a8987ab9b75856acdda11f2c1597ea8e052a43e_description": {
+      "part_name": "ROE-G1",
+      "field": "description",
+      "source": "fixme"
+    },
+    "#KerbaLoc_Part_7c7b941a6f0afff4aea7b0302bc21f34c81cedeed56707cc6a692e341f0d2670_title": {
+      "part_name": "ROE-J2",
+      "field": "title",
+      "source": "J-2 Series Engine"
+    },
+    "#KerbaLoc_Part_7d4030fe691ac428bbe6cad07d3967abf8f9ec8ac9d29925eeab9c3aa4f01931_title": {
+      "part_name": "ROE-XLR10",
+      "field": "title",
+      "source": "XLR10"
+    },
+    "#KerbaLoc_Part_7de13df429a89fb3535b0c8d9498dca11c29c50803830cf7c51f53b3ebd94362_description": {
+      "part_name": "ROE-XLR10",
+      "field": "description",
+      "source": "A very early kerolox gas generator booster engine used on the Vanguard launch vehicle."
+    },
+    "#KerbaLoc_Part_7e2ab5551237ef58558262902827941ebb77140a032a3c771628f8271a3df422_description": {
+      "part_name": "ROE-generic-quarter",
+      "field": "description",
+      "source": "MR-104 Monopropellant Engine family originally provided in-space propulsion for the Voyager 1 and 2 and Magellan missions. Subsequent MR-104 variants provided propulsion for Landsat and NOAA as well as for other U.S. government programs. A variation of this engine (MR-104G) is to be used on the Orion Deep Space Exploration Vehicle. [Uses RCS Configuration]"
+    },
+    "#KerbaLoc_Part_7e492bcd256250610c8034d0e07ad95191afa89c9c8dc7ca72acd9ebccdd4466_description": {
+      "part_name": "ROE-MediumLC",
+      "field": "description",
+      "source": "The Medium Launch clamp is designed to be used with the early launch vehicles like the A-Series US Rockets and R-Series Soviet Rockets. It has a 1.65 m opening."
+    },
+    "#KerbaLoc_Part_7e58c3542c33002eab0e5a476cbc3316c047b01e6307be589502204fac8e16b3_description": {
+      "part_name": "ROE-RD301",
+      "field": "description",
+      "source": "Please check your Realism Overhaul version"
+    },
+    "#KerbaLoc_Part_7ed1bb3b52298083551ba9cf8d047841741c74e33844ab0de26b9594feff1402_title": {
+      "part_name": "ROE-HM7",
+      "field": "title",
+      "source": "fixme"
+    },
+    "#KerbaLoc_Part_7f4d4ef8a8380843379ae8ab4bb1ab4f3d4a295f6e59712bf0c68cd6265a6b1d_description": {
+      "part_name": "ROE-BabySergeantX3",
+      "field": "description",
+      "source": "Middle cluster in Sergeant Cluster used on Juno I and II launch vehicles and on the Jupiter-C test rocket."
+    },
+    "#KerbaLoc_Part_7fd094606c7bfd971de1ddc37bb3b3db4a16d48a9c12ba0c8e1c23c12531dfd6_title": {
+      "part_name": "ROE-RD0203",
+      "field": "title",
+      "source": "RD-0203/0204"
+    },
+    "#KerbaLoc_Part_7ff0b56ae8942f37e15e63593658405244b0bd01f5916d26fa24b6007089cfa5_title": {
+      "part_name": "ROE-Viking4",
+      "field": "title",
+      "source": "Viking (4/4B)"
+    },
+    "#KerbaLoc_Part_824c0705abbc3001b96a4a927568af8a75a375d7893c0d21b39e62ad52968d28_description": {
+      "part_name": "ROE-MediumApolloLC",
+      "field": "description",
+      "source": "The Medium Apollo Style Launch Clamp is designed to be attached to the very bottom of your rockets before launch to hold them in place."
+    },
+    "#KerbaLoc_Part_82ef86329d23a137a628921dca1f9d36d835002cdd41a401478d0352315a76f5_title": {
+      "part_name": "ROE-NERVAII",
+      "field": "title",
+      "source": "NERVA II"
+    },
+    "#KerbaLoc_Part_8364fd8a731a91490676e0234fa0a739b8860b721c5bb8e7fe042bf65af9a4b7_title": {
+      "part_name": "ROE-AJ260SLA",
+      "field": "title",
+      "source": "AJ-260 SL Radial Solid Rocket Booster"
+    },
+    "#KerbaLoc_Part_841f71e86f7feb4a0812f8ca0128b033759148099156c2b4ac9104b015f0ad93_title": {
+      "part_name": "ROE-SR19",
+      "field": "title",
+      "source": "SR19"
+    },
+    "#KerbaLoc_Part_843e924065ca21eced11f1a6f12ee7927e38900620823b87f524be22b50e6514_description": {
+      "part_name": "ROE-LEROS1B",
+      "field": "description",
+      "source": "LEROS is a family of chemical rocket engines manufactured by Moog-ISP. LEROS engines have been used as primary apogee engines for telecommunications satellites such as the Lockheed Martin A2100 as well as deep space missions such as Juno."
+    },
+    "#KerbaLoc_Part_848fafa643f5de7529426cb9b19e6276af221ccf40b63d0d818676e44cb8b0f6_description": {
+      "part_name": "ROE-J2",
+      "field": "description",
+      "source": "The Rocketdyne J-2 rocket engine was the first large hydrolox engine. It was used on the S-II stage on the Saturn V and also on the S-IVB stage on the Saturn IB and the Saturn V."
+    },
+    "#KerbaLoc_Part_84fe91c12b1cf2365bc9738e221fd28500980da5801da5dcb5cf5b94b38af76b_title": {
+      "part_name": "ROE-RD215",
+      "field": "title",
+      "source": "RD-215 Series"
+    },
+    "#KerbaLoc_Part_85072a08855bd67687f26c16f3fcfa6ac6babf25cab87787e2f9ac1134810110_title": {
+      "part_name": "ROE-RutherfordVac",
+      "field": "title",
+      "source": "Rutherford Vacuum Engine"
+    },
+    "#KerbaLoc_Part_8551fdbe185ae35bb1e66c51087af1f2a9841ba444c0b3ad49ba9dc8d467b368_title": {
+      "part_name": "ROE-LE7",
+      "field": "title",
+      "source": "LE-7"
+    },
+    "#KerbaLoc_Part_85a5c3ff2617d6407e49c19260841ff89137e22e060ee8bc16b0bf08e3bd1bd2_description": {
+      "part_name": "ROE-Juno45K",
+      "field": "description",
+      "source": "A powerful hypergolic upper stage engine. Developed as the second stage of Juno IVB, it was the most powerful upper stage engine of its time. It was cancelled with the rest of the Juno program in favor of Atlas and Thor based LVs. Tested, but never flew."
+    },
+    "#KerbaLoc_Part_866961299d829d2c8cb6dfc821eaa39c3bbde92ffc47757920f24462d5b2b004_title": {
+      "part_name": "ROE-Castor2",
+      "field": "title",
+      "source": "Castor 2"
+    },
+    "#KerbaLoc_Part_871456c450f5918132c33f35e46ad2762d46715e381b2c1049ca4bf4f52d7e2e_title": {
+      "part_name": "ROE-GEM40",
+      "field": "title",
+      "source": "GEM 40"
+    },
+    "#KerbaLoc_Part_87b388e6b9060602e81ccbbb0954caa12fb5556690becf6a44853c9ad6b340ea_description": {
+      "part_name": "ROE-BE4",
+      "field": "description",
+      "source": "The BE-4 is an oxidizer-rich staged combustion Methalox engine. Though initially developed for use on a Blue Origin launch vehicle, in 2014 United Launch Alliance announced that their new Vulcan launch vehicle, the successor to both the Atlas V and Delta IV launch vehicles, will be powered by a pair of BE-4 engines."
+    },
+    "#KerbaLoc_Part_87c0ac34929f6f8c1a764eed9f955121355bbc8e9dd984cfaacf1ce19a1c3747_description": {
+      "part_name": "ROE-LR89_2",
+      "field": "description",
+      "source": "Kerolox gas-generator engine that served as booster for Atlas (as -89, MA-x sysem) and main engine for Thor/Thor-Delta/Delta and Jupiter/Juno II rockets (as -79, MB-x system). Late model LR89s were upgraded with RS-27 components for higher efficiency, whereas the RS-27 itself was used on Delta by that point. LR89 configs are comparable to similar-era -79 configs, since they were the same engine underneath."
+    },
+    "#KerbaLoc_Part_87dc420610c575acd08e7a3d96f053cb8758427deb3d8a747a9bd2bdec62a4c3_title": {
+      "part_name": "ROE-RD170",
+      "field": "title",
+      "source": "RD-170 Series"
+    },
+    "#KerbaLoc_Part_8836edea17b48a5d37b6e566c3faa0ba9edbd1284c7c0fa3d615789302ef7fa3_title": {
+      "part_name": "ROE-MR80B",
+      "field": "title",
+      "source": "MR-80B (MLE)"
+    },
+    "#KerbaLoc_Part_8897fc98e63aa45758030e928828b34099c03efa096c5d1e72f65c11d74d65b9_description": {
+      "part_name": "ROE-RD57",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_89420fe8fe6bafe3f2616a6ec16d0c60455591f6f4e160023640a292a6602c60_description": {
+      "part_name": "ROE-SRMU",
+      "field": "description",
+      "source": "Strap-on booster for Titan IV-B. Burn time 135.7s."
+    },
+    "#KerbaLoc_Part_8957e1c1ac1e6fbb5ff61509675e4ed4ce5db66d773f27ef36ababae93687909_description": {
+      "part_name": "ROE-SuperDracoDouble",
+      "field": "description",
+      "source": "SuperDraco is a hypergolic propellant liquid rocket engine designed and built by SpaceX. It is part of SpaceX's Draco family of rocket engines. A redundant array of eight SuperDraco engines provides fault-tolerant propulsion for use as a launch escape system and propulsive-landing thrust for the Dragon V2 passenger-carrying space capsule."
+    },
+    "#KerbaLoc_Part_8a2070fb0d0f56e36ef570909e733d46601a1e3fd931addcd1457f9555b8b34f_description": {
+      "part_name": "ROE-LE5",
+      "field": "description",
+      "source": "The LE-5 is a hydrolox Gas Generator engine designed to power the second stage of the H-I Rocket."
+    },
+    "#KerbaLoc_Part_8a439e8b25aad8143dbdc5729f57551884789a8a3fec47824c91a11807aa8b9e_description": {
+      "part_name": "ROE-RD215",
+      "field": "description",
+      "source": "Soviet dual chamber gas generator engine. Designed in the late 1950s to use storable propellants for ICBMs, since the current R-7 required cryogenic propellants that could not be stored for long periods, requiring lengthy fuelling before launch. It was used in clusters of up to three in many Soviet ICBMs, and later in the Kosmos and Tsiklon launch vehicles."
+    },
+    "#KerbaLoc_Part_8cb9002b06268b4193744aadc337d0ef7de5fbbb272f5c519cf2265f401c11fa_description": {
+      "part_name": "ROE-Star48B",
+      "field": "description",
+      "source": "fixme"
+    },
+    "#KerbaLoc_Part_8cd3313325f2014f78749e01f62c2dfba0226fe796d71ec61fe9f73e4d4f1a48_description": {
+      "part_name": "ROE-RS68",
+      "field": "description",
+      "source": "Please install Realism Overhaul"
+    },
+    "#KerbaLoc_Part_8dafe46de328d97b068c9b0f44ef47937d21cf6610e6536f99eca7c2ae85f792_description": {
+      "part_name": "ROE-RD856",
+      "field": "description",
+      "source": "Please check your version of Realism Overhaul."
+    },
+    "#KerbaLoc_Part_8ddef31abf363cdac2e6d00765d127c560e67266d1d325ece8a5e42ed31c3aa0_title": {
+      "part_name": "ROE-Juno45K",
+      "field": "title",
+      "source": "Juno IVB JPL 45K Engine"
+    },
+    "#KerbaLoc_Part_8f9812e42372f52284b93b6dab38fb3eae9da123dc7e8017988cdcdef965ea80_title": {
+      "part_name": "ROE-AJ10Adv",
+      "field": "title",
+      "source": "AJ10 Series (Advanced)"
+    },
+    "#KerbaLoc_Part_905d2bb8dea2d48cf8c7f28e96de8eba5fb9e0774fd021be270809af0c9a88b8_title": {
+      "part_name": "ROE-AJ10-190",
+      "field": "title",
+      "source": "AJ10_190"
+    },
+    "#KerbaLoc_Part_908712b575a2e4dfa160a25d1c8732cc548f85f23e138f929299ec7ca55e9f19_description": {
+      "part_name": "ROE-C1",
+      "field": "description",
+      "source": "FIXME"
+    },
+    "#KerbaLoc_Part_92d7603ae63a5aa24e1eb499980660121b83043a5968d104886364698c4dedec_description": {
+      "part_name": "ROE-1207sepMotor",
+      "field": "description",
+      "source": "3 m nose cone with built in separation motors for the UA1207 and SRMU."
+    },
+    "#KerbaLoc_Part_92dca17bfa5f92479271a0733fd9f8910aaaa2e6d132ccdb51b2dddfe9aec4be_title": {
+      "part_name": "ROE-RD57",
+      "field": "title",
+      "source": "RD-57 Series"
+    },
+    "#KerbaLoc_Part_92e0e9921a4704820cca0a59995fd0fe70caca87cd0f4b40c781047779e52fb8_title": {
+      "part_name": "ROE-LR129",
+      "field": "title",
+      "source": "LR-129"
+    },
+    "#KerbaLoc_Part_934d362cfd71e576fce5d6077d770560f51a36fc1aeaf99e4cde17434281fe8e_title": {
+      "part_name": "ROE-RD0213",
+      "field": "title",
+      "source": "RD-0213"
+    },
+    "#KerbaLoc_Part_94883ab3517dd9fd8008f7032c4c327ffaf2e078c034e09b65aefa99b5a1362d_title": {
+      "part_name": "ROE-M55",
+      "field": "title",
+      "source": "M55"
+    },
+    "#KerbaLoc_Part_95e4bbaa2a6d08001b9b8e63fb9c89936b5767f271f8ff89436a836aa5a85e07_title": {
+      "part_name": "ROE-TD339",
+      "field": "title",
+      "source": "TD-339"
+    },
+    "#KerbaLoc_Part_95f857eb04a66176fd42a2d61a7b4e57856580c2c6ce343f4b8eb231cc139731_description": {
+      "part_name": "ROE-MediumRadialLC",
+      "field": "description",
+      "source": "The Medium Radial Launch Clamp is designed to be attached to the sides of rockets to hold them in place before launching."
+    },
+    "#KerbaLoc_Part_96ae409f25e4a1b3e140f6e4131b8178116ec22079f2d79f74c2340e1e4d56a2_description": {
+      "part_name": "ROE-RD0213",
+      "field": "description",
+      "source": "Please check your version of Realism Overhaul"
+    },
+    "#KerbaLoc_Part_96de80b1a42c5413e442ff8090553ec5e8c181c41a93ac606acc179c0c8cf138_title": {
+      "part_name": "ROE-BabySergeantX3",
+      "field": "title",
+      "source": "Baby Sergeant 3x Cluster"
+    },
+    "#KerbaLoc_Part_97650715547fcc95a47b38e745c27f10262ded518d8634ea6a819a57228bb107_description": {
+      "part_name": "ROE-HM7",
+      "field": "description",
+      "source": "fixme"
+    },
+    "#KerbaLoc_Part_990b6d0edaa281c39870e2ff8a2b0de2121978e4bef55e2decd1c1d28b9bc370_description": {
+      "part_name": "ROE-Star8",
+      "field": "description",
+      "source": "The STAR 8 was developed and qualified as the rocket assisted deceleration (RAD) motor for the Mars Exploration Rover (MER) program. The motor is based on the STAR 5D motor technology developed for JPL’s Mars Pathfinder program. The STAR 8 first flew in January 2004 when three motors were used to decelerate each of the Spirit and Opportunity rovers for landing at Gusev Crater and Meridiani Planum on Mars."
+    },
+    "#KerbaLoc_Part_9a083b91fbb4887c13e834f28edc0045e5eea710f30c953929cdaff41e7b524e_title": {
+      "part_name": "ROE-RD0210",
+      "field": "title",
+      "source": "RD-0210"
+    },
+    "#KerbaLoc_Part_9ae6c79a7871569011da55a5d3ab864c44aca337262bc66fa17fcb6d9639b050_description": {
+      "part_name": "ROE-Antares1_Inline",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_9b9de64735da0005a542725d690424073e45df6e44a37009c6291598079cfd4f_title": {
+      "part_name": "ROE-Star5D",
+      "field": "title",
+      "source": "STAR 5D (RAD)"
+    },
+    "#KerbaLoc_Part_9b9f48cb018c79c9db0a8721c3099c9b3d365d096b5f213ffcc6b1bff9da5585_description": {
+      "part_name": "ROE-XLR99",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_9be90a64e5acf4931a6b1b2439530583d3ea2639816d541da67f719d07e48ce2_description": {
+      "part_name": "ROE-Castor4AXL",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_9c9e086be6cc85d26d36d04cb64610e7ae5887e22f84db7906ebf93efee51857_description": {
+      "part_name": "ROE-Algol1",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_9d5c0f1aec0b6af294634f656f9853cc9b294b3a26884ded3b128f791bb5564e_description": {
+      "part_name": "ROE-LR87_11",
+      "field": "description",
+      "source": "Used in the first stage of the Titan rocket family, the LR87 is composed of two engines with separate turbomachinery integrated into one unit. The version used on Titan I burned kerosene and liquid oxygen, while Titan II through Titan IV burned storable propellants. A modified version burning liquid hydrogen was developed for the upper stages of Saturn V and Saturn IB, but the J-2 was selected instead. Diameter: [3.0 m]."
+    },
+    "#KerbaLoc_Part_9ef2075dfedc65e8d92bbbebc4418a67110072e68c57b33eb13347e2b5233dd0_title": {
+      "part_name": "ROE-RD855",
+      "field": "title",
+      "source": "RD-855"
+    },
+    "#KerbaLoc_Part_9f1e3e29cda5387c765069f5040035cf53ab9ff0436a870e70f29a9b6b51d74c_description": {
+      "part_name": "ROE-M55",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_9fca598a6038c5007e16cc6c8ee639323c127d1c618d986f2ad6add646739473_description": {
+      "part_name": "ROE-RD215_Single",
+      "field": "description",
+      "source": "Please check your version of Realism Overhaul."
+    },
+    "#KerbaLoc_Part_a036537206f578d249b268741fbc56472cff8248dc85aa92146fe54da44d2b47_title": {
+      "part_name": "ROE-Star8",
+      "field": "title",
+      "source": "STAR 8 (RAD)"
+    },
+    "#KerbaLoc_Part_a071ee53fa378ed1b0c24a878d50bcef7a0d7241ea0a5bf854d496a7539d583e_title": {
+      "part_name": "ROE-BE3",
+      "field": "title",
+      "source": "BE-3"
+    },
+    "#KerbaLoc_Part_a076293ca1b57fffe8c3d420910d035df0ad051bfc23e060759ae449d87f0a44_title": {
+      "part_name": "ROE-RD275",
+      "field": "title",
+      "source": "RD-253/RD-275"
+    },
+    "#KerbaLoc_Part_a1066d414001776f463e6c35a53adebfd0ff5333796295adf12deaa0fa98a092_title": {
+      "part_name": "ROE-UA1207",
+      "field": "title",
+      "source": "UA1207 Solid Rocket Booster"
+    },
+    "#KerbaLoc_Part_a20df69893685509ef12ed961801a3bade9120b268b516a43681a89c881ac8df_title": {
+      "part_name": "ROE-LR87_11",
+      "field": "title",
+      "source": "LR87 Booster"
+    },
+    "#KerbaLoc_Part_a224e5ce57c7d258a16aa157d28a732bc9357f1b2dc6b0f73aa8845904947b85_title": {
+      "part_name": "ROE-18KS7800",
+      "field": "title",
+      "source": "Aerojet 1.8KS7800"
+    },
+    "#KerbaLoc_Part_a2661ab42b830da21da9dae511b8bc005a07e1abbd67a43983a9424eefbbd6de_title": {
+      "part_name": "ROE-1204sepMotor",
+      "field": "title",
+      "source": "UA1204 Nosecone & Separation Motor"
+    },
+    "#KerbaLoc_Part_a27677c34b83f963610d1c6e6fba1f43bd766173b6e5e04e2ca476f42d9e2bfb_title": {
+      "part_name": "ROE-UA1204",
+      "field": "title",
+      "source": "UA1204 Solid Rocket Booster"
+    },
+    "#KerbaLoc_Part_a33d08539c319e416fe533e9a82103db4576e473ec0dfc059f5c3d9cf2fbee19_description": {
+      "part_name": "ROE-SNTPPFE100",
+      "field": "description",
+      "source": "The \"SNTP-PFE\" series is a 1000MW reactor. The reactor is a particle bed using metallic carbide coated uranium granules embedded in a graphite rod that hydrogen is passed through. This allows for power densities of up to 40MW/liter. Its core is capable of starting up five times.  An integral Tungsten Boron Lithium Hydride composite shield is included and the whole assembly is regeneratively cooled. A secondary circuit runs the shut down gasses through a small heat engine to minimize fuel loss and provide basic alternator power. This engine should be mounted three to six meters from the closest fuel tank.  Fuel should shield any crew and crew positions when running should be ten to fifteen meters from the engine. Additional shielding such as a water tank or high density fuel can somewhat reduce this amount. This rocket has impressive stats for its size (Nozzle Ae=100   Chamber Temp=2720   Ideal ISP=991  Reactor Power=1054MW(th)  TWR=13.94   Chamber Pressure=6800kPa   Ignitions =5   Tonnage including integral shadow shield:1.504tons ) The nozzle is a fixed ablatively cooled filament wound carbon-carbon design."
+    },
+    "#KerbaLoc_Part_a388009c3da40057367aedd14df32aa9f09db57db027c7bad79d8260bfa99c83_description": {
+      "part_name": "ROE-RD200",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_a3c15074604c6c6321492ebecdfc52bb66d48ced5aa74374e8c5fb164739aa82_description": {
+      "part_name": "ROE-RD0124",
+      "field": "description",
+      "source": "RD0124    engine for 2nd stage rocket Angara"
+    },
+    "#KerbaLoc_Part_a676fa18cc2aa03316dd9af5a15493f6a2ec387e5af41f0818d2e15967c31d06_title": {
+      "part_name": "ROE-SR73",
+      "field": "title",
+      "source": "SR73"
+    },
+    "#KerbaLoc_Part_a78c18aea9021b517902817d6b4d0cecceeca1a22899a04d69144776ca4f51b0_title": {
+      "part_name": "ROE-LR91-4V",
+      "field": "title",
+      "source": "LR91 Series (4 Vernier)"
+    },
+    "#KerbaLoc_Part_a84591562da7ff6a3d5c284d7ae0f5f5bb1a0ddf3b771ed3504d6d4a1862535f_description": {
+      "part_name": "ROE-Agena_Retro_TypeIII",
+      "field": "description",
+      "source": "This little solid motor is designed to be attached to the bottom of the Agena equipment rack to provide ullage thrust. Attach one pair 180 degrees apart for each burn that is necessary for the flight profile"
+    },
+    "#KerbaLoc_Part_aaab9297964b1a5c83a317f23a12656b3c136392cc4b62a5bfde5fd19f710469_title": {
+      "part_name": "ROE-RD0212",
+      "field": "title",
+      "source": "RD-0212"
+    },
+    "#KerbaLoc_Part_aaf126c4571afcc34cf301599671aea75ce79321e7f5ed7c92e68cb27d2c1053_description": {
+      "part_name": "ROE-Raptor",
+      "field": "description",
+      "source": "Please check your version of Realism Overhaul"
+    },
+    "#KerbaLoc_Part_ab7ae85708a9b985ed49b531d77fabd53fbc772007b516b2159b455f9cc27966_title": {
+      "part_name": "ROE-BNTR",
+      "field": "title",
+      "source": "Bimodal NTR"
+    },
+    "#KerbaLoc_Part_ab962d4a6803bf38e8e6e5578fd01fdfc97635d2d5fa34c7b8731148337e2b9b_title": {
+      "part_name": "ROE-Gamma8",
+      "field": "title",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_ac43d190449e2579d7a08165b8e17636477d961d27c7e851736412c937e0d8c7_title": {
+      "part_name": "ROE-SRMU",
+      "field": "title",
+      "source": "SRMU"
+    },
+    "#KerbaLoc_Part_ad613621604eb8b294aa9e7eca05381a46643112a2385c6670c93a74a855e420_title": {
+      "part_name": "ROE-Rutherford",
+      "field": "title",
+      "source": "Rutherford"
+    },
+    "#KerbaLoc_Part_ade28d4b11d7c1943931f0dbbf71d4b74a6e51b362aff33936eb0fc34ef2964e_description": {
+      "part_name": "ROE-RD275",
+      "field": "description",
+      "source": "A high thrust engine designed for use with storable propellants. In use with the Proton series of rockets. Diameter: [2.0 m]."
+    },
+    "#KerbaLoc_Part_ae062f05b4154c17c98272ff50e9f9600c0fdebe60979f43821095475108fef1_description": {
+      "part_name": "ROE-S523",
+      "field": "description",
+      "source": "Please check your version of Realism Overhaul."
+    },
+    "#KerbaLoc_Part_aeff6cb93b9f6be87f43441c4868a13b937d65e85759333e344cc3236d1d5c34_title": {
+      "part_name": "ROE-LR89",
+      "field": "title",
+      "source": "LR89"
+    },
+    "#KerbaLoc_Part_af3eb27412b64e6b1fea7322b64163c714c023f18e228dbfdfdf4a8c30966ee3_description": {
+      "part_name": "ROE-RD0110R",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_af5719022a57d788d0b1eb86173191a92a226655aa9ecb5d59b30d0cf11724f6_title": {
+      "part_name": "ROE-Aerobee",
+      "field": "title",
+      "source": "Aerobee"
+    },
+    "#KerbaLoc_Part_b0922b097898c5e48ab8802260c9b4dd83ac29b37d5e921a8cefb74ba0cd00ec_description": {
+      "part_name": "ROE-LMDE",
+      "field": "description",
+      "source": "Lunar Module Descent Engine."
+    },
+    "#KerbaLoc_Part_b16bfe8f95df7719d12a60c75ac00a0b33fc1ffb41b2ca30368e9b6797aaf7d0_title": {
+      "part_name": "ROE-MR80TDE",
+      "field": "title",
+      "source": "MR-80 (TDE)"
+    },
+    "#KerbaLoc_Part_b1a5b2caee56cc38c15d3c82e5a5abee646bb856066840ed2305b4a373841d8a_title": {
+      "part_name": "ROE-generic-full",
+      "field": "title",
+      "source": "1.1/1.78kN Thruster"
+    },
+    "#KerbaLoc_Part_b26fca2bb850225a9096cd67971a639bca1ea1b5651915c5ef8b114661a3ceaa_description": {
+      "part_name": "ROE-RD0214",
+      "field": "description",
+      "source": "Please check your version of Realism Overhaul"
+    },
+    "#KerbaLoc_Part_b297b465c1cdc14ba083f27ca7607a7723cdd57c32871b1b93ed9a4dd97e9ea8_title": {
+      "part_name": "ROE-M1",
+      "field": "title",
+      "source": "M-1"
+    },
+    "#KerbaLoc_Part_b2aef7ea08543fd5c9e37bb2e34ad1d4b5a41283c9e550803c8cc4f41c396f61_title": {
+      "part_name": "ROE-RD120",
+      "field": "title",
+      "source": "RD120"
+    },
+    "#KerbaLoc_Part_b2af687942277b1594074fa70069dccbdfa71defc7f6275ba739751a34d0bbb4_description": {
+      "part_name": "ROE-AJ260FLF",
+      "field": "description",
+      "source": "The AJ-260 was the largest rocket motor to ever be tested. This is the Full Length version of the engine that has a gross mass of more than 1600 tons and provides a thrust of 35,391 kN for more than 2 minutes. This version was te be used as an alternative to the Saturn IB and as booster motors for Apollo Applications launch vehicles. [Diameter: 6.6 m]"
+    },
+    "#KerbaLoc_Part_b38c48e2ded031a27d708339e756dddd5daaf3df881f551201ff5f6bf5a0f440_description": {
+      "part_name": "ROE-AJ60",
+      "field": "description",
+      "source": "AJ-60A is a solid rocket booster produced by Aerojet Rocketdyne. They are currently used as strap-on boosters on United Launch Alliance's Atlas V rocket."
+    },
+    "#KerbaLoc_Part_b3a3a652173a447938882d1060afc796f8ea859bc6395ad9d171032e1171fcc4_title": {
+      "part_name": "ROE-1205sepMotor",
+      "field": "title",
+      "source": "UA1205 Nosecone & Separation Motor"
+    },
+    "#KerbaLoc_Part_b4ffaae323662fb34d6577abd9662a0a6ad4fd42e09c101607bc0ea306872407_title": {
+      "part_name": "ROE-H1C",
+      "field": "title",
+      "source": "H-1/RS-27 Series"
+    },
+    "#KerbaLoc_Part_b5419ce28e6da249772d3195cf2140fb325e52625b987ff96182c7d1afdf4faa_title": {
+      "part_name": "ROE-RD0105",
+      "field": "title",
+      "source": "RD-0105/0109 Series"
+    },
+    "#KerbaLoc_Part_b5989c832b6a57b80676f9d441e46725a0613c6e0c1f29af46fa9977369cf2fe_description": {
+      "part_name": "ROE-MR80B",
+      "field": "description",
+      "source": "The Mars Landing Engine (MLE) is a derivative of the highly successful MR-80 engine used for the two Viking missions to Mars in 1976. Eight of these engines where used on the sky-crane which landed the Curiosity Rover on the martian surface."
+    },
+    "#KerbaLoc_Part_b5f6654e9cb9eed89a694a5e1484eeb9cc7277faa00cbd1c91c673a7ceb8b36b_title": {
+      "part_name": "ROE-Antares3",
+      "field": "title",
+      "source": "Antares-III"
+    },
+    "#KerbaLoc_Part_b640d4b25174cb4f8b959a1b5af0dfdee39cf8c95561cd3d13acc297cd474b49_title": {
+      "part_name": "ROE-RangerRetro",
+      "field": "title",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_b663f57b5862b883062bc6f0a1913e4fc0c6ae2087a8fdf78e9e15ce03960e28_title": {
+      "part_name": "ROE-Algol3",
+      "field": "title",
+      "source": "Algol"
+    },
+    "#KerbaLoc_Part_b74454e1cf02b24e447e3f1434d08c838993dad9dd7874d5f8423f2e4b4b873b_title": {
+      "part_name": "ROE-RD301",
+      "field": "title",
+      "source": "RD-301"
+    },
+    "#KerbaLoc_Part_b7b1b8584f6ee931ee45197c1146709cb802ff9ff621e8498e1dc76ef9ca0f4a_title": {
+      "part_name": "ROE-SuperDracoDouble",
+      "field": "title",
+      "source": "Twin SuperDraco"
+    },
+    "#KerbaLoc_Part_b8b64625955574dcbe97e5f6ba09bf033a80ac97caef0d778f079e3d3fa35f52_title": {
+      "part_name": "ROE-RD107",
+      "field": "title",
+      "source": "RD-107 Series"
+    },
+    "#KerbaLoc_Part_b9a7d1e771023af15268eaec55f8939870c86b794906d18a9cb45ce8d63085d5_description": {
+      "part_name": "ROE-AJ10Adv",
+      "field": "description",
+      "source": "Small pressure-fed hypergolic upper stage engine. Derivative of the first US liquid rocket engine, the AJ10 series is perhaps the longest-lived of any engine series, a part of the US's first satellite launch vehicle, Vanguard, the Apollo CSM, and even one projected Orion service module. This represents advanced era AJ10s with a nozzle extension and restart capability. Used on Transtage as AJ10-138; similar models but back with the -118 designation were used on the Delta F and Delta K upper stages."
+    },
+    "#KerbaLoc_Part_ba38a768aff2baa3eaa7803c29015ee08aa12ce158947162f0003f5d12b0bcc7_title": {
+      "part_name": "ROE-Star37",
+      "field": "title",
+      "source": "STAR 37"
+    },
+    "#KerbaLoc_Part_bbe3aac135542bb538fdf6c2158ef1a94aca97d1b173b1e61a85c1f889aa927e_title": {
+      "part_name": "ROE-MediumRadialLC",
+      "field": "title",
+      "source": "Medium Radial Launch Clamp"
+    },
+    "#KerbaLoc_Part_bcc3a10a7fb24480c18b0c2a0de4a53333e0bb5290c837003038b839f7a3594f_title": {
+      "part_name": "ROE-E1",
+      "field": "title",
+      "source": "E-1"
+    },
+    "#KerbaLoc_Part_bd00f9bd248562040286325abadeabce859688b55c11e53c8bc78416d429ce23_description": {
+      "part_name": "ROE-Viking2",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_bde261159630e3abcb8683167ba92a1431f415425f64e45dbc4ec019716bb861_title": {
+      "part_name": "ROE-J2T",
+      "field": "title",
+      "source": "J-2T Aerospike Engine"
+    },
+    "#KerbaLoc_Part_be7d3020014900e9f6acc01dc7a9b3161c142c36d4eeffb20d4b7e3c07168a77_title": {
+      "part_name": "ROE-XLR41",
+      "field": "title",
+      "source": "XLR41 Series Engine"
+    },
+    "#KerbaLoc_Part_bed73930a143f175e3932a70b379cc2c94d1973fc5fdc7d2d54754d28755a09e_description": {
+      "part_name": "ROE-XLR11",
+      "field": "description",
+      "source": "Pressure-fed throttleable (by selecting number of chambers active) ethanol/LOX engine designed for the X-1 and used on numerous early US X-planes. Supports up to 4 ignitions."
+    },
+    "#KerbaLoc_Part_bfa3dd91e08ee30d5f35e0e0cfa9a3bd2e3a2e81d4e1b0044e3ed9421628de51_description": {
+      "part_name": "ROE-LR129",
+      "field": "description",
+      "source": "Please check your Realism Overhaul version"
+    },
+    "#KerbaLoc_Part_c047d0666ce1662b5b3ad5993b9ce9f746bc870cd2cf4180941f732917a9af15_description": {
+      "part_name": "ROE-GEM63",
+      "field": "description",
+      "source": "In 2015, ULA announced that Orbital ATK had been contracted to develop the GEM 63 as a drop-in replacement for the AJ-60A, and would replace Aerojet Rocketdyne as their Atlas V SRM supplier by the end of 2018. The GEM 63 will be larger than the GEM 60 SRMs used on the Delta IV and will not be equipped with thrust vectoring. As with the AJ-60A, launches using the four-meter fairing will be able to be equipped with up to three boosters while up to five boosters can be used with the five-meter fairing."
+    },
+    "#KerbaLoc_Part_c0be701667a1524d2b2de2c4ecded73e9c48346aeddeb3b22db1ef3bebfcf410_title": {
+      "part_name": "ROE-Antares2",
+      "field": "title",
+      "source": "Antares-II"
+    },
+    "#KerbaLoc_Part_c21a8904ffaeae66582b8adf21a82ace4c50b545f3b58c3e418ecd73eca109db_description": {
+      "part_name": "ROE-LMAE",
+      "field": "description",
+      "source": "Lunar Module Accent Engine"
+    },
+    "#KerbaLoc_Part_c26e27fdb6e4e1116897f6d36a8eb7ede60499b2719870c5d543293420942751_title": {
+      "part_name": "ROE-Agena",
+      "field": "title",
+      "source": "XLR81 (Agena) Vacuum Engine"
+    },
+    "#KerbaLoc_Part_c2cb6d0142d81d9a044f02494dbb4e4cd1ce978b9c67dd44b8109cd45d5d6805_description": {
+      "part_name": "ROE-Castor2_Inline",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_c2cf65e18273dff7579379318065e044d3634aeb03e3802cdc87093b140ff270_description": {
+      "part_name": "ROE-LEROS4",
+      "field": "description",
+      "source": "The LEROS 4 High Thrust Apogee Engine is a ESA funded 1100 N spacecraft main engine undergoing development by Moog. The engine will uniquely support the agencies future interplanetary exploration missions by reducing the mass of spacecraft propellant required for orbit insertion manoeuvres and so allow increased scientific payload to be accommodated on these missions."
+    },
+    "#KerbaLoc_Part_c34a09c27a31af304beb2a9298c3a26d92ef85b07ee4c653ceddc32381ee0660_title": {
+      "part_name": "ROE-ModularRCS",
+      "field": "title",
+      "source": "Modular RCS"
+    },
+    "#KerbaLoc_Part_c3bd39444c5cf1d68e1dcdd7e8c467d72a3e04abd96b2042dfeb279539e6d746_title": {
+      "part_name": "ROE-BE4",
+      "field": "title",
+      "source": "BE-4"
+    },
+    "#KerbaLoc_Part_c435d8f90a4e1a428dd228ff06d2e02b47866fdb8464ef166bacbc870b8eca7e_title": {
+      "part_name": "ROE-Merlin1C",
+      "field": "title",
+      "source": "Merlin 1C"
+    },
+    "#KerbaLoc_Part_c54d7bcf6e8eb7f0b03ad43021e8ebe3756cefe3e4b4de6fa7f3afcc8695656e_title": {
+      "part_name": "ROE-J2X",
+      "field": "title",
+      "source": "J-2X Engine"
+    },
+    "#KerbaLoc_Part_c5caaf3688b48537e8602f7f2afe86cafad9634d15ec2db6ac2402e7195c759c_description": {
+      "part_name": "ROE-Altair",
+      "field": "description",
+      "source": "A small solid kick motor. Developed as alternative Vanguard third stage, reused on many later LVs with Able/Delta upper stage (or simply \"Thor Burner\") to circularize at apogee or perform final payload kick. Burn time 38 seconds. Diameter: [0.45 m]."
+    },
+    "#KerbaLoc_Part_c69daec2e0e579ac781df47a6d2360b2b7f2717b75298c5b812fa986b563e6f6_title": {
+      "part_name": "ROE-BabySergeantX11Dec",
+      "field": "title",
+      "source": "Baby Sergeant 11x Cluster Decoupler"
+    },
+    "#KerbaLoc_Part_c7044eb91bed60ea196b6a32e6ce3c18ddb1b57d17ae7f73cc2cc5142f28d9e5_description": {
+      "part_name": "ROE-25KS18000",
+      "field": "description",
+      "source": "Small, but powerful solid fueled booster used as the first stage for the Aerobee line of Sounding Rockets."
+    },
+    "#KerbaLoc_Part_c7e96ef197a0e80356ba5737c5fcfb2c9cd1f79d11be0c5c9e02f7856c449558_description": {
+      "part_name": "ROE-Merlin1C",
+      "field": "description",
+      "source": "The Merlin 1C was the first productive engine used on the Falcon 1 and Falcon 9 launch vehicles. Diameter: [0.94 m]."
+    },
+    "#KerbaLoc_Part_c894b3610ad609c926ec87f3410ec1e5c8da8ee44fbdec060861820ca37d1c57_title": {
+      "part_name": "ROE-LEROS1B",
+      "field": "title",
+      "source": "LEROS-1b (635N)"
+    },
+    "#KerbaLoc_Part_c9896bddc9dfc0e1f2519c2c7886b0126bb7c22ca268366f806c5790e52a769e_title": {
+      "part_name": "ROE-S523",
+      "field": "title",
+      "source": "S5.23"
+    },
+    "#KerbaLoc_Part_ca1d8a76d0863941bda39cc92210bbaf870e923a9f24673d17edc158541a1287_title": {
+      "part_name": "ROE-LR101Inline_2",
+      "field": "title",
+      "source": "LR101 Series"
+    },
+    "#KerbaLoc_Part_cac88ae9fcaa5f8d0e7e11a18954d7114cc17f0483677c421e774201cf5fa546_title": {
+      "part_name": "ROE-LR91",
+      "field": "title",
+      "source": "LR91 Series"
+    },
+    "#KerbaLoc_Part_caf621be4a35b80ea4f7c56c5a39600cb5d14acff2c8a5830df6495c7d759762_description": {
+      "part_name": "ROE-MB35",
+      "field": "description",
+      "source": "FIXME"
+    },
+    "#KerbaLoc_Part_cb3c3b54dbf697776e627f9daa3b6d53c35c87a5f7bfbe06ae134068e3526388_description": {
+      "part_name": "ROE-UmbilicalTower",
+      "field": "description",
+      "source": "The Umbilical Tower functions as both a launch clamp and a fuel pump. This will keep your fuel filled up while waiting on the launch pad for your launch window. To start the fuel flow, right click on the tower."
+    },
+    "#KerbaLoc_Part_cb77c6a4e5921f2c476eb8617f1a1447fa4e7ed8efcdbe32b3824e2f6852f59d_title": {
+      "part_name": "ROE-SuperDraco",
+      "field": "title",
+      "source": "SuperDraco"
+    },
+    "#KerbaLoc_Part_cd83cb45febdc80662e3775e8abe6242910d4b142d1908cf3ae2f13052500e22_title": {
+      "part_name": "ROE-RD58",
+      "field": "title",
+      "source": "S1.5400/RD-58 Series"
+    },
+    "#KerbaLoc_Part_cde9047bbf05c2954c4453e3ac0205b92ab6265704772c3aee68584af52e6fa8_title": {
+      "part_name": "ROE-JupiterVernier",
+      "field": "title",
+      "source": "S-3D Vernier Exhaust"
+    },
+    "#KerbaLoc_Part_cebcb78bffc9ff9790ec78cead1dbbad0a20baf5380d159c6736ff5985bfca8a_description": {
+      "part_name": "ROE-RutherfordVac",
+      "field": "description",
+      "source": "The Rutherford Engine is the worlds first electric turbo-pumped LOX/RP-1 engine. Rutherford adopts an entirely new propulsion cycle, making use of brushless DC motors and high performance Lithium Polymer batteries to drive its turbo-pumps. The engine is named after the famous physicist Ernest Rutherford."
+    },
+    "#KerbaLoc_Part_ceec74b4484cdd0eb70aa1675832b842e495489fc25c7216b561b4973d9ea9eb_description": {
+      "part_name": "ROE-LR101",
+      "field": "description",
+      "source": "Pump or pressure-fed kerolox vernier engine. Used for attitude control and final velocity adjustment in the MA-x system (2x LR89 + LR105 + 2x LR101) on Atlas, and MB-x system (LR79 or RS-27 + 2xLR101) on Thor-Able / Thor-Agena / Thor-Delta / Delta."
+    },
+    "#KerbaLoc_Part_cf77648b17700f8d2889afbeefe29bb84b4f54be6ee9bda5ca85abc016b6aa44_title": {
+      "part_name": "ROE-H1D",
+      "field": "title",
+      "source": "H-1/RS-27 Series"
+    },
+    "#KerbaLoc_Part_cfa6f2b4aba56a5a13a6a7d8e28f463b7839b2c9c2af86ca9b370aeb06a93931_description": {
+      "part_name": "ROE-RD120",
+      "field": "description",
+      "source": "RD120 Engine for Zenit 2nd stage"
+    },
+    "#KerbaLoc_Part_cfadee5d51283b8ddcb49ce4fdd1518eb9f00e177049a9035a59cb81dc59e83f_title": {
+      "part_name": "ROE-MediumLC",
+      "field": "title",
+      "source": "Medium Launch Clamp (1.65m)"
+    },
+    "#KerbaLoc_Part_cfd339ea86a5b2f55786998a36c4b49b4ac98f6fbb98610d91c346582857326d_title": {
+      "part_name": "ROE-AJ10Early",
+      "field": "title",
+      "source": "AJ10 Series (Early)"
+    },
+    "#KerbaLoc_Part_d06af966be9702282e3a63fcbd4cf0c738c866ab008fc59b04004e77a2cb46af_description": {
+      "part_name": "ROE-KTDU425A",
+      "field": "description",
+      "source": "World's first closed-cycle kerolox vacuum engine. The S1.5400 served as an R-7 upper stage and the RD-58 (an upgrade) as upper stage / OMS for many Soviet and Russian launchers and spacecraft (Proton, N1, Zenit, Buran...). The S1.5400 was designed for the Blok L stage which was the final stage for the Molniya configuration of the R-7, used to launch communication satellites and interplanetary probes. Unlike prior upper stages, it was restartable (this was needed to perform apogee kick to place Molniya satellites in their final orbits). It was given the industry designation 11D33. An upgraded version, termed 11D33M, had slightly improved performance. The RD-58 is a derivative of the 11D33M engine with higher performance (industry designation 11D58); it has been used on many Russian launchers and is still in use today on Proton and Zenit. In comparison to hydrolox upper stages, kerolox ones do not suffer boiloff as badly and need far less volume (kerosene being far denser than liquid hydrogen), but have much lower specific impulse. Diameter: [2.0 m]."
+    },
+    "#KerbaLoc_Part_d091b1bca34508465f82c94e5d5a519188e3bdbc161542d7e7cbc5fa8d8b9694_description": {
+      "part_name": "ROE-GEM60",
+      "field": "description",
+      "source": "The 60-inch (1.5-meter) diameter GEM 60 is used on the Delta IV in sets of two or four. When two boosters are used, both are equipped with thrust vector control (TVC). When four are used, two boosters use TVC while the other two use fixed nozzles to reduce weight. Burn time 90 seconds."
+    },
+    "#KerbaLoc_Part_d0ac8b264871d6451af1e563a008852c0bfb6b33173d27de788dda2eadbc0b35_title": {
+      "part_name": "ROE-RD0146",
+      "field": "title",
+      "source": "RD-0146"
+    },
+    "#KerbaLoc_Part_d13f19fe1565ab066843a76de7d49898aa61ca043a4755eac89b2fdf41f0ad1f_title": {
+      "part_name": "ROE-UA1206",
+      "field": "title",
+      "source": "UA1206 Solid Rocket Booster"
+    },
+    "#KerbaLoc_Part_d15701b02af879ebd6d23023cde8e6d0d075c225165d21d67820f320a910990c_title": {
+      "part_name": "ROE-VeroniqueAK",
+      "field": "title",
+      "source": "Veronique"
+    },
+    "#KerbaLoc_Part_d21ee92b60dad214b48008865d0e05c4a6d7b740a2fb8c518994e8ae11ef5158_description": {
+      "part_name": "ROE-RD0146",
+      "field": "description",
+      "source": "RD0146 Angara upper stage engine"
+    },
+    "#KerbaLoc_Part_d23e08f1c02cbf675a836803604e763ceb496b3d0471de0766a4db2faf8ba5df_description": {
+      "part_name": "ROE-RD107",
+      "field": "description",
+      "source": "Booster engine for the R-7 Semyorka and its derivatives, including the Sputnik, Luna, Voskhod, Vostok, Soyuz, and Molniya launch vehicles. Differs from the core engine series (RD-108) with a higher chamber pressure, thrust, and smaller vernier layout. The R-7 family core was supplemented for (roughly) two minutes by four strap-on boosters powered by these engines. Diameter: [1.85 m]."
+    },
+    "#KerbaLoc_Part_d26729b2070162d7db54342a065b7ab4eb8ff92ea4c500c6d383a6b718ba3524_description": {
+      "part_name": "ROE-UA1208",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_d4917a85592c73d29c5cf3f71d2a1e07171a56083cdf1dc9266cd5688a219e13_description": {
+      "part_name": "ROE-Antares3",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_d4e82de78158e6f217e61644fcb0fbe6abb984e9509cb38675fe256758ea4053_description": {
+      "part_name": "ROE-LR89",
+      "field": "description",
+      "source": "Kerolox gas-generator engine that served as booster for Atlas (as -89, MA-x sysem) and main engine for Thor/Thor-Delta/Delta and Jupiter/Juno II rockets (as -79, MB-x system). Late model LR89s were upgraded with RS-27 components for higher efficiency, whereas the RS-27 itself was used on Delta by that point. LR89 configs are comparable to similar-era -79 configs, since they were the same engine underneath."
+    },
+    "#KerbaLoc_Part_d5a1a96c568838c0fd72d6080b53530801519111eb90d6bf38f2a9f0aa7ab3a0_description": {
+      "part_name": "ROE-CastorDecoupler",
+      "field": "description",
+      "source": "Small radial decoupler originally designed for use on Thor rockets with the Castor I and II SRBs."
+    },
+    "#KerbaLoc_Part_d5b14734688d68b5335a1e13088e0017d46d6a47eb0eed945a3c8621bc30f5af_description": {
+      "part_name": "ROE-Gamma301",
+      "field": "description",
+      "source": "If you can see this message, please update your copy of Realism Overhaul"
+    },
+    "#KerbaLoc_Part_d5cfe07fd172cc8d210023f6edd13efde3413b5f045f035f744d2f3ee8ef2fda_description": {
+      "part_name": "ROE-RD219",
+      "field": "description",
+      "source": "Please check your version of Realism Overhaul."
+    },
+    "#KerbaLoc_Part_d61d9fe565aa0ad75467ecb9b224ed2a8b8c5478666d280352b024d95a6663fa_title": {
+      "part_name": "ROE-Algol1_Inline",
+      "field": "title",
+      "source": "Algol"
+    },
+    "#KerbaLoc_Part_d717d14ad35f3511cb0203cde9515ed0df137c09358877eddc150bd358cd6c94_title": {
+      "part_name": "ROE-SNTPPFE100",
+      "field": "title",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_d7bdf350f4641293e447c560bee0b6404a04c8a5be5b8a918b02137a24aff0ee_title": {
+      "part_name": "ROE-Gamma301",
+      "field": "title",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_d81d16dc28ecb5a457beab992a336a55e6151e288ae68bf44db5162e856574b3_description": {
+      "part_name": "ROE-Gamma8",
+      "field": "description",
+      "source": "If you can see this message, please update your copy of Realism Overhaul"
+    },
+    "#KerbaLoc_Part_d8812745768ae1bca22f1564612e5fab4e282c59b135661552c0fc4b5d8ca87e_title": {
+      "part_name": "ROE-Antares2_Inline",
+      "field": "title",
+      "source": "Antares-II"
+    },
+    "#KerbaLoc_Part_d917dbfdaae2c340a26cc566cf5dc1416d4dfc068b9ef2f94691385c66ac083e_description": {
+      "part_name": "ROE-NK43",
+      "field": "description",
+      "source": "Originally designed and built for the N1F, the NK-43 is a derivative of the NK-33 with longer bell and restart capability for upper stages. Diameter: [2.54 m]."
+    },
+    "#KerbaLoc_Part_d969230c69f2c1dd90ff7ec1c3607042d39b9006dbba4875945822f78bd9405e_description": {
+      "part_name": "ROE-S155",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_d98c208d6da7f87d15c17817dbea8379b872ddb2e452e68fab3d9b4804ef1808_description": {
+      "part_name": "ROE-AJ260SLF",
+      "field": "description",
+      "source": "The AJ-260 was the largest rocket motor to ever be tested. This is the Short Length version that was a 21.6 x 6.6 meter behemoth that, when fully loaded, weighed more than 842 tons. It was capable of providing over 15,000 kN of thrust for 120 seconds. Ultimately the program was cancelled but not before three test firings where the engines performed exactly to specifications. [Diameter: 6.6 m]"
+    },
+    "#KerbaLoc_Part_d998e5d0e6fa479cce638ce7be77d5597fad80080f83f527e819eb7aff8333ef_description": {
+      "part_name": "ROE-Aerobee",
+      "field": "description",
+      "source": "Small sustainer for WAC Corporal and Aerobee sounding rockets. Pressure-fed. Used after a small solid booster. Diameter: [0.3 m]."
+    },
+    "#KerbaLoc_Part_db3e1a5e27e34c0aea1aa47a06af56cdc6f71f4dbe7c6a99a9fa74d3d857abd0_title": {
+      "part_name": "ROE-S598M",
+      "field": "title",
+      "source": "S5.98M (14D30)"
+    },
+    "#KerbaLoc_Part_db7d5b477ea3c3369950f895b3c0330dde275dfd15b38093af0006b2463ce924_description": {
+      "part_name": "ROE-J2T",
+      "field": "description",
+      "source": "fixme"
+    },
+    "#KerbaLoc_Part_dbd75c873189379acad762f7f87e6128984c7c4e21004c35136fd2cd86a72ce9_description": {
+      "part_name": "ROE-Agena_EquipmentRack",
+      "field": "description",
+      "source": "Equipment rack for Agena. It contains RCS, fuel tanks, batteries, and can be used to mount auxillary thrusters and solar panels to turn Agena into a self-sustaining satellite bus."
+    },
+    "#KerbaLoc_Part_dbd8d36a008d568873aa9b70d31713ae129fd3b8da086d2fa31f40ae92e84166_description": {
+      "part_name": "ROE-RD108",
+      "field": "description",
+      "source": "Core engine for the R-7 Semyorka and its derivatives, including the Sputnik, Luna, Voskhod, Vostok, Soyuz, and Molniya launch vehicles.  Differs from the booster engine series (RD-107) with a lower chamber pressure, thrust, and a wider vernier layout.  Powers the R-7 family core through a very long (roughly) five minute burn that starts on the pad alongside the boosters. Diameter: [1.85 m]."
+    },
+    "#KerbaLoc_Part_dc1ce3d3e276ae276f53db181a818a7f76342ec61803d09806287fcdbe40ad85_title": {
+      "part_name": "ROE-C1",
+      "field": "title",
+      "source": "C-1"
+    },
+    "#KerbaLoc_Part_dcb41252aa67bce304987016a319a0ce659515b202668f603857ec8c8c174000_description": {
+      "part_name": "ROE-LR87_LH2",
+      "field": "description",
+      "source": "Used in the first stage of the Titan rocket family, the LR87 is composed of two engines with separate turbomachinery integrated into one unit. The version used on Titan I burned kerosene and liquid oxygen, while Titan II through Titan IV burned storable propellants. A modified version burning liquid hydrogen was developed for the upper stages of Saturn V and Saturn IB, but the J-2 was selected instead. Diameter: [3.0 m]."
+    },
+    "#KerbaLoc_Part_dd2113fd54cd8ae1af6696bbe4fbe4c14909f3a2d6c7f4209ee5d58c404a2247_description": {
+      "part_name": "ROE-SR73",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_dd7a60fca880996b35304679f19668dbfe74feb5ab89f21f165f5f8f710fa4e1_description": {
+      "part_name": "ROE-1208sepMotor",
+      "field": "description",
+      "source": "3 m nose cone with built in separation motors for the UA1208."
+    },
+    "#KerbaLoc_Part_de1f41c35aa68e5e1ba86e37182fe3a377e2f4fc08fc3afa72514e2724a29271_description": {
+      "part_name": "ROE-RD0105",
+      "field": "description",
+      "source": "Kerolox gas generator vacuum engine which served in R-7 upper stages (Luna, Vostok). The RD-0105 was designed for Luna launches; it was the first upper stage for the R-7 series and was reused for uncrewed Vostok tests. An enhanced version, the RD-0109, was used for crewed Vostok launches. Diameter: [1.30 m]."
+    },
+    "#KerbaLoc_Part_df19dead81f28d3072c44621c71d7d501291ec846517c4ba094a966045ec8460_title": {
+      "part_name": "ROE-Viking5",
+      "field": "title",
+      "source": "Viking (5B/5C/6)"
+    },
+    "#KerbaLoc_Part_df75dab1d45343a532ef0790baf5c04e3af2fa6fbffe34d3570ffd597157e9f4_title": {
+      "part_name": "ROE-GEM63",
+      "field": "title",
+      "source": "GEM 63"
+    },
+    "#KerbaLoc_Part_e0154a340b2a659b5378a5d4ff1da88197fefb61383dd99e818b81c8132c260a_title": {
+      "part_name": "ROE-RD856",
+      "field": "title",
+      "source": "RD-856"
+    },
+    "#KerbaLoc_Part_e0d8746c2b4522781ba36a8c8e9ae18f47765f49cbbe41d9f249053a09e39793_description": {
+      "part_name": "ROE-GEM46",
+      "field": "description",
+      "source": "The 60-inch (1.5-meter) diameter GEM 60 is used on the Delta IV in sets of two or four. When two boosters are used, both are equipped with thrust vector control (TVC). When four are used, two boosters use TVC while the other two use fixed nozzles to reduce weight. Burn time 90 seconds."
+    },
+    "#KerbaLoc_Part_e122eedebd281b2bca2a3e9b7e5610f199ffbc47fbbc86a3c79b9b59d569dd07_description": {
+      "part_name": "ROE-UA1204",
+      "field": "description",
+      "source": "3m 5-segment strap-on solid rocket booster for Titan rockets. Traditionally, these are fired on the launchpad, and the main stack's liquid first stage is fired 10 seconds before SRB burnout. Used on the Titan III-C, III-D, 23C and III-E."
+    },
+    "#KerbaLoc_Part_e2902111f22d6533673b9cef747e63f982e1cb41fa082c9e075228d20ccc0465_description": {
+      "part_name": "ROE-UA1206",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_e2cf8966ddd740270377864c154b5bad18d1dd7edd2f9c8332edbce94583605d_title": {
+      "part_name": "ROE-AJ260FLF",
+      "field": "title",
+      "source": "AJ-260 Solid Rocket Booster"
+    },
+    "#KerbaLoc_Part_e2dc4ad9785dc9e6d26720fd98389dd92bc3ffdd4e163c8d906284e867d1cf91_description": {
+      "part_name": "ROE-R40B",
+      "field": "description",
+      "source": "The R-40B bipropellant engine is designed for apogee orbit injection of geostationary satellites and for trajectory and planetary orbit maneuvers of deep space probes."
+    },
+    "#KerbaLoc_Part_e3e8394a28da9a2d4f05ec58fe4d9139a1cb3d23769ade48be726833a4f85d8f_title": {
+      "part_name": "ROE-F1",
+      "field": "title",
+      "source": "F-1 Series"
+    },
+    "#KerbaLoc_Part_e5e3da6fd5cadb77a5e4b3124f46ecb71bdbb82d6aa5a8a392c337bfc07e2347_title": {
+      "part_name": "ROE-NERVA",
+      "field": "title",
+      "source": "NERVA"
+    },
+    "#KerbaLoc_Part_e66a2e1fa8127d88809f505501e01eb9e4fbe6868ee639830c9f44cc3f919fe0_title": {
+      "part_name": "ROE-A4",
+      "field": "title",
+      "source": "A-4"
+    },
+    "#KerbaLoc_Part_e6776a5a10893d3583add12c26f5476b7136baa1fe887531f6fbf104dba1e6f0_title": {
+      "part_name": "ROE-X405H",
+      "field": "title",
+      "source": "X-405H"
+    },
+    "#KerbaLoc_Part_e68043b70348e398623c10c978e3d8c19681512915e90a42c618e98414e8784f_title": {
+      "part_name": "ROE-X405",
+      "field": "title",
+      "source": "X-405 (XLR50-GE-2)"
+    },
+    "#KerbaLoc_Part_e693cd1d777cf5bf3fe0df6ea41aaaccf9292ac474f335b2462f4ab1ebb146f4_title": {
+      "part_name": "ROE-RD0120",
+      "field": "title",
+      "source": "RD-0120"
+    },
+    "#KerbaLoc_Part_e728da43913a61a12c1503aff5903e0f52bb8f4fb4fd237896b3064d48153ec3_description": {
+      "part_name": "ROE-Star17",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_e73bf0a45b0321f50ed62cba0eb6499462b587d25e86423336d9f0df516354d4_description": {
+      "part_name": "ROE-S592",
+      "field": "description",
+      "source": "The S5.92 is a Russian rocket engine currently powering the Fregat upper stage. The S5.92 engine was developed for use on the Phobos missions, then later adapted for use on the Fregat space tug which currently serves as the orbital stage for the Soyuz and Zenit launch vehicles."
+    },
+    "#KerbaLoc_Part_e78daa70eb6e280471ab3c1ea20d48390b13e143b123bf4c25f172601e2dac93_description": {
+      "part_name": "ROE-RD191",
+      "field": "description",
+      "source": "A further continuation of the RD-170/171 series, featuring a single combustion chamber and nozzle. The RD-191 powers the Angara family of launchers, while the RD-151 was used on the Naro-1 launch vehicle and the RD-181 will be used on the Antares 200-series. Diameter: [1.7 m]."
+    },
+    "#KerbaLoc_Part_e7e2ada1352257ee68a1895f2feb545056da8c4cfe9e1e0dfa8b1ab004cb8474_description": {
+      "part_name": "ROE-LE7",
+      "field": "description",
+      "source": "The LE-7 is a hydrolox Staged Combustion engine designed to power the first stage of the H-II Rocket."
+    },
+    "#KerbaLoc_Part_e7e887c59d3f3528fdf92f4ac4e46f581fcab1239f16053da892ff5008fe8e78_title": {
+      "part_name": "ROE-Raptor",
+      "field": "title",
+      "source": "Raptor"
+    },
+    "#KerbaLoc_Part_e8d8b045bfd070ac47063955b08fafddabb63bbed19dee2e114e225351f3cbd4_title": {
+      "part_name": "ROE-RD270",
+      "field": "title",
+      "source": "RD-270"
+    },
+    "#KerbaLoc_Part_e9280675a9a5a68ef774a6e2e7f73de1723a6fe2ccc961359886d22e9cce0204_description": {
+      "part_name": "ROE-RD58",
+      "field": "description",
+      "source": "World's first closed-cycle kerolox vacuum engine. The S1.5400 served as an R-7 upper stage and the RD-58 (an upgrade) as upper stage / OMS for many Soviet and Russian launchers and spacecraft (Proton, N1, Zenit, Buran...). The S1.5400 was designed for the Blok L stage which was the final stage for the Molniya configuration of the R-7, used to launch communication satellites and interplanetary probes. Unlike prior upper stages, it was restartable (this was needed to perform apogee kick to place Molniya satellites in their final orbits). It was given the industry designation 11D33. An upgraded version, termed 11D33M, had slightly improved performance. The RD-58 is a derivative of the 11D33M engine with higher performance (industry designation 11D58); it has been used on many Russian launchers and is still in use today on Proton and Zenit. In comparison to hydrolox upper stages, kerolox ones do not suffer boiloff as badly and need far less volume (kerosene being far denser than liquid hydrogen), but have much lower specific impulse. Diameter: [2.0 m]."
+    },
+    "#KerbaLoc_Part_e9eed3a1a49b7e7bee0b000ae2356a2aa19fbd462979ba1e0853cbf6a6bfd5ad_description": {
+      "part_name": "ROE-RD8",
+      "field": "description",
+      "source": "The RD-8 is a four-chamber, staged combustion, vacuum kerolox vernier engine. It is used on the second stage of the Zenit launch vehicle family for two-axis attitude control. Diameter: 3.9 m."
+    },
+    "#KerbaLoc_Part_ec8bfdfae10f424f8ff372e0607b1acbcf938f38b143eb2d2d2368299f229029_title": {
+      "part_name": "ROE-HG3",
+      "field": "title",
+      "source": "HG-3 Series Engine"
+    },
+    "#KerbaLoc_Part_edf135f2a4c226260f1e79b5feddb35957b839b90e5ca1ce43dd63a35dc3982d_title": {
+      "part_name": "PioneerVernier",
+      "field": "title",
+      "source": "Pioneer Adjustment Motor"
+    },
+    "#KerbaLoc_Part_ee1e89a310e7739d9ce0348303ba16a2df943524769b5eb30f5f63c61d396bd1_description": {
+      "part_name": "ROE-BE3",
+      "field": "description",
+      "source": "The BE-3 (Blue Engine 3) is a LH2/LOX rocket engine developed by Blue Origin. The BE-3 uses a combustion tap-off cycle engine design which takes a small amount of combustion gases from the main combustion chamber in order to power the engine turbopumps."
+    },
+    "#KerbaLoc_Part_eff297564870bde169ee7a31f5bc8ea68ca1b288c6f273ffeb54ac47fd3bed82_title": {
+      "part_name": "ROE-RD180",
+      "field": "title",
+      "source": "RD-180"
+    },
+    "#KerbaLoc_Part_f091216ebe010f87f179b2200ceaee14179bab5d32ee1d3f82a78ee524e32ed3_title": {
+      "part_name": "ROE-F1B",
+      "field": "title",
+      "source": "F-1B"
+    },
+    "#KerbaLoc_Part_f12b73346551da550562c5c966ee15348263b4db1c46cb3dc1b6acceb6de824e_title": {
+      "part_name": "ROE-UpgradeIcon-Coatl",
+      "field": "title",
+      "source": "Upgrades"
+    },
+    "#KerbaLoc_Part_f22608357628011e2a534be6690fe32b100ae98de2ad733ca1dad77451e07354_description": {
+      "part_name": "ROE-A4",
+      "field": "description",
+      "source": "Thiel Lox/Alcohol rocket engine. Used on V-2 missile. Work began June 1936. Interim design, but went into production. Used 18 x 1.5 tonne thrust chambers, feeding common mixing chamber. Tested from 1939, mass production 1943-1945. Diameter: [0.76 m]."
+    },
+    "#KerbaLoc_Part_f24bf0f3e1568350f0c93b94348da6218a00cc605b60488e985c1e5e88582541_description": {
+      "part_name": "ROE-AJ10-190",
+      "field": "description",
+      "source": "AJ10_190 OMS engine for Space shuttle and Orion spacecraft."
+    },
+    "#KerbaLoc_Part_f29eda8781c6b6cc6e2029322948751411e2464c3141dd5f5f0adc1c4ec74114_description": {
+      "part_name": "ROE-LR87",
+      "field": "description",
+      "source": "Used in the first stage of the Titan rocket family, the LR87 is composed of two engines with separate turbomachinery integrated into one unit. The version used on Titan I burned kerosene and liquid oxygen, while Titan II through Titan IV burned storable propellants. A modified version burning liquid hydrogen was developed for the upper stages of Saturn V and Saturn IB, but the J-2 was selected instead. Diameter: [3.0 m]."
+    },
+    "#KerbaLoc_Part_f3521bb0b6b1e0b78bd02b5eba2ca1453bd2d835fc165408aaa5589a1ce15c59_description": {
+      "part_name": "ROE-Star5D",
+      "field": "description",
+      "source": "The STAR 5D rocket motor was designed and qualified to serve as the rocket-assisted deceleration (RAD) motor on the Mars Pathfinder mission. Three of these motors were fired to slow the Pathfinder spacecraft to near-zero velocity before bouncing on the surface of Mars."
+    },
+    "#KerbaLoc_Part_f3cc97b3721e38375cc6772c2ec56009a510091cb25a63ba3e6ae3bd9291d911_title": {
+      "part_name": "ROE-AltairII",
+      "field": "title",
+      "source": "Altair II X-258"
+    },
+    "#KerbaLoc_Part_f57913c61a5dcd1167f8fec7457b598302c2d8f5ac03f1bd2aa709dfe40ca250_title": {
+      "part_name": "ROE-BabySergeantX3Dec",
+      "field": "title",
+      "source": "Baby Sergeant 3x Cluster Decoupler"
+    },
+    "#KerbaLoc_Part_f5b1051579d61406234ab3762823bab3b135083dca3e79ca462fa29fab288968_title": {
+      "part_name": "ROE-RD109",
+      "field": "title",
+      "source": "RD-109 Series"
+    },
+    "#KerbaLoc_Part_f5df248ab358cd15469954d7ee55780d3ec77249e87488d191218cb5c9111b9a_title": {
+      "part_name": "ROE-Castor30XL",
+      "field": "title",
+      "source": "Castor 30XL"
+    },
+    "#KerbaLoc_Part_f7226445bf41a262c53bd27af309e3dad310fbfd1684c6eeb668713eec174347_title": {
+      "part_name": "ROE-GEM46",
+      "field": "title",
+      "source": "GEM 46"
+    },
+    "#KerbaLoc_Part_f72d5881a6809728d40d61ea69c8ba487d07dff80aec0da84f09e78dc71a1418_description": {
+      "part_name": "ROE-JupiterVernier",
+      "field": "description",
+      "source": "This small vernier nozzle gimbals the exhaust stream of a gas generator engine, adding roll control to your rocket."
+    },
+    "#KerbaLoc_Part_f7323411f52bd1c74250c1b18e2bac07dac89d33f65e0a398ba023366966281e_description": {
+      "part_name": "ROE-RL10Fixed",
+      "field": "description",
+      "source": "FIXME"
+    },
+    "#KerbaLoc_Part_f7900c66266fe9fdef6911695acf6699d11cf734cdbc2dc2cf53b15d04fbf2b8_title": {
+      "part_name": "ROE-UmbilicalTower",
+      "field": "title",
+      "source": "Umbilical Tower"
+    },
+    "#KerbaLoc_Part_f79faa8118063607c6c2c6f26ab0c9834c7cf44ea30a1ea399ef0bd91d11360d_description": {
+      "part_name": "ROE-XLR25",
+      "field": "description",
+      "source": "abc"
+    },
+    "#KerbaLoc_Part_f8630f5c80e582909143082d05986e7105bcf231bd71cd06398e5eca2e2419cd_title": {
+      "part_name": "ROE-G1",
+      "field": "title",
+      "source": "fixme"
+    },
+    "#KerbaLoc_Part_f878fb00fce6d7befd0120c847ae04b9ce88deb5d878cfe146b90897c76579cc_title": {
+      "part_name": "ROE-RD0124",
+      "field": "title",
+      "source": "RD-0124"
+    },
+    "#KerbaLoc_Part_f889393025f41cb2ba521d238774307000a393a0f7418b889adf54ee9f857137_title": {
+      "part_name": "ROE-LEROS4",
+      "field": "title",
+      "source": "LEROS-4 (1100N)"
+    },
+    "#KerbaLoc_Part_f8a61fa99a8e2798da5efb4f5c11be19ec7b4076f52fd95d52ec37fa57d25a97_description": {
+      "part_name": "ROE-NikeM5E1",
+      "field": "description",
+      "source": "Nike solid rocket motor."
+    },
+    "#KerbaLoc_Part_f9ca84dbaf5ec7aee50231ecc6d63cbb5d5b3654ba1cbb39a9ebc9868df108da_title": {
+      "part_name": "ROE-Antares1_Inline",
+      "field": "title",
+      "source": "Antares-I"
+    },
+    "#KerbaLoc_Part_fb79fecfb5fd7f222f9d7132c1ddb56f4a5beef2b1109befe1c562b79c6c2eae_title": {
+      "part_name": "ROE-1206sepMotor",
+      "field": "title",
+      "source": "UA1206 Nosecone & Separation Motor"
+    },
+    "#KerbaLoc_Part_fbcedd9f4262a95dd83775913004507d386eb18ed40d53317f0fdcbd4a01b144_title": {
+      "part_name": "ROE-generic-half",
+      "field": "title",
+      "source": "550/890N Thruster"
+    },
+    "#KerbaLoc_Part_fc8a373cd6532de02dec3ec20fc3f1942d0ae90ca2977ecf3afe77713857dbf4_description": {
+      "part_name": "ROE-RD0212",
+      "field": "description",
+      "source": "RD0212    engine for 3rd stage rocket Proton"
+    },
+    "#KerbaLoc_Part_fcbd26365ba09726c10b4eca97fe99686fce237753148a17e816b29fb8db021c_title": {
+      "part_name": "ROE-LR105",
+      "field": "title",
+      "source": "LR105 Series"
+    },
+    "#KerbaLoc_Part_fe61f7df0c145f6709e2bcdd34bd6d14c3b33028ad72ba21f105658873b011c4_description": {
+      "part_name": "ROE-Castor2",
+      "field": "description",
+      "source": "A derivative of the Castor 1 motor, the Castor 2 featured higher specific impulse and propellant load and lower dry mass fraction as well as a longer burn time. It was used as strap-on booster starting with Delta E and was also used in all but the early Scouts. Burn time 39s. Diameter: [0.79 m]."
+    },
+    "#KerbaLoc_Part_fef6f38c3f723bc4c853c23b4511cd931f70313197471dfa749077bf2d48fecc_description": {
+      "part_name": "ROE-BabySergeantX11",
+      "field": "description",
+      "source": "First stage in the Sergeant Cluster used on Juno I and II launch vehicles and on the Jupiter-C test rocket."
+    },
+    "#KerbaLoc_Part_ff5ff1892aa779f2a191882e5d0b365ab1b8bb0a28cab8e30c0cae23c96f218b_title": {
+      "part_name": "ROE-Merlin1CV",
+      "field": "title",
+      "source": "Merlin 1C Vacuum"
+    },
+    "#KerbaLoc_Part_fff8733e5f342672b981bd15128c19070bf0d1c1091da91861f222bd08c15d10_title": {
+      "part_name": "ROE-generic-quarter",
+      "field": "title",
+      "source": "275/445N Thruster"
+    }
+  },
+  "scan_scope": "collected_inputs_only",
+  "requires_full_gamedata_source_match_before_install": true,
+  "install_ready": false
+}

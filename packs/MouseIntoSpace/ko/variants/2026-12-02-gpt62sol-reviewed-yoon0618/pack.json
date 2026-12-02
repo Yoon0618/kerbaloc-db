@@ -1,0 +1,192 @@
+{
+  "keys_target": 36,
+  "keys_translated": 36,
+  "lang": "ko",
+  "mod_id": "MouseIntoSpace",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_002f38af79a512a9e07fbda11ce259e03746e3ec2e0039f00f79eb5c63ac1b0d_title": {
+      "field": "title",
+      "part_name": "MIS_Avionics1625",
+      "source": "MIS Inline Avionics - 1.625 m"
+    },
+    "#KerbaLoc_Part_0e5857240db92c459929e18b3c3fb9ae6f6a6ac1f89f52555c3e29bb75bd1f04_title": {
+      "field": "title",
+      "part_name": "MIS_Stage4",
+      "source": "MIS 4 - Red Orbital Stage"
+    },
+    "#KerbaLoc_Part_10818351e4038818a8998984d8dc599b997ed048ba032075dec56e5fb6ed6490_description": {
+      "field": "description",
+      "part_name": "MIS_Adapter350",
+      "source": "Rigid adapter from the open 1.625 m top of the MIS rocket to a 3.5 m part. Use it to replace the gold nose with any matching stage or payload. This part does not decouple. Put the matching MIS release ring ABOVE this adapter when mounting an additional stage; the ring then leaves with the spent lower stack. Include an avionics ring or another command part for control."
+    },
+    "#KerbaLoc_Part_108d6421cd9d5ebc928f99689f3f3aced3ce1b12ed1182a53f3c7402a1834f2f_title": {
+      "field": "title",
+      "part_name": "MIS_Adapter350",
+      "source": "MIS Open-Top Adapter - 1.625 to 3.5 m"
+    },
+    "#KerbaLoc_Part_1ad856b32ce1f1211a62cdfe5372b261b18cfb7a89fa72e141dd308804c974b9_description": {
+      "field": "description",
+      "part_name": "MIS_Avionics1625",
+      "source": "Thin autonomous control ring for assemblies that omit the gold nose. No crew seats or IVA. Contains a 250 EC battery, SAS, 1.5 kNm reaction wheels and a short-range internal antenna. Add charging and a stronger antenna for longer missions. Place this solid ring ABOVE the highest powered stage, never below an engine. Its top node accepts your payload; move the ring upward if you add another powered stage."
+    },
+    "#KerbaLoc_Part_2022da4237ba36be9c11265ece1494487e2889efcfaa6972cc2d27a55de53066_title": {
+      "field": "title",
+      "part_name": "MIS_Decoupler3125",
+      "source": "MIS 3.125 m Interstage Release Ring"
+    },
+    "#KerbaLoc_Part_30e273281605626c6697c6d15ba750d3692ccb272e5b7b1fb74176382d366309_description": {
+      "field": "description",
+      "part_name": "MIS_Decoupler250",
+      "source": "Hollow 2.5 m separation collar. Connect TOP to the BOTTOM rim node of the upper tank, not to its ENGINE node. Connect BOTTOM to the top of the lower tank. Staging releases the top joint; this collar stays with the lower stage. The upper engine stays attached to its own tank. Release, verify clearance, then ignite the next engine. No crossfeed."
+    },
+    "#KerbaLoc_Part_32b894fd303afa9358b8485009ceada0a3f39ab9b7898fccbaccbd41f24824e4_title": {
+      "field": "title",
+      "part_name": "MIS_Decoupler1625",
+      "source": "MIS 1.625 m Interstage Release Ring"
+    },
+    "#KerbaLoc_Part_3746209b9c535493681d10dc1013302f6cb7d2923582d0b1f480425fa40ba222_description": {
+      "field": "description",
+      "part_name": "MIS_Decoupler350",
+      "source": "Hollow 3.5 m separation collar. Connect TOP to the BOTTOM rim node of the upper tank, not to its ENGINE node. Connect BOTTOM to the top of the lower tank. Staging releases the top joint; this collar stays with the lower stage. The upper engine stays attached to its own tank. Release, verify clearance, then ignite the next engine. No crossfeed."
+    },
+    "#KerbaLoc_Part_41959c4e03e72d9182107900a2b5b69cb0fa0dbc1af7b6b63615d9c0f099fce2_description": {
+      "field": "description",
+      "part_name": "MIS_RepeatRed",
+      "source": "Red tapered stage reconstructed from the Mouse into Space reference. Bottom diameter 1.625 m; top 1.625 m; body height 2.6 m. Add your own stock or mod engine to the recessed central ENGINE node, 1 m above the lower rim. The separate lower rim node connects to a MIS interstage ring. Engine, thrust, gimbal and plume are supplied by the engine you install. LFO resources only; other propellants require a matching fuel configuration."
+    },
+    "#KerbaLoc_Part_4d5d3e8c58986811a095e9cdaf33cf92e5c268824452791206ebf5d32defde57_description": {
+      "field": "description",
+      "part_name": "MIS_Stage3",
+      "source": "White tapered stage reconstructed from the Mouse into Space reference. Bottom diameter 3.125 m; top 2.5 m; body height 3.35 m. Add your own stock or mod engine to the recessed central ENGINE node, 1.3 m above the lower rim. The separate lower rim node connects to a MIS interstage ring. Engine, thrust, gimbal and plume are supplied by the engine you install. LFO resources only; other propellants require a matching fuel configuration."
+    },
+    "#KerbaLoc_Part_5365bb51023d0b6c7544687582ee6e3460cf4ca5908dbcf2e18041709e4b3324_description": {
+      "field": "description",
+      "part_name": "MIS_Stage2",
+      "source": "Red tapered stage reconstructed from the Mouse into Space reference. Bottom diameter 3.5 m; top 3.125 m; body height 4.9 m. Add your own stock or mod engine to the recessed central ENGINE node, 2.2 m above the lower rim. The separate lower rim node connects to a MIS interstage ring. Engine, thrust, gimbal and plume are supplied by the engine you install. LFO resources only; other propellants require a matching fuel configuration."
+    },
+    "#KerbaLoc_Part_6370d4d2e8f10ccd45629901ffb9eb3506fd05f0e30e05a9052f30a6391a191e_title": {
+      "field": "title",
+      "part_name": "MIS_GoldCone",
+      "source": "MIS Gold Command Nose"
+    },
+    "#KerbaLoc_Part_641b2e1b84e335a97106f2b344d64fdc3b83b00ffff1e683aaa40aa4c3f5247d_description": {
+      "field": "description",
+      "part_name": "MIS_Adapter250",
+      "source": "Rigid adapter from the open 1.625 m top of the MIS rocket to a 2.5 m part. Use it to replace the gold nose with any matching stage or payload. This part does not decouple. Put the matching MIS release ring ABOVE this adapter when mounting an additional stage; the ring then leaves with the spent lower stack. Include an avionics ring or another command part for control."
+    },
+    "#KerbaLoc_Part_66d7ac9cbab986d59505f1f6b82c85e29558021ddfd52a327ba86573bf86ee4a_description": {
+      "field": "description",
+      "part_name": "MIS_Decoupler3125",
+      "source": "Hollow 3.125 m separation collar. Connect TOP to the BOTTOM rim node of the upper tank, not to its ENGINE node. Connect BOTTOM to the top of the lower tank. Staging releases the top joint; this collar stays with the lower stage. The upper engine stays attached to its own tank. Release, verify clearance, then ignite the next engine. No crossfeed."
+    },
+    "#KerbaLoc_Part_7652bf0ac27594e4665b1fb5e1c0816786bfdc47d87847836883c6d986ceee68_title": {
+      "field": "title",
+      "part_name": "MIS_Adapter125",
+      "source": "MIS Open-Top Adapter - 1.625 to 1.25 m"
+    },
+    "#KerbaLoc_Part_79e6d5b22bb5d822e63feaf875b5a4536c39ec8ee939fb8a53274abbf0e5cd80_title": {
+      "field": "title",
+      "part_name": "MIS_Stage3",
+      "source": "MIS 3 - White Upper Stage"
+    },
+    "#KerbaLoc_Part_7a25e376effb1e15ed7ada63912e886d546aa96be82edfa658eec8139980fd17_description": {
+      "field": "description",
+      "part_name": "MIS_Adapter125",
+      "source": "Rigid adapter from the open 1.625 m top of the MIS rocket to a 1.25 m part. Use it to replace the gold nose with any matching stage or payload. This part does not decouple. Put a stock or mod 1.25 m decoupler ABOVE this adapter when mounting an additional stage; the ring then leaves with the spent lower stack. Include an avionics ring or another command part for control."
+    },
+    "#KerbaLoc_Part_7e9c89d75eee8b81db593c58a860ea0a887b035920b62728b629a097185fca85_description": {
+      "field": "description",
+      "part_name": "MIS_Adapter3125",
+      "source": "Rigid adapter from the open 1.625 m top of the MIS rocket to a 3.125 m part. Use it to replace the gold nose with any matching stage or payload. This part does not decouple. Put the matching MIS release ring ABOVE this adapter when mounting an additional stage; the ring then leaves with the spent lower stack. Include an avionics ring or another command part for control."
+    },
+    "#KerbaLoc_Part_841a477601f7025cea8bb3d62d88cb8717d7ff1c0be7701f8162cf0f9d7e1e14_description": {
+      "field": "description",
+      "part_name": "MIS_Stage4",
+      "source": "Red tapered stage reconstructed from the Mouse into Space reference. Bottom diameter 2.5 m; top 1.625 m; body height 2.25 m. Add your own stock or mod engine to the recessed central ENGINE node, 0.8 m above the lower rim. The separate lower rim node connects to a MIS interstage ring. Engine, thrust, gimbal and plume are supplied by the engine you install. LFO resources only; other propellants require a matching fuel configuration."
+    },
+    "#KerbaLoc_Part_856885bdfba5c6237f79adf822da09bf0c688f60eeccf058069ea1d0a02a69da_title": {
+      "field": "title",
+      "part_name": "MIS_Adapter375",
+      "source": "MIS Open-Top Adapter - 1.625 to 3.75 m"
+    },
+    "#KerbaLoc_Part_8fc3f948b67efc2873bd289f9d8361d568153417f5760c97b55aac3c33cc490e_title": {
+      "field": "title",
+      "part_name": "MIS_Decoupler250",
+      "source": "MIS 2.5 m Interstage Release Ring"
+    },
+    "#KerbaLoc_Part_934af0a244cdbbf284ab92c58bff7ffb6ab18f335e3067b69e172d330a381325_title": {
+      "field": "title",
+      "part_name": "MIS_Decoupler375",
+      "source": "MIS 3.75 m Interstage Release Ring"
+    },
+    "#KerbaLoc_Part_98b7664ccb4e394b073559e7bca903bf4eab7299b0901155da3f2921c29f97e6_description": {
+      "field": "description",
+      "part_name": "MIS_Decoupler1625",
+      "source": "Hollow 1.625 m separation collar. Connect TOP to the BOTTOM rim node of the upper tank, not to its ENGINE node. Connect BOTTOM to the top of the lower tank. Staging releases the top joint; this collar stays with the lower stage. The upper engine stays attached to its own tank. Release, verify clearance, then ignite the next engine. No crossfeed."
+    },
+    "#KerbaLoc_Part_a035e1370bb4322b84506d32da47b92b585806b8e0c9318a8193eb2c86966ae0_description": {
+      "field": "description",
+      "part_name": "MIS_RepeatWhite",
+      "source": "White tapered stage reconstructed from the Mouse into Space reference. Bottom diameter 1.625 m; top 1.625 m; body height 2.6 m. Add your own stock or mod engine to the recessed central ENGINE node, 1 m above the lower rim. The separate lower rim node connects to a MIS interstage ring. Engine, thrust, gimbal and plume are supplied by the engine you install. LFO resources only; other propellants require a matching fuel configuration."
+    },
+    "#KerbaLoc_Part_a784eac3266b63affd199d920577ace1fa790597b7f2d26423969b4b7fa1d9ac_title": {
+      "field": "title",
+      "part_name": "MIS_RepeatRed",
+      "source": "MIS R - Repeatable Red Stage"
+    },
+    "#KerbaLoc_Part_af65630910baf688c4b40784d45d2b8622b6d6199f80ca17ca90f587fd84bd75_description": {
+      "field": "description",
+      "part_name": "MIS_Decoupler375",
+      "source": "Hollow 3.75 m separation collar. Connect TOP to the BOTTOM rim node of the upper tank, not to its ENGINE node. Connect BOTTOM to the top of the lower tank. Staging releases the top joint; this collar stays with the lower stage. The upper engine stays attached to its own tank. Release, verify clearance, then ignite the next engine. No crossfeed."
+    },
+    "#KerbaLoc_Part_b09a71211589ddd45d80f7b594bc4d78af81c3377c4b73b4306a59a85c71bf82_title": {
+      "field": "title",
+      "part_name": "MIS_Decoupler350",
+      "source": "MIS 3.5 m Interstage Release Ring"
+    },
+    "#KerbaLoc_Part_b85f3e38d79ff71ebce19d3551b8e687192b9367308e184d109f3c5152e17c71_title": {
+      "field": "title",
+      "part_name": "MIS_Adapter250",
+      "source": "MIS Open-Top Adapter - 1.625 to 2.5 m"
+    },
+    "#KerbaLoc_Part_b8676451d674d956f83a03fd00a91967fcb3a270c785025ada7cefc4d5744ee8_title": {
+      "field": "title",
+      "part_name": "MIS_Stage1",
+      "source": "MIS 1 - White Launch Stage"
+    },
+    "#KerbaLoc_Part_c29b224ba4286c115660cd83b996c0f5caf170819154b7cf8ae0008e3575741e_title": {
+      "field": "title",
+      "part_name": "MIS_RepeatWhite",
+      "source": "MIS W - Repeatable White Stage"
+    },
+    "#KerbaLoc_Part_c60f622477504dfbbc45ac94dbe8eb141fedbf3dfea6fe025c775fc0437bf111_description": {
+      "field": "description",
+      "part_name": "MIS_GoldCone",
+      "source": "Optional gold nose and autonomous command unit. No crew seats or IVA. Contains a 250 EC battery, SAS, 1.5 kNm reaction wheels and a short-range internal antenna. Add charging and a stronger antenna for longer missions. Remove this optional nose to install another stage or payload; put avionics above the highest powered stage."
+    },
+    "#KerbaLoc_Part_d515fe7854c2927160168df37d9ae2cbd1136b3ff30a32dbe5d8cad9a6f7d327_title": {
+      "field": "title",
+      "part_name": "MIS_Adapter3125",
+      "source": "MIS Open-Top Adapter - 1.625 to 3.125 m"
+    },
+    "#KerbaLoc_Part_ef0779e16ab6d9a6837f519dcd2d0aad0c0cbdc4c597cfdbb344e306a5af2d54_description": {
+      "field": "description",
+      "part_name": "MIS_Adapter375",
+      "source": "Rigid adapter from the open 1.625 m top of the MIS rocket to a 3.75 m part. Use it to replace the gold nose with any matching stage or payload. This part does not decouple. Put the matching MIS release ring ABOVE this adapter when mounting an additional stage; the ring then leaves with the spent lower stack. Include an avionics ring or another command part for control."
+    },
+    "#KerbaLoc_Part_f16ad777b149f8e47e58937d336c09adc78fdd8dc958e7eb431c76a1f22230e1_description": {
+      "field": "description",
+      "part_name": "MIS_Stage1",
+      "source": "White tapered stage reconstructed from the Mouse into Space reference. Bottom diameter 3.75 m; top 3.5 m; body height 4.15 m. Add your own stock or mod engine to the recessed central ENGINE node, 0.65 m above the lower rim. The separate lower rim node connects to a MIS interstage ring. Engine, thrust, gimbal and plume are supplied by the engine you install. LFO resources only; other propellants require a matching fuel configuration."
+    },
+    "#KerbaLoc_Part_f8efc4ac5efb176104544c4c58d92bd36d821311105f171507558016265002b7_title": {
+      "field": "title",
+      "part_name": "MIS_Stage2",
+      "source": "MIS 2 - Red Sustainer Stage"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:0b29fb9438ec34a7fa302e87b46824728eb43dd7321cb3f22cfa7442062c9231",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

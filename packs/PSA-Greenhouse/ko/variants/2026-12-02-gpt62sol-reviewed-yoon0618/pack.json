@@ -1,0 +1,32 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "PSA-Greenhouse",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0a0c6e307e1bf8a84c44c28e0ba41d24d60d3a92fc39f4da653152c8a73dbea9_description": {
+      "field": "description",
+      "part_name": "PSAGreenhouse25",
+      "source": "The PSA Greenhouse is a rigid greenhouse for growning fresh food. Opening the shutters allows the greenhouse to use sunlight in addition to the onboard lighting and reduce EC use. Designed by the legendary zzz."
+    },
+    "#KerbaLoc_Part_418a31d6e08318e80ce3856b287f0c3af68b06e633f709fda2a7ce5f9d0110f7_title": {
+      "field": "title",
+      "part_name": "PSAGreenhouse375",
+      "source": "PSA Greenhouse (3.75m)"
+    },
+    "#KerbaLoc_Part_5092cd822a9ea1b933586281b6c4b669594c70b05a75a85fed4b14ebe4e4c96b_title": {
+      "field": "title",
+      "part_name": "PSAGreenhouse25",
+      "source": "PSA Greenhouse (2.5m)"
+    },
+    "#KerbaLoc_Part_9797aac359fdbb3b14b732a4c9eff79dd6b310d8ba1b3bdb9a9b9bc39b2e0497_description": {
+      "field": "description",
+      "part_name": "PSAGreenhouse375",
+      "source": "The PSA Greenhouse is a rigid greenhouse for growning fresh food. Opening the shutters allows the greenhouse to use sunlight in addition to the onboard lighting and reduce EC use. Designed by the legendary zzz."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:e61d8b8633039beb10d4aa2e8cf83da17c10f45ebe194ac0d5a98e3f71940e17",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

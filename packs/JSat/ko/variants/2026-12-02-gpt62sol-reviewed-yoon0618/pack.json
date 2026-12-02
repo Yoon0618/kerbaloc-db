@@ -1,0 +1,42 @@
+{
+  "keys_target": 6,
+  "keys_translated": 6,
+  "lang": "ko",
+  "mod_id": "JSat",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_2b7b2adb57dbdd40953ee0250748cbbf0c7d198b26688e292cd1abcde98d39d3_description": {
+      "field": "description",
+      "part_name": "JSatElectroWall",
+      "source": "When we can, we do it. Bob is crazy did you know that? We just got the ability to miniaturize stuff and what do he do? Gets tons of miniaturized batteries and RTG and slap them on the frame wall !!! It creates heat like a volcano. Can someone save us from this madness? What you see is an expensive piece of science, full of quantom mechanics. In return you get power generation worth of 30 RTG and electricity storage worth of 100 Z-1k Rechargeable Battery Bank !! Madness, we know."
+    },
+    "#KerbaLoc_Part_abc5f86f4c2de39850ffe7c6fa912487b89dcb6944c36285262b759be9b196d4_title": {
+      "field": "title",
+      "part_name": "JSatWall",
+      "source": "Jast Wall"
+    },
+    "#KerbaLoc_Part_b2c23a9a64f8a9e801a8be8d2f01deb191e2869689d8503ec0f5041425b9807c_description": {
+      "field": "description",
+      "part_name": "JSatFrame",
+      "source": "It was long since kerbals wanted a nice frame for their sat designs in a way that would look awesome and yet flexible, finally they made it and called it Jast."
+    },
+    "#KerbaLoc_Part_b9c47225f9d6c532a29b2c6ad25579d10dd9649e47a37dfd98ec0fcc2b7e8d4c_description": {
+      "field": "description",
+      "part_name": "JSatWall",
+      "source": "It was long since kerbals wanted a nice frame for their sat designs in a way that would look awesome and yet flexible, finally they made it and called it Jast."
+    },
+    "#KerbaLoc_Part_d3ec180d6301549ef3e30f3d518f8d07450e90f3db44923625f30887f8b51019_title": {
+      "field": "title",
+      "part_name": "JSatFrame",
+      "source": "Jast Frame"
+    },
+    "#KerbaLoc_Part_e93e942807a97beb09c30f1b471f2fb1bd22eb1c9ddcb7a6b9531da08bf10837_title": {
+      "field": "title",
+      "part_name": "JSatElectroWall",
+      "source": "Jast Electro Wall"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:531c435ab9d00b6ec3acae05ab1af0baf47f0ef6f221e51f21b9594a37c135a1",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "kerbaloc/pack@1",
+  "lang": "ko",
+  "mod_id": "LithobrakeExplorationTechnologies",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
+  "src_sha256": "v1:sha256:b643afd3e16cce175480fa7303e83516efb6486f14082ddc052ec7167755f4b3",
+  "keys_translated": 37,
+  "keys_target": 38,
+  "model": "gpt-6.2-sol"
+}

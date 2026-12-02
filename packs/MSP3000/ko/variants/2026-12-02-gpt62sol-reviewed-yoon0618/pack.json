@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "MSP3000",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_31256eede788e01a454eb030bea4ea25809b57d3b60fb3d64212d076ce9c4840_title": {
+      "field": "title",
+      "part_name": "MSP3000",
+      "source": "MSP-3000 Material Science Pod"
+    },
+    "#KerbaLoc_Part_a0a36052d05e8499f49af7834f954bacec49d4dfc47feb65a3b20f56a72b7efe_description": {
+      "field": "description",
+      "part_name": "MSP3000",
+      "source": "TykoTek scientists subjected their sample container to too much heat and it shrank! Instead of calling it a failure they called it a new product. Warning - do not eat the samples."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:b227c31042378e972e1b052430b1c904dcafd2f03e9674bdb200d6f63d2b0efb",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

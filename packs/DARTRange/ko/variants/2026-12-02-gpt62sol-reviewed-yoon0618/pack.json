@@ -1,0 +1,17 @@
+{
+  "keys_target": 13,
+  "keys_translated": 13,
+  "lang": "ko",
+  "mod_id": "DARTRange",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_d97fc697cb7a8f4c57a3294be24b1f80b2a26a88b2adff9c88b767a550b9cd9f_title": {
+      "field": "title",
+      "part_name": "Dimorphos",
+      "source": "Dimorphos"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:6ffed0998e1bf20a22a2b5c3d26eee222900980f11bf674e939d53b8cb589255",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

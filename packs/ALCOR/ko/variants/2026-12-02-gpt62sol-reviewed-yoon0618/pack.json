@@ -1,0 +1,32 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "ALCOR",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0ab0e140115474588cd039e18905a557ee4dc8291d3da658f807894961fa6ed3_title": {
+      "field": "title",
+      "part_name": "ALCOR_LanderCapsule",
+      "source": "ALCOR Pod (B)"
+    },
+    "#KerbaLoc_Part_4917cddca205dc1ad22be0c515baac42e341c30202adc6eb1a07c7237c5a1a0b_description": {
+      "field": "description",
+      "part_name": "ALCOR_LanderCapsule",
+      "source": "Advanced Landing Capsule for Orbital Rendezvous, a lander pod that actually is as lightweight as the manufacturer claims. Warranty void when subjected to atmospheric entry, sneeze, hard knocks and misplaced screwdrivers and/or wrenches. Packed full of high technology, leaving precious little space for the crew."
+    },
+    "#KerbaLoc_Part_6c39331d1474dee2e2cd1a67fb56f53f22c804d077aa9bb8a4dbb0db6a6b9daa_description": {
+      "field": "description",
+      "part_name": "ExtCamRadialVErt",
+      "source": "Additional Camera"
+    },
+    "#KerbaLoc_Part_b6c887314a59a338fa8de37af11e352a647994bc31fcce2dbf69d37dd728aea7_title": {
+      "field": "title",
+      "part_name": "ExtCamRadialVErt",
+      "source": "External Radial-mount Camera (vertical)"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:bff140d9c1865a8abc38b8c3e09ceb06badfa653c5c7073468f4ae0499a82020",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,82 @@
+{
+  "keys_target": 295,
+  "keys_translated": 295,
+  "lang": "ko",
+  "mod_id": "StockalikeSolarSystem",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_222ec3dc42d37672bbc6fea298cc06007a5ad39f570b7f9a0c4ebc1d56901830_title": {
+      "field": "title",
+      "part_name": "Mir",
+      "source": "Mir"
+    },
+    "#KerbaLoc_Part_43759c9b3afc1645b4c90b127f9be25949c44378a90740f8e75cce1dba2377a6_description": {
+      "field": "description",
+      "part_name": "Horse",
+      "source": "An interesting object that is probably worth a lot of funds."
+    },
+    "#KerbaLoc_Part_490e1308c970acb47581dfaeacb59cf343e9794b57c95688f6c94eb4f4ae626d_title": {
+      "field": "title",
+      "part_name": "Seek",
+      "source": "Seek"
+    },
+    "#KerbaLoc_Part_58a561c77f2ecb762657d0d103295354009e619d74c6a7e3a0f90a02c5a76e61_description": {
+      "field": "description",
+      "part_name": "Cube",
+      "source": "Resistance is futile."
+    },
+    "#KerbaLoc_Part_7bfb730c792e0920763cffd83a12440b9d21b7724c137f085d413d2aaeee4e15_title": {
+      "field": "title",
+      "part_name": "Cube",
+      "source": "Cube"
+    },
+    "#KerbaLoc_Part_86710eb5a711ba4f5d0ac5b04e0d618045446fc8aa13f22656dc73edbaa26c05_description": {
+      "field": "description",
+      "part_name": "kerbol",
+      "source": "clearly not a star."
+    },
+    "#KerbaLoc_Part_86d02564d70878c3738340f19b52515092eb4e03721ae99811a7d813b5434a20_title": {
+      "field": "title",
+      "part_name": "Starportal",
+      "source": "Starportal"
+    },
+    "#KerbaLoc_Part_8d0b1c598f818308c5538f49be5fd35da1fa4bee26d7199bcd96e28537c6edef_description": {
+      "field": "description",
+      "part_name": "Seek",
+      "source": "A class F shuttlecraft. Caution: Any release of the fur-balls in the cargo bay will result in the overpopulation of any habitable planet within several weeks. Use impulse drive responsibly. Do not crash on planets with abnormally large monster-people. Protip: when in doubt, explode the impulse drive to act as a communication beacon."
+    },
+    "#KerbaLoc_Part_8ed969cbd00372092042715580dc64387e016067704e3a06fb1f9f8a7e8b9277_title": {
+      "field": "title",
+      "part_name": "Hide",
+      "source": "Hide"
+    },
+    "#KerbaLoc_Part_902e2f951e63b0d2b8b24bd2c67ed13ffcf8e4ab651ce010353ee9226f33a717_title": {
+      "field": "title",
+      "part_name": "Horse",
+      "source": "Horse"
+    },
+    "#KerbaLoc_Part_97ca7467420805559b862f20312a913c0d231323fe5c5c1239ac17f0a1d75615_title": {
+      "field": "title",
+      "part_name": "kerbol",
+      "source": "kerbol"
+    },
+    "#KerbaLoc_Part_cc62e2ddd08827b0db8c0a13c19001945ee1d94a41378aae769e35de2657aaa2_description": {
+      "field": "description",
+      "part_name": "Starportal",
+      "source": "It's not \"Door to Heaven\", it's \"Stargate\"."
+    },
+    "#KerbaLoc_Part_d235e1ec1fce5030cc784f4afb5d008f0b9585bfdf6470c830cadc60a51511c5_description": {
+      "field": "description",
+      "part_name": "Mir",
+      "source": "Mir"
+    },
+    "#KerbaLoc_Part_dc08cb049bb3a063f22565c0b4601141747b96262935cc7e3d3db96b59aa7fac_description": {
+      "field": "description",
+      "part_name": "Hide",
+      "source": "This is no moon."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:13f62ebe65c768d51b3b4e94425954cecac2c4a8a5285b58844f153c4dadc832",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

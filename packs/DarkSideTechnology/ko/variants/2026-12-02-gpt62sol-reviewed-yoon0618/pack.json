@@ -1,0 +1,102 @@
+{
+  "keys_target": 18,
+  "keys_translated": 18,
+  "lang": "ko",
+  "mod_id": "DarkSideTechnology",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_109321cb510bca4bb98960823f8f5485b9dcc858e5eaa8d68f8d478474844ad4_title": {
+      "field": "title",
+      "part_name": "DST_25ISP",
+      "source": "2.5m Inline Solar Panel"
+    },
+    "#KerbaLoc_Part_1218d6509f7748f60ce78eba11cf740de52e2180144b90665a5dfe17f7386ae3_description": {
+      "field": "description",
+      "part_name": "DST_25CrewHub",
+      "source": "2.5m Hub with tube for crew transfer"
+    },
+    "#KerbaLoc_Part_2b3a3d5b87fb65d3aed3809cddc584712c2c1275abd9b079d69b76ce61d066d9_title": {
+      "field": "title",
+      "part_name": "DST_375X2Hub",
+      "source": "3.75m Hub"
+    },
+    "#KerbaLoc_Part_43191eef235726dab5c51cd281a19ee6c20dd13f9f728c8c8fb316cb9cccdcb8_title": {
+      "field": "title",
+      "part_name": "DST_Centrifuge25",
+      "source": "2.5m Foldable Centrifuge"
+    },
+    "#KerbaLoc_Part_4b763dc217e071d45a545fe5748d1c8764999c04e87b26051f5c50f65740189b_title": {
+      "field": "title",
+      "part_name": "DST_375ISP",
+      "source": "3.75m Inline Solar Panel"
+    },
+    "#KerbaLoc_Part_5f9094353b2d88e70c80c0aa58aed708484d1112d2cfe59c64bc6274b2dabeb1_description": {
+      "field": "description",
+      "part_name": "DST_375CrewHub",
+      "source": "3.75m to 2.5m Hub with tube for crew transfer"
+    },
+    "#KerbaLoc_Part_645ad38b4fe2d8be7abf0359b6b3c5299ea38bf1fe5f676a4de4fd1be155a780_title": {
+      "field": "title",
+      "part_name": "DST_375X2CrewHub",
+      "source": "3.75m Crew Hub"
+    },
+    "#KerbaLoc_Part_69b82afda27c2260a4ab50a5240c4dc40568290484a3689186b69100b192bafa_description": {
+      "field": "description",
+      "part_name": "DST_25Hub",
+      "source": "Empty structural hub for load all Bill's frippery"
+    },
+    "#KerbaLoc_Part_7ac9fc8dc17e43bd8fb30888ea5d7484eeb39d46d4233ed64999919eee5540d7_description": {
+      "field": "description",
+      "part_name": "DST_375Hub",
+      "source": "3.75m to 2.5m Empty structural hub for load all Bob's frippery"
+    },
+    "#KerbaLoc_Part_7d041b0af9e13861058d2b1f2f8bef2f5b57dbaba6477ebd9c3c90aabd1937b7_description": {
+      "field": "description",
+      "part_name": "DST_Centrifuge25",
+      "source": "Observing his hamster, Bill Kerman had the brilliant idea of exploiting centrifugal force to simulate gravity."
+    },
+    "#KerbaLoc_Part_8103d4fe57d7ff97fc1572a2c3166b5074c0f32f61989d58648c39b4e28bea3e_description": {
+      "field": "description",
+      "part_name": "DST_375X2Hub",
+      "source": "3.75m Empty structural hub for load all Valentina's frippery"
+    },
+    "#KerbaLoc_Part_87834c364ded1276290ccdddeb2b5fc2efe08e75eebeacdec9a6584bf0801389_description": {
+      "field": "description",
+      "part_name": "DST_375ISP",
+      "source": "ATTENTION !!! Be sure to keep the path free, when Extended the panel rotate under ship axis."
+    },
+    "#KerbaLoc_Part_9239ec47954683a4872c5f95205f057f3cfb150ec0ba87f81243ff201a93c260_description": {
+      "field": "description",
+      "part_name": "DST_25ISP",
+      "source": "ATTENTION !!! Be sure to keep the path free, when Extended the panel rotate under ship axis."
+    },
+    "#KerbaLoc_Part_9de7751c82ec59baa3ffbad7ab5a63a3e91d578b3afbf2a1e52e400dfee6234b_description": {
+      "field": "description",
+      "part_name": "DST_375X2CrewHub",
+      "source": "3.75m Hub with tube for crew transfer"
+    },
+    "#KerbaLoc_Part_b1c90a865203504ffc27cf7a1f9603e155837ffcf69bb38725dd6fa30db1f419_title": {
+      "field": "title",
+      "part_name": "DST_25CrewHub",
+      "source": "2.5m Crew Hub"
+    },
+    "#KerbaLoc_Part_b305d738076bbcbbecaaa35de6a5816080b0c5164cfb776972aec05fadfe0503_title": {
+      "field": "title",
+      "part_name": "DST_375CrewHub",
+      "source": "3.75m to 2.5m Crew Hub"
+    },
+    "#KerbaLoc_Part_c946e9ef69a4badd4ec52e97310849b8258fd75baba7339dd1c0a47d2833c438_title": {
+      "field": "title",
+      "part_name": "DST_375Hub",
+      "source": "3.75m to 2.5m Hub"
+    },
+    "#KerbaLoc_Part_e7af6208573c8e9f7a6bd777e7db84fd3fea12c63086302c7610d1c63905d344_title": {
+      "field": "title",
+      "part_name": "DST_25Hub",
+      "source": "2.5m Hub"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:4f7b1906c0ea280ac4f8d0e7c241f75af1d554339fb3776a9f77ca8b62b23c7c",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

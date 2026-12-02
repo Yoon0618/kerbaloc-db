@@ -1,0 +1,152 @@
+{
+  "keys_target": 28,
+  "keys_translated": 28,
+  "lang": "ko",
+  "mod_id": "AircraftCarrierAccessories",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_007d6fb4f52a62a3027fcaaf4bf9ed72b2c146f20c2c527a1c03dfcb3e1c8880_title": {
+      "field": "title",
+      "part_name": "OLS",
+      "source": "Carrier Optical Landing System"
+    },
+    "#KerbaLoc_Part_06a733958f9ae53dc4de4e95d4f96dac0cc53983aaba70a7b48f057333707c49_description": {
+      "field": "description",
+      "part_name": "TailHook",
+      "source": "Work with Carrier Arrest Wire. Deploy tail hook to hook on Arrest Wire"
+    },
+    "#KerbaLoc_Part_0df5db10ecd1db81d23fdcb11a6bfb9ad8b07803274d9bf205580a2d98289a14_title": {
+      "field": "title",
+      "part_name": "TailHook2",
+      "source": "Aircraft TailHook2"
+    },
+    "#KerbaLoc_Part_12b286f6892880f31d11876b69f1ba928e524f09251fc67f1c8ebfe1b25c5580_description": {
+      "field": "description",
+      "part_name": "OLS",
+      "source": "Installation: Hide the block under deck and window indicate the ideal landing window."
+    },
+    "#KerbaLoc_Part_166de7c1dbf03dac01474fd6fc6c4e75bafc4b35542d2d35c7f02ecf7c60e01b_title": {
+      "field": "title",
+      "part_name": "ReloadableRail",
+      "source": "Aircraft Reloadable Missile Rail"
+    },
+    "#KerbaLoc_Part_16a9efcdf185e68b75cda1deee0fb33c674a75c898fd7fd31c6357d88a9c5951_description": {
+      "field": "description",
+      "part_name": "FixedPoint",
+      "source": "Work with carrier tie down."
+    },
+    "#KerbaLoc_Part_21b731754bed76050ce6098ac9768cd65e4a68ac32a8beab5ff1d5457f9295f3_title": {
+      "field": "title",
+      "part_name": "ArrestWire",
+      "source": "Carrier Arrest Wire"
+    },
+    "#KerbaLoc_Part_30ea891ad5a77fae2cc1b1309a89bca783f063820f7c3a7f3e0c62938b693b12_title": {
+      "field": "title",
+      "part_name": "FixedPoint",
+      "source": "Aircraft Fixed Point"
+    },
+    "#KerbaLoc_Part_39c4af332c1d331906e0ace92e07658473d9094f514d130525331d766bb4ebd8_title": {
+      "field": "title",
+      "part_name": "MagneticHook",
+      "source": "Large Aircraft TailHook"
+    },
+    "#KerbaLoc_Part_418397615ed9d86fe3be80ec47c7d51722155b7215fc66e35f2d8dfec4c196cf_title": {
+      "field": "title",
+      "part_name": "Enterprise",
+      "source": "Enterprise"
+    },
+    "#KerbaLoc_Part_67899e9633c71a3b748e8ef344a3e9dc22c8dba08446e443ba2690ff8e56231f_title": {
+      "field": "title",
+      "part_name": "Catapult",
+      "source": "Carrier Catapult"
+    },
+    "#KerbaLoc_Part_6816e5957020f45d778242edd1a0dccb71afe7ce0cb6ad370bd26f57db535d17_description": {
+      "field": "description",
+      "part_name": "TailHook2",
+      "source": "Work with Carrier Arrest Wire. Deploy tail hook to hook on Arrest Wire"
+    },
+    "#KerbaLoc_Part_9feaeb914d4e241873313db6ea2e7199f6c50d67a9110e388c7faf2bd54eb763_description": {
+      "field": "description",
+      "part_name": "MagneticHook",
+      "source": "Work with Carrier Arrest Wire. Deploy tail hook to hook on Arrest Wire"
+    },
+    "#KerbaLoc_Part_a6ea4774f3826c42a21fb8d7e6be4487aa6626d26d01c08a2cdc9fddbd007ec9_description": {
+      "field": "description",
+      "part_name": "Catapult",
+      "source": "Press \"Brake\" until system get ready and release brake for launch. Installation: Hide the rail under deck and block on deck."
+    },
+    "#KerbaLoc_Part_acb94900d90e90e4135971b3132b375c80f90a4555c8b38c3bfc3acf4d2f5bcc_title": {
+      "field": "title",
+      "part_name": "Liaoning",
+      "source": "Liaoning"
+    },
+    "#KerbaLoc_Part_af07ba6bef2d5ab799a24480f78c09a374b7600af0d5beb63faa7872e727dda3_description": {
+      "field": "description",
+      "part_name": "ArrestWire",
+      "source": "Work with aircraft tail hook. Installation: Hide the block under deck and wire on deck."
+    },
+    "#KerbaLoc_Part_b92c393ff92c2b31fb610ac64a90627df4819b7bb10f0e7043d2cebca42db03f_description": {
+      "field": "description",
+      "part_name": "FuelNozzle",
+      "source": "Work with aircraft fuel cap."
+    },
+    "#KerbaLoc_Part_b98d4132dc0595ed020a81b8e9f2d7d8d93f2e2051b994c43cf22d50deb12fb9_description": {
+      "field": "description",
+      "part_name": "FuelCap",
+      "source": "Work with carrier fuel nozzle. If fuel nozzle is close, press brake and refuel."
+    },
+    "#KerbaLoc_Part_c112c66ab2a50faf9ad9e4d52c82dc1dfd945068375cd8886e485b53afe937e4_title": {
+      "field": "title",
+      "part_name": "FuelNozzle",
+      "source": "Carrier Fuel Nozzle"
+    },
+    "#KerbaLoc_Part_c24f2243b226eed2ae2e7749a554eb161943af14c427f93a5d35f06aa5b381de_description": {
+      "field": "description",
+      "part_name": "CLLS",
+      "source": "Press \"Brake\" until system get ready and release brake for launch. Installation: Hide the block behind back wall and rail on deck."
+    },
+    "#KerbaLoc_Part_c9f488f42ad45e9ab49fdff7616f3b23632d714836d52d9f2d753fb0b5c4426c_description": {
+      "field": "description",
+      "part_name": "TieDown",
+      "source": "Work with aircraft fixed point"
+    },
+    "#KerbaLoc_Part_cb83fe26c81129b84bc941898eea205f4d040bf7bc41b2d4be2d887b551501c6_description": {
+      "field": "description",
+      "part_name": "Enterprise",
+      "source": "USS Enterprise (CVN-65), formerly CVA(N)-65, is an inactive United States Navy aircraft carrier. She was the world's first nuclear-powered aircraft carrier and the eighth United States naval vessel to bear the name. Like her predecessor of World War II fame, she is nicknamed \"Big E\". At 1,123 ft (342 m),she is the longest naval vessel ever built. Her 93,284-long-ton (94,781 tonnes)displacement ranked her as the 12th-heaviest supercarrier, after the 10 carriers of the Nimitz class and the USS Gerald R. Ford. Enterprise had a crew of some 4,600 service members."
+    },
+    "#KerbaLoc_Part_d1a155076d356f63bc673d6b606934541445f4ae010ccb99713e46ae51cbf6ca_title": {
+      "field": "title",
+      "part_name": "CLLS",
+      "source": "Carrier Landing And Launching System"
+    },
+    "#KerbaLoc_Part_d4217d6c98c6eb3978b5327bfba89f3095ebaec933a0859b52ca2aaaee16985d_title": {
+      "field": "title",
+      "part_name": "FuelCap",
+      "source": "Aircraft FuelCap"
+    },
+    "#KerbaLoc_Part_df4f4f3e90e8e967700cefc1e89a6fc52b22bac0139dded1fd765d41c936d49b_title": {
+      "field": "title",
+      "part_name": "TailHook",
+      "source": "Aircraft TailHook"
+    },
+    "#KerbaLoc_Part_e9b4dd9f1c552ff987cc397a2204f539a7e03305ef9c4ad7c3d9f70c0297efa1_title": {
+      "field": "title",
+      "part_name": "MagneticBerth",
+      "source": "Artificial Gravity Pad"
+    },
+    "#KerbaLoc_Part_ea38d35006d35882bb3a4817351eec51a5b97e5bd871d921dc5e5483875597d9_description": {
+      "field": "description",
+      "part_name": "ReloadableRail",
+      "source": "Work with BDA Missiles and carrier refuel system."
+    },
+    "#KerbaLoc_Part_eda3fc644190da5384c9cf079cd9226d4d90adf786bdf6e385fdabd739f54756_title": {
+      "field": "title",
+      "part_name": "TieDown",
+      "source": "Carrier Tie Down"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:22337a0346dc1514ed8c10591c8858bd9141cb786339a19c91fa15236351eb3a",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

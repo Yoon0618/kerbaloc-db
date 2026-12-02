@@ -1,0 +1,42 @@
+{
+  "keys_target": 6,
+  "keys_translated": 6,
+  "lang": "ko",
+  "mod_id": "Mk2Y",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_021fac1698e612f63983c09ee1dc3d65f047705451f2731418e787e4ed5dc85d_title": {
+      "field": "title",
+      "part_name": "Yar-Mk2Y-HS",
+      "source": "Mk1-1 A2 CP HeatShield [A0.4]"
+    },
+    "#KerbaLoc_Part_0a332c9b377d69afeb2fc776e5e2b1ba485f4f8685e08730d321eb16aa26103c_title": {
+      "field": "title",
+      "part_name": "Yar-Mk2Y-036",
+      "source": "Mk1-1 A2 Command Pod [A0.36]"
+    },
+    "#KerbaLoc_Part_4be8f668f19f440f6c837485e2f0880bf431b65e7dd86c28b4b1a9ec756e8721_title": {
+      "field": "title",
+      "part_name": "Yar-Mk2Y-040",
+      "source": "Mk1-1 A2 Command Pod [A0.36]0.40"
+    },
+    "#KerbaLoc_Part_6b3da37ff40bbfc09360a2d25207da242c1364d491bcf466fc2acd75826c8d70_description": {
+      "field": "description",
+      "part_name": "Yar-Mk2Y-HS",
+      "source": "This heat shield is designed to be used in conjunction with the Mk1-1 A2 Command Module, use with other parts voids the warranty. Note: not designed for use at speeds exceeding 1.875 m/s"
+    },
+    "#KerbaLoc_Part_a2dc762705a5f3c87b97843d63abfbac1626f130b2784758bcf225c86156c839_description": {
+      "field": "description",
+      "part_name": "Yar-Mk2Y-036",
+      "source": "0.36 This 2.5, modern cockpit is designed to be fully reusable. Its spacious cabin can hold a maximum of 2 crew."
+    },
+    "#KerbaLoc_Part_c1ef99b6743d44126213884d4b4952a2da9ae20fe8c62b15aaf5b2eeb47e253d_description": {
+      "field": "description",
+      "part_name": "Yar-Mk2Y-040",
+      "source": "0.40 This 2.5, modern cockpit is designed to be fully reusable. Its spacious cabin can hold a maximum of 2 crew."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:ca9d4867e32f2704ea52dfa47bad0058b0895a64b164fbec7672daad9f32712b",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,32 @@
+{
+  "keys_target": 4,
+  "keys_translated": 3,
+  "lang": "ko",
+  "mod_id": "BetterSRBs",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_1c93de32e7e804da94f16ac24f1fdfc22722cfadb84b5590977bd97c5d24bab0_description": {
+      "field": "description",
+      "part_name": "Size1p5to1Adapter",
+      "source": "An adapter to attach 1.875m parts to 1.25m parts."
+    },
+    "#KerbaLoc_Part_6ec97f9286266319c4e758d77918605ae26d0ee6d5e57c65cfbdbdca8cb86427_description": {
+      "field": "description",
+      "part_name": "rocketNoseCone_1p5",
+      "source": "A medium nose cone for covering up exposed areas of medium rockets."
+    },
+    "#KerbaLoc_Part_7d697133dcc79e0906e7a9ab873dd71c28f31f845bc86d712c8e4bd0c9b0cdb0_title": {
+      "field": "title",
+      "part_name": "Size1p5to1Adapter",
+      "source": "Kerbodyne ADTP-1-1.5"
+    },
+    "#KerbaLoc_Part_828b7e07669b48c71411e01fe9a2b23c896c32f76eef1cfe4d41424f34fe0786_title": {
+      "field": "title",
+      "part_name": "rocketNoseCone_1p5",
+      "source": "Protective Rocket Nose Cone Mk4"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:49c197f9bf4748805a000bcc72e55eb5049fc68ee3f1d87770db2c3f8fe0692d",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

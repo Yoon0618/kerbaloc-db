@@ -1,0 +1,127 @@
+{
+  "keys_target": 23,
+  "keys_translated": 22,
+  "lang": "ko",
+  "mod_id": "Kube",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_08f168bcc23012477a95a0abb8763b36a120057c7c819b76799e821d203a2355_title": {
+      "field": "title",
+      "part_name": "kube_adapter_large_small",
+      "source": "Kube Adapter Large-Small"
+    },
+    "#KerbaLoc_Part_0e4d45401809f1a6c96afdbb219a8e52d24480388102de53e2bfa010d6ea460a_title": {
+      "field": "title",
+      "part_name": "kube_tri_edge",
+      "source": "Kube Tri Edge"
+    },
+    "#KerbaLoc_Part_15a60c21ab70fca9ac38abd3bf3e8b334a9ec17822c0321163a3c1fb63a627a4_title": {
+      "field": "title",
+      "part_name": "kube_corner",
+      "source": "Kube Corner"
+    },
+    "#KerbaLoc_Part_338269669091cecfd51ff2e7e5bb77431d343b7c48cc0ca7d41af7990ea1ba5f_description": {
+      "field": "description",
+      "part_name": "kube_adapter_small",
+      "source": "For anyone who loves cubes, but isn't ready just yet to let go of the old fashioned circular format"
+    },
+    "#KerbaLoc_Part_38396e7056feccf182e73b2c34b723cecebca2f83ad6fdae3b76805f73fda526_title": {
+      "field": "title",
+      "part_name": "kube_rounded_edge",
+      "source": "Kube Rounded Edge"
+    },
+    "#KerbaLoc_Part_3a192cefe35165ae3b166012bbf5a165f630afb969983359624c2a1cb4db45da_title": {
+      "field": "title",
+      "part_name": "kube_rounded_habitat",
+      "source": "Kube Rounded Habitat"
+    },
+    "#KerbaLoc_Part_437aa4a621b1282f85c6d3d796dd4b44bc480a57a6fc02c291f6842ccfd50b16_title": {
+      "field": "title",
+      "part_name": "kube_pod",
+      "source": "Kube Command Pod mk1 \"Orca\""
+    },
+    "#KerbaLoc_Part_4470a2fb99801a81d16dc01a146c945750c4fc5f7cd4fa90d19616e1ef9af86c_description": {
+      "field": "description",
+      "part_name": "kube_pod",
+      "source": "This heavy command module requires a co-pilot, but comes with powerful built in RCS and reaction wheels."
+    },
+    "#KerbaLoc_Part_45f52bde898b7dd783b25a17e56b0bc267155cc4fecd72d17c798a1a72d9037f_description": {
+      "field": "description",
+      "part_name": "kube",
+      "source": "Take a moment to appreciate this elegant shape! By using advance technologies, we have been able to construct a part whose every side is the same form as all the other sides! Remarkable, yes. But beware - if you drop it on the floor, you might not know what side is up anymore!"
+    },
+    "#KerbaLoc_Part_6161429f23b78c13d6d4cd560faafc1cca8766a1698c5560064d5a3db15808d1_title": {
+      "field": "title",
+      "part_name": "kube_tri_edge_long",
+      "source": "Kube Tri Edge Long"
+    },
+    "#KerbaLoc_Part_65830efdeca04f11713bc797ddae9629fb5e6145b9cffeb675d0db52ba96bef5_description": {
+      "field": "description",
+      "part_name": "kube_panel",
+      "source": "For when your spaceship doesn't look cubic enough"
+    },
+    "#KerbaLoc_Part_8899e5ddcb3bd9de41e039dfc28131b257ceff156f5e31fc0f7abe6d6d0087f1_title": {
+      "field": "title",
+      "part_name": "kube_tri_corner_long",
+      "source": "Kube Tri Corner Long"
+    },
+    "#KerbaLoc_Part_912279f61cd884ee1ae8c8b5951c6e8b56294bef6cdaeca7e309b10b8b5bea2a_description": {
+      "field": "description",
+      "part_name": "kube_edge_adapter",
+      "source": "This device comes with half a warranty."
+    },
+    "#KerbaLoc_Part_a29cd77765b95f567fb2385a69daa2d478ebaffef553e2c67fd619de7c5eec47_description": {
+      "field": "description",
+      "part_name": "kube_adapter_large_small",
+      "source": "Converts from one 2.5m part to four of them"
+    },
+    "#KerbaLoc_Part_a5d7a4ec1da66cb9310e96c29644c615f50fdc09ea5919d088a7c1e4dfeed6fa_title": {
+      "field": "title",
+      "part_name": "kube_tri_cargo",
+      "source": "Kube Tri Cargo"
+    },
+    "#KerbaLoc_Part_b0b7bd9d80f532c77aeee1acf782c17e10e61acb55371e1878bff100d129f410_title": {
+      "field": "title",
+      "part_name": "kube_adapter_small",
+      "source": "Kube Adapter Small"
+    },
+    "#KerbaLoc_Part_b150b0de46addabb6e3e124ff98c887ec836671abf2bc5da9ecab49e68af364a_title": {
+      "field": "title",
+      "part_name": "kube",
+      "source": "Kube"
+    },
+    "#KerbaLoc_Part_b23b55c93312d3773d060b6a7b111760efba1b913efb55d1da2f9350857f1a23_title": {
+      "field": "title",
+      "part_name": "kube_panel",
+      "source": "Kube Panel"
+    },
+    "#KerbaLoc_Part_b5f3f198ce65680d7805eb9783d1471a70b4c5ed44e829633316a4b221204e23_description": {
+      "field": "description",
+      "part_name": "kube_adapter_large",
+      "source": "Converts from a 5m part to four 2.5m parts"
+    },
+    "#KerbaLoc_Part_b917a589867344b84f8b2532237414c089f8afc2ed7b324a01457f473330e978_title": {
+      "field": "title",
+      "part_name": "kube_adapter_large",
+      "source": "Kube Adapter Large"
+    },
+    "#KerbaLoc_Part_e057250e02a464ce326908959ff97135f0bff1e3d5b7ba7093a8a7eb241e118f_title": {
+      "field": "title",
+      "part_name": "kube_rounded_cargo",
+      "source": "Kube Rounded Cargo"
+    },
+    "#KerbaLoc_Part_f1b7368aef4539eb97e3e3ad7030043f3fece9957f9ea43969a215f5e69d54d7_title": {
+      "field": "title",
+      "part_name": "kube_cargo",
+      "source": "Kube Cargo"
+    },
+    "#KerbaLoc_Part_f4eb09171fb727e96692475211da00e4e35dae8f515b15580355e9a0b8d656d9_title": {
+      "field": "title",
+      "part_name": "kube_edge_adapter",
+      "source": "Kube Edge Adapter"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:5f2de370e240ba9805b68687ac671fc6fd6c16b3fcd2c5b9c23dd09081d308bb",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

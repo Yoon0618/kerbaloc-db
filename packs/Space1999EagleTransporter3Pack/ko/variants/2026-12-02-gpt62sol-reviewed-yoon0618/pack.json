@@ -1,0 +1,182 @@
+{
+  "keys_target": 34,
+  "keys_translated": 33,
+  "lang": "ko",
+  "mod_id": "Space1999EagleTransporter3Pack",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_011557fa91cf6c7d539f765019d62f541639e954bd977badc32151068eb1d04f_description": {
+      "field": "description",
+      "part_name": "Command_module",
+      "source": "Eagle Command Module."
+    },
+    "#KerbaLoc_Part_11fbd0afbc05a17efee165680b773d2ad7fb375302ae4e1b086eeceb8a40a225_title": {
+      "field": "title",
+      "part_name": "Canister_1",
+      "source": "Eagle Nuclear Canister"
+    },
+    "#KerbaLoc_Part_12c00c9170165fe67bfd8ea5fb2010a02c1413416d3723a747f9c8b8af6e0f6d_title": {
+      "field": "title",
+      "part_name": "Service_module",
+      "source": "Eagle Service Module"
+    },
+    "#KerbaLoc_Part_1c1712bb87c6e4fee939bd7ab4568b78b44363d6b4ead2955f2ae3ce103a15ee_description": {
+      "field": "description",
+      "part_name": "AFT_compartment",
+      "source": "Eagle AFT Compartment."
+    },
+    "#KerbaLoc_Part_285e96a71c09cadf5b103b4cb1fc080fdd78d88ec0c16504fd134c3681dd9ce3_description": {
+      "field": "description",
+      "part_name": "Moon_Buggy",
+      "source": "MoonBuggy yeah!"
+    },
+    "#KerbaLoc_Part_327b4738a50894bd37d5e5ebb9a3632788e2412e2440d3beb0fe246186348d43_description": {
+      "field": "description",
+      "part_name": "Side_pod_2",
+      "source": "Eagle Side Pod - use on Service Module's right side and AFT Compartment's left side."
+    },
+    "#KerbaLoc_Part_3ebc5a96de74b0cb6f1cdb77bc7c1c62d76e14cd7b9b45b38209df6f1051a462_description": {
+      "field": "description",
+      "part_name": "Service_module",
+      "source": "Eagle Service Module."
+    },
+    "#KerbaLoc_Part_46fd232bb17378c341ee4e694962a7d709ec8fb7bd75e5051a3eb4309c58c7de_description": {
+      "field": "description",
+      "part_name": "VTOL_bell",
+      "source": "Eagle GP-22 Turbojet (VTOL Engine) - use under Service Module, AFT Compartment and detachable Pods."
+    },
+    "#KerbaLoc_Part_4a0f75601e6d969f33f10a36713566170f543f1c38e21dc5067c64a55b3f2c72_title": {
+      "field": "title",
+      "part_name": "MA_ISRU",
+      "source": "MA-2500 ISRU"
+    },
+    "#KerbaLoc_Part_4baa5b2d3e3deb1c0a6f196f3f7fd12063bbdebf358973bd57a6248a99fb784d_description": {
+      "field": "description",
+      "part_name": "Rescue_pod",
+      "source": "Eagle Rescue Pod. Dock it to the Support Frame's middle node."
+    },
+    "#KerbaLoc_Part_505f111cbbc4649df1549f2189cbb283f9920e718dfc81ff01b5aa6a0a8df814_title": {
+      "field": "title",
+      "part_name": "Moon_Buggy",
+      "source": "MoonBuggy"
+    },
+    "#KerbaLoc_Part_582a3d86452e87f9bf98fc274838892028eb5fab8b84f15bd546465a287c0c22_description": {
+      "field": "description",
+      "part_name": "Support_frame",
+      "source": "Eagle Support Frame - use to attach Service Module, AFT Compartment and to dock Passenger Module and Rescue Pod."
+    },
+    "#KerbaLoc_Part_64176c0d4a1f716cec4b07017aad8cdf88d8100e873bbaaf995e0a3b56c0d1cb_description": {
+      "field": "description",
+      "part_name": "MA_ISRU",
+      "source": "Advanced processing plant for the Eagle Cargo Pod. Has built in radiator and Ore storage. Can be used for Ore mining (drills not included), as well as processing it into nuclear fuel."
+    },
+    "#KerbaLoc_Part_642291ba773f98ae49e5636ba5f6795f2062e0517a5436d45c2f0054065a708f_description": {
+      "field": "description",
+      "part_name": "Landing_leg",
+      "source": "Eagle Landing Leg."
+    },
+    "#KerbaLoc_Part_6b2182173f429d11187e5fb39c47ad902f396ececd3f30bdc30367c44ebd848c_title": {
+      "field": "title",
+      "part_name": "Passenger_module",
+      "source": "Eagle Passenger Module"
+    },
+    "#KerbaLoc_Part_6f0f81eb5274e0b0051dec0ce2cb1c8982968b9c0c1a6e948287472fa4fed362_title": {
+      "field": "title",
+      "part_name": "Landing_leg",
+      "source": "Eagle Landing Leg"
+    },
+    "#KerbaLoc_Part_769df5fb23e00d355b29d199e064d99c96d38c677e9831859b17ee2016160037_title": {
+      "field": "title",
+      "part_name": "Moon_Buggy_Wheel",
+      "source": "MoonBuggy Wheel"
+    },
+    "#KerbaLoc_Part_7cab267caaae9f30415015ac78ff569ace2fbbf99d4e1cdca010a1cf7a080da9_title": {
+      "field": "title",
+      "part_name": "Side_pod_2",
+      "source": "Eagle Side Pod B (SR-AL)"
+    },
+    "#KerbaLoc_Part_7d8186b187d4a0c67d93f7f1fc255086d6adfa8f7b89f063252e017fd41bd8af_title": {
+      "field": "title",
+      "part_name": "Support_frame",
+      "source": "Eagle Support Frame"
+    },
+    "#KerbaLoc_Part_81c51497e907fbbce09f32976971e6ba56f2f68fe4f8051b604ecdba40ddb5fa_title": {
+      "field": "title",
+      "part_name": "VTOL_bell",
+      "source": "Eagle GP-22 Turbojet"
+    },
+    "#KerbaLoc_Part_861eed4da3630510a41006ada36706e882c73f93c94ac8c30c3cfb91bd7249d8_description": {
+      "field": "description",
+      "part_name": "Canister_1",
+      "source": "A small dockable container for nuclear fuel."
+    },
+    "#KerbaLoc_Part_880af0bc848878055e007ba33b6b250630298c9e5d5e3df90f8aed0d6575a507_description": {
+      "field": "description",
+      "part_name": "Main_engines",
+      "source": "Eagle Main Nuclear Engines."
+    },
+    "#KerbaLoc_Part_883306b61d62a0662da4f6a71b187f4ed89b8584264a3dc711837a7883e60d63_description": {
+      "field": "description",
+      "part_name": "Moon_Buggy_Wheel",
+      "source": "MoonBuggy modular wheel."
+    },
+    "#KerbaLoc_Part_91bff868feeb0223da084ab5961a282650cd4e14573e63ff5206d96954d86a06_title": {
+      "field": "title",
+      "part_name": "Rescue_pod",
+      "source": "Eagle Rescue Pod"
+    },
+    "#KerbaLoc_Part_935e38ad64fbeebe53a5e84bf67031f33f8da2c2c4a44c35dbc341ba12e17537_title": {
+      "field": "title",
+      "part_name": "Manipulator_arm",
+      "source": "Eagle Manipulator Arm"
+    },
+    "#KerbaLoc_Part_9cee8345cae06532405014eb24d801a507d5e4368e6d74d4fcaffd1d43e0744f_title": {
+      "field": "title",
+      "part_name": "AFT_compartment",
+      "source": "Eagle AFT Compartment"
+    },
+    "#KerbaLoc_Part_a1168950a506641636c373d7a84213a75ed74701e1ea584419cfd71b3cb98a4f_title": {
+      "field": "title",
+      "part_name": "Side_pod_1",
+      "source": "Eagle Side Pod A (SL-AR)"
+    },
+    "#KerbaLoc_Part_cc55122a1c5f3e300fce15025650707d493b7ac80cc8b07b62a59dcc981f1539_description": {
+      "field": "description",
+      "part_name": "Cargo_pod",
+      "source": "Eagle Cargo Pod. Dock it to the Support Frame's middle node."
+    },
+    "#KerbaLoc_Part_d195135233e703790fdc53409c56515688af3eb1af512db4d4a327bab4742963_description": {
+      "field": "description",
+      "part_name": "Side_pod_1",
+      "source": "Eagle Side Pod - use on Service Module's left side and AFT Compartment's right side."
+    },
+    "#KerbaLoc_Part_e8977df942307551d6ba38ab5da78b23ecf6e53debd08fe61381d9b60b86e872_title": {
+      "field": "title",
+      "part_name": "Command_module",
+      "source": "Eagle Command Module"
+    },
+    "#KerbaLoc_Part_ed32f952551ca978d8f71822dd1ece2e3c1435eb76acfeca0ea6a98d9dec8651_description": {
+      "field": "description",
+      "part_name": "Manipulator_arm",
+      "source": "Eagle Manipulator Arm."
+    },
+    "#KerbaLoc_Part_f221a9814fde05dccdd1a21b4a9122bf76579ef5c408df99f60a998330cda0ab_title": {
+      "field": "title",
+      "part_name": "Cargo_pod",
+      "source": "Eagle Cargo Pod"
+    },
+    "#KerbaLoc_Part_f5a94ffe131248651a6f5fed86c2df55ff6db380e9a9c5517c56d5f4a789b0fa_description": {
+      "field": "description",
+      "part_name": "Passenger_module",
+      "source": "Eagle Passenger Module. Dock it to the Support Frame's middle node."
+    },
+    "#KerbaLoc_Part_fb61e00fdf5e6384034b07e6be1ace9b84f6e16cc34d8398ac091d2a18f8295c_title": {
+      "field": "title",
+      "part_name": "Main_engines",
+      "source": "Eagle Main Engines"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:130bf7964396fd99d6387919d1d5dc2d05705c547e63313b4ec4a56bf0bea01d",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

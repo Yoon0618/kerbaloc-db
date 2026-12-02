@@ -1,0 +1,35 @@
+{
+  "schema": "kerbaloc/pack@1",
+  "lang": "ko",
+  "mod_id": "Wyvern-5",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
+  "src_sha256": "v1:sha256:ff29b7c43f91632de5c9db0c9acd8b1787d5890fe92b02a4c6e1fd44e219d8d5",
+  "keys_translated": 4,
+  "keys_target": 4,
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_118337340ce50b9be093bef235171d9af7230c22cc7eba124fe2d2293d1916ae_title": {
+      "part_name": "ArcAero_Wyvern_Engine",
+      "field": "title",
+      "source": "Wyvern Engine Pod"
+    },
+    "#KerbaLoc_Part_17eb90abd37c6eeac63d5f62e18f2043ffb4f9564f947cba937848ad4f566798_title": {
+      "part_name": "ArcAero_Wyvern_Capsule",
+      "field": "title",
+      "source": "Wyvern Crew Capsule"
+    },
+    "#KerbaLoc_Part_57a0fe7faa8d9848f1be1b5501fd3f0d5f9148f4557dec2412f75ffbaae96cfc_description": {
+      "part_name": "ArcAero_Wyvern_Engine",
+      "field": "description",
+      "source": "When installed properly this insanely powerful engine can be used for Launch Abort, Propulsive Landing, or Orbital Maneuvering.<color=green>\\nMono variants include: 10 units of Monopropellant.\\nNOTE: Mono variants are optimized for ASL performance\\n        LFO variants are optimized for Vac. performance, but also need EXTERNAL tanks!</color><color=yellow>\\nNot For Individual Resale</color>"
+    },
+    "#KerbaLoc_Part_f6948625de4bea40ac7929b0d17a3078069ce9fc89715f3ec084298e720116db_description": {
+      "part_name": "ArcAero_Wyvern_Capsule",
+      "field": "description",
+      "source": "This modern crew capsule comes from the fledgling startup Arc Aerospace after only three years of development. The advanced composite construction means this pod is only slightly heavier than the Mk1-3 pod while capable of carrying two more astronauts.\\n\\nThese breakthroughs have allowed Arc Aerospace to dramatically increase the amount of electric charge storage and improve data transmission and data relay capabilities.\\n\\Advanced avionics allows the Wyvern to fly autonomously, NO crew required, thus making it an efficient Rescue or Ferry craft, with a quick turn-around time, rather than having to wait for Jeb to finish his pre-flight shenannigans."
+    }
+  },
+  "scan_scope": "collected_inputs_only",
+  "requires_full_gamedata_source_match_before_install": true,
+  "install_ready": false
+}

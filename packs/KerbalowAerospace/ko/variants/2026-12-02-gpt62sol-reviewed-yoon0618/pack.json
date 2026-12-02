@@ -1,0 +1,32 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "KerbalowAerospace",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0d79278f3fde043393f381013ac457f9714fb07070fabcdad99901df66f366cd_title": {
+      "field": "title",
+      "part_name": "KA330exterior",
+      "source": "KA-330 Inflatable Space Hotel"
+    },
+    "#KerbaLoc_Part_a441a9a348a4e343038f5a13947b2e8550a1425ee1dd838fb021021bd3e78871_title": {
+      "field": "title",
+      "part_name": "KA330-SolarPanels",
+      "source": "KA-330 Solar Panels"
+    },
+    "#KerbaLoc_Part_a51e557821db828f2301373225815eef5ee2555ff8bbd44ac65e7c739c72880b_title": {
+      "field": "title",
+      "part_name": "KA330-Radiators",
+      "source": "KA330 Radiators"
+    },
+    "#KerbaLoc_Part_bb1d7d23cd48698eebdf68ccf857613fa6bc15bedea6983ca2709f7546d5ed16_title": {
+      "field": "title",
+      "part_name": "KEAM",
+      "source": "Kerbal Expandable Activity Module"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:1330628a1a162a84f277685298edff5e4c42637033a9056e8441b27e0f11995f",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

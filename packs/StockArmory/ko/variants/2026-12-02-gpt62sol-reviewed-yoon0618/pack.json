@@ -1,0 +1,192 @@
+{
+  "keys_target": 36,
+  "keys_translated": 21,
+  "lang": "ko",
+  "mod_id": "StockArmory",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_0a3014c11d5f6cfe99c7aa288a4204e6e0a0279bd123337c63644887243f07ae_title": {
+      "field": "title",
+      "part_name": "FGA29",
+      "source": "AESAR KGA-29 Zhuk"
+    },
+    "#KerbaLoc_Part_0c29a0ab58d7fe343795dbdcc2e4d1e97a47bae878fb4bcd485a933ab26a98be_description": {
+      "field": "description",
+      "part_name": "ANAPG79",
+      "source": "The KAPG-79 is a variant of an AESA radar, providing a high level of aircrew situational awareness. The KAPG-79 AESA uses transmit/receive (TR) modules populated with Gallium arsenide Monolithic microwave integrated circuits."
+    },
+    "#KerbaLoc_Part_0f1a5e3984f66a7a7ca412f612aca977c99c58094677b961c34c4f9a420b9887_description": {
+      "field": "description",
+      "part_name": "FGA50",
+      "source": "Evolution of the KGA-35 and renamed as Zhuk-AM/AME."
+    },
+    "#KerbaLoc_Part_1a45a65466eaf7675aa9f3e99beca7bb22701028e0405abd64a75750dbc33871_description": {
+      "field": "description",
+      "part_name": "ANAPG63",
+      "source": "More modern variant of the KAPG-63 applying the same AESA technology utilized in KAPG-79."
+    },
+    "#KerbaLoc_Part_1bb601bf1e72d78ac4c9031568b11b153fca6321a0abbf711bfa4e2305c87d19_description": {
+      "field": "description",
+      "part_name": "ANAPG80",
+      "source": "The KAPG-80 system is described as \"agile beam\", and can perform air-to-air, search-and-track, air-to-ground targeting and aircraft terrain-following functions simultaneously and for multiple targets. As an AESA system utilizing NG's fourth-generation transmitter/receiver technologies, it has a higher reliability and twice the range of older, mechanically-scanned KAPG-68 radar systems."
+    },
+    "#KerbaLoc_Part_1cfab971162c5a4117f28a214154c9432424eb3c285fff65166fde202e884a2c_title": {
+      "field": "title",
+      "part_name": "Awareness",
+      "source": "AESAR WatchOut!"
+    },
+    "#KerbaLoc_Part_20626554a1551efacde0baa43d084c5177eb23cf26c5499e768d3fd3f35287bc_description": {
+      "field": "description",
+      "part_name": "N036L",
+      "source": "Wing-mounted L-Band Array capable of detecting stealth aircraft at great ranges, but unable to track them."
+    },
+    "#KerbaLoc_Part_220b66ae6151bb4946270ab57ba8aaa5536bfdac1122eb4e69944692c9d16623_description": {
+      "field": "description",
+      "part_name": "PSG",
+      "source": "This airborne generator uses electrostatic charges to ionize air around the aircraft, creating an electromagnetic-waves-absorbing-plasma that reduces radar cross-section."
+    },
+    "#KerbaLoc_Part_285e7a356cd4e02fb8b01dd6881d4cced999b22beb9a93e0b522416b166fe608_title": {
+      "field": "title",
+      "part_name": "RAM",
+      "source": "Radar-Absorbing Material (RAM)"
+    },
+    "#KerbaLoc_Part_2d5bfd1420c525f4b2e6c0114db18af5d2e4d5c1afb2bd780af009e7d1766614_title": {
+      "field": "title",
+      "part_name": "N036B",
+      "source": "AESAR K036B Byelka"
+    },
+    "#KerbaLoc_Part_317aeee533a86c728af2c5dfd3442f5582db73ccc8aaf092beb8ce04dc3291a0_description": {
+      "field": "description",
+      "part_name": "FGA29",
+      "source": "Zhuk radar variant featuring an active electronically scanned array (AESA)."
+    },
+    "#KerbaLoc_Part_3360c189fa3cdf6421d89b795f1e446dea0668e68f3cb7ed5f8e70b2f44b3f49_description": {
+      "field": "description",
+      "part_name": "N036B",
+      "source": "Side-mounted Byelka AESA radar, part of Sh121 multifunctional integrated radio electronic system."
+    },
+    "#KerbaLoc_Part_41cc15925306898f989037717be79bf74c43a46383a2805de09974d568b26f73_title": {
+      "field": "title",
+      "part_name": "ANAPG63",
+      "source": "AESAR KAPG-63v3"
+    },
+    "#KerbaLoc_Part_453d1accaaeb9c74c71333f58c07a352435547643b8c4b5f100431914403d8fb_title": {
+      "field": "title",
+      "part_name": "ZASLONM",
+      "source": "PESAR Kaslon-M"
+    },
+    "#KerbaLoc_Part_49053fc3ba3043eedb905df4af0917e952c5fb480a5d50ab14299096890c908c_title": {
+      "field": "title",
+      "part_name": "N036",
+      "source": "AESAR K036 Byelka"
+    },
+    "#KerbaLoc_Part_4f2b026386f03de211c8f1e027dff1eb94e352152adb92a6c4fb535c81176cc2_title": {
+      "field": "title",
+      "part_name": "ANAPG81",
+      "source": "AESAR KAPG-81"
+    },
+    "#KerbaLoc_Part_50c5d4e043a73f2bb99d07556e34dd7de5792ce9c485ea9d9f7dc023f0fc9eb5_title": {
+      "field": "title",
+      "part_name": "Khibiny",
+      "source": "K-175V Khibiny"
+    },
+    "#KerbaLoc_Part_56b8c0af2417740fd99d71385b2d7ee353c586b9850d1fbc5b7feb406166f44b_description": {
+      "field": "description",
+      "part_name": "ANAPG81",
+      "source": "The KAPG-81 is the successor AESA radar to the KAPG-77. Capabilities of the KAPG-81 include the KAPG-77's air-to-air modes, plus advanced air-to-ground modes, including high resolution mapping, multiple ground moving target indication and track, combat identification, electronic warfare, and ultra high bandwidth communications."
+    },
+    "#KerbaLoc_Part_5a8cee0f1a75252b641f4f8857993ef08fb9f5b40ae75a7bb2bd8ef0f5c81cb3_title": {
+      "field": "title",
+      "part_name": "ANAPG79",
+      "source": "AESAR KAPG-79"
+    },
+    "#KerbaLoc_Part_5cd988040164aec2da8a2a17dbe99e0df02eeb3e9dbbe40106713059f71b95db_title": {
+      "field": "title",
+      "part_name": "ANAPG80",
+      "source": "AESAR KAPG-80"
+    },
+    "#KerbaLoc_Part_694b5e275110fe052e190d87ab98c2663292725c3ccaf649d20dc6ec51274ea0_title": {
+      "field": "title",
+      "part_name": "N036L",
+      "source": "L-Band Array"
+    },
+    "#KerbaLoc_Part_6f77cc01310caebac644b3451b9e4504fb3cce710d6a4226d2260a74f913d311_description": {
+      "field": "description",
+      "part_name": "IRBISE",
+      "source": "K035 Irbis-K is the most powerful radar of Bars family. Against stealth target with 0.01 square meters, the head-on effective range is in excess of 45 km. K035 radar can simultaneously engage up to 8 targets."
+    },
+    "#KerbaLoc_Part_7547a8e677c6a80e0bfce1710f752172997b1cc1a11ee530e2ed08335217b442_description": {
+      "field": "description",
+      "part_name": "ANAPG77",
+      "source": "The KAPG-77 is a multifunction low probability of intercept solid-state, active electronically scanned array (AESA) radar."
+    },
+    "#KerbaLoc_Part_7564a70b8f1d6631544ce6803f4e3dae461c712adc780ca85099514b1ab77914_title": {
+      "field": "title",
+      "part_name": "PSG",
+      "source": "Plasma Stealth Generator (PSG)"
+    },
+    "#KerbaLoc_Part_8572df7729da96d58c4cd5041fa8a4769b0c833bc47c812d28554dfa0206dbc5_title": {
+      "field": "title",
+      "part_name": "V004",
+      "source": "PESAR K004"
+    },
+    "#KerbaLoc_Part_90e78412c6c51456cd22005c9cc66f827b6f6eb4fe561f5d6a364f892b71aaa6_title": {
+      "field": "title",
+      "part_name": "IRBISE",
+      "source": "PESAR K035 Irbis-K"
+    },
+    "#KerbaLoc_Part_9a72b5d59eb36096d0d2d1afb526cfd3528851adf0983ee574236e03c6c22033_title": {
+      "field": "title",
+      "part_name": "ANAPG77",
+      "source": "AESAR KAPG-77v1"
+    },
+    "#KerbaLoc_Part_a6572c105b7cd05a4ef29608a05351b135be740486b003ea302fcc9869ab0def_description": {
+      "field": "description",
+      "part_name": "ZASLONM",
+      "source": "The Kaslon-M is a powerful Pulse-Doppler radar with a passive electronically scanned array (PESA) antenna and digital signal processing."
+    },
+    "#KerbaLoc_Part_c2335102206323690f8cfff672d4cead545990ba6d5986c718b20a34d5a28744_description": {
+      "field": "description",
+      "part_name": "N036",
+      "source": "Nose-mounted Byelka AESA radar, part of Sh121 multifunctional integrated radio electronic system."
+    },
+    "#KerbaLoc_Part_c73d706f172b4005cabd85dddf5edda7af4c1f43e20e079479a9f95949a0b0ba_title": {
+      "field": "title",
+      "part_name": "FGA50",
+      "source": "AESAR KGA-50 Zhuk"
+    },
+    "#KerbaLoc_Part_d12485efc347ddab7ee85c3777ece9ed1eaf49b0bb327c381b6e9a703bc55cd5_description": {
+      "field": "description",
+      "part_name": "Awareness",
+      "source": "A situational awareness AESA radar that is placed on the tail of some combat aircraft."
+    },
+    "#KerbaLoc_Part_d135b734655d74626ffdbe1d9a19560f524eed4a0658f74e13a2c48a8275d8fa_description": {
+      "field": "description",
+      "part_name": "Khibiny",
+      "source": "K-175V Khiviny is an aircraft electronic countermeasures (ECM) system."
+    },
+    "#KerbaLoc_Part_d53e569b206ee4563edf94de634c0673f393b6b7567caa47ad086b9daf534b1e_description": {
+      "field": "description",
+      "part_name": "V004",
+      "source": "The K004 is a multimode phased array radar, which uses passive phase shifter technology with a Travelling Wave Tube (TWT) transmitter."
+    },
+    "#KerbaLoc_Part_d5fd7dd171d1e1bf39611c396530a4420c9dac0336255ed6b4153e6a43cffe8f_description": {
+      "field": "description",
+      "part_name": "FGA35",
+      "source": "Lightweight GaN-based AESA Zhuk radar."
+    },
+    "#KerbaLoc_Part_e47367ccada4e7cef90472e44ba4798dbb581c58736d6e778c1766f3cb7d2937_description": {
+      "field": "description",
+      "part_name": "RAM",
+      "source": "Radar-absorbing material (RAM) is a specialist class of polymer-based material applied to the surface of stealth military aircraft to reduce the radar cross-section and thereby make them harder to detect by radar."
+    },
+    "#KerbaLoc_Part_fbf3793addd35c54c55c3c51634b5395d203bcc5827cc0256417d8459147de0a_title": {
+      "field": "title",
+      "part_name": "FGA35",
+      "source": "AESAR KGA-35 Zhuk"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:c2fdd6e4c01d3d7e31f3a66d8292ee0292485054c4f5797eb83e0b0bc28cf224",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

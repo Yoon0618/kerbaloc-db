@@ -1,0 +1,47 @@
+{
+  "keys_target": 7,
+  "keys_translated": 6,
+  "lang": "ko",
+  "mod_id": "TDAdvancedPropulsionSystems",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_1144e8b86e6cd2854500fdecefa89a3b36cbf44caf4bff683be84de62b5b0ab1_description": {
+      "field": "description",
+      "part_name": "Size3WUTank",
+      "source": "A series of containers to hold spare Tungsten and Uranium tertrafluoride for a Gas Core thermal rocket."
+    },
+    "#KerbaLoc_Part_16a38e7a4e5845be1d05be686561cb60486affd7ecc932df3341e02c80d67ade_title": {
+      "field": "title",
+      "part_name": "TDAPS-NTR-Frame",
+      "source": "Extending Truss"
+    },
+    "#KerbaLoc_Part_539b812deac283bef66ebad2080f161c23361f3d6cecc4cf688ddeb1d06ef034_title": {
+      "field": "title",
+      "part_name": "MultiModeGasCoreRocketLF",
+      "source": "KA-GCR-RP1-2 Dualmode Gas Core Nuclear Thermal Rocket Motor (LF)"
+    },
+    "#KerbaLoc_Part_8050807bc5a4e6e9db2d55c81078db1b68935e6bb6e5b4e0307d73edc7f8ad7d_description": {
+      "field": "description",
+      "part_name": "MultiModeGasCoreRocketLF",
+      "source": "Nuclear gas-core-reactor rockets can provide much higher specific impulse than solid core nuclear rockets because their temperature limitations are in the nozzle and core wall structural temperatures, which are distanced from the hottest regions of the gas core. Consequently, nuclear gas core reactors can provide much higher temperatures to the propellant. Solid core nuclear thermal rockets can develop higher specific impulse than conventional chemical rockets due to the extreme power density of the reactor core, but their operating temperatures are limited by the maximum temperature of the solid core because the reactor's temperatures cannot rise above its components' lowest melting temperature.  Due to the much higher temperatures achievable by the gaseous core design, it can deliver higher specific impulse and thrust than most other fission based nuclear designs.  In this design, Open Cycle, Spherical Counter Flow Toroidal, the fissile fuel is kept mostly in a base injection stabilized recirculation bubble by hydrodynamic confinement.  Leakage is roughly 0.25-1% by weight of fuel to propellant.  Also, partially ionized plasma from the gas core is used to generate electricity magnetohydrodynamically, subsequently negating the need for an additional power supply.  Cooling is provided by the propellant.  While Hydrogen is normally a better choice as a fuel, using a kerosene derivative means less Tungsten is used, as the carbon can trap some of the radiation, and at gas core temperatures, the propellant is almost completely dissociated, giving a low average molecular mass for an exhaust from a high molecular mass starting point."
+    },
+    "#KerbaLoc_Part_8c9db14074afb3ec15684cf8f273c4c6990e9bd41811d3eeb89c52761baf6e10_title": {
+      "field": "title",
+      "part_name": "Size3WUTank",
+      "source": "WU-3"
+    },
+    "#KerbaLoc_Part_98c0fb4c5ebf6aef513d12948f6892b13348d90a37449999b1a05e32256a1279_title": {
+      "field": "title",
+      "part_name": "MultiModeGasCoreRocketShort",
+      "source": "KA-GCR-LH2-3 Multimode Throttleable Gas Core Nuclear Thermal Rocket Motor (LH2)"
+    },
+    "#KerbaLoc_Part_bb626429f02fb86d67382ffc5ba174ce212eca0e32d6f52c2148e24a1f924f44_description": {
+      "field": "description",
+      "part_name": "MultiModeGasCoreRocketShort",
+      "source": "Nuclear gas-core-reactor rockets can provide much higher specific impulse than solid core nuclear rockets because their temperature limitations are in the nozzle and core wall structural temperatures, which are distanced from the hottest regions of the gas core. Consequently, nuclear gas core reactors can provide much higher temperatures to the propellant. Solid core nuclear thermal rockets can develop higher specific impulse than conventional chemical rockets due to the extreme power density of the reactor core, but their operating temperatures are limited by the maximum temperature of the solid core because the reactor's temperatures cannot rise above its components' lowest melting temperature.  Due to the much higher temperatures achievable by the gaseous core design, it can deliver higher specific impulse and thrust than most other fission based nuclear designs.  In this design, Open Cycle, Spherical Counter Flow Toroidal, the fissile fuel is kept mostly in a base injection stabilized recirculation bubble by hydrodynamic confinement.  Leakage is roughly 0.25-1% by weight of fuel to propellant.  Also, partially ionized plasma from the gas core is used to generate electricity magnetohydrodynamically, subsequently negating the need for an additional power supply.  Cooling is provided either by the propellant in high-flow mode, or via active radiators with the propellant spending more time passing through the reactor, collecting more heat."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:e144cd164f49f58a1ae6cf16f5a92df861d7a18ea343931e67d91da1709d17db",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

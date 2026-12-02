@@ -1,0 +1,62 @@
+{
+  "keys_target": 10,
+  "keys_translated": 10,
+  "lang": "ko",
+  "mod_id": "NewPolandBall",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_058bc03acfc04a778fa5649af32f5ca5661374a3382459914d41076a641d9ee6_description": {
+      "field": "description",
+      "part_name": "Germany",
+      "source": "Pay debt"
+    },
+    "#KerbaLoc_Part_1307a545da546c3261ec5b1e495ce097d46c0c6b34a82c01a2d85cc0c6b08f52_title": {
+      "field": "title",
+      "part_name": "Germany",
+      "source": "PB Germany"
+    },
+    "#KerbaLoc_Part_1f946ef95d0afcc636d39418e94669692c26588b3c1d33f7be0bce425ec0714e_title": {
+      "field": "title",
+      "part_name": "Poland",
+      "source": "PB Poland"
+    },
+    "#KerbaLoc_Part_22b41056b5464bee34df03916f27a8cacfee3c0d34e1c06eb3ffc6c418c8e5ec_title": {
+      "field": "title",
+      "part_name": "USA",
+      "source": "PB USA"
+    },
+    "#KerbaLoc_Part_32146ed904d7dfa43ca510625801297549126b5fac8d38dbe471c8da889bcb08_title": {
+      "field": "title",
+      "part_name": "Austria",
+      "source": "PB Austria"
+    },
+    "#KerbaLoc_Part_42e97103f2add8d48ca28c76ca7ccd6d730af1438edf9123a61c6de8bd090a89_description": {
+      "field": "description",
+      "part_name": "Turkey",
+      "source": "Kebab Kebab"
+    },
+    "#KerbaLoc_Part_52a73cde20b5447fb79a92e5b96d12953a24088d3557a83afe91288563638f8b_description": {
+      "field": "description",
+      "part_name": "USA",
+      "source": "Savin' mothafukin' day"
+    },
+    "#KerbaLoc_Part_7e5c9cbf632563fef24700aa4fdd4819c331174ed9a4e65fd34fce5d743c2564_description": {
+      "field": "description",
+      "part_name": "Austria",
+      "source": "Next pätient!"
+    },
+    "#KerbaLoc_Part_86d953d1996367c7c9138620d2b8ee5764ecb0c08c836c6353a4d0948306bf7b_description": {
+      "field": "description",
+      "part_name": "Poland",
+      "source": "Poland can into space!!!1!!"
+    },
+    "#KerbaLoc_Part_d4b094e91d454a75440dbc3323e7716b4afa8fb9e0148bd846d615ca08eb7cf6_title": {
+      "field": "title",
+      "part_name": "Turkey",
+      "source": "PB Turkey"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:b101354c0847adecde4568f019a51a7426d792a9dc9069a827baa86038865efe",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,42 @@
+{
+  "keys_target": 6,
+  "keys_translated": 6,
+  "lang": "ko",
+  "mod_id": "JX2Antenna",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_07c56c4c30df354c1c35473b6d80697dbecb03d8a47f4d00558bc2909e0583ce_description": {
+      "field": "description",
+      "part_name": "ju1MDA",
+      "source": "This rather good sized, high-powered antenna was originally a garden variety umbrella. Commissioned by Blinkenlights LLC, this part is great for easy-to-launch, long range relay satellites."
+    },
+    "#KerbaLoc_Part_5e5056c59810ef215b03b8c4a469f9a503a6ce04d0a9a8f11895d5c2c205e824_title": {
+      "field": "title",
+      "part_name": "jw1MDA",
+      "source": "JW1 Medium Deployable Antenna"
+    },
+    "#KerbaLoc_Part_6b00cbf38022da8f499569fac006830633f7e12a9baf1f58c591ebf0736ac0a2_description": {
+      "field": "description",
+      "part_name": "jw1MDA",
+      "source": "This rather large, high-powered antenna was created as an off-shoot of the tech domenstrator from the JX2. Commissioned by Blinkenlights LLC, this part is primarily targeted for those probes and rovers destined to head a bit further out than the last lot..."
+    },
+    "#KerbaLoc_Part_a011078172bbccbcca00fdebfaac11580cc71fa503be562abf58d380851245aa_title": {
+      "field": "title",
+      "part_name": "jx2LDA",
+      "source": "JX2 Large Deployable Antenna"
+    },
+    "#KerbaLoc_Part_b6ac36e8bdf30f4148a223040da0bdb396701ac8cf9a1cda2b92242e8e9c3e81_description": {
+      "field": "description",
+      "part_name": "jx2LDA",
+      "source": "This enormous, high-powered relay antenna was commissioned by Blinkenlights LLC after someone asked \"What happens if we go further out than the Kerbol system?\"  It most definitely is not in response to any vessels having accidentally already achieved an escape trajectory from the system.  Nope, nothing to do with that issue at all."
+    },
+    "#KerbaLoc_Part_e031a5d13e6fc42d0a21b07af80fc9f5ddf5f50d2d92b51cf663c14aaab45a98_title": {
+      "field": "title",
+      "part_name": "ju1MDA",
+      "source": "JU1 Medium Deployable Antenna"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:6e92fa5d0b2465cf8d2975cbfe134842df6a4435ae08f0c8441480c679977edf",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

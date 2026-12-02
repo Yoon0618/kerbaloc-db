@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "TheBlueDrill",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_4751aadc0547d7a9d0565ff7e59fd92ebf8e92854ed86faa4063d4fdd8685417_title": {
+      "field": "title",
+      "part_name": "BlueDrill",
+      "source": "Noble gas excavator"
+    },
+    "#KerbaLoc_Part_9f660be34cacaed610130a14a3baf30bb36fd6fe8c3cd13e03033d888ef09ae2_description": {
+      "field": "description",
+      "part_name": "BlueDrill",
+      "source": "After the success of the 'Drill-o-Matic' Kerbodyne decided to repaint the units discarded from production... ehm, I mean create a new product to extract valuable gases. Now with an overheat function, for added fun!"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:36edbb49a9a3ec66bc605ebd267877c9f22364244b4c087b0b362e4442307ced",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

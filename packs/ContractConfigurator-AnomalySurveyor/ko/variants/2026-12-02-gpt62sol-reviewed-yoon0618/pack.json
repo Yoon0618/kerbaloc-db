@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "ContractConfigurator-AnomalySurveyor",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_2b1e69579e90a418cb62d163b1460b3bc00dabd89617ea81aaf9b5a5cd19c791_description": {
+      "field": "description",
+      "part_name": "mega_monolith",
+      "source": "This was found buried at Kycho Crater, and its seems to have been there for four million years. We know it's called the Monolith 9000 because Jeb found that on a recipt taped to it."
+    },
+    "#KerbaLoc_Part_f4ff49ee27515ec0110e847a530a3531928d1239e4055b0145987056504a0d89_title": {
+      "field": "title",
+      "part_name": "mega_monolith",
+      "source": "Monolith"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:48d31b126d45ba9952e1a733c1ac95c506f2d82b051cb34c0f786a5995d6130c",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

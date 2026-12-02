@@ -1,0 +1,22 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "EVATransfer",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_23245b18299995fd64a4bb8d836f068f510da4fd9ae5ef231fa1515fc3d5f3f8_title": {
+      "field": "title",
+      "part_name": "EVAfuelLine",
+      "source": "EVA Resource Transfer Pipe"
+    },
+    "#KerbaLoc_Part_aa1996b79a421bb494c2cb7df98861cb5f1659c3856b24557135d961ead659cc_description": {
+      "field": "description",
+      "part_name": "EVAfuelLine",
+      "source": "This tiny little pipe can be expanded to allow for resource transfer between two disconnected vessels. Attach the pipe start point in the VAB/SPH and connect the end point on EVA during flight."
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:5e2a731fff36237f794f9089dbb1eaf5157ce19efcb31c1856b8f742460cc057",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

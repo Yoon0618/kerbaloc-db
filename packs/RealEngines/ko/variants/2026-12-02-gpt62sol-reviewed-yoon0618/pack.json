@@ -1,0 +1,342 @@
+{
+  "keys_target": 66,
+  "keys_translated": 35,
+  "lang": "ko",
+  "mod_id": "RealEngines",
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_053fa905b159e6e6dee75ef314fef44993aae64485b7812af1743156288f0e6b_title": {
+      "field": "title",
+      "part_name": "RD0212",
+      "source": "RD0212"
+    },
+    "#KerbaLoc_Part_10ed26e00ed90f6ed83a3ebf0c1e0b145c4d4c65df6f82be3ad4c39c41d52753_description": {
+      "field": "description",
+      "part_name": "NK43engine",
+      "source": "NK43   engine for 2nd stage moon rocket N1"
+    },
+    "#KerbaLoc_Part_126b5bc4cfa3ef3d698ed9686b964f0c1ee93dac2df1bd494ac559100aaef70b_description": {
+      "field": "description",
+      "part_name": "RD0110engine",
+      "source": "RD0110  engine for 3rd stage rocket Soyuz"
+    },
+    "#KerbaLoc_Part_193cbc09dbc034d41d7b94724e3e0679d3e51d5bdbb438f88f650c58ce55b31a_title": {
+      "field": "title",
+      "part_name": "S5_98M",
+      "source": "S5_98M"
+    },
+    "#KerbaLoc_Part_1b41a8d8c87efb2ca215b204a956e76961bdd575e454b1f3e1c11dfd9c695721_description": {
+      "field": "description",
+      "part_name": "Raptor_engine",
+      "source": "This Raptor engine for rocket BFR"
+    },
+    "#KerbaLoc_Part_1b540ca9e26f65788d7e978b6b0eff386585e2b5af659ca95dfe9048ab5cad8b_title": {
+      "field": "title",
+      "part_name": "AJ10_37",
+      "source": "AJ10_37"
+    },
+    "#KerbaLoc_Part_1ca033df9036326566c8a6f0d64551e01d21186baa6ce49a1babba9e795e3cdf_title": {
+      "field": "title",
+      "part_name": "STEERING_MOTOR_RD0110engine",
+      "source": "Vernier Engine"
+    },
+    "#KerbaLoc_Part_1cc1c165c076e18a106cae21e76982674aa1e3f96011e5b7e669dfa9cf9258cd_title": {
+      "field": "title",
+      "part_name": "RD0110engine",
+      "source": "RD0110"
+    },
+    "#KerbaLoc_Part_1d8a94cfa43436f2edac4c275ac7a9d985240e91d898c33b4411a456b77e1364_description": {
+      "field": "description",
+      "part_name": "AJ10_137",
+      "source": "AJ10_137   engine for Apollo spacecraft."
+    },
+    "#KerbaLoc_Part_1fee705f304ab1419c060e90c5e9314822cec828b05dbbb6512d102d7c56fb69_title": {
+      "field": "title",
+      "part_name": "RD0124engine",
+      "source": "RD0124"
+    },
+    "#KerbaLoc_Part_20e79718e97f87d271fc335b900a877d668cfc193e6bf496f79dc77e33ce27e6_description": {
+      "field": "description",
+      "part_name": "RD0210",
+      "source": "RD0210    engine for 2nd stage rocket Proton"
+    },
+    "#KerbaLoc_Part_23c039ae94beb5a60005cd161be8403bebc16a05694ce1a65893a2d02a1e73e2_description": {
+      "field": "description",
+      "part_name": "AJ10_190",
+      "source": "AJ10_190 OMS engine for Space shuttle and Orion spacecraft."
+    },
+    "#KerbaLoc_Part_2c80b6681d5a0698ba10d76738b940cf797eabc81763267e63811f3a7263748c_description": {
+      "field": "description",
+      "part_name": "LMDE",
+      "source": "Lunar Module Descent Engine."
+    },
+    "#KerbaLoc_Part_3c561f5e18ec71690f5d0c50843ad35f463b90f44a67acef13337861e5b26fce_title": {
+      "field": "title",
+      "part_name": "NK33engine",
+      "source": "NK33"
+    },
+    "#KerbaLoc_Part_3d6de518a1cd6962c32c64cbd102f478aac16e7f9169e1422027616d3f2499e6_description": {
+      "field": "description",
+      "part_name": "rd100",
+      "source": "RD100   Soviet analog engine V2."
+    },
+    "#KerbaLoc_Part_44c2a7628938d6368a013b8fdafcc1e25dccb1481edf615194ebe4e8a3aedef4_title": {
+      "field": "title",
+      "part_name": "RD107",
+      "source": "RD107"
+    },
+    "#KerbaLoc_Part_45f7aaa4055a22422d070db8d74801bf7d7f376dc080e489c892ba20de64d458_description": {
+      "field": "description",
+      "part_name": "RD120",
+      "source": "RD120    Engine for Zenit 2nd stage"
+    },
+    "#KerbaLoc_Part_4791a74fc5fc735c0b269d639c1cb1a1daaef31b56cc24ab37d6ff678f02d5bb_title": {
+      "field": "title",
+      "part_name": "rd100",
+      "source": "RD100"
+    },
+    "#KerbaLoc_Part_47d471ec9d75713dab1901081cb050926722e68dc84acaa282e1c4787237e843_description": {
+      "field": "description",
+      "part_name": "NK33engine",
+      "source": "NK33 legendary engine for first stage rocket N-1"
+    },
+    "#KerbaLoc_Part_4b08574b829d7819077bae63df855e0d3eca498b27c43f411da292c9f1474a28_description": {
+      "field": "description",
+      "part_name": "RD180engine",
+      "source": "RD180  engine for first stage rocket Atlas"
+    },
+    "#KerbaLoc_Part_4bc1971a155bd70cf3b3846bb771eb328185fdc30a2e496b02fe569141cee91e_description": {
+      "field": "description",
+      "part_name": "RD0212",
+      "source": "RD0212    engine for 3rd stage rocket Proton"
+    },
+    "#KerbaLoc_Part_4c29e689bca0ef8ece66bab5bec0cd9929b7d8950a112ce3b7b0c7cf527f8fc5_description": {
+      "field": "description",
+      "part_name": "S5_98M",
+      "source": "S5_98M engine upper stage Fregat"
+    },
+    "#KerbaLoc_Part_4d018ca353468bee76202d2d2b4668522db6d75db34b486ccc13b2eb46a98fa1_description": {
+      "field": "description",
+      "part_name": "rd0120",
+      "source": "Rd0120  engine for 2nd stage rocket Energia"
+    },
+    "#KerbaLoc_Part_55357f29332ff586fc5307e8d26176288eaa77ae1129d5ece3dbb100406b98b4_description": {
+      "field": "description",
+      "part_name": "Raptor_Vacuum",
+      "source": "Raptor vacuum engine for BFR spacecraft"
+    },
+    "#KerbaLoc_Part_597539930cbca12f0754b61cd9ffc772f4600ecd1cf0dca54dffb1128d831cca_description": {
+      "field": "description",
+      "part_name": "AJ10_104",
+      "source": "AJ10_104  engine."
+    },
+    "#KerbaLoc_Part_5be3d1411e281430ce8b677763786e2bda046cd10463fdbac4564ff0ba9c54d8_description": {
+      "field": "description",
+      "part_name": "STEERING_MOTOR_RD0110engine",
+      "source": "Vernier Engine rd 0110,rd 0212 and NK33 \"first stage rocket Soyuz 1.2v\""
+    },
+    "#KerbaLoc_Part_5c6b6f47cac34ab5a5a3ba52eb0b9d6e7a9cea37d184eb9e460967bb93fdc6b2_title": {
+      "field": "title",
+      "part_name": "SuperDrago",
+      "source": "SuperDrago"
+    },
+    "#KerbaLoc_Part_5d7e130514186a59685fe7df421a34e2284b53fe4f6957903aed5386f58f43cb_title": {
+      "field": "title",
+      "part_name": "RD275",
+      "source": "RD275"
+    },
+    "#KerbaLoc_Part_5fe5b0e318e7171807f2893c5c7e4f488c5ef2cbddacc62f7021f4226cc9e0df_description": {
+      "field": "description",
+      "part_name": "S5_92fversion",
+      "source": "S5_92 engine upper stage Fregat"
+    },
+    "#KerbaLoc_Part_636719fa1952309f71283b1878253301e771e3875954114714f360448528d3cb_title": {
+      "field": "title",
+      "part_name": "rd0120",
+      "source": "Rd0120"
+    },
+    "#KerbaLoc_Part_6bff5c605de3033bcd8cc98c5743b5f13b5e996108ffe64736f4407740ffdf96_title": {
+      "field": "title",
+      "part_name": "RD108",
+      "source": "RD108"
+    },
+    "#KerbaLoc_Part_6c511e12f828a1cd49d1489b754bae9dd26f0180d66998f912432efb6eb18338_description": {
+      "field": "description",
+      "part_name": "RD0146engine",
+      "source": "RD0146 Angara upper stage engine"
+    },
+    "#KerbaLoc_Part_6ddf8ff3c3e5aec3a5ee6eeec80d172316e21a100404617cf31449ce11f92d3c_title": {
+      "field": "title",
+      "part_name": "RD8",
+      "source": "RD8"
+    },
+    "#KerbaLoc_Part_79051bfbb78dfc7af507d9b1b2ec007e52882488ee479d035d0ed5914930650b_description": {
+      "field": "description",
+      "part_name": "J2",
+      "source": "J2      engine for 2nd stage rocket SaturnV"
+    },
+    "#KerbaLoc_Part_8270b35b92d59bf2e58c1fc9713e722f8117806fa6b44285f9f7af08c13e8bbf_title": {
+      "field": "title",
+      "part_name": "RD180engine",
+      "source": "RD170"
+    },
+    "#KerbaLoc_Part_843146af80deebfe6649f89f6c248a6b9a830788fa0e6983ef90e4b6547f757c_title": {
+      "field": "title",
+      "part_name": "AJ10_104",
+      "source": "AJ10_104"
+    },
+    "#KerbaLoc_Part_8437b25559d923269c3f462fc61b5e0d22a108b0078848e5e44873323d1c75d4_title": {
+      "field": "title",
+      "part_name": "NK43engine",
+      "source": "NK43"
+    },
+    "#KerbaLoc_Part_86fd9bc43fa66fb3151576f9b6665ce7bf6895cf44960992066baea578a531c2_title": {
+      "field": "title",
+      "part_name": "LMAE",
+      "source": "LMDE"
+    },
+    "#KerbaLoc_Part_902188de1c146eb66b5317e02ad7c7cb34b65014aafffdef44a90f3ef6261326_title": {
+      "field": "title",
+      "part_name": "Raptor_engine",
+      "source": "Raptor"
+    },
+    "#KerbaLoc_Part_90d21d5479bfcaba9cb6b063b751de060ef951a4e72eeae0ef98e085f5ac7b7b_title": {
+      "field": "title",
+      "part_name": "SSME_Engine",
+      "source": "SSME"
+    },
+    "#KerbaLoc_Part_97f385848476b9dfa5100ab8681eccf33fad8576510aa0ad35472feaa31e8bbc_title": {
+      "field": "title",
+      "part_name": "RD0210",
+      "source": "RD0210"
+    },
+    "#KerbaLoc_Part_9b1d95f64c0b908c171fa2ee1cc2359bf845962f52bc44206f125c3632af7f59_description": {
+      "field": "description",
+      "part_name": "SuperDrago",
+      "source": "SuperDrago   engine for Dragon2 spacecraft"
+    },
+    "#KerbaLoc_Part_9f3af1e379946b1bf7e2e2b584fc513f71af336135652a9c2cfb16506faa1230_title": {
+      "field": "title",
+      "part_name": "RD170engine",
+      "source": "RD170"
+    },
+    "#KerbaLoc_Part_a171043d781faf1b380fdf23906af4427b1b676b8c8fd349ad9989218bf13b7a_description": {
+      "field": "description",
+      "part_name": "RD170engine",
+      "source": "RD170 engine for Zenit and Energia first stage (Block A)"
+    },
+    "#KerbaLoc_Part_a38f1f3e9c83de2cd98f7bfd65d24e122194082aad1befeb46170f8461f9156b_title": {
+      "field": "title",
+      "part_name": "AJ10_137",
+      "source": "AJ10_137"
+    },
+    "#KerbaLoc_Part_a7c3473ffa2eefa7f22cf2dccd9f8312fb3b361c56f104ed5c3c6c3ea6ccce5d_title": {
+      "field": "title",
+      "part_name": "RD120",
+      "source": "RD120"
+    },
+    "#KerbaLoc_Part_a8242b3fc86d1d9751b1edeb965a3ec433d69f399ae8268193806cc46ed1c525_description": {
+      "field": "description",
+      "part_name": "RD275",
+      "source": "RD275    engine for 1st stage rocket Proton"
+    },
+    "#KerbaLoc_Part_a957c6316e144645079767778275b47cbb0d1f73eb31ea90a52cde4ad02e3851_description": {
+      "field": "description",
+      "part_name": "AJ10_37",
+      "source": "AJ10_37  engine."
+    },
+    "#KerbaLoc_Part_b4e5c142c897e7c7765b6bb94fc345e8f58de5ab45079c1e750bfdbd84889c0c_description": {
+      "field": "description",
+      "part_name": "RD108",
+      "source": "RD108    engine for 2nd stage rocket R7"
+    },
+    "#KerbaLoc_Part_be9bc375e37b2fc88186a6fd73c3365c9e7d6333f2965daad44fbde248cad78c_title": {
+      "field": "title",
+      "part_name": "LMDE",
+      "source": "LMDE"
+    },
+    "#KerbaLoc_Part_beab17897d02d99e00a7d28f011f8f8527714814efaaafd652c2ec2d1ddedcbd_title": {
+      "field": "title",
+      "part_name": "RD191engine",
+      "source": "RD191"
+    },
+    "#KerbaLoc_Part_bf02faa6a8a46039327457b845eddf7bb8d41137b23264dba4cdf302f4b95076_description": {
+      "field": "description",
+      "part_name": "RD107",
+      "source": "RD107   engine for 1st stage rocket R7"
+    },
+    "#KerbaLoc_Part_c0648631ce967bfe0971ea60b651096088c63e4134d1e2c13f037901d9e541cc_description": {
+      "field": "description",
+      "part_name": "A7",
+      "source": "A7    Engine for U.S. red stone rocket."
+    },
+    "#KerbaLoc_Part_c2d1b78b789a508029d46487128fd5abca3e4f27d86361ca6f9069b74115bc69_title": {
+      "field": "title",
+      "part_name": "J2",
+      "source": "J2"
+    },
+    "#KerbaLoc_Part_c691e12a59f817ecad92684f0ed8cb53fd055206b4e1c282f9f90efe086fdd7c_description": {
+      "field": "description",
+      "part_name": "RD0124engine",
+      "source": "RD0124    engine for 2nd stage rocket Angara"
+    },
+    "#KerbaLoc_Part_cf4d7a96d8c31ac615a15e2b3065e21677a9e38f06f2bdb8f567bcefe8356e10_title": {
+      "field": "title",
+      "part_name": "AJ10_190",
+      "source": "AJ10_190"
+    },
+    "#KerbaLoc_Part_d13cba8ad73c2de3d35491031e2630978201034104fde1bf66869cee39e668ab_description": {
+      "field": "description",
+      "part_name": "RD191engine",
+      "source": "RD191   engine for 1st stage rocket Angara"
+    },
+    "#KerbaLoc_Part_d4cbe71119be26a34f66df9d8595e45f79c1803aaa941aaa6fb9aa335b90dfd6_title": {
+      "field": "title",
+      "part_name": "A7",
+      "source": "A7"
+    },
+    "#KerbaLoc_Part_d5355b9f12afa87bf259e667bb43168b8048155c5753fbac382f127f8546bf97_description": {
+      "field": "description",
+      "part_name": "RD8",
+      "source": "RD8   Vernier engine for 2nd stage rocket Zenit"
+    },
+    "#KerbaLoc_Part_d687fee70e4fb63b3c68358fa6fe2d3966645dbd72dca8709be787b9d562c65c_title": {
+      "field": "title",
+      "part_name": "Raptor_Vacuum",
+      "source": "Raptor vacuum"
+    },
+    "#KerbaLoc_Part_d7f8152798d3453f3347e50f6113babb771c95be904363e317c4a5260caf9f5b_description": {
+      "field": "description",
+      "part_name": "LMAE",
+      "source": "Lunar Module Accent Engine."
+    },
+    "#KerbaLoc_Part_da9ada9bfed7bf81bf50b2bfbeafe3dcf2ef5bfd2f8a03694edf21bd4ae75ba0_title": {
+      "field": "title",
+      "part_name": "RD0146engine",
+      "source": "RD0146"
+    },
+    "#KerbaLoc_Part_e777b5e81cd3908a8c17c4aa2c8c7789aafa2b2d0d85bab9f8ba6e2612b8df73_description": {
+      "field": "description",
+      "part_name": "RD58",
+      "source": "11D58    DM and Buran engine."
+    },
+    "#KerbaLoc_Part_eb524edac852c57629303ea50bf022fe065f1f2027f71ce924b86b4df29a9cb3_title": {
+      "field": "title",
+      "part_name": "RD58",
+      "source": "RD58"
+    },
+    "#KerbaLoc_Part_fb78bd1058fc928f6843751bf09d985159131ed8e3812f3c74411f41aef48322_title": {
+      "field": "title",
+      "part_name": "S5_92fversion",
+      "source": "S5_92"
+    },
+    "#KerbaLoc_Part_fd5b9fad11d901dadc07d88d4731adf4b3cd0dbf652bcb4b58e113f26d134c2e_description": {
+      "field": "description",
+      "part_name": "SSME_Engine",
+      "source": "SSME  engine for 2nd stage SpaceShuttle and SLS"
+    }
+  },
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:065195334401927aa2e32cc240de4441acec57153cd257b5b7ffb0c13c3bc299",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

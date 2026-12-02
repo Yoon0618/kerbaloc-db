@@ -1,0 +1,385 @@
+{
+  "schema": "kerbaloc/pack@1",
+  "lang": "ko",
+  "mod_id": "USI-FTT",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
+  "src_sha256": "v1:sha256:9b16fc86e84d68ebaffdddfee502d3e4c444d15165fc176de0f699273f33601f",
+  "keys_translated": 74,
+  "keys_target": 74,
+  "model": "gpt-6.2-sol",
+  "part_fields": {
+    "#KerbaLoc_Part_01298f4ffa00d24151c14be3c17faad40d8a40c2bb9b5b1aa6f2418c5131db84_description": {
+      "part_name": "FTT_Structural_500_07",
+      "field": "description",
+      "source": "A structural adapter for converting between 5m and 3.75m parts."
+    },
+    "#KerbaLoc_Part_022921813eda0e868546a88cde28b1f109a1c43231d79809b74e4e12fdcb0705_description": {
+      "part_name": "FTT_Command_375_01",
+      "field": "description",
+      "source": "TBD"
+    },
+    "#KerbaLoc_Part_02d29d1c5a3e90342cbcd00158160d9b6acdec3d2acbd537c892a52ec39ba73e_title": {
+      "part_name": "FTT_Pod_375_01",
+      "field": "title",
+      "source": "'Orca' Command Module"
+    },
+    "#KerbaLoc_Part_0a29b7e93b6afc3fa3418f0dcae1097ef5c006316e558f4e551e817590437673_description": {
+      "part_name": "FTT_CargoBay_375_01",
+      "field": "description",
+      "source": "A large 3.75m cargo bay, perfect for hauling Kontainers!"
+    },
+    "#KerbaLoc_Part_0a2a8da215cc1d0bc54fe86c4908f09c28a5f025f75a98c188d4f9f4f7a68160_title": {
+      "part_name": "FTT_DuctedFan_Med",
+      "field": "title",
+      "source": "Medium Ducted Fan Engine"
+    },
+    "#KerbaLoc_Part_0ce05c2a48c524a1b5f15b3be17a972f9eee0340fe186243fbe22875283ffef6_description": {
+      "part_name": "FTT_DuctedFan_Jumbo",
+      "field": "description",
+      "source": "A large counter-rotating ducted fan engine, with both traditional engine throttle controls as well as limited RCS controls.  Use with a power reactor is recommended."
+    },
+    "#KerbaLoc_Part_0d50badf6df3c6cde037184e47fb40d02119f58f8bbd980b3336aee63f0822c7_title": {
+      "part_name": "FTT_CargoBay_375_01",
+      "field": "title",
+      "source": "'Honeybadger' Cargo Bay (3.75 x 5 m)"
+    },
+    "#KerbaLoc_Part_15676078c195c38f6765943445f61eba0e956c20507623d69ada775b4643e853_title": {
+      "part_name": "FTT_Engine_375_02",
+      "field": "title",
+      "source": "'Honeybadger' VTOL Atmospheric Engine"
+    },
+    "#KerbaLoc_Part_17c5252505328396b6a1e91c1038b2112f15f2415ef5865f33933a1a92143bfd_title": {
+      "part_name": "FTT_Structural_500_01",
+      "field": "title",
+      "source": "StarLifter Cargo Adapter"
+    },
+    "#KerbaLoc_Part_19017236f262275dc0d57877eca2f58dd1a4dfbd17c86a661f516b1d57440b28_description": {
+      "part_name": "FTT_SAS_0125",
+      "field": "description",
+      "source": "TBD"
+    },
+    "#KerbaLoc_Part_1dd9e368329f9f83f9f315b2f13f227615e6a1ed357c2b95cdbe5dd6d459f8db_title": {
+      "part_name": "FTT_DuctedFan_Atl",
+      "field": "title",
+      "source": "'Atlas' Ducted Fan Engine"
+    },
+    "#KerbaLoc_Part_214f4511eb9bd29c68a46b699e4f61b4d62cafff53895b7672bfa6e4c30ff77a_title": {
+      "part_name": "FTT_Structural_500_08",
+      "field": "title",
+      "source": "5m-2.5m adapter"
+    },
+    "#KerbaLoc_Part_2a2adda0495dafcb186ba03c0c5cca26c176f3bade33969bd79692b83d8b715e_description": {
+      "part_name": "FTT_DuctedFan_Atl",
+      "field": "description",
+      "source": "A large counter-rotating ducted fan engine, with both traditional engine throttle controls as well as limited RCS controls.  Use with a power reactor is recommended."
+    },
+    "#KerbaLoc_Part_2d5063872b1e55f35adafffcf645cb26914be0dd4c321a6bddbe7cae689d40b7_description": {
+      "part_name": "FTT_Engine_375_01",
+      "field": "description",
+      "source": "Inline liquid fueled VTOL engine"
+    },
+    "#KerbaLoc_Part_35b9ff7478cfd51bff41c94193bcaeb77f8433cc02939dd1f5a206c34a41c7d7_description": {
+      "part_name": "FTT_Structural_500_06",
+      "field": "description",
+      "source": "An adapter for connecting a StarLifter's cargo modules to round parts.  Totally not a short truss that fell on it's side and was scrunched."
+    },
+    "#KerbaLoc_Part_389fb3de5b71931d75f81f80d1ddf1f0b63461ea887076b03a8ac1d1f906c102_title": {
+      "part_name": "FTT_Structural_500_04",
+      "field": "title",
+      "source": "StarLifter Cargo Rack (Small)"
+    },
+    "#KerbaLoc_Part_3f87777be534d1d2f44f794b6e39d6e26d25e8061cb8b72bdd2a98993d3a4ca8_description": {
+      "part_name": "FTT_Structural_500_05",
+      "field": "description",
+      "source": "A cargo rack for the StarLifter transport, capable of accomodating Kontainers as well as adapter racks for stack rocket components."
+    },
+    "#KerbaLoc_Part_441fad1637ca287a20ceaf7aa90f91c4c6c52ae5dd67e650d88ade50cf85def7_title": {
+      "part_name": "FTT_Structural_500_10",
+      "field": "title",
+      "source": "5x5 Quad Adapter"
+    },
+    "#KerbaLoc_Part_46d7cc29c8176905a4f6d1f0971de40233ed4bb264a6648f8f50f7e10889aa9a_title": {
+      "part_name": "FTT_Structural_500_03",
+      "field": "title",
+      "source": "StarLifter Outrigger"
+    },
+    "#KerbaLoc_Part_4b607745c29bfeeea39fb8224ea981261e0acc99adc0b73fea7ecd04f190fb35_description": {
+      "part_name": "FTT_SAS_0250",
+      "field": "description",
+      "source": "TBD"
+    },
+    "#KerbaLoc_Part_595c40efc97fb7b336dcd5d42e54cd4a7a81f0115b6ad03ab11aac61adce2890_description": {
+      "part_name": "FTT_Structural_500_03",
+      "field": "description",
+      "source": "A heavy, radially attached outrigger for the StarLifter transport."
+    },
+    "#KerbaLoc_Part_5a1fe9fd7c79a07e3b98927b0fcc03b4d0260a9a41e9c238c7abedef3d9aead8_description": {
+      "part_name": "FTT_Structural_375_04",
+      "field": "description",
+      "source": "End cap for the Honeybadger transport"
+    },
+    "#KerbaLoc_Part_5f2837e539192fe8c1e590f78a87f3b5cb1d1c52aa615c09b9a0b97793c6201a_description": {
+      "part_name": "FTT_Control_375_01",
+      "field": "description",
+      "source": "3.75m control module with built in SAS and RCS thrusters"
+    },
+    "#KerbaLoc_Part_6477fb3e4be32c43626b71d91e6c7fc7424ac9b70dc0bc00deefd10b2107a4b9_description": {
+      "part_name": "FTT_Pod_375_01",
+      "field": "description",
+      "source": "A large command module with ample crew space for long journeys.  Designed for use with StarLifter transport ships, this module includes the bridge, crew quarters, and the ship's battery banks."
+    },
+    "#KerbaLoc_Part_64d027a7c5aa675e5850246f8daafa5c8f4c1d6e3d5e30f2913bfe5b8493ccf8_title": {
+      "part_name": "FTT_Structural_375_01",
+      "field": "title",
+      "source": "'Honeybadger' Outrigger"
+    },
+    "#KerbaLoc_Part_66582a47064285edbf26c5d003e67372ca52050535eb08125ebb6f482489b88f_description": {
+      "part_name": "FTT_Structural_375_03",
+      "field": "description",
+      "source": "TBD"
+    },
+    "#KerbaLoc_Part_681dd0056e30270a0d3b0ead64d2f47ea8e17ab38c21cb1d0a1ad7777d778c55_description": {
+      "part_name": "FTT_Structural_375_05",
+      "field": "description",
+      "source": "A radial outrigger for connecting 3.75m components"
+    },
+    "#KerbaLoc_Part_6d0f6643f5e455e8e18856dcea560819f999ccfa2c325d6ba9a8392f1bf1029c_description": {
+      "part_name": "FTT_Structural_500_04",
+      "field": "description",
+      "source": "A cargo rack for the StarLifter transport, capable of accomodating Kontainers as well as adapter racks for stack rocket components."
+    },
+    "#KerbaLoc_Part_6f79da896c675481f28ebcb2a65da1dadc7dfa221ef99975a86b6f84616892dc_description": {
+      "part_name": "FTT_Reactor_500_01",
+      "field": "description",
+      "source": "Weighing in at over twenty tons, this nuclear reactor provides ample power for StarLifter-class freighters."
+    },
+    "#KerbaLoc_Part_71827ca4ac0d036012408e5b32cf5332ce519048d49ea525780910d4ea534cf0_description": {
+      "part_name": "FTT_Structural_375_01",
+      "field": "description",
+      "source": "An inline part with two radial outriggers for connecting 3.75m components"
+    },
+    "#KerbaLoc_Part_72b68f51e3501a6b194dc932ffcd866c1b910c9c77679f2e4293a02bcc6cd785_title": {
+      "part_name": "FTT_Control_375_01",
+      "field": "title",
+      "source": "'Honeybadger' Control Module"
+    },
+    "#KerbaLoc_Part_7a6608ffc93fc7472ababb4a6eed59b6702cb909569e316c95ef02793fc657ea_title": {
+      "part_name": "FTT_SAS_0750",
+      "field": "title",
+      "source": "Inline SAS Module (7.5m)"
+    },
+    "#KerbaLoc_Part_804bcb9cfa99b8c963f140668f183e5b2bcf36d54ec86a2f527f82624d71fffa_title": {
+      "part_name": "FTT_Reactor_500_01",
+      "field": "title",
+      "source": "StarLifter Nuclear Reactor"
+    },
+    "#KerbaLoc_Part_811f4f869a3054887bfcf6c6d49415fcafe3c162266bfd838f788a91fdcabeb0_title": {
+      "part_name": "FTT_Structural_375_02",
+      "field": "title",
+      "source": "'Honeybadger' Engine Cowling"
+    },
+    "#KerbaLoc_Part_822a29635f66ab752ae0a82daeac6d56c7acf829eb1d402c772073dc36bb1b61_description": {
+      "part_name": "FTT_Structural_500_02",
+      "field": "description",
+      "source": "A small (2.5m length) truss for Starlifter transports with ample surface attachment space."
+    },
+    "#KerbaLoc_Part_8ebf06810935d73b52929f0a903480c7e794d6644d041f42d1f7d51ff21c92d1_title": {
+      "part_name": "FTT_Engine_375_01",
+      "field": "title",
+      "source": "'Honeybadger' VTOL Engine"
+    },
+    "#KerbaLoc_Part_8ec9556dbe8385a0cf4248d5ec4992b43932c56b8793db04a01fe62e4ec62681_title": {
+      "part_name": "FTT_Structural_375_04",
+      "field": "title",
+      "source": "FTT End Cap"
+    },
+    "#KerbaLoc_Part_8f274ef3cb1d2e1f7aff83286808159f47569ce64715b4f860a2de350924ea8d_title": {
+      "part_name": "FTT_SAS_1000",
+      "field": "title",
+      "source": "Inline SAS Module (10m)"
+    },
+    "#KerbaLoc_Part_930e55a53a4889e5d7eaf140cafb64644eb2a75d7eeaf328ee529eb5c07ed233_description": {
+      "part_name": "FTT_DuctedFan_Lg",
+      "field": "description",
+      "source": "A large counter-rotating ducted fan engine, with both traditional engine throttle controls as well as limited RCS controls.  Use with a power reactor is recommended."
+    },
+    "#KerbaLoc_Part_a173c6c64852165d82ea2e3bfbd9a57fd07b0e381b0452afd1c8928e9687b5f2_description": {
+      "part_name": "FTT_SAS_1000",
+      "field": "description",
+      "source": "TBD"
+    },
+    "#KerbaLoc_Part_a73f79faffb7287d26f23d51c78001e6395da4d85389b9b99c0ab91ce7789a94_description": {
+      "part_name": "FTT_SAS_0750",
+      "field": "description",
+      "source": "TBD"
+    },
+    "#KerbaLoc_Part_ab61f52b9142bbf77aacea3d6510c26bafe71afec8f2e4ec7f69a54484deb9d1_title": {
+      "part_name": "FTT_Structural_500_02",
+      "field": "title",
+      "source": "StarLifter short truss"
+    },
+    "#KerbaLoc_Part_ac7e6b7347b82381732ca17b9ee9adfd30e091e1a61633568d65d556380fc84c_title": {
+      "part_name": "FTT_SAS_0187",
+      "field": "title",
+      "source": "Inline SAS Module (1.875m)"
+    },
+    "#KerbaLoc_Part_acd5d1ec6215b2f08758fa475380bbe79e401b4eedded7fbb5e7a579b98ea96c_description": {
+      "part_name": "FTT_SAS_0500",
+      "field": "description",
+      "source": "TBD"
+    },
+    "#KerbaLoc_Part_af83961e61b4878f658350dd77d208220bf0cfa207b3b297d0ca6f71bac527f7_title": {
+      "part_name": "FTT_Cargo_375_01",
+      "field": "title",
+      "source": "'Honeybadger' Cargo Pod"
+    },
+    "#KerbaLoc_Part_b23726a6e8ec905b2b519e39fc06f3661206cac7aad7891d6d6b85ee74af4cc3_title": {
+      "part_name": "FTT_DuctedFan_Jumbo",
+      "field": "title",
+      "source": "Jumbo Ducted Fan Engine"
+    },
+    "#KerbaLoc_Part_b296aed3dcd0f91913919fcf06692efd1fe439442c9d9adb82da82dc17b5cf65_description": {
+      "part_name": "FTT_Structural_500_09",
+      "field": "description",
+      "source": "An adapter for connecting a single 5m part to four 2.5m parts."
+    },
+    "#KerbaLoc_Part_b2f603640cbd741703dd7cd6c04f6e2fe194c84d04840a0880f1918ea66a0bb4_title": {
+      "part_name": "FTT_Structural_500_09",
+      "field": "title",
+      "source": "5m Quad Adapter"
+    },
+    "#KerbaLoc_Part_b55b5947de2ebc997206126eae98cf0f843abfcf1b87ee043ea074b30a1aa47f_title": {
+      "part_name": "FTT_Structural_500_07",
+      "field": "title",
+      "source": "5m to 3.75m adapter"
+    },
+    "#KerbaLoc_Part_b5d5a21b15266a0019e17cb6f97a25d67c816556fc668fae468ec9554a407b77_title": {
+      "part_name": "FTT_SAS_0125",
+      "field": "title",
+      "source": "Inline SAS Module (1.25m)"
+    },
+    "#KerbaLoc_Part_b6430fc6049031078e6acc88fded66bb2bf8630bc36a21de524933c093dac462_description": {
+      "part_name": "FTT_SAS_0375",
+      "field": "description",
+      "source": "TBD"
+    },
+    "#KerbaLoc_Part_be792f1de13bf5606c38acdc430e28a8837a7aa01834d443d9f64fc283eeb16c_description": {
+      "part_name": "FTT_Structural_375_02",
+      "field": "description",
+      "source": "TBD"
+    },
+    "#KerbaLoc_Part_c1aaff1390c549493e80148a3c8e8a1f5a58cad70f2933f63bcc208e587efc20_description": {
+      "part_name": "FTT_SAS_0187",
+      "field": "description",
+      "source": "TBD"
+    },
+    "#KerbaLoc_Part_c2b2f2b8ab8438ff14ca16d324ea80e2ebe49029ec99b860a5c58c1f12b6c96b_title": {
+      "part_name": "FTT_SAS_0500",
+      "field": "title",
+      "source": "Inline SAS Module (5m)"
+    },
+    "#KerbaLoc_Part_c2eacc452d587bdcfff8f9d3fe1f6d102191ac66c5ce202cae1ab7055728027b_title": {
+      "part_name": "FTT_DuctedFan_Lg",
+      "field": "title",
+      "source": "Large Ducted Fan Engine"
+    },
+    "#KerbaLoc_Part_c79f782667abe57650acc44699e809a69c71db6ff25d2f077c7099de71322868_title": {
+      "part_name": "FTT_SAS_0250",
+      "field": "title",
+      "source": "Inline SAS Module (2.5m)"
+    },
+    "#KerbaLoc_Part_c8c3e4af51431ba2db44437584133b6eaa777016e85d39cdbc4f569a5adeb938_title": {
+      "part_name": "FTT_Command_375_01",
+      "field": "title",
+      "source": "'Honeybadger' Command Pod"
+    },
+    "#KerbaLoc_Part_ca280ee74a569d60bb5864ccd283981c2b0f7bb23e072df62ccd9d599bde4993_title": {
+      "part_name": "FTT_Structural_500_06",
+      "field": "title",
+      "source": "5m-Flat to 5m adapter"
+    },
+    "#KerbaLoc_Part_ce399ea5d16c28c47a6e6d1f69fe87bb5153df851cc49b6bcfe6b439ac26a560_title": {
+      "part_name": "FTT_Service_375_01",
+      "field": "title",
+      "source": "'Honeybadger' Nuclear Reactor"
+    },
+    "#KerbaLoc_Part_cfe64b9d9f70b796af86efe54bc94014b84f99614cd333a331786569e5c1bcce_title": {
+      "part_name": "FTT_Cargo_375_02",
+      "field": "title",
+      "source": "'Honeybadger' Cargo Pod (Jumbo)"
+    },
+    "#KerbaLoc_Part_d00a5a9154b43418fc15cd185b009250e7befc68cbbd025f41df569943e38457_title": {
+      "part_name": "FTT_Structural_500_05",
+      "field": "title",
+      "source": "StarLifter Cargo Rack (Large)"
+    },
+    "#KerbaLoc_Part_d3fb5f3d741c2f2c349889999b569aae46bef9ecda4521f67bfec3bc418fdbcc_title": {
+      "part_name": "FTT_SAS_0375",
+      "field": "title",
+      "source": "Inline SAS Module (3.75m)"
+    },
+    "#KerbaLoc_Part_d56ceb207725de096c9d816859c8fd27d4a8809505d703a9b6b6bdc879a5cd57_description": {
+      "part_name": "FTT_Cargo_375_01",
+      "field": "description",
+      "source": "TBD"
+    },
+    "#KerbaLoc_Part_d8fb7dc3bc2cd2844a988debc4d718c60d533c4466b56c6d332a519de695fa23_title": {
+      "part_name": "FTT_Structural_375_05",
+      "field": "title",
+      "source": "'Honeybadger' Radial Outrigger"
+    },
+    "#KerbaLoc_Part_d99b580926d1eb790191e6d41dd38748809577483906aefb3be00f5362c9f105_description": {
+      "part_name": "FTT_Structural_500_08",
+      "field": "description",
+      "source": "An adapter for connecting 5m and 2.5m parts."
+    },
+    "#KerbaLoc_Part_df67e18be4f59e72a96d91d6028dbe84a1749d91fdecf52aa0b9eb551796c1d8_description": {
+      "part_name": "FTT_Structural_500_01",
+      "field": "description",
+      "source": "Designed to fit inside StarLifter cargo bays, this lightweight adapter lets you store multiple stacks of 2.5m and 3.75m components for transport."
+    },
+    "#KerbaLoc_Part_e21148b7c5f79bac4461933091a96ef94d22f5e52711480710d86a0065e5ebb7_description": {
+      "part_name": "FTT_Cargo_375_02",
+      "field": "description",
+      "source": "A large cargo pod with integrated mounting points for the Honeybadger transport"
+    },
+    "#KerbaLoc_Part_e2cfec5c29200e117c44fac2028d142309637b26f52a818e145ff99437d2a9bc_description": {
+      "part_name": "FTT_Structural_500_10",
+      "field": "description",
+      "source": "An adapter for connecting a single 5m part to four other 5m parts."
+    },
+    "#KerbaLoc_Part_e332833736b48612dc03e7c6b4c0aa79a752f65644c99e6fa039bea2d20622de_title": {
+      "part_name": "FTT_Ballute_250",
+      "field": "title",
+      "source": "Ballute - 2.5m"
+    },
+    "#KerbaLoc_Part_eb438fc4554e6675531a077ece30204462c3807c94439352ee108f4d451a9516_description": {
+      "part_name": "FTT_Engine_375_02",
+      "field": "description",
+      "source": "A large, inline counter-rotating ducted fan engine.  Use with a power reactor is recommended."
+    },
+    "#KerbaLoc_Part_ef6746d5e7898eab2a81db3548f81f58d3616fd431d94b2882d7683fa575843a_title": {
+      "part_name": "FTT_Structural_375_03",
+      "field": "title",
+      "source": "FTT 3-2 Adapter"
+    },
+    "#KerbaLoc_Part_efcae743e77de1333ad2bf4aa818b0a79bac66f58734a4e13bf50f7159b6e41e_description": {
+      "part_name": "FTT_Service_375_01",
+      "field": "description",
+      "source": "A compact nuclear reactor for the Honeybadger transport."
+    },
+    "#KerbaLoc_Part_f3cfa008d6c64549c280106061ec5369d5be7ed2e677737ddc63dd39f97990d0_description": {
+      "part_name": "FTT_DuctedFan_Med",
+      "field": "description",
+      "source": "A mid-sized counter-rotating ducted fan engine, with both traditional engine throttle controls as well as limited RCS controls.  Use with a power reactor is recommended."
+    },
+    "#KerbaLoc_Part_feb1494021f168e3a21f71c01f7925f9a0c102c94eb3dbd189264fd378346c77_description": {
+      "part_name": "FTT_Ballute_250",
+      "field": "description",
+      "source": "TBD"
+    }
+  },
+  "scan_scope": "collected_inputs_only",
+  "requires_full_gamedata_source_match_before_install": true,
+  "install_ready": false
+}
