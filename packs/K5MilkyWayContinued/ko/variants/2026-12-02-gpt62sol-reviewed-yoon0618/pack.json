@@ -1,72 +1,10 @@
 {
-  "keys_target": 24,
-  "keys_translated": 23,
+  "keys_target": 12,
+  "keys_translated": 11,
   "lang": "ko",
   "mod_id": "K5MilkyWayContinued",
   "model": "gpt-6.2-sol",
-  "part_fields": {
-    "#KerbaLoc_Part_125820cb54c536f2de7b0d4399dcf3104f4564649207fca9b57b3eee8a079166_description": {
-      "field": "description",
-      "part_name": "K5Stabilizer",
-      "source": "Not yet."
-    },
-    "#KerbaLoc_Part_12a78880d028e592ffc1ec0465cfdc5f265680dfabe1c1358e63244f491618df_description": {
-      "field": "description",
-      "part_name": "K5MainGear",
-      "source": "Not yet."
-    },
-    "#KerbaLoc_Part_3f8e17cbdffdbb7cfde869fa27435fa12d4f98407f4360e944fb92e17e0c71ca_description": {
-      "field": "description",
-      "part_name": "K5Elevon",
-      "source": "Not yet."
-    },
-    "#KerbaLoc_Part_7add240ccf2885ed5c22b5c572a6037d2899a9d7e22d02858094b98b7879081f_description": {
-      "field": "description",
-      "part_name": "K5Ttail",
-      "source": "Not yet."
-    },
-    "#KerbaLoc_Part_843a6f1c69957d05c51aca3efebb67281bed6d270177f2fbd1d09ea68405c896_description": {
-      "field": "description",
-      "part_name": "K5AirBrake",
-      "source": "Not yet."
-    },
-    "#KerbaLoc_Part_94e50b7ae302f9ff6580d5c5d5dfb396a49cc998d500882e08bf813281acebfe_description": {
-      "field": "description",
-      "part_name": "K5Wing",
-      "source": "Not yet."
-    },
-    "#KerbaLoc_Part_b30db66f7ee9b5549caeb3dda12b2c05bc03452f51d99831151fdf2cf226ccdd_description": {
-      "field": "description",
-      "part_name": "K5FrontGear",
-      "source": "Not yet."
-    },
-    "#KerbaLoc_Part_b8ecb0e33874946ec81e76b033882b0b8954abcd609986915286ef55165f8bbb_description": {
-      "field": "description",
-      "part_name": "K5Flaps",
-      "source": "Not yet."
-    },
-    "#KerbaLoc_Part_bffbc7b76ea3018d8ee9e2ea3bc02c62a49bfe868565d2467c1475b32c18956f_description": {
-      "field": "description",
-      "part_name": "K5AftFuselage",
-      "source": "Not yet."
-    },
-    "#KerbaLoc_Part_c4fbcca0b7146027202ee6d10d0eae30e5144b2430d85c06f9d482efc2256b41_description": {
-      "field": "description",
-      "part_name": "K5ForwardFuselage",
-      "source": "Not yet."
-    },
-    "#KerbaLoc_Part_d95452e48fd9ccadb7362ba306bf3105cec876ed4cf952687bc35f855061aebd_description": {
-      "field": "description",
-      "part_name": "K5_KF6Engine",
-      "source": "Not yet."
-    },
-    "#KerbaLoc_Part_de75d40d288f248c01dfd3dc6029b3807101660df20f59596301f5c96156a88e_description": {
-      "field": "description",
-      "part_name": "K5MidFuselage",
-      "source": "Not yet."
-    }
-  },
   "schema": "kerbaloc/pack@1",
-  "src_sha256": "v1:sha256:a69a42ba0faa73b2bf862e745dd24658fa8a3358eb61cec3076799bcb7c38aed",
+  "src_sha256": "v1:sha256:f126bb8c5c66d570e20a5101178262b46544c48c5f649288c1f05db843de0a09",
   "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
 }

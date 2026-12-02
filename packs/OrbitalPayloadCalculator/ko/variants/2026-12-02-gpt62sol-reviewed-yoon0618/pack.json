@@ -1,6 +1,6 @@
 {
   "keys_target": 131,
-  "keys_translated": 131,
+  "keys_translated": 127,
   "lang": "ko",
   "mod_id": "OrbitalPayloadCalculator",
   "model": "gpt-6.2-sol",

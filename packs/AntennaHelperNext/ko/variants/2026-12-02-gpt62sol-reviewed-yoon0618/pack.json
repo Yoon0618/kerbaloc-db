@@ -1,6 +1,6 @@
 {
   "keys_target": 64,
-  "keys_translated": 64,
+  "keys_translated": 61,
   "lang": "ko",
   "mod_id": "AntennaHelperNext",
   "model": "gpt-6.2-sol",

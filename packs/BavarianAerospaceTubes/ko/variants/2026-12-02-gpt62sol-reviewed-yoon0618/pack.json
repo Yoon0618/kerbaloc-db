@@ -1,6 +1,6 @@
 {
   "keys_target": 64,
-  "keys_translated": 64,
+  "keys_translated": 48,
   "lang": "ko",
   "mod_id": "BavarianAerospaceTubes",
   "model": "gpt-6.2-sol",

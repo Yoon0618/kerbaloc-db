@@ -1,32 +1,10 @@
 {
-  "keys_target": 43,
-  "keys_translated": 36,
+  "keys_target": 39,
+  "keys_translated": 32,
   "lang": "ko",
   "mod_id": "GRAPES",
   "model": "gpt-6.2-sol",
-  "part_fields": {
-    "#KerbaLoc_Part_0ee88eebb9f33a352f171b58c9d9d21d9b190e3a3638f80fa674bef67e9e76df_title": {
-      "field": "title",
-      "part_name": "FuelCard",
-      "source": "Fuel Card"
-    },
-    "#KerbaLoc_Part_522384cb2a21f200cc114a518f570bbdefc56bd8618f48f67b14cf7fb5184ff0_description": {
-      "field": "description",
-      "part_name": "grapegasstation",
-      "source": "Much like an avarice child sticking their finger in every cupcake at a party to claim it as their's, this sign does the same for Uranus Gas when added to a space station. However, this will allow you to refuel without the hassle of mining and transporting fuel, which is useful, unlike the child who will probably just vomit everywhere."
-    },
-    "#KerbaLoc_Part_936ecfefab2a585eb0ed92f6fe5286a14a8d50a57c8c151fedc5047c304ec3c7_title": {
-      "field": "title",
-      "part_name": "grapegasstation",
-      "source": "Gas, Repairs And Probably Expensive Snacks"
-    },
-    "#KerbaLoc_Part_f76b59ebfb05959a974091e17783e20dd487ddbf30234f95fdd8312e43654ca7_description": {
-      "field": "description",
-      "part_name": "FuelCard",
-      "source": "A fuel purchasing card. It's a card to purchase fuel with. Who knew?"
-    }
-  },
   "schema": "kerbaloc/pack@1",
-  "src_sha256": "v1:sha256:b89effad2d6bd41386bac89ed3eee669c010a4c7200e8943d90d66caa5093e00",
+  "src_sha256": "v1:sha256:7824dfabf972012dbd2365aa2f7cdc1e09ed46fb077cbffbc99ef35147be5533",
   "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
 }

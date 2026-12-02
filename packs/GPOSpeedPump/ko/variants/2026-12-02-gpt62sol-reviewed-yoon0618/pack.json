@@ -1,6 +1,6 @@
 {
   "keys_target": 16,
-  "keys_translated": 16,
+  "keys_translated": 14,
   "lang": "ko",
   "mod_id": "GPOSpeedPump",
   "model": "gpt-6.2-sol",

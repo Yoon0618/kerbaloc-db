@@ -1,27 +1,10 @@
 {
-  "keys_target": 5,
-  "keys_translated": 2,
+  "keys_target": 2,
+  "keys_translated": 1,
   "lang": "ko",
   "mod_id": "GravityIssue",
   "model": "gpt-6.2-sol",
-  "part_fields": {
-    "#KerbaLoc_Part_28076d519e916144bef16c66a12dc0d08ca8191a4a4c92af39d2e9ed9c00a50a_description": {
-      "field": "description",
-      "part_name": "JACKLYN_LPV",
-      "source": "Blue Origin's barge"
-    },
-    "#KerbaLoc_Part_49d7b84820dd1d49e6b1c23d104546bef34c0a376e5bf67adfde503286c9773d_title": {
-      "field": "title",
-      "part_name": "LH_SPX_ASOG",
-      "source": "A Shortfall of Gravitas"
-    },
-    "#KerbaLoc_Part_a53d65698a48cdc6c9afb5013020ba80b5248b8b03f6f255aab6e9a2b633c525_title": {
-      "field": "title",
-      "part_name": "JACKLYN_LPV",
-      "source": "Jacklyn LPV-1"
-    }
-  },
   "schema": "kerbaloc/pack@1",
-  "src_sha256": "v1:sha256:d389e74e5d4c4197d7bbd1310ba1015ad65f3f17823828f495714283ca947e01",
+  "src_sha256": "v1:sha256:6fad935b9d577ca81398ef48bea78e088123319782b033cbbbf3ac25b5bc4fd1",
   "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
 }

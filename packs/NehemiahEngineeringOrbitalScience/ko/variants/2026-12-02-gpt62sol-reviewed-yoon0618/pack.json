@@ -1,22 +1,10 @@
 {
-  "keys_target": 308,
-  "keys_translated": 261,
+  "keys_target": 306,
+  "keys_translated": 259,
   "lang": "ko",
   "mod_id": "NehemiahEngineeringOrbitalScience",
   "model": "gpt-6.2-sol",
-  "part_fields": {
-    "#KerbaLoc_Part_380275627021900207b57ec80fe07e44e3800a9d171186d0dca91723f02f1062_description": {
-      "field": "description",
-      "part_name": "NE_KeminiTEST",
-      "source": "This experiment tests the Kemini lab module before running a real experiment."
-    },
-    "#KerbaLoc_Part_c082c272c6fc0f0bb0bf51608d945d190237ae5966e82e6a51f20c67b1110e10_title": {
-      "field": "title",
-      "part_name": "NE_KeminiTEST",
-      "source": "Kemini TEST Experiment"
-    }
-  },
   "schema": "kerbaloc/pack@1",
-  "src_sha256": "v1:sha256:af23e6e2436e4b928eb9746d2ec20a8afc3e272113be60b7ba3ccfa0f13731ee",
+  "src_sha256": "v1:sha256:700543b573ac146696036e6513b5dc2e09ac92da3f31d66b6f606ac200019504",
   "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
 }

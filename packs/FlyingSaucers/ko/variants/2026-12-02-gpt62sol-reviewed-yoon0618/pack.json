@@ -1,22 +1,10 @@
 {
-  "keys_target": 161,
-  "keys_translated": 160,
+  "keys_target": 159,
+  "keys_translated": 158,
   "lang": "ko",
   "mod_id": "FlyingSaucers",
   "model": "gpt-6.2-sol",
-  "part_fields": {
-    "#KerbaLoc_Part_275b73730e02d68b0e843a46f6b21885891461db7a1bf2410c75a225c9c1679f_description": {
-      "field": "description",
-      "part_name": "size3GraviticEngine",
-      "source": "Like the prior generation of gravitic engines, the GND-02 \"Lepton\" focuses gravity waves into an artificial singularity that enables a vessel to \"fall\" in the desired direction of travel. But unlike the previous generation, the GND-02 is an advanced, compact design that contains a fusion reactor and a gravimetric displacement generator in addition to the singularity projector. The end result is a self-contained system that allows vessels to fly via gravity."
-    },
-    "#KerbaLoc_Part_d09e9580c104cffeaf907a880c9070f465fb87c89e839df824df46dd9956c1b3_title": {
-      "field": "title",
-      "part_name": "size3GraviticEngine",
-      "source": "GND-02 \"Lepton\" Gravitic Engine"
-    }
-  },
   "schema": "kerbaloc/pack@1",
-  "src_sha256": "v1:sha256:d651936f9ba63ce3969f185b14d814a51200a4795eae4f62563b5fd15a7ca13b",
+  "src_sha256": "v1:sha256:bfa84a9341dbfa31f1c8ff7942f7288578f22ebd6a95f5601b3f009237f6207c",
   "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
 }

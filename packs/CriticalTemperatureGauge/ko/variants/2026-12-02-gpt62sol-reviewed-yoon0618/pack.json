@@ -1,6 +1,6 @@
 {
   "keys_target": 23,
-  "keys_translated": 23,
+  "keys_translated": 21,
   "lang": "ko",
   "mod_id": "CriticalTemperatureGauge",
   "model": "gpt-6.2-sol",

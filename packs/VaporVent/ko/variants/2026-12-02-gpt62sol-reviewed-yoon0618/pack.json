@@ -1,42 +1,10 @@
 {
-  "keys_target": 27,
-  "keys_translated": 24,
+  "keys_target": 21,
+  "keys_translated": 18,
   "lang": "ko",
   "mod_id": "VaporVent",
   "model": "gpt-6.2-sol",
-  "part_fields": {
-    "#KerbaLoc_Part_2e0d186da8d880d2e00645a6348c1296bcfc0868efddd32d4a7839a16f8c5d01_description": {
-      "field": "description",
-      "part_name": "smallvent",
-      "source": "All those snacks... need a vent. Attach to your spacecraft for that all-important ambiance. Only works at launch time."
-    },
-    "#KerbaLoc_Part_4924f5c33c6ce303ffd9f9839dfe66bd0b8e949ed55cef7dbb38e71f1a8dd96b_description": {
-      "field": "description",
-      "part_name": "vent",
-      "source": "All those snacks... need a vent. Attach to your spacecraft for that all-important ambiance. Only works at launch time."
-    },
-    "#KerbaLoc_Part_80f127b809211e1b121bdf46b8f943cbefb3d8f910f3441b606da11f6cbd039f_title": {
-      "field": "title",
-      "part_name": "tinyvent",
-      "source": "Tiny Vapor Vent"
-    },
-    "#KerbaLoc_Part_8364f7ab05cf72e272afc7f85664c911765aa60ed4fdd5e2c77f552c4df2b380_title": {
-      "field": "title",
-      "part_name": "vent",
-      "source": "Vapor Vent"
-    },
-    "#KerbaLoc_Part_9364564decaf8ebf3bcd2c97c00438e08793cf611bb7e4d5c057117273789ccb_description": {
-      "field": "description",
-      "part_name": "tinyvent",
-      "source": "All those snacks... need a vent. Attach to your spacecraft for that all-important ambiance. Only works at launch time."
-    },
-    "#KerbaLoc_Part_c89d525c0cdf4ac7f5806a3cddf9e7b41f569052e5ebf2311e6b500a8e0f154b_title": {
-      "field": "title",
-      "part_name": "smallvent",
-      "source": "Small Vapor Vent"
-    }
-  },
   "schema": "kerbaloc/pack@1",
-  "src_sha256": "v1:sha256:beca4e4660cd6b1f748419b31d050d44a5d30ba053ab5f8994b81f1742ad8650",
+  "src_sha256": "v1:sha256:3a5235931143f81543951012a1675e3124f2c2865bfae851126b3315a7670039",
   "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
 }

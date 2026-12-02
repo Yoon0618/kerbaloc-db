@@ -1,45 +1,10 @@
 {
-  "schema": "kerbaloc/pack@1",
+  "keys_target": 671,
+  "keys_translated": 518,
   "lang": "ko",
   "mod_id": "NovaPunchRebalanced",
-  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
-  "src_sha256": "v1:sha256:008309fc8f986cd9008cdd3a04fcc80ddaa2dd7da72f8e9d1e5689da80543003",
-  "keys_translated": 524,
-  "keys_target": 677,
   "model": "gpt-6.2-sol",
-  "part_fields": {
-    "#KerbaLoc_Part_08df149627552932710a8b66b43c374680cb2f591b2ca9851301a7d2c058b495_description": {
-      "part_name": "NP_lfe_125m_K2XEngine",
-      "field": "description",
-      "source": "A medium sized liquid fueled rocket engine. While it is not significantly more efficient than other liquid fueled designs, it is fairly light and therefore has a superior power-to-weight ratio."
-    },
-    "#KerbaLoc_Part_156e91dd8ae832b5c757e672ee3a1f8d2f45bf70114466c80dd76e944efa657c_description": {
-      "part_name": "NP_lfe_25m_BroncoSingle",
-      "field": "description",
-      "source": "A medium lifter engine, purpose-built for use on reusable launch vehicles or in groups for launch platforms."
-    },
-    "#KerbaLoc_Part_1af89a657607ba43131d753b043f42fd2560fcfba3e1fe90f3b80c70418668e2_description": {
-      "part_name": "NP_lfe_2_5m_m50engine",
-      "field": "description",
-      "source": "The venerable ancient king of rocket engines, the M50 has been powering super-heavy rockets for what seems like an eternity. Keep away from children and small animals."
-    },
-    "#KerbaLoc_Part_79a28272fdf43d7e9e53161a71fdc3f7b6bef8ea82f39bf1a13f803601493ae1_title": {
-      "part_name": "NP_lfe_25m_BroncoSingle",
-      "field": "title",
-      "source": "Bearcat Series Two: SLS-250 LFO Engine (2.5m)"
-    },
-    "#KerbaLoc_Part_7b934a87dab83a0446090ca25bf59e2fed8a7ee7289aa798618cbbc169e9abe9_title": {
-      "part_name": "NP_lfe_2_5m_m50engine",
-      "field": "title",
-      "source": "M50 Main rocket Engine"
-    },
-    "#KerbaLoc_Part_95817e4cf80d712b904169bcf857fb474652be7ba3bbc6249fddb061976273f7_title": {
-      "part_name": "NP_lfe_125m_K2XEngine",
-      "field": "title",
-      "source": "K2-X liquid fuel rocket engine (1.25m)"
-    }
-  },
-  "scan_scope": "collected_inputs_only",
-  "requires_full_gamedata_source_match_before_install": true,
-  "install_ready": false
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:518a73a3635188b555e81cd69c68cdb34bf1cc928c339b87d8c21c04023be513",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
 }

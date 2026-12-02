@@ -1,20 +1,10 @@
 {
-  "schema": "kerbaloc/pack@1",
+  "keys_target": 144,
+  "keys_translated": 125,
   "lang": "ko",
   "mod_id": "RustyStarRockets",
-  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618",
-  "src_sha256": "v1:sha256:722deedacc751b96d3ca01cbd3a0fbd255f7d0858c4a706c67c381cab9adeacd",
-  "keys_translated": 126,
-  "keys_target": 145,
   "model": "gpt-6.2-sol",
-  "part_fields": {
-    "#KerbaLoc_Part_1dfec24d889c4a069d13021b18cae1cdca2cb94d11da831401b42b575db220b5_title": {
-      "part_name": "rsr-science-exp-goo",
-      "field": "title",
-      "source": "RSR Mystery Goo™ Containment Unit"
-    }
-  },
-  "scan_scope": "collected_inputs_only",
-  "requires_full_gamedata_source_match_before_install": true,
-  "install_ready": false
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:a39e8cc9dd68f26c0e76d3f73c5473dbf45ae63379f47f4f48789d8da33ce50e",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
 }

@@ -1,27 +1,10 @@
 {
-  "keys_target": 1285,
-  "keys_translated": 1281,
+  "keys_target": 1282,
+  "keys_translated": 1278,
   "lang": "ko",
   "mod_id": "OtherWorlds",
   "model": "gpt-6.2-sol",
-  "part_fields": {
-    "#KerbaLoc_Part_4c47e60c60ee8bf81e33d60fa421524734d596d81623f72f9e65f551ef6becff_description": {
-      "field": "description",
-      "part_name": "ARTIFACT2",
-      "source": "An alien artifact. It can't open up. Left stranded at Pequar"
-    },
-    "#KerbaLoc_Part_90695b61835c2781a16759aa8574428c52bc3cf06d2d5d00daf53ca2ff33691e_title": {
-      "field": "title",
-      "part_name": "testGenerator",
-      "source": "Test Laser Generator Part"
-    },
-    "#KerbaLoc_Part_cefd0557c40d2be926387b6c9e24be60ff246202d5f9684b75cc57f4c898cac4_description": {
-      "field": "description",
-      "part_name": "ARTIFACT1",
-      "source": "An alien artifact that can open like a phone and provide unknown software services"
-    }
-  },
   "schema": "kerbaloc/pack@1",
-  "src_sha256": "v1:sha256:a60948c8f6cc3c9c64c9783e70638ef907142996d623631ae46b7fa4131f57e9",
+  "src_sha256": "v1:sha256:cfb01ffab34b3c8ec96b93a66432513b3db7abf5d952794cfe057c62d286e8f3",
   "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
 }
